@@ -1,0 +1,111 @@
+name: Refresh wine market prices
+
+on:
+  schedule:
+    # Weekly on Mondays around 7:15 AM America/Chicago (both UTC hours checked for DST).
+    - cron: '15 12 * * 1'
+    - cron: '15 13 * * 1'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Which wines to price
+        required: false
+        default: core
+        type: choice
+        options:
+          - core
+          - latest
+          - woty
+          - recent
+          - open
+      stale_days:
+        description: Skip wines refreshed within this many days (0 = force refresh)
+        required: false
+        default: '14'
+        type: string
+      limit:
+        description: Max API queries for this run (0 = no limit)
+        required: false
+        default: '200'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wine-market-weekly
+  cancel-in-progress: false
+
+jobs:
+  refresh-wine-market:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: research/wine-spectator-top-100
+    steps:
+      - name: Run only at 7 AM Central on scheduled runs
+        id: schedule
+        working-directory: ${{ github.workspace }}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] || [ "$(TZ=America/Chicago date +%H)" = "07" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.schedule.outputs.should_run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.schedule.outputs.should_run == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Fetch Wine Spectator list cache
+        if: steps.schedule.outputs.should_run == 'true'
+        run: python3 fetch.py
+
+      - name: Fetch current US retail prices via Google Shopping
+        if: steps.schedule.outputs.should_run == 'true'
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SCOPE: ${{ inputs.scope || 'core' }}
+          STALE_DAYS: ${{ inputs.stale_days || '14' }}
+          LIMIT: ${{ inputs.limit || '200' }}
+        run: |
+          if [ -z "$SERPER_API_KEY" ] && [ -z "$SERPAPI_KEY" ]; then
+            echo "Neither SERPER_API_KEY nor SERPAPI_KEY repository secret is set." >&2
+            exit 1
+          fi
+          python3 fetch_market.py --scope "$SCOPE" --stale-days "$STALE_DAYS" --limit "$LIMIT"
+
+      - name: Rebuild report
+        if: steps.schedule.outputs.should_run == 'true'
+        run: python3 build.py
+
+      - name: Check privacy
+        if: steps.schedule.outputs.should_run == 'true'
+        working-directory: ${{ github.workspace }}
+        run: python3 scripts/check_privacy.py
+
+      - name: Commit refreshed wine report
+        if: steps.schedule.outputs.should_run == 'true'
+        working-directory: ${{ github.workspace }}
+        run: |
+          git add \
+            research/wine-spectator-top-100/data/market.json \
+            research/wine-spectator-top-100/data/top100.json \
+            research/wine-spectator-top-100/data/top100.csv \
+            research/wine-spectator-top-100/wine-spectator-top-100.html
+          if git diff --cached --quiet; then
+            echo "No wine market price changes to commit."
+            exit 0
+          fi
+          git config user.name "data-refresh-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Refresh wine market prices"
+          git pull --rebase --autostash
+          git push

@@ -27,6 +27,7 @@ HERE = Path(__file__).resolve().parent
 CACHE = HERE / ".cache"
 OUT_HTML = HERE / "wine-spectator-top-100.html"
 OUT_DIR = HERE / "data"
+MARKET_FILE = OUT_DIR / "market.json"
 PULLED = "November 26, 2026"
 
 US_STATES = {"California", "Washington", "Oregon", "New York"}
@@ -161,6 +162,38 @@ def load():
     return rows, stories
 
 
+def load_market():
+    if not MARKET_FILE.exists():
+        return {}, {}
+    raw = json.loads(MARKET_FILE.read_text())
+    if "prices" in raw:
+        return raw.get("prices") or {}, raw.get("meta") or {}
+    return raw, {}
+
+
+def attach_market(rows, market_prices):
+    """Attach compact market pricing (key `m`) to matching wine records."""
+    for r in rows:
+        entry = market_prices.get(r["id"])
+        if not entry:
+            continue
+        if entry.get("med") is not None:
+            r["m"] = {
+                "med": entry["med"],
+                "lo": entry.get("lo"),
+                "hi": entry.get("hi"),
+                "n": entry.get("n", 0),
+                "src": entry.get("src", ""),
+                "u": entry.get("u", ""),
+                "at": entry.get("at", ""),
+                "vm": entry.get("vm", ""),
+                "o": entry.get("o", [])[:4],
+            }
+        elif entry.get("at"):
+            # Record that this bottle was checked and had no current US retail offers
+            r["m"] = {"med": None, "n": 0, "at": entry["at"]}
+
+
 def write_data(rows):
     OUT_DIR.mkdir(exist_ok=True)
     (OUT_DIR / "top100.json").write_text(json.dumps(rows, ensure_ascii=False))
@@ -173,10 +206,21 @@ def write_data(rows):
             ("grape_or_style_inferred", "g")]
     with open(OUT_DIR / "top100.csv", "w", newline="") as fh:
         wr = csv.writer(fh)
-        wr.writerow([c for c, _ in cols] + ["ws_review_url", "ws_year_list_url",
-                                            "ws_top10_story_url", "label_url"])
+        wr.writerow([c for c, _ in cols] + [
+            "market_median_usd", "market_low_usd", "market_high_usd",
+            "market_offers", "market_merchant", "market_url", "market_as_of",
+            "ws_review_url", "ws_year_list_url", "ws_top10_story_url", "label_url",
+        ])
         for r in rows:
+            m = r.get("m") or {}
             wr.writerow([r[k] if r[k] is not None else "" for _, k in cols] + [
+                m.get("med") if m.get("med") is not None else "",
+                m.get("lo") if m.get("lo") is not None else "",
+                m.get("hi") if m.get("hi") is not None else "",
+                m.get("n", "") if m else "",
+                m.get("src", ""),
+                m.get("u", ""),
+                m.get("at", ""),
                 f"https://www.winespectator.com/wine/detail/note_id/{r['id']}",
                 f"https://top100-list.winespectator.com/?year={r['y']}",
                 r["sk"], r["lb"]])
@@ -184,9 +228,13 @@ def write_data(rows):
 
 def main():
     rows, stories = load()
+    market_prices, market_meta = load_market()
+    attach_market(rows, market_prices)
     write_data(rows)
     years = sorted({r["y"] for r in rows})
     parsed = sum(1 for r in rows if r["dw"])
+    m_matched = sum(1 for r in rows if (r.get("m") or {}).get("med") is not None)
+    m_checked = sum(1 for r in rows if r.get("m"))
     meta = {
         "pulled": PULLED, "first": years[0], "last": years[-1],
         "count": len(rows), "years": len(years),
@@ -194,6 +242,12 @@ def main():
         "labels": sum(1 for r in rows if r["lb"]),
         "storyYears": sorted(int(y) for y in stories),
         "video": [int(y) for y, v in stories.items() if v.get("video")],
+        "market": {
+            "matched": m_matched,
+            "checked": m_checked,
+            "updated": market_meta.get("updated", ""),
+            "provider": market_meta.get("provider", ""),
+        },
     }
     tpl = (HERE / "template.html").read_text()
     out = (tpl.replace("/*__DATA__*/[]", json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
@@ -201,7 +255,7 @@ def main():
     OUT_HTML.write_text(out)
     lc = Counter(r["y"] for r in rows)
     print(f"{len(rows)} wines, {len(years)} lists, drink window parsed {parsed}, "
-          f"labels {meta['labels']}, html {OUT_HTML.stat().st_size/1e6:.2f} MB")
+          f"labels {meta['labels']}, market {m_matched}/{m_checked}, html {OUT_HTML.stat().st_size/1e6:.2f} MB")
     assert all(v == 100 for v in lc.values()), lc
     med = statistics.median(r["p"] for r in rows if r["y"] == years[-1] and r["p"])
     print("latest median price", med)

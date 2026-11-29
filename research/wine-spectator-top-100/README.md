@@ -36,7 +36,26 @@ python3 fetch.py
 python3 build.py
 ```
 
-`fetch.py` downloads the list site's JavaScript bundle and data chunks, where each year's list is stored as a `JSON.parse('…')` module. It also pulls the editorial site's year pages for the Top 10 story links. Raw files go to `.cache/`, which git ignores. `build.py` normalizes the records, adds the grape or style from `grapes.py`, and writes the HTML, CSV, and JSON. The page layout lives in `template.html`.
+### Enriching with current market prices (Google Shopping)
+
+`fetch_market.py` queries Google Shopping US retail listings via **Serper.dev** (2,500 free queries on signup) or **SerpApi** (100 free queries/month), filters out cases, multi-packs, accessories, non-matching bottle sizes, and mismatched vintages, and saves median US retail prices + top merchant offers to `data/market.json` (with raw responses cached in git-ignored `.cache/market/`).
+
+```bash
+# Preview selected wines and queries (0 credits)
+python3 fetch_market.py --scope core --dry-run
+
+# Fetch the latest Top 100 + all Wines of the Year (~139 queries)
+SERPER_API_KEY=your_key python3 fetch_market.py --scope core
+
+# Or target a single year or winery
+SERPER_API_KEY=your_key python3 fetch_market.py --year 2026
+SERPER_API_KEY=your_key python3 fetch_market.py --winery "Paul Hobbs"
+
+# Rebuild HTML, CSV, and JSON with the market prices embedded
+python3 build.py
+```
+
+`fetch.py` downloads the list site's JavaScript bundle and data chunks, where each year's list is stored as a `JSON.parse('…')` module. It also pulls the editorial site's year pages for the Top 10 story links. Raw files go to `.cache/`, which git ignores. `build.py` normalizes the records, merges `data/market.json` if present, adds the grape or style from `grapes.py`, and writes the HTML, CSV, and JSON. The page layout lives in `template.html`.
 
 ## Caveats
 
