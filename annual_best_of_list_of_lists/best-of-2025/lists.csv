@@ -99,15 +99,15 @@ Robb Report: The 10 Best New Restaurants in America for 2025,Restaurants & Food,
 Food & Wine: The 2025 Best New Chefs,Restaurants & Food,Food & Wine,https://www.foodandwine.com/2025-best-new-chefs-11777656,HTTP 200 (curl)
 James Beard Awards 2025 Winners,Restaurants & Food,James Beard Foundation,https://www.jamesbeard.org/stories/the-2025-james-beard-award-winners,HTTP 200 (curl)
 Eater Awards 2025 Winners in 9 U.S. Cities,Restaurants & Food,Eater,https://www.eater.com/restaurant-news/928428/eater-awards-2025-best-restaurants-bars-cafes-united-states,HTTP 200 (curl)
-The World's 50 Best Hotels 2025,Travel & Hotels,The World's 50 Best,https://www.the50.com/stories/News/the-worlds-50-best-hotels-2025-the-list.html,HTTP 200 (curl)
-Condé Nast Traveler: The Gold List 2025,Travel & Hotels,Condé Nast Traveler,https://www.cntraveler.com/category/hotel/gold-list/2025,HTTP 200 (curl)
-Condé Nast Traveler: The 25 Best Places to Go in 2025,Travel & Hotels,Condé Nast Traveler,https://www.cntraveler.com/story/best-places-to-go-in-2025,HTTP 200 (curl)
-Travel + Leisure: The 50 Best Places to Travel in 2025,Travel & Hotels,Travel + Leisure,https://www.travelandleisure.com/best-places-to-go-2025-8739580,HTTP 403 to bot; page confirmed via search index
-Lonely Planet: Best in Travel 2025 (CNN coverage),Travel & Hotels,CNN (on Lonely Planet),https://www.cnn.com/travel/lonely-planets-top-places-to-go-in-2025,HTTP 200 (curl)
-New York Times: 52 Places to Go in 2025,Travel & Hotels,New York Times,https://www.nytimes.com/interactive/2025/travel/places-to-travel-destinations-2025.html,HTTP 403 to bot; page confirmed via search index
-TIME: The World's Greatest Places of 2025,Travel & Hotels,TIME,https://time.com/collections/worlds-greatest-places-2025/,HTTP 200 (curl)
-Travel + Leisure World's Best Awards 2025: Top 100 Hotels,Travel & Hotels,Travel + Leisure,https://www.travelandleisure.com/worlds-best-awards-2025-top-100-hotels-11748686,HTTP 403 to bot; page confirmed via search index
-Condé Nast Traveler: Hot List 2025,Travel & Hotels,Condé Nast Traveler,https://www.cntraveler.com/story/hot-list-2025-winners,HTTP 200 (curl)
+The World's 50 Best Hotels 2025,Hotels,The World's 50 Best,https://www.the50.com/stories/News/the-worlds-50-best-hotels-2025-the-list.html,HTTP 200 (curl)
+Condé Nast Traveler: The Gold List 2025,Hotels,Condé Nast Traveler,https://www.cntraveler.com/category/hotel/gold-list/2025,HTTP 200 (curl)
+Condé Nast Traveler: The 25 Best Places to Go in 2025,Destinations,Condé Nast Traveler,https://www.cntraveler.com/story/best-places-to-go-in-2025,HTTP 200 (curl)
+Travel + Leisure: The 50 Best Places to Travel in 2025,Destinations,Travel + Leisure,https://www.travelandleisure.com/best-places-to-go-2025-8739580,HTTP 403 to bot; page confirmed via search index
+Lonely Planet: Best in Travel 2025 (CNN coverage),Destinations,CNN (on Lonely Planet),https://www.cnn.com/travel/lonely-planets-top-places-to-go-in-2025,HTTP 200 (curl)
+New York Times: 52 Places to Go in 2025,Destinations,New York Times,https://www.nytimes.com/interactive/2025/travel/places-to-travel-destinations-2025.html,HTTP 403 to bot; page confirmed via search index
+TIME: The World's Greatest Places of 2025,Hotels,TIME,https://time.com/collections/worlds-greatest-places-2025/,HTTP 200 (curl)
+Travel + Leisure World's Best Awards 2025: Top 100 Hotels,Hotels,Travel + Leisure,https://www.travelandleisure.com/worlds-best-awards-2025-top-100-hotels-11748686,HTTP 403 to bot; page confirmed via search index
+Condé Nast Traveler: Hot List 2025,Hotels,Condé Nast Traveler,https://www.cntraveler.com/story/hot-list-2025-winners,HTTP 200 (curl)
 The World's 50 Best Bars 2025,Bars & Cocktails,The World's 50 Best,https://www.the50.com/stories/News/the-worlds-50-best-bars-2025-the-list.html,HTTP 200 (curl)
 North America's 50 Best Bars 2025,Bars & Cocktails,The World's 50 Best,https://www.prnewswire.com/news-releases/handshake-speakeasy-from-mexico-city-is-named-the-best-bar-in-north-america-for-the-second-year-in-a-row-as-the-ranking-of-north-americas-50-best-bars-is-revealed-302442368.html,HTTP 200 (curl)
 Top 500 Bars: The World's Best Bars 2025 (1–25),Bars & Cocktails,Top 500 Bars,https://www.top500bars.com/1-25-2025,HTTP 200 (curl)

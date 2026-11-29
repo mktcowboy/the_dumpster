@@ -12826,7 +12826,7 @@
  },
  {
   "list": "Condé Nast Traveler: Hot List 2026",
-  "topic": "Travel & Hotels",
+  "topic": "Hotels",
   "outlet": "Condé Nast Traveler",
   "url": "https://www.cntraveler.com/story/hot-list-2026-winners",
   "items": [
@@ -13044,7 +13044,7 @@
  },
  {
   "list": "The World's 50 Best Hotels 2026",
-  "topic": "Travel & Hotels",
+  "topic": "Hotels",
   "outlet": "The World's 50 Best",
   "url": "https://www.the50.com/stories/News/the-50-best-hotels-2026-the-list-revealed.html",
   "items": [
@@ -13250,7 +13250,7 @@
  },
  {
   "list": "Condé Nast Traveler: Best Places to Go in 2026",
-  "topic": "Travel & Hotels",
+  "topic": "Destinations",
   "outlet": "Condé Nast Traveler",
   "url": "https://www.cntraveler.com/story/the-best-places-to-go-in-2026",
   "items": [
@@ -13364,7 +13364,7 @@
  },
  {
   "list": "Travel + Leisure: 50 Best Places to Travel in 2026",
-  "topic": "Travel & Hotels",
+  "topic": "Destinations",
   "outlet": "Travel + Leisure",
   "url": "https://www.travelandleisure.com/best-places-to-go-2026-11840319",
   "items": [
@@ -13574,7 +13574,7 @@
  },
  {
   "list": "Lonely Planet: Best in Travel 2026 (CNN coverage)",
-  "topic": "Travel & Hotels",
+  "topic": "Destinations",
   "outlet": "CNN (on Lonely Planet)",
   "url": "https://www.cnn.com/2025/10/21/travel/lonely-planet-best-in-travel-2026",
   "items": [
@@ -19704,7 +19704,7 @@
  },
  {
   "list": "Time Out: 50 Best Cities in the World 2026",
-  "topic": "Travel & Hotels",
+  "topic": "Destinations",
   "outlet": "Time Out",
   "url": "https://www.timeout.com/travel/best-cities-2026",
   "items": [
@@ -19914,7 +19914,7 @@
  },
  {
   "list": "Condé Nast Traveler: The Gold List 2026",
-  "topic": "Travel & Hotels",
+  "topic": "Hotels",
   "outlet": "Condé Nast Traveler",
   "url": "https://www.cntraveler.com/story/gold-list-top-hotels-and-resorts-in-the-world",
   "items": [
@@ -20211,8 +20211,8 @@
   "note": ""
  },
  {
-  "list": "CN Traveller (UK): 2026 Readers' Choice Awards Winners",
-  "topic": "Travel & Hotels",
+  "list": "CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts",
+  "topic": "Hotels",
   "outlet": "CN Traveller",
   "url": "https://www.cntraveller.com/article/readers-choice-winners-2026",
   "items": [
@@ -20405,6 +20405,28 @@
     "the Middle East"
    ],
    [
+    "Gleneagles, Perthshire",
+    "UK"
+   ],
+   [
+    "Palazzo Fiuggi, Italy",
+    "Europe"
+   ],
+   [
+    "Chiva-Som Hua Hin, Thailand",
+    "rest of world"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "CN Traveller (UK): 2026 Readers' Choice Awards – Destinations",
+  "topic": "Destinations",
+  "outlet": "CN Traveller",
+  "url": "https://www.cntraveller.com/article/readers-choice-winners-2026",
+  "items": [
+   [
     "Edinburgh, Scotland",
     ""
    ],
@@ -20493,84 +20515,12 @@
     "Africa and the Indian Ocean"
    ],
    [
-    "Gleneagles, Perthshire",
-    "UK"
-   ],
-   [
-    "Palazzo Fiuggi, Italy",
-    "Europe"
-   ],
-   [
-    "Chiva-Som Hua Hin, Thailand",
-    "rest of world"
-   ],
-   [
     "Zermatt, Switzerland",
     "Europe"
    ],
    [
     "Deer Valley, Utah, United States",
     "North America"
-   ],
-   [
-    "Emirates, UAE",
-    ""
-   ],
-   [
-    "Istanbul (IST), Turkey",
-    "world"
-   ],
-   [
-    "London Heathrow (LHR)",
-    "UK"
-   ],
-   [
-    "Cathay Pacific The Pier First Class Lounge, Hong Kong International Airport, Hong Kong",
-    ""
-   ],
-   [
-    "Royal Scotsman, A Belmond Train, Scotland",
-    ""
-   ],
-   [
-    "Royal Caribbean",
-    "mega ships (more than 4,000 passengers)"
-   ],
-   [
-    "Cunard",
-    "large ships (2,500 to 4,000 passengers)"
-   ],
-   [
-    "Seabourn",
-    "medium ships (500 to 2,500 passengers)"
-   ],
-   [
-    "Seabourn",
-    "small ships (fewer than 500 passengers)"
-   ],
-   [
-    "Viking",
-    "river ships"
-   ],
-   [
-    "Viking",
-    "expedition ships"
-   ],
-   [
-    "The Thinking Traveller",
-    ""
-   ],
-   [
-    "The Turquoise Holiday Company",
-    "general tour operators"
-   ],
-   [
-    "Scott Dunn",
-    "travel specialists"
-   ],
-   [
-    "Benefit Cosmetics",
-    ""
    ]
   ],
   "how": "site parser",
@@ -20578,7 +20528,7 @@
  },
  {
   "list": "Time Out New York: Best of the City 2026",
-  "topic": "Travel & Hotels",
+  "topic": "City Guides",
   "outlet": "Time Out",
   "url": "https://www.timeout.com/newyork/things-to-do/best-of-the-city-the-20-best-things-time-out-new-york-editors-saw-ate-and-visited-in-2026",
   "items": [

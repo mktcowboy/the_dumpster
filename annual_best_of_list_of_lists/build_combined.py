@@ -464,9 +464,10 @@ function renderMaster(scroll) {
     shown += rows.length;
     const id = slug(cat.topic);
     const note = query ? `${rows.length} shown` : `${cat.items.length.toLocaleString("en-US")} titles · ${cat.lists} ${noun(cat.lists)}`;
+    const col3 = (cat.topic === "Hotels" || cat.topic === "Restaurants & Food" || cat.topic === "Bars & Cocktails") ? "Location" : (cat.topic === "Destinations" ? "Region" : "Creator");
     html += `<section class="cat" id="${id}"><div class="cathead"><h2 id="${id}-h">${esc(cat.topic)}</h2><span class="n">${note}</span></div>
       <div class="mlist" aria-labelledby="${id}-h">
-        <div class="mhead" aria-hidden="true"><span>#</span><span>Title</span><span>Creator</span><span>Mentions</span></div>
+        <div class="mhead" aria-hidden="true"><span>#</span><span>Title</span><span>${col3}</span><span>Mentions</span></div>
         ${rows.map(it => mRow(cat, it, query)).join("")}
       </div></section>`;
   }

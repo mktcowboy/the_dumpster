@@ -110,6 +110,8 @@ EMPTY = {
     'NPR: The 25 Best Songs of 2025': 'the extracted rows were artist names, not song titles',
     'Consequence: The 50 Best Albums of 2024': 'the extracted rows were artist names, not album titles',
     'Consequence: The 50 Best Albums of 2025': 'the extracted rows were artist names, not album titles',
+    'Eater Awards 2025 Winners in 9 U.S. Cities': 'the extracted rows were city names, not restaurant names',
+    'Eater: The 14 Best New Restaurants in America 2024': 'the extracted rows were street addresses, not restaurant names',
 }
 
 # Titles to drop: headings, bylines, article links, and works from another
@@ -145,6 +147,20 @@ DROP = {
         'The Studio: Season 1', 'Wolf Hall: Season 2', 'Alien: Earth: Season 1', 'Task: Season 1'},
     # The composer's award. The game is already on the list.
     'The Game Awards 2025: Every Winner (Game Informer)': {'Lorien Testard - Clair Obscur: Expédition 33'},
+    # Stray page headers, cruise ships, trains, and restaurants already on the Hot List restaurants page.
+    'Condé Nast Traveler: The 25 Best Places to Go in 2025': {'The Best Places to Go in 2025'},
+    'Condé Nast Traveler: The 24 Best Places to Go in 2024': {'The Best Places to Go in 2024'},
+    'Travel + Leisure: The 50 Best Places to Travel in 2024': {'Eastern & Oriental Express, a Belmond Train'},
+    'Condé Nast Traveler: Hot List 2025': {'Silver Ray', 'Disney Treasure', 'Lilia', 'Ilma', 'Vela'},
+    'Condé Nast Traveler: Hot List 2024': {
+        'Naar, Darwa', "Papa's, Mumbai", 'Pot Au Phở, Ho Chi Minh', 'Le Foote, Sydney',
+        'The Guild, Dubai', 'Soul Kitchen, Dubai', 'Koan, Copenhagen', 'Datil, Paris',
+        'Saporium, Florence', 'Canalha, Lisbon', 'Andreu Genestra, Mallorca', 'Barro, Ávila',
+        'Chishuru, London', 'The Devonshire, London', 'Fish Shop, Ballater',
+        'Trescha, Buenos Aires', 'Oseille, Rio de Janiero', 'Ilis, New York',
+        'Kiln, San Francisco', "Maty's, Miami", 'Yess, Los Angeles',
+        'Locavore NXT Bali', 'Trattoria del Ciumbia, Milan', 'OSA Madrid', 'Maizajo Mexico City',
+    },
 }
 
 # Award lists keep the award in the creator field. Drop the rows whose award
@@ -182,6 +198,12 @@ BLANK = {
     "The Telegraph: The Best Books of 2026 (critics' picks)": ALL,  # genre sections
     # Award regions and categories. A plain city or country stays.
     "CN Traveller (UK): 2026 Readers' Choice Awards Winners": re.compile(
+        r'^(?:rest of |the )|\band\b|&|^(?:Europe|Asia|Africa|North America|Nordics|Southeast Asia|Northern Africa'
+        r'|Indian Ocean|world)$|ships\b|tour operators|travel specialists'),
+    "CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts": re.compile(
+        r'^(?:rest of |the )|\band\b|&|^(?:Europe|Asia|Africa|North America|Nordics|Southeast Asia|Northern Africa'
+        r'|Indian Ocean|world)$|ships\b|tour operators|travel specialists'),
+    "CN Traveller (UK): 2026 Readers' Choice Awards – Destinations": re.compile(
         r'^(?:rest of |the )|\band\b|&|^(?:Europe|Asia|Africa|North America|Nordics|Southeast Asia|Northern Africa'
         r'|Indian Ocean|world)$|ships\b|tour operators|travel specialists'),
 }

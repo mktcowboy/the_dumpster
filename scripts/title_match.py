@@ -46,7 +46,7 @@ EQUIV = {'u': 'you', 'ur': 'your'}
 ARTICLES = {'the', 'a', 'an'}
 MUSIC = {'Albums', 'Songs'}
 # The creator field holds a city or country here, not a person.
-PLACES = {'Travel & Hotels', 'Restaurants & Food', 'Bars & Cocktails'}
+PLACES = {'Hotels', 'Destinations', 'Travel & Hotels', 'Restaurants & Food', 'Bars & Cocktails'}
 # A trailing "Review" is a headline in these. In a book or podcast it can be the name.
 REVIEW_KEEP = {'Books', 'Kids & YA Books', 'Comics & Graphic Novels', 'Cookbooks', 'Podcasts'}
 # "<word> Edition" that names a release of the same work, not a different work.
@@ -180,7 +180,8 @@ CATEGORY_ALIASES = {
     'doc': 'Documentaries', 'docs': 'Documentaries',
     'restaurant': 'Restaurants & Food', 'restaurants': 'Restaurants & Food',
     'food': 'Restaurants & Food', 'restaurants and food': 'Restaurants & Food',
-    'travel': 'Travel & Hotels', 'hotel': 'Travel & Hotels', 'hotels': 'Travel & Hotels',
+    'hotel': 'Hotels', 'hotels': 'Hotels',
+    'destination': 'Destinations', 'destinations': 'Destinations', 'travel': 'Destinations',
     'travel and hotels': 'Travel & Hotels',
     'bar': 'Bars & Cocktails', 'bars': 'Bars & Cocktails',
     'cocktail': 'Bars & Cocktails', 'cocktails': 'Bars & Cocktails',
@@ -511,7 +512,7 @@ def _clean_tokens(tokens, category):
         # Keep the brand when what is left is too short to name a product ("Apple TV").
         if out[0] in TECH_BRANDS and len(_joined(out[1:])) >= 6:
             out = out[1:]
-    if category == 'Travel & Hotels' and len(out) > 2:
+    if category in ('Hotels', 'Travel & Hotels') and len(out) > 2:
         # "Four Seasons Hotel Firenze" / "Four Seasons Firenze". A leading or final
         # "Hotel" is part of the name ("Hotel Costes", "Grand Hotel").
         out = [t for i, t in enumerate(out) if not (t in ('hotel', 'resort') and 0 < i < len(out) - 1)]
@@ -738,7 +739,7 @@ def _place_bases(title, category):
         # A destination list's bare "Naples" is not "Naples, Florida". A one-word
         # name keeps a state or province qualifier; a country can go.
         where = re.sub(r'[^a-z0-9]+', ' ', fold_chars(qualifier).lower().replace('.', '')).strip()
-        if category == 'Travel & Hotels' and _word_count(head) == 1 and (where in SUBNATIONAL or where in US_CODES):
+        if category in ('Destinations', 'Travel & Hotels') and _word_count(head) == 1 and (where in SUBNATIONAL or where in US_CODES):
             break
         out.append(head)
     return out

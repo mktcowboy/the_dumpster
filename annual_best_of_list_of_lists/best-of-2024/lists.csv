@@ -108,16 +108,16 @@ Food & Wine: The 2024 Best New Chefs,Restaurants & Food,Food & Wine,https://www.
 James Beard Awards 2024 Winners,Restaurants & Food,James Beard Foundation,https://www.jamesbeard.org/stories/the-2024-james-beard-award-winners,HTTP 200 (curl)
 Condé Nast Traveller: The Best New Restaurants in the World (Hot List 2024),Restaurants & Food,Condé Nast Traveler,https://www.cntravellerme.com/story/best-new-restaurants-in-the-world-2024-hot-list,HTTP 200 (curl)
 Eater Awards 2024: New York Winners,Restaurants & Food,Eater,https://ny.eater.com/2024/12/3/24299755/eater-awards-winners-new-york-2024-restaurants-bars,HTTP 200 (curl)
-The World's 50 Best Hotels 2024,Travel & Hotels,The World's 50 Best,https://www.the50.com/stories/News/the-worlds-50-best-hotels-2024-list.html,HTTP 200 (curl)
-Condé Nast Traveller: The Gold List 2024,Travel & Hotels,Condé Nast Traveler,https://www.cntravellerme.com/story/best-hotels-in-the-world-gold-list-2024,HTTP 200 (curl)
-Condé Nast Traveler: The 24 Best Places to Go in 2024,Travel & Hotels,Condé Nast Traveler,https://www.cntraveler.com/story/best-places-to-go-in-2024,HTTP 200 (curl)
-Travel + Leisure: The 50 Best Places to Travel in 2024,Travel & Hotels,Travel + Leisure,https://www.travelandleisure.com/best-places-to-go-2024-8385979,HTTP 403 to bot; page confirmed via search index
-Lonely Planet: Best in Travel 2024 Destinations Revealed,Travel & Hotels,Lonely Planet,https://www.prnewswire.com/news-releases/lonely-planets-best-in-travel-destinations-for-2024-revealed-301967248.html,HTTP 200 (curl)
-New York Times: 52 Places to Go in 2024,Travel & Hotels,New York Times,https://www.nytimes.com/interactive/2024/travel/places-to-travel-destinations-2024.html,HTTP 403 to bot; page confirmed via search index
-TIME: The World's Greatest Places of 2024,Travel & Hotels,TIME,https://time.com/collections/worlds-greatest-places-2024/,HTTP 406 to bot; page confirmed via search index
-Time Out: The 50 Best Cities in the World for 2024,Travel & Hotels,Time Out,https://stories.timeout.com/things-to-do/best-cities-in-the-world.html,HTTP 200 (curl)
-Travel + Leisure World's Best Awards 2024: Top 100 Hotels,Travel & Hotels,Travel + Leisure,https://www.travelandleisure.com/wba-2024-hotels-world-8661177,HTTP 403 to bot; page confirmed via search index
-Condé Nast Traveler: Hot List 2024,Travel & Hotels,Condé Nast Traveler,https://www.cntraveler.com/story/hot-list-2024-winners,HTTP 200 (curl)
+The World's 50 Best Hotels 2024,Hotels,The World's 50 Best,https://www.the50.com/stories/News/the-worlds-50-best-hotels-2024-list.html,HTTP 200 (curl)
+Condé Nast Traveller: The Gold List 2024,Hotels,Condé Nast Traveler,https://www.cntravellerme.com/story/best-hotels-in-the-world-gold-list-2024,HTTP 200 (curl)
+Condé Nast Traveler: The 24 Best Places to Go in 2024,Destinations,Condé Nast Traveler,https://www.cntraveler.com/story/best-places-to-go-in-2024,HTTP 200 (curl)
+Travel + Leisure: The 50 Best Places to Travel in 2024,Destinations,Travel + Leisure,https://www.travelandleisure.com/best-places-to-go-2024-8385979,HTTP 403 to bot; page confirmed via search index
+Lonely Planet: Best in Travel 2024 Destinations Revealed,Destinations,Lonely Planet,https://www.prnewswire.com/news-releases/lonely-planets-best-in-travel-destinations-for-2024-revealed-301967248.html,HTTP 200 (curl)
+New York Times: 52 Places to Go in 2024,Destinations,New York Times,https://www.nytimes.com/interactive/2024/travel/places-to-travel-destinations-2024.html,HTTP 403 to bot; page confirmed via search index
+TIME: The World's Greatest Places of 2024,Hotels,TIME,https://time.com/collections/worlds-greatest-places-2024/,HTTP 406 to bot; page confirmed via search index
+Time Out: The 50 Best Cities in the World for 2024,Destinations,Time Out,https://stories.timeout.com/things-to-do/best-cities-in-the-world.html,HTTP 200 (curl)
+Travel + Leisure World's Best Awards 2024: Top 100 Hotels,Hotels,Travel + Leisure,https://www.travelandleisure.com/wba-2024-hotels-world-8661177,HTTP 403 to bot; page confirmed via search index
+Condé Nast Traveler: Hot List 2024,Hotels,Condé Nast Traveler,https://www.cntraveler.com/story/hot-list-2024-winners,HTTP 200 (curl)
 The World's 50 Best Bars 2024,Bars & Cocktails,The World's 50 Best,https://www.the50.com/stories/News/the-worlds-50-best-bars-2024-list.html,HTTP 200 (curl)
 North America's 50 Best Bars 2024,Bars & Cocktails,The World's 50 Best,https://www.the50.com/stories/News/north-americas-50-best-bars-2024-list-in-pictures.html,HTTP 200 (curl)
 Tales of the Cocktail: 2024 Spirited Awards Winners,Bars & Cocktails,Tales of the Cocktail,https://talesofthecocktail.org/tales-of-the-cocktail-foundation-announces-2024-spirited-awards-winners/,HTTP 200 (curl)

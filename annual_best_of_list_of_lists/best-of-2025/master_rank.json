@@ -581,11 +581,6 @@
    "url": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-winners"
   },
   {
-   "name": "Eater Awards 2025 Winners in 9 U.S. Cities",
-   "outlet": "Eater",
-   "url": "https://www.eater.com/restaurant-news/928428/eater-awards-2025-best-restaurants-bars-cafes-united-states"
-  },
-  {
    "name": "TIME: The World's Greatest Places of 2025",
    "outlet": "TIME",
    "url": "https://time.com/collections/worlds-greatest-places-2025/"
@@ -22112,22 +22107,6 @@
      ]
     },
     {
-     "title": "Atlanta",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
-     ]
-    },
-    {
-     "title": "Austin",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
-     ]
-    },
-    {
      "title": "AVIZE",
      "creator": "",
      "count": 1,
@@ -22224,14 +22203,6 @@
      ]
     },
     {
-     "title": "Carolinas",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
-     ]
-    },
-    {
      "title": "Cat Cox, Country Bird Bakery, Tulsa, OK",
      "creator": "",
      "count": 1,
@@ -22253,14 +22224,6 @@
      "count": 1,
      "sources": [
       115
-     ]
-    },
-    {
-     "title": "Chicago",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
      ]
     },
     {
@@ -22720,14 +22683,6 @@
      ]
     },
     {
-     "title": "Los Angeles",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
-     ]
-    },
-    {
      "title": "Maido",
      "creator": "Lima, Peru",
      "count": 1,
@@ -22821,14 +22776,6 @@
      "count": 1,
      "sources": [
       114
-     ]
-    },
-    {
-     "title": "New York",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
      ]
     },
     {
@@ -23048,27 +22995,11 @@
      ]
     },
     {
-     "title": "San Francisco",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
-     ]
-    },
-    {
      "title": "SEABOY",
      "creator": "Cornelius, North Carolina",
      "count": 1,
      "sources": [
       113
-     ]
-    },
-    {
-     "title": "Seattle",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
      ]
     },
     {
@@ -23312,14 +23243,6 @@
      ]
     },
     {
-     "title": "Washington, D.C.",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      116
-     ]
-    },
-    {
      "title": "WILDWEED",
      "creator": "",
      "count": 1,
@@ -23346,16 +23269,16 @@
    ]
   },
   {
-   "topic": "Travel & Hotels",
-   "lists": 9,
+   "topic": "Hotels",
+   "lists": 5,
    "items": [
     {
      "title": "Banyan Tree Valle de Guadalupe",
      "creator": "Ensenada, Mexico",
      "count": 2,
      "sources": [
-      117,
-      118
+      116,
+      117
      ]
     },
     {
@@ -23363,8 +23286,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      117,
-      118
+      116,
+      117
      ]
     },
     {
@@ -23372,12 +23295,1252 @@
      "creator": "Florence",
      "count": 2,
      "sources": [
-      119,
-      120
+      118,
+      119
      ]
     },
     {
+     "title": "Hôtel du Couvent",
+     "creator": "Nice",
+     "count": 2,
+     "sources": [
+      118,
+      117
+     ]
+    },
+    {
+     "title": "Kasbah Tamadot",
+     "creator": "Asni, Morocco",
+     "count": 2,
+     "sources": [
+      119,
+      116
+     ]
+    },
+    {
+     "title": "Mandarin Oriental Qianmen",
+     "creator": "Beijing",
+     "count": 2,
+     "sources": [
+      118,
+      117
+     ]
+    },
+    {
+     "title": "Palazzo Talìa",
+     "creator": "Rome",
+     "count": 2,
+     "sources": [
+      116,
+      117
+     ]
+    },
+    {
+     "title": "The Brecon",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      116,
+      117
+     ]
+    },
+    {
+     "title": "The Connaught",
+     "creator": "London",
+     "count": 2,
+     "sources": [
+      118,
+      119
+     ]
+    },
+    {
+     "title": "The Emory",
+     "creator": "London",
+     "count": 2,
+     "sources": [
+      118,
+      117
+     ]
+    },
+    {
+     "title": "The Ranch Hudson Valley",
+     "creator": "Sloatsburg, New York",
+     "count": 2,
+     "sources": [
+      116,
+      117
+     ]
+    },
+    {
+     "title": "Voaara",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      116,
+      117
+     ]
+    },
+    {
+     "title": "Adare Manor",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "AKI Family Resort Plose",
+     "creator": "South Tyrol, Italy",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Al Suave House",
+     "creator": "El Zonte, El Salvador",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Alpeta Agrotourism & Winery",
+     "creator": "Roshnik, Albania",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Alta Sanctuary",
+     "creator": "Peru",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "AmaMelodia and AmaMagdalena",
+     "creator": "Magdalena River, Colombia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Aman Tokyo",
+     "creator": "Tokyo",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Anantara Koh Yao Yai Resort & Villas",
+     "creator": "Koh Yao Yai, Thailand",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Atlantis The Royal",
+     "creator": "Dubai",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Atzaro",
+     "creator": "Okavango Delta",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Beit Jokhdar, Beit Al Rayess, and Beit Kedwan",
+     "creator": "Jeddah, Saudi Arabia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Bom Bom",
+     "creator": "Príncipe Island, São Tomé and Príncipe",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Brach Madrid",
+     "creator": "Evok Collection",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Bulgari Roma",
+     "creator": "Rome",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Bulgari Tokyo",
+     "creator": "Tokyo",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Capella Bangkok",
+     "creator": "Bangkok",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Capella Sydney",
+     "creator": "Sydney",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Casa de Las Artes, Member of Meliá Collection",
+     "creator": "Madrid",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Celestia",
+     "creator": "Indonesia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Chablé Yucatán",
+     "creator": "Chocholá",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Cheval Blanc Paris",
+     "creator": "Paris",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Cheval Blanc Seychelles",
+     "creator": "Quatre Bornes",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Claridge's",
+     "creator": "London",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Community Homestay Network",
+     "creator": "Nepal",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Copacabana Palace",
+     "creator": "Rio de Janeiro",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Corendon Amsterdam Schiphol Airport Hotel",
+     "creator": "Badhoevedorp, Netherlands",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Corinthia Grand Hotel Astoria Brussels",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Dar Tantora The House Hotel",
+     "creator": "AlUla",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Desa Potato Head",
+     "creator": "Bali",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Dunas de Formentera",
+     "creator": "Balearic Islands",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Ellerman House",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Estelle Manor",
+     "creator": "Witney",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Experimental Chalet Val d'Isère",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Explora II",
+     "creator": "Explora Journeys",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Fairmont La Hacienda Costa del Sol",
+     "creator": "Cádiz",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Few & Far Luvhondo",
+     "creator": "Waterpoort, South Africa",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Four Seasons Astir Palace",
+     "creator": "Athens",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Four Seasons Bangkok at Chao Phraya River",
+     "creator": "Bangkok",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Four Seasons Resort and Residences Cabo San Lucas at Cabo Del Sol",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Galapagos Explorer",
+     "creator": "&Beyond",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Georgia Safari Conservation Park",
+     "creator": "Madison, Georgia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Grand Park Hotel Rovinj",
+     "creator": "Rovinj",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Great Plains Mara Toto Tree Camp",
+     "creator": "Masai Mara",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Gstaad Palace",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Gundari Resort",
+     "creator": "Folegandros",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Gwe Gwe Beach Lodge",
+     "creator": "Eastern Cape, South Africa",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Hotel Baskuca",
+     "creator": "Sarajevo, Bosnia and Herzegovina",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Hotel Bel-Air",
+     "creator": "Los Angeles",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Hotel Il Pellicano",
+     "creator": "Porto Ercole",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Hotel Sacher Vienna",
+     "creator": "Vienna",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Hotel The Mitsui",
+     "creator": "Kyoto",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "HX Grand Greenland",
+     "creator": "Nuuk, Greenland",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Hôtel de Crillon",
+     "creator": "Paris",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Hôtel de la Plage",
+     "creator": "Cap Ferret, France",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Hôtel de Paris Monte-Carlo",
+     "creator": "Monaco",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Hôtel Swexan",
+     "creator": "Dallas",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Il Delfino",
+     "creator": "Yamba",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Jade Mountain",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Janu Tokyo",
+     "creator": "Tokyo",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Jumeirah Marsa Al Arab",
+     "creator": "Dubai",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "L*SNOW Indoor Skiing Theme Resort",
+     "creator": "Shanghai",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "La Divina",
+     "creator": "Athens",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "La Mamounia",
+     "creator": "Marrakech",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Las Qolqas Eco Lodge",
+     "creator": "Ollantaytambo, Peru",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Las Ventanas al Paraíso",
+     "creator": "Los Cabos",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Le Bristol",
+     "creator": "Paris",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Le Dune Piscinas",
+     "creator": "Costa Verde",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Lime Wood",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Lizard Island Resort",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "L’Observatoire",
+     "creator": "Europe",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Mandapa",
+     "creator": "Bali",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Mandarin Oriental Bangkok",
+     "creator": "Bangkok",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Mandarin Oriental Hong Kong",
+     "creator": "Hong Kong",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Mandarin Oriental Mayfair, London",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Mandarin Oriental, New York",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Maroma",
+     "creator": "Riviera Maya",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Matca Hotel",
+     "creator": "Simon, Romania",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Maxx Royal Bodrum",
+     "creator": "Bodrum, Turkey",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Mbano Manor Hotel",
+     "creator": "Victoria Falls, Zimbabwe",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "NamibRand Nature Reserve",
+     "creator": "Namibia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Nekajui, a Ritz-Carlton Reserve",
+     "creator": "Guanacaste Province",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Nipponia",
+     "creator": "Sado, Japan",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Nujuma, a Ritz-Carlton Reserve",
+     "creator": "Ummahat Islands",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Oberoi Vindhyavilas Wildlife Resort, Bandhavgarh",
+     "creator": "Madhya Pradesh, India",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "One&Only Mandarina",
+     "creator": "Riviera Nayarit",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Palacete Severo",
+     "creator": "Porto",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Palazzo Durazzo",
+     "creator": "Genoa",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Palm House",
+     "creator": "Palm Beach, Florida",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Passalacqua",
+     "creator": "Lake Como",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Pendry Natirar",
+     "creator": "Peapack, New Jersey",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Peter Island Resort",
+     "creator": "British Virgin Islands",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Populus",
+     "creator": "Denver",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Post Ranch Inn",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "QT Singapore",
+     "creator": "Singapore",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Queen Anne",
+     "creator": "Cunard",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Raffles Jaipur",
+     "creator": "Jaipur, India",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Raffles London at The OWO",
+     "creator": "London",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Raffles Singapore",
+     "creator": "Singapore",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Ran Baas",
+     "creator": "Patiala",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Rosewood Hong Kong",
+     "creator": "Hong Kong",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Rosewood Little Dix Bay",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Rosewood Schloss Fuschl",
+     "creator": "Salzburg",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Rosewood São Paulo",
+     "creator": "São Paulo",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Royal Mansour",
+     "creator": "Marrakech",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "San Ysidro Ranch",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Sandals St. Vincent and the Grenadines",
+     "creator": "Buccament, St. Vincent and the Grenadines",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Santa Caterina Hotel",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Shebara Resort",
+     "creator": "Red Sea, Saudi Arabia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Singita – Kruger National Park",
+     "creator": "Kruger National Park",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Six Senses Zighy Bay",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Sofitel Legend Metropole Hanoi",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "Soneva Fushi",
+     "creator": "Maldives",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Soneva Secret, Maldives",
+     "creator": "Kulhudhuffushi",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Calile",
+     "creator": "Brisbane",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "The Colony Hotel",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "The Dunlin, Auberge Resorts Collection",
+     "creator": "Johns Island, South Carolina",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Farm at Seven Stars Resort & Spa",
+     "creator": "Grace Bay, Turks and Caicos",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "The Ghan",
+     "creator": "Adelaide and Darwin, Australia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "The Henson",
+     "creator": "Hensonville, New York",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Lana",
+     "creator": "Dubai",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "The Leela Palace Jaipur",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "The Lodge Wadjemup",
+     "creator": "Rottnest Island, Australia",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "The Manner",
+     "creator": "New York City",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Mark",
+     "creator": "New York",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "The Oberoi Vindhyavilas Wildlife Resort",
+     "creator": "Bandhavgarh National Park",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Peninsula Hong Kong",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "The Pig in the Cotswolds",
+     "creator": "Barnsley",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Potlatch Club",
+     "creator": "Governor's Harbour",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Radical",
+     "creator": "Asheville, North Carolina",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "The Ritz-Carlton New York, NoMad",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      119
+     ]
+    },
+    {
+     "title": "The Surrey, a Corinthia Hotel",
+     "creator": "New York City",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "The Taj Mahal Palace",
+     "creator": "Mumbai",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "The Tokyo Edition Toranomon",
+     "creator": "Tokyo",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "The Viewpoint Hotel",
+     "creator": "York, Maine",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Tiny Seaside Resorts",
+     "creator": "Southern Jutland, Denmark",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Uga Halloowella",
+     "creator": "Norwood",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Upper House Hong Kong",
+     "creator": "Hong Kong",
+     "count": 1,
+     "sources": [
+      118
+     ]
+    },
+    {
+     "title": "Utopia of the Seas",
+     "creator": "Royal Caribbean",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Uxua Maré",
+     "creator": "Trancoso, Brazil",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Volcanoes Safaris Kibale Lodge",
+     "creator": "Kasenda",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Waldorf Astoria New York",
+     "creator": "New York City",
+     "count": 1,
+     "sources": [
+      116
+     ]
+    },
+    {
+     "title": "Wilderness Bisate Reserve",
+     "creator": "Ruhengeri",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    },
+    {
+     "title": "Yoruya",
+     "creator": "Okayama",
+     "count": 1,
+     "sources": [
+      117
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Destinations",
+   "lists": 4,
+   "items": [
+    {
      "title": "Greenland",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      120,
+      121
+     ]
+    },
+    {
+     "title": "Osaka, Japan",
      "creator": "",
      "count": 2,
      "sources": [
@@ -23386,125 +24549,11 @@
      ]
     },
     {
-     "title": "Hôtel du Couvent",
-     "creator": "Nice",
-     "count": 2,
-     "sources": [
-      119,
-      118
-     ]
-    },
-    {
-     "title": "Kasbah Tamadot",
-     "creator": "Asni, Morocco",
-     "count": 2,
-     "sources": [
-      120,
-      117
-     ]
-    },
-    {
-     "title": "Mandarin Oriental Qianmen",
-     "creator": "Beijing",
-     "count": 2,
-     "sources": [
-      119,
-      118
-     ]
-    },
-    {
-     "title": "Osaka, Japan",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      122,
-      123
-     ]
-    },
-    {
-     "title": "Palazzo Talìa",
-     "creator": "Rome",
-     "count": 2,
-     "sources": [
-      117,
-      118
-     ]
-    },
-    {
-     "title": "The Brecon",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      117,
-      118
-     ]
-    },
-    {
-     "title": "The Connaught",
-     "creator": "London",
-     "count": 2,
-     "sources": [
-      119,
-      120
-     ]
-    },
-    {
-     "title": "The Emory",
-     "creator": "London",
-     "count": 2,
-     "sources": [
-      119,
-      118
-     ]
-    },
-    {
-     "title": "The Ranch Hudson Valley",
-     "creator": "Sloatsburg, New York",
-     "count": 2,
-     "sources": [
-      117,
-      118
-     ]
-    },
-    {
-     "title": "Voaara",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      117,
-      118
-     ]
-    },
-    {
-     "title": "Adare Manor",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
      "title": "Ahr Valley, Germany",
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "AKI Family Resort Plose",
-     "creator": "South Tyrol, Italy",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Al Suave House",
-     "creator": "El Zonte, El Salvador",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -23512,47 +24561,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Alpeta Agrotourism & Winery",
-     "creator": "Roshnik, Albania",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Alta Sanctuary",
-     "creator": "Peru",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "AmaMelodia and AmaMagdalena",
-     "creator": "Magdalena River, Colombia",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Aman Tokyo",
-     "creator": "Tokyo",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Anantara Koh Yao Yai Resort & Villas",
-     "creator": "Koh Yao Yai, Thailand",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -23560,7 +24569,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -23568,7 +24577,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -23576,23 +24585,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Atlantis The Royal",
-     "creator": "Dubai",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Atzaro",
-     "creator": "Okavango Delta",
-     "count": 1,
-     "sources": [
-      118
+      122
      ]
     },
     {
@@ -23600,7 +24593,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -23608,7 +24601,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -23616,15 +24609,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Beit Jokhdar, Beit Al Rayess, and Beit Kedwan",
-     "creator": "Jeddah, Saudi Arabia",
-     "count": 1,
-     "sources": [
-      117
+      122
      ]
     },
     {
@@ -23632,23 +24617,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Bom Bom",
-     "creator": "Príncipe Island, São Tomé and Príncipe",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Brach Madrid",
-     "creator": "Evok Collection",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -23656,7 +24625,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -23664,23 +24633,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Bulgari Roma",
-     "creator": "Rome",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Bulgari Tokyo",
-     "creator": "Tokyo",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -23688,47 +24641,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Capella Bangkok",
-     "creator": "Bangkok",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Capella Sydney",
-     "creator": "Sydney",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Casa de Las Artes, Member of Meliá Collection",
-     "creator": "Madrid",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Celestia",
-     "creator": "Indonesia",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Chablé Yucatán",
-     "creator": "Chocholá",
-     "count": 1,
-     "sources": [
-      119
+      122
      ]
     },
     {
@@ -23736,23 +24649,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Cheval Blanc Paris",
-     "creator": "Paris",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Cheval Blanc Seychelles",
-     "creator": "Quatre Bornes",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -23760,7 +24657,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -23768,15 +24665,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Claridge's",
-     "creator": "London",
-     "count": 1,
-     "sources": [
-      119
+      122
      ]
     },
     {
@@ -23784,39 +24673,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Community Homestay Network",
-     "creator": "Nepal",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Copacabana Palace",
-     "creator": "Rio de Janeiro",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Corendon Amsterdam Schiphol Airport Hotel",
-     "creator": "Badhoevedorp, Netherlands",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Corinthia Grand Hotel Astoria Brussels",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -23824,7 +24681,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -23832,7 +24689,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -23840,7 +24697,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -23848,15 +24705,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Dar Tantora The House Hotel",
-     "creator": "AlUla",
-     "count": 1,
-     "sources": [
-      118
+      122
      ]
     },
     {
@@ -23864,15 +24713,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Desa Potato Head",
-     "creator": "Bali",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -23880,15 +24721,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Disney Treasure",
-     "creator": "Disney Cruise Line",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -23896,7 +24729,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -23904,15 +24737,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Dunas de Formentera",
-     "creator": "Balearic Islands",
-     "count": 1,
-     "sources": [
-      118
+      120
      ]
     },
     {
@@ -23920,7 +24745,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -23928,19 +24753,11 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
      "title": "El Impenetrable National Park, Argentina",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Ellerman House",
      "creator": "",
      "count": 1,
      "sources": [
@@ -23952,39 +24769,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Estelle Manor",
-     "creator": "Witney",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Experimental Chalet Val d'Isère",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Explora II",
-     "creator": "Explora Journeys",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Fairmont La Hacienda Costa del Sol",
-     "creator": "Cádiz",
-     "count": 1,
-     "sources": [
-      118
+      120
      ]
     },
     {
@@ -23992,15 +24777,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Few & Far Luvhondo",
-     "creator": "Waterpoort, South Africa",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -24008,39 +24785,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Four Seasons Astir Palace",
-     "creator": "Athens",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Four Seasons Bangkok at Chao Phraya River",
-     "creator": "Bangkok",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Four Seasons Resort and Residences Cabo San Lucas at Cabo Del Sol",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Galapagos Explorer",
-     "creator": "&Beyond",
-     "count": 1,
-     "sources": [
-      118
+      122
      ]
     },
     {
@@ -24048,15 +24793,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Georgia Safari Conservation Park",
-     "creator": "Madison, Georgia",
-     "count": 1,
-     "sources": [
-      117
+      122
      ]
     },
     {
@@ -24064,23 +24801,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Grand Park Hotel Rovinj",
-     "creator": "Rovinj",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Great Plains Mara Toto Tree Camp",
-     "creator": "Masai Mara",
-     "count": 1,
-     "sources": [
-      118
+      122
      ]
     },
     {
@@ -24088,31 +24809,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Gstaad Palace",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "Gundari Resort",
-     "creator": "Folegandros",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Gwe Gwe Beach Lodge",
-     "creator": "Eastern Cape, South Africa",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -24120,7 +24817,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -24128,47 +24825,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Hotel Baskuca",
-     "creator": "Sarajevo, Bosnia and Herzegovina",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Hotel Bel-Air",
-     "creator": "Los Angeles",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Hotel Il Pellicano",
-     "creator": "Porto Ercole",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Hotel Sacher Vienna",
-     "creator": "Vienna",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Hotel The Mitsui",
-     "creator": "Kyoto",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -24176,63 +24833,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "HX Grand Greenland",
-     "creator": "Nuuk, Greenland",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Hôtel de Crillon",
-     "creator": "Paris",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Hôtel de la Plage",
-     "creator": "Cap Ferret, France",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Hôtel de Paris Monte-Carlo",
-     "creator": "Monaco",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Hôtel Swexan",
-     "creator": "Dallas",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Il Delfino",
-     "creator": "Yamba",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Ilma",
-     "creator": "Ritz-Carlton",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -24240,23 +24841,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Jade Mountain",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "Janu Tokyo",
-     "creator": "Tokyo",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -24264,15 +24849,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Jumeirah Marsa Al Arab",
-     "creator": "Dubai",
-     "count": 1,
-     "sources": [
-      119
+      122
      ]
     },
     {
@@ -24280,7 +24857,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -24288,7 +24865,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -24296,31 +24873,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "L*SNOW Indoor Skiing Theme Resort",
-     "creator": "Shanghai",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "La Divina",
-     "creator": "Athens",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "La Mamounia",
-     "creator": "Marrakech",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -24328,7 +24881,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -24336,23 +24889,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Las Qolqas Eco Lodge",
-     "creator": "Ollantaytambo, Peru",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Las Ventanas al Paraíso",
-     "creator": "Los Cabos",
-     "count": 1,
-     "sources": [
-      119
+      122
      ]
     },
     {
@@ -24360,23 +24897,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Le Bristol",
-     "creator": "Paris",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Le Dune Piscinas",
-     "creator": "Costa Verde",
-     "count": 1,
-     "sources": [
-      118
+      122
      ]
     },
     {
@@ -24384,23 +24905,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Lilia",
-     "creator": "Amaway",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Lime Wood",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
+      121
      ]
     },
     {
@@ -24408,7 +24913,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -24416,15 +24921,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Lizard Island Resort",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
+      122
      ]
     },
     {
@@ -24432,7 +24929,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -24440,15 +24937,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "L’Observatoire",
-     "creator": "Europe",
-     "count": 1,
-     "sources": [
-      117
+      121
      ]
     },
     {
@@ -24456,55 +24945,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Mandapa",
-     "creator": "Bali",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Mandarin Oriental Bangkok",
-     "creator": "Bangkok",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Mandarin Oriental Hong Kong",
-     "creator": "Hong Kong",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Mandarin Oriental Mayfair, London",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Mandarin Oriental, New York",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "Maroma",
-     "creator": "Riviera Maya",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -24512,7 +24953,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -24520,31 +24961,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Matca Hotel",
-     "creator": "Simon, Romania",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Maxx Royal Bodrum",
-     "creator": "Bodrum, Turkey",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Mbano Manor Hotel",
-     "creator": "Victoria Falls, Zimbabwe",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -24552,7 +24969,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -24560,23 +24977,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "NamibRand Nature Reserve",
-     "creator": "Namibia",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Nekajui, a Ritz-Carlton Reserve",
-     "creator": "Guanacaste Province",
-     "count": 1,
-     "sources": [
-      118
+      120
      ]
     },
     {
@@ -24584,7 +24985,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -24592,15 +24993,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Nipponia",
-     "creator": "Sado, Japan",
-     "count": 1,
-     "sources": [
-      117
+      121
      ]
     },
     {
@@ -24608,39 +25001,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Nujuma, a Ritz-Carlton Reserve",
-     "creator": "Ummahat Islands",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Oberoi Vindhyavilas Wildlife Resort, Bandhavgarh",
-     "creator": "Madhya Pradesh, India",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "One&Only Mandarina",
-     "creator": "Riviera Nayarit",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Palacete Severo",
-     "creator": "Porto",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -24648,23 +25009,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Palazzo Durazzo",
-     "creator": "Genoa",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Palm House",
-     "creator": "Palm Beach, Florida",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -24672,7 +25017,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -24680,23 +25025,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Passalacqua",
-     "creator": "Lake Como",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Pendry Natirar",
-     "creator": "Peapack, New Jersey",
-     "count": 1,
-     "sources": [
-      117
+      122
      ]
     },
     {
@@ -24704,15 +25033,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Peter Island Resort",
-     "creator": "British Virgin Islands",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -24720,7 +25041,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -24728,15 +25049,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Populus",
-     "creator": "Denver",
-     "count": 1,
-     "sources": [
-      117
+      122
      ]
     },
     {
@@ -24744,15 +25057,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Post Ranch Inn",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
+      121
      ]
     },
     {
@@ -24760,7 +25065,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -24768,23 +25073,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "QT Singapore",
-     "creator": "Singapore",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Queen Anne",
-     "creator": "Cunard",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -24792,39 +25081,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "Raffles Jaipur",
-     "creator": "Jaipur, India",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Raffles London at The OWO",
-     "creator": "London",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Raffles Singapore",
-     "creator": "Singapore",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Ran Baas",
-     "creator": "Patiala",
-     "count": 1,
-     "sources": [
-      118
+      120
      ]
     },
     {
@@ -24832,47 +25089,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Rosewood Hong Kong",
-     "creator": "Hong Kong",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Rosewood Little Dix Bay",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "Rosewood Schloss Fuschl",
-     "creator": "Salzburg",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Rosewood São Paulo",
-     "creator": "São Paulo",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Royal Mansour",
-     "creator": "Marrakech",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -24880,7 +25097,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -24888,7 +25105,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -24896,23 +25113,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "San Ysidro Ranch",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "Sandals St. Vincent and the Grenadines",
-     "creator": "Buccament, St. Vincent and the Grenadines",
-     "count": 1,
-     "sources": [
-      117
+      121
      ]
     },
     {
@@ -24920,15 +25121,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Santa Caterina Hotel",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
+      121
      ]
     },
     {
@@ -24936,39 +25129,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Shebara Resort",
-     "creator": "Red Sea, Saudi Arabia",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Silver Ray",
-     "creator": "Silversea",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Singita – Kruger National Park",
-     "creator": "Kruger National Park",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Six Senses Zighy Bay",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
+      121
      ]
     },
     {
@@ -24976,7 +25137,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -24984,31 +25145,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Sofitel Legend Metropole Hanoi",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "Soneva Fushi",
-     "creator": "Maldives",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Soneva Secret, Maldives",
-     "creator": "Kulhudhuffushi",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -25016,7 +25153,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -25024,7 +25161,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -25032,7 +25169,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -25040,7 +25177,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -25048,7 +25185,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -25056,7 +25193,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -25064,7 +25201,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -25072,23 +25209,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "The Best Places to Go in 2025",
-     "creator": "",
-     "count": 1,
-     "sources": [
       121
-     ]
-    },
-    {
-     "title": "The Calile",
-     "creator": "Brisbane",
-     "count": 1,
-     "sources": [
-      119
      ]
     },
     {
@@ -25096,31 +25217,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "The Colony Hotel",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "The Dunlin, Auberge Resorts Collection",
-     "creator": "Johns Island, South Carolina",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Farm at Seven Stars Resort & Spa",
-     "creator": "Grace Bay, Turks and Caicos",
-     "count": 1,
-     "sources": [
-      117
+      121
      ]
     },
     {
@@ -25128,79 +25225,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "The Ghan",
-     "creator": "Adelaide and Darwin, Australia",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "The Henson",
-     "creator": "Hensonville, New York",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Lana",
-     "creator": "Dubai",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "The Leela Palace Jaipur",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "The Lodge Wadjemup",
-     "creator": "Rottnest Island, Australia",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "The Manner",
-     "creator": "New York City",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Mark",
-     "creator": "New York",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "The Oberoi Vindhyavilas Wildlife Resort",
-     "creator": "Bandhavgarh National Park",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Peninsula Hong Kong",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
+      121
      ]
     },
     {
@@ -25208,55 +25233,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "The Pig in the Cotswolds",
-     "creator": "Barnsley",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Potlatch Club",
-     "creator": "Governor's Harbour",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Radical",
-     "creator": "Asheville, North Carolina",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "The Ritz-Carlton New York, NoMad",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      120
-     ]
-    },
-    {
-     "title": "The Surrey, a Corinthia Hotel",
-     "creator": "New York City",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "The Taj Mahal Palace",
-     "creator": "Mumbai",
-     "count": 1,
-     "sources": [
-      119
+      121
      ]
     },
     {
@@ -25264,15 +25241,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "The Tokyo Edition Toranomon",
-     "creator": "Tokyo",
-     "count": 1,
-     "sources": [
-      119
+      122
      ]
     },
     {
@@ -25280,23 +25249,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
-     ]
-    },
-    {
-     "title": "The Viewpoint Hotel",
-     "creator": "York, Maine",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Tiny Seaside Resorts",
-     "creator": "Southern Jutland, Denmark",
-     "count": 1,
-     "sources": [
-      117
+      120
      ]
     },
     {
@@ -25304,7 +25257,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -25312,7 +25265,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -25320,7 +25273,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -25328,15 +25281,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Uga Halloowella",
-     "creator": "Norwood",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -25344,7 +25289,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      121
+      120
      ]
     },
     {
@@ -25352,31 +25297,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Upper House Hong Kong",
-     "creator": "Hong Kong",
-     "count": 1,
-     "sources": [
-      119
-     ]
-    },
-    {
-     "title": "Utopia of the Seas",
-     "creator": "Royal Caribbean",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Uxua Maré",
-     "creator": "Trancoso, Brazil",
-     "count": 1,
-     "sources": [
-      117
+      121
      ]
     },
     {
@@ -25384,7 +25305,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
+      122
      ]
     },
     {
@@ -25392,7 +25313,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     },
     {
@@ -25400,15 +25321,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      123
-     ]
-    },
-    {
-     "title": "Vela",
-     "creator": "Viking Cruises",
-     "count": 1,
-     "sources": [
-      118
+      122
      ]
     },
     {
@@ -25416,39 +25329,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
-     ]
-    },
-    {
-     "title": "Volcanoes Safaris Kibale Lodge",
-     "creator": "Kasenda",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Waldorf Astoria New York",
-     "creator": "New York City",
-     "count": 1,
-     "sources": [
-      117
-     ]
-    },
-    {
-     "title": "Wilderness Bisate Reserve",
-     "creator": "Ruhengeri",
-     "count": 1,
-     "sources": [
-      118
-     ]
-    },
-    {
-     "title": "Yoruya",
-     "creator": "Okayama",
-     "count": 1,
-     "sources": [
-      118
+      121
      ]
     },
     {
@@ -25456,7 +25337,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      122
+      121
      ]
     }
    ]
@@ -25470,8 +25351,8 @@
      "creator": "Washington DC",
      "count": 2,
      "sources": [
-      124,
-      125
+      123,
+      124
      ]
     },
     {
@@ -25479,8 +25360,8 @@
      "creator": "Hong Kong",
      "count": 2,
      "sources": [
-      126,
-      125
+      125,
+      124
      ]
     },
     {
@@ -25488,8 +25369,8 @@
      "creator": "Chicago",
      "count": 2,
      "sources": [
-      124,
-      125
+      123,
+      124
      ]
     },
     {
@@ -25497,8 +25378,8 @@
      "creator": "Milan",
      "count": 2,
      "sources": [
-      126,
-      125
+      125,
+      124
      ]
     },
     {
@@ -25506,8 +25387,8 @@
      "creator": "Edinburgh",
      "count": 2,
      "sources": [
-      126,
-      125
+      125,
+      124
      ]
     },
     {
@@ -25515,8 +25396,8 @@
      "creator": "New York",
      "count": 2,
      "sources": [
-      124,
-      125
+      123,
+      124
      ]
     },
     {
@@ -25524,7 +25405,7 @@
      "creator": "Milan",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25532,7 +25413,7 @@
      "creator": "Cartagena",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25540,7 +25421,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25548,7 +25429,7 @@
      "creator": "Tulum",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25556,7 +25437,7 @@
      "creator": "Tijuana",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25564,7 +25445,7 @@
      "creator": "Montreal",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25572,7 +25453,7 @@
      "creator": "Athens",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25580,7 +25461,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25588,7 +25469,7 @@
      "creator": "Tokyo",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25596,7 +25477,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -25604,7 +25485,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25612,7 +25493,7 @@
      "creator": "Toronto",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25620,7 +25501,7 @@
      "creator": "Paris",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25628,7 +25509,7 @@
      "creator": "Toronto",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25636,7 +25517,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      127
+      126
      ]
     },
     {
@@ -25644,7 +25525,7 @@
      "creator": "San Miguel de Allende",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25652,7 +25533,7 @@
      "creator": "Chicago",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25660,7 +25541,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25668,7 +25549,7 @@
      "creator": "Chicago",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25676,7 +25557,7 @@
      "creator": "Bangkok",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25684,7 +25565,7 @@
      "creator": "Vancouver",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25692,7 +25573,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25700,7 +25581,7 @@
      "creator": "Miami",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25708,7 +25589,7 @@
      "creator": "Melbourne",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25716,7 +25597,7 @@
      "creator": "Toronto",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25724,7 +25605,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25732,7 +25613,7 @@
      "creator": "Montreal",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25740,7 +25621,7 @@
      "creator": "Hong Kong",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25748,7 +25629,7 @@
      "creator": "Buenos Aires",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25756,7 +25637,7 @@
      "creator": "London",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25764,7 +25645,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      127
+      126
      ]
     },
     {
@@ -25772,7 +25653,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      127
+      126
      ]
     },
     {
@@ -25780,7 +25661,7 @@
      "creator": "New Orleans",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25788,7 +25669,7 @@
      "creator": "Paris",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25796,7 +25677,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25804,7 +25685,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      127
+      126
      ]
     },
     {
@@ -25812,7 +25693,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -25820,7 +25701,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25828,7 +25709,7 @@
      "creator": "Rome",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25836,7 +25717,7 @@
      "creator": "Guadalajara",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25844,7 +25725,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -25852,7 +25733,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25860,7 +25741,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25868,7 +25749,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25876,7 +25757,7 @@
      "creator": "Oslo",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25884,7 +25765,7 @@
      "creator": "Guangzhou",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25892,7 +25773,7 @@
      "creator": "New Orleans",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25900,7 +25781,7 @@
      "creator": "Singapore",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25908,7 +25789,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25916,7 +25797,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25924,7 +25805,7 @@
      "creator": "San Juan",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25932,7 +25813,7 @@
      "creator": "Lima",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25940,7 +25821,7 @@
      "creator": "Grand Cayman",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25948,7 +25829,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25956,7 +25837,7 @@
      "creator": "Athens",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25964,7 +25845,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -25972,7 +25853,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25980,7 +25861,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -25988,7 +25869,7 @@
      "creator": "Sydney",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -25996,7 +25877,7 @@
      "creator": "Chicago",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26004,7 +25885,7 @@
      "creator": "Dubai",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26012,7 +25893,7 @@
      "creator": "Bratislava",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26020,7 +25901,7 @@
      "creator": "Toronto",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26028,7 +25909,7 @@
      "creator": "Los Angeles",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26036,7 +25917,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26044,7 +25925,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26052,7 +25933,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26060,7 +25941,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26068,7 +25949,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26076,7 +25957,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26084,7 +25965,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26092,7 +25973,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26100,7 +25981,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26108,7 +25989,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26116,7 +25997,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26124,7 +26005,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26132,7 +26013,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26140,7 +26021,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26148,7 +26029,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26156,7 +26037,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26164,7 +26045,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26172,7 +26053,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26180,7 +26061,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26188,7 +26069,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26196,7 +26077,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26204,7 +26085,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26212,7 +26093,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26220,7 +26101,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26228,7 +26109,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      128
+      127
      ]
     },
     {
@@ -26236,7 +26117,7 @@
      "creator": "Tirana",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26244,7 +26125,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26252,7 +26133,7 @@
      "creator": "San Francisco",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26260,7 +26141,7 @@
      "creator": "Barcelona",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26268,7 +26149,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      127
+      126
      ]
     },
     {
@@ -26276,7 +26157,7 @@
      "creator": "Stockholm",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26284,7 +26165,7 @@
      "creator": "Madrid",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26292,7 +26173,7 @@
      "creator": "Lima",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26300,7 +26181,7 @@
      "creator": "London",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26308,7 +26189,7 @@
      "creator": "London",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26316,7 +26197,7 @@
      "creator": "Oaxaca",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26324,7 +26205,7 @@
      "creator": "Washington DC",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26332,7 +26213,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -26340,7 +26221,7 @@
      "creator": "Washington DC",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26348,7 +26229,7 @@
      "creator": "Barcelona",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26356,7 +26237,7 @@
      "creator": "New York",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26364,7 +26245,7 @@
      "creator": "Oslo",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26372,7 +26253,7 @@
      "creator": "São Paulo",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26380,7 +26261,7 @@
      "creator": "London",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26388,7 +26269,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -26396,7 +26277,7 @@
      "creator": "Athens",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26404,7 +26285,7 @@
      "creator": "Tokyo",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26412,7 +26293,7 @@
      "creator": "Paris",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26420,7 +26301,7 @@
      "creator": "Vancouver",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26428,7 +26309,7 @@
      "creator": "Los Angeles",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26436,7 +26317,7 @@
      "creator": "Mexico City",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26444,7 +26325,7 @@
      "creator": "Buenos Aires",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26452,7 +26333,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      125
+      124
      ]
     },
     {
@@ -26460,7 +26341,7 @@
      "creator": "San Francisco",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26468,7 +26349,7 @@
      "creator": "Tokyo",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     },
     {
@@ -26476,7 +26357,7 @@
      "creator": "Denver",
      "count": 1,
      "sources": [
-      124
+      123
      ]
     },
     {
@@ -26484,7 +26365,7 @@
      "creator": "Seoul",
      "count": 1,
      "sources": [
-      126
+      125
      ]
     }
    ]
@@ -26498,9 +26379,9 @@
      "creator": "",
      "count": 3,
      "sources": [
+      128,
       129,
-      130,
-      131
+      130
      ]
     },
     {
@@ -26508,8 +26389,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      129,
-      130
+      128,
+      129
      ]
     },
     {
@@ -26517,8 +26398,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      129,
-      130
+      128,
+      129
      ]
     },
     {
@@ -26526,8 +26407,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      132,
-      131
+      131,
+      130
      ]
     },
     {
@@ -26535,8 +26416,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      129,
-      130
+      128,
+      129
      ]
     },
     {
@@ -26544,8 +26425,8 @@
      "creator": "Branden Jacobs-Jenkins",
      "count": 2,
      "sources": [
-      132,
-      131
+      131,
+      130
      ]
     },
     {
@@ -26553,8 +26434,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      129,
-      130
+      128,
+      129
      ]
     },
     {
@@ -26562,8 +26443,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      129,
-      130
+      128,
+      129
      ]
     },
     {
@@ -26571,8 +26452,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      129,
-      130
+      128,
+      129
      ]
     },
     {
@@ -26580,7 +26461,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26588,7 +26469,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      129
+      128
      ]
     },
     {
@@ -26596,7 +26477,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26604,7 +26485,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26612,7 +26493,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26620,7 +26501,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26628,7 +26509,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26636,7 +26517,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26644,7 +26525,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26652,7 +26533,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26660,7 +26541,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26668,7 +26549,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26676,7 +26557,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26684,7 +26565,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      132
+      131
      ]
     },
     {
@@ -26692,7 +26573,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26700,7 +26581,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26708,7 +26589,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26716,7 +26597,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      129
+      128
      ]
     },
     {
@@ -26724,7 +26605,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26732,7 +26613,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26740,7 +26621,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26748,7 +26629,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26756,7 +26637,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26764,7 +26645,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26772,7 +26653,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26780,7 +26661,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26788,7 +26669,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      131
+      130
      ]
     },
     {
@@ -26796,7 +26677,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26804,7 +26685,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      130
+      129
      ]
     },
     {
@@ -26812,7 +26693,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26820,7 +26701,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26828,7 +26709,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26836,7 +26717,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26844,7 +26725,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26852,7 +26733,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      132
+      131
      ]
     },
     {
@@ -26860,7 +26741,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      130
+      129
      ]
     },
     {
@@ -26868,7 +26749,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      130
+      129
      ]
     },
     {
@@ -26876,7 +26757,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26884,7 +26765,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26892,7 +26773,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26900,7 +26781,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26908,7 +26789,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26916,7 +26797,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26924,7 +26805,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      133
+      132
      ]
     },
     {
@@ -26932,7 +26813,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      129
+      128
      ]
     }
    ]
@@ -26946,9 +26827,9 @@
      "creator": "",
      "count": 3,
      "sources": [
+      133,
       134,
-      135,
-      136
+      135
      ]
     },
     {
@@ -26956,9 +26837,9 @@
      "creator": "",
      "count": 3,
      "sources": [
-      134,
-      136,
-      137
+      133,
+      135,
+      136
      ]
     },
     {
@@ -26966,9 +26847,9 @@
      "creator": "",
      "count": 3,
      "sources": [
-      134,
-      136,
-      137
+      133,
+      135,
+      136
      ]
     },
     {
@@ -26976,9 +26857,9 @@
      "creator": "",
      "count": 3,
      "sources": [
-      134,
-      136,
-      137
+      133,
+      135,
+      136
      ]
     },
     {
@@ -26986,8 +26867,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      137
+      133,
+      136
      ]
     },
     {
@@ -26995,8 +26876,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      136,
-      137
+      135,
+      136
      ]
     },
     {
@@ -27004,8 +26885,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      136
+      133,
+      135
      ]
     },
     {
@@ -27013,8 +26894,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      137
+      133,
+      136
      ]
     },
     {
@@ -27022,8 +26903,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      137
+      133,
+      136
      ]
     },
     {
@@ -27031,8 +26912,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      136,
-      137
+      135,
+      136
      ]
     },
     {
@@ -27040,8 +26921,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      136,
-      137
+      135,
+      136
      ]
     },
     {
@@ -27049,8 +26930,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      136
+      133,
+      135
      ]
     },
     {
@@ -27058,8 +26939,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      136
+      133,
+      135
      ]
     },
     {
@@ -27067,8 +26948,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      136
+      133,
+      135
      ]
     },
     {
@@ -27076,8 +26957,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      136
+      133,
+      135
      ]
     },
     {
@@ -27085,8 +26966,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      134,
-      136
+      133,
+      135
      ]
     },
     {
@@ -27094,7 +26975,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27102,7 +26983,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27110,7 +26991,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27118,7 +26999,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27126,7 +27007,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27134,7 +27015,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27142,7 +27023,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27150,7 +27031,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27158,7 +27039,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27166,7 +27047,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27174,7 +27055,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27182,7 +27063,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27190,7 +27071,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27198,7 +27079,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27206,7 +27087,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27214,7 +27095,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27222,7 +27103,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27230,7 +27111,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27238,7 +27119,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27246,7 +27127,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27254,7 +27135,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27262,7 +27143,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      137
+      136
      ]
     },
     {
@@ -27270,7 +27151,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27278,7 +27159,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27286,7 +27167,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27294,7 +27175,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27302,7 +27183,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27310,7 +27191,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27318,7 +27199,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27326,7 +27207,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27334,7 +27215,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27342,7 +27223,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27350,7 +27231,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      136
+      135
      ]
     },
     {
@@ -27358,7 +27239,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27366,7 +27247,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27374,7 +27255,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     },
     {
@@ -27382,7 +27263,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      134
+      133
      ]
     }
    ]
@@ -27396,7 +27277,7 @@
      "creator": "Ibi Zoboi",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27404,7 +27285,7 @@
      "creator": "Mahogany L. Browne",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27412,7 +27293,7 @@
      "creator": "Lourdes Heuer ; illustrated by Maxwell Eaton III",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27420,7 +27301,7 @@
      "creator": "Madeleine Roux",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27428,7 +27309,7 @@
      "creator": "Caroline McAlister ; illustrated by Jamie Green",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27436,7 +27317,7 @@
      "creator": "Kristina R. Gaddy",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27444,7 +27325,7 @@
      "creator": "James E. Ransome ; illustrated by James E. Ransome",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27452,7 +27333,7 @@
      "creator": "Kendall Kulper",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27460,7 +27341,7 @@
      "creator": "Sajni Patel",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27468,7 +27349,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27476,7 +27357,7 @@
      "creator": "Matthew Forsythe ; illustrated by Matthew Forsythe",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27484,7 +27365,7 @@
      "creator": "Sara Andrea Fajardo ; illustrated by Juana Martinez-Neal",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27492,7 +27373,7 @@
      "creator": "Joanne Yi",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27500,7 +27381,7 @@
      "creator": "Barb Rosenstock",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27508,7 +27389,7 @@
      "creator": "Andrea Davis Pinkney ; illustrated by Daniel Minter",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27516,7 +27397,7 @@
      "creator": "Jihyun Yun",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27524,7 +27405,7 @@
      "creator": "Gigi Griffis",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27532,7 +27413,7 @@
      "creator": "Kevin Maillard ; illustrated by Rafael López",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27540,7 +27421,7 @@
      "creator": "Trung Le Nguyen ; illustrated by Trung Le Nguyen",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27548,7 +27429,7 @@
      "creator": "Rebecca Stead ; illustrated by Gracey Zhang",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27556,7 +27437,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27564,7 +27445,7 @@
      "creator": "Matteo L. Cerilli",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27572,7 +27453,7 @@
      "creator": "Bruce Handy ; illustrated by Julie Kwon",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27580,7 +27461,7 @@
      "creator": "Richard Van Camp",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27588,7 +27469,7 @@
      "creator": "Linda Cheng",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27596,7 +27477,7 @@
      "creator": "Stacy S. Jensen ; illustrated by Victo Ngai",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27604,7 +27485,7 @@
      "creator": "Regina Linke ; illustrated by Regina Linke",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27612,7 +27493,7 @@
      "creator": "Nina Crews ; illustrated by Nina Crews",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27620,7 +27501,7 @@
      "creator": "Suzanne Kaufman ; illustrated by Suzanne Kaufman",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27628,7 +27509,7 @@
      "creator": "X. Fang ; illustrated by X. Fang",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27636,7 +27517,7 @@
      "creator": "Moa Backe Åstot ; translated by Agnes Broomé",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27644,7 +27525,7 @@
      "creator": "Travis Jonker ; illustrated by Ruth Chan",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27652,7 +27533,7 @@
      "creator": "Brian Lies ; illustrated by Brian Lies",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27660,7 +27541,7 @@
      "creator": "Shana Keller ; illustrated by Laura Freeman",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27668,7 +27549,7 @@
      "creator": "Kiese Laymon ; illustrated by Alexis Franklin",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27676,7 +27557,7 @@
      "creator": "Tillie Walden ; illustrated by Tillie Walden",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27684,7 +27565,7 @@
      "creator": "Riley Redgate",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27692,7 +27573,7 @@
      "creator": "T.L. Simpson",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27700,7 +27581,7 @@
      "creator": "Corey R. Tabor ; illustrated by Corey R. Tabor",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27708,7 +27589,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27716,7 +27597,7 @@
      "creator": "Rey Terciero ; illustrated by Claudia Aguirre",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27724,7 +27605,7 @@
      "creator": "Katharine Corr & Elizabeth Corr",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27732,7 +27613,7 @@
      "creator": "Marc Martin ; illustrated by Marc Martin",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27740,7 +27621,7 @@
      "creator": "Joyce Sidman ; illustrated by Melissa Sweet",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27748,7 +27629,7 @@
      "creator": "Candace Fleming",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27756,7 +27637,7 @@
      "creator": "Neil Sharpson ; illustrated by Dan Santat",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27764,7 +27645,7 @@
      "creator": "Nathanael Lessore",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27772,7 +27653,7 @@
      "creator": "Jashar Awan ; illustrated by Jashar Awan",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27780,7 +27661,7 @@
      "creator": "Thao Lam ; illustrated by Thao Lam",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27788,7 +27669,7 @@
      "creator": "Stephanie Graegin ; illustrated by Stephanie Graegin",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27796,7 +27677,7 @@
      "creator": "Guadalupe García McCall",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27804,7 +27685,7 @@
      "creator": "Karen Latchana Kenney",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27812,7 +27693,7 @@
      "creator": "Michael G. Long",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27820,7 +27701,7 @@
      "creator": "Elizabeth Wein",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27828,7 +27709,7 @@
      "creator": "Colleen Paeff ; illustrated by Ji-Hyuk Kim",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27836,7 +27717,7 @@
      "creator": "Matthew Burgess ; illustrated by Cátia Chien",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27844,7 +27725,7 @@
      "creator": "Winsome Bingham ; illustrated by C.G. Esperanza",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27852,7 +27733,7 @@
      "creator": "Sean Taylor ; illustrated by Fiona Woodcock",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27860,7 +27741,7 @@
      "creator": "Ngozi Ukazu ; illustrated by Ngozi Ukazu",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27868,7 +27749,7 @@
      "creator": "Joy Harjo ; illustrated by Adriana M. Garcia",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27876,7 +27757,7 @@
      "creator": "Quartez Harris ; illustrated by Gordon C. James",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27884,7 +27765,7 @@
      "creator": "Toni Yuly ; illustrated by Toni Yuly",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27892,7 +27773,7 @@
      "creator": "CG Drews",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27900,7 +27781,7 @@
      "creator": "Lauryn Hamilton Murray",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27908,7 +27789,7 @@
      "creator": "Margaret Owen ; illustrated by Margaret Owen",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27916,7 +27797,7 @@
      "creator": "Matt de la Peña ; illustrated by Loren Long",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27924,7 +27805,7 @@
      "creator": "Julia Kuo ; illustrated by Julia Kuo",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27932,7 +27813,7 @@
      "creator": "Trisha Tobias",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27940,7 +27821,7 @@
      "creator": "Kwame Alexander ; illustrated by Charly Palmer",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27948,7 +27829,7 @@
      "creator": "Kati Douglas & Ashley Jefferson",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27956,7 +27837,7 @@
      "creator": "Huda Fahmy ; illustrated by Huda Fahmy",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27964,7 +27845,7 @@
      "creator": "Jason Chin ; illustrated by Jason Chin",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27972,7 +27853,7 @@
      "creator": "Mina Ikemoto Ghosh ; illustrated by Mina Ikemoto Ghosh",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27980,7 +27861,7 @@
      "creator": "Hayley Chewins",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -27988,7 +27869,7 @@
      "creator": "Leslie Barnard Booth ; illustrated by Alexandra Finkeldey",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -27996,7 +27877,7 @@
      "creator": "Eugene Yelchin ; illustrated by Eugene Yelchin",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28004,7 +27885,7 @@
      "creator": "Tanya Tagaq ; illustrated by Qavavau Manumie",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28012,7 +27893,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28020,7 +27901,7 @@
      "creator": "Mariama J. Lockington",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28028,7 +27909,7 @@
      "creator": "Brian Floca ; illustrated by Sydney Smith",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28036,7 +27917,7 @@
      "creator": "Jerrold Connors ; illustrated by Jerrold Connors",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28044,7 +27925,7 @@
      "creator": "Lydia Kang",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28052,7 +27933,7 @@
      "creator": "Idris Goodwin",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28060,7 +27941,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28068,7 +27949,7 @@
      "creator": "Shawn Harris ; illustrated by Shawn Harris",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28076,7 +27957,7 @@
      "creator": "Jenny L. Howe",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28084,7 +27965,7 @@
      "creator": "Aashna Avachat",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28092,7 +27973,7 @@
      "creator": "Ibram X. Kendi",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28100,7 +27981,7 @@
      "creator": "Patricia Ward",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28108,7 +27989,7 @@
      "creator": "Maureen Shay Tajsar ; illustrated by Ishita Jain",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28116,7 +27997,7 @@
      "creator": "Eliza Kinkz ; illustrated by Eliza Kinkz",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28124,7 +28005,7 @@
      "creator": "Michaela Goade ; illustrated by Michaela Goade",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28132,7 +28013,7 @@
      "creator": "Adrienne Rivera",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28140,7 +28021,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28148,7 +28029,7 @@
      "creator": "Khadijah VanBrakle",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28156,7 +28037,7 @@
      "creator": "Michael Emberley ; illustrated by Michael Emberley",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28164,7 +28045,7 @@
      "creator": "Sally Soweol Han ; illustrated by Sally Soweol Han",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28172,7 +28053,7 @@
      "creator": "Mikayla Bridge",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28180,7 +28061,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28188,7 +28069,7 @@
      "creator": "Bex Glendining ; illustrated by Bex Glendining",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28196,7 +28077,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28204,7 +28085,7 @@
      "creator": "Tourmaline ; illustrated by Charlot Kristensen",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28212,7 +28093,7 @@
      "creator": "Marcie Flinchum Atkins",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28220,7 +28101,7 @@
      "creator": "Angie Kang ; illustrated by Angie Kang",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28228,7 +28109,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28236,7 +28117,7 @@
      "creator": "Hye-Eun Kim ; illustrated by Hye-Eun Kim",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28244,7 +28125,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28252,7 +28133,7 @@
      "creator": "Paloma Angelina Lopez ; illustrated by Abraham Matias",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28260,7 +28141,7 @@
      "creator": "Lakita Wilson",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28268,7 +28149,7 @@
      "creator": "Tasha Spillett ; illustrated by Daniel Ramirez",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28276,7 +28157,7 @@
      "creator": "Kristen Ciccarelli",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28284,7 +28165,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28292,7 +28173,7 @@
      "creator": "Lane Smith ; illustrated by Lane Smith",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28300,7 +28181,7 @@
      "creator": "Paul Coccia",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28308,7 +28189,7 @@
      "creator": "Brian Selznick ; illustrated by Brian Selznick",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28316,7 +28197,7 @@
      "creator": "Kari Percival ; illustrated by Kari Percival",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28324,7 +28205,7 @@
      "creator": "Sandra Proudman",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28332,7 +28213,7 @@
      "creator": "Ludwig Volbeda, translated by Lucy Scott",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28340,7 +28221,7 @@
      "creator": "Tess Thomas ; illustrated by Kamwei Fong",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28348,7 +28229,7 @@
      "creator": "Pablo Leon ; illustrated by Pablo Leon",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28356,7 +28237,7 @@
      "creator": "Angeline Boulley",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28364,7 +28245,7 @@
      "creator": "Caroline O'Donoghue",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28372,7 +28253,7 @@
      "creator": "Catherine Thimmesh ; illustrated by Shanda McCloskey",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28380,7 +28261,7 @@
      "creator": "Soyoung Park ; translated by Joungmin Lee Comfort",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28388,7 +28269,7 @@
      "creator": "Gráinne O'Brien",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28396,7 +28277,7 @@
      "creator": "Rajani LaRocca ; illustrated by Huy Voun Lee",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28404,7 +28285,7 @@
      "creator": "Jennifer Mason-Black",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28412,7 +28293,7 @@
      "creator": "Maria van Lieshout ; illustrated by Maria van Lieshout",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28420,7 +28301,7 @@
      "creator": "Clara Kumagai",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28428,7 +28309,7 @@
      "creator": "Drew Beckmeyer",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28436,7 +28317,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28444,7 +28325,7 @@
      "creator": "Zeke Peña ; illustrated by Zeke Peña",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28452,7 +28333,7 @@
      "creator": "Suzanne Collins",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28460,7 +28341,7 @@
      "creator": "Natalie C. Parker",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28468,7 +28349,7 @@
      "creator": "Simon James Green",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28476,7 +28357,7 @@
      "creator": "K. Ancrum",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28484,7 +28365,7 @@
      "creator": "Amy Alznauer ; illustrated by Anna Bron",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28492,7 +28373,7 @@
      "creator": "Carole Lindstrom ; illustrated by Aly McKnight",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28500,7 +28381,7 @@
      "creator": "Sonora Reyes",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28508,7 +28389,7 @@
      "creator": "Nikkolas Smith ; illustrated by Nikkolas Smith",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28516,7 +28397,7 @@
      "creator": "Marissa Meyer",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28524,7 +28405,7 @@
      "creator": "Guojing ; illustrated by Guojing",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28532,7 +28413,7 @@
      "creator": "Olivia Abtahi ; illustrated by Monica Arnaldo",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28540,7 +28421,7 @@
      "creator": "Leigh Bardugo ; illustrated by John Picacio",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28548,7 +28429,7 @@
      "creator": "Caroline Kusin Pritchard ; illustrated by Selina Alko",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28556,7 +28437,7 @@
      "creator": "Lily Braun-Arnold",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28564,7 +28445,7 @@
      "creator": "Amber McBride",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28572,7 +28453,7 @@
      "creator": "Sascha Alper ; illustrated by Jerry Pinkney & Brian Pinkney",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28580,7 +28461,7 @@
      "creator": "Lisa Brown ; illustrated by Lisa Brown",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28588,7 +28469,7 @@
      "creator": "James Howe ; illustrated by Jack Wong",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28596,7 +28477,7 @@
      "creator": "Cheryl Isaacs",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28604,7 +28485,7 @@
      "creator": "Emily J. Taylor",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28612,7 +28493,7 @@
      "creator": "Carmen Agra Deedy ; illustrated by Raúl Colón",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28620,7 +28501,7 @@
      "creator": "Eric Velasquez ; illustrated by Eric Velasquez",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28628,7 +28509,7 @@
      "creator": "Sasha Peyton Smith",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28636,7 +28517,7 @@
      "creator": "Chloe Savage ; illustrated by Chloe Savage",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28644,7 +28525,7 @@
      "creator": "Jessica Walker ; illustrated by Jessica Walker",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28652,7 +28533,7 @@
      "creator": "Samira Ahmed",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28660,7 +28541,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28668,7 +28549,7 @@
      "creator": "Wendelin Van Draanen",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28676,7 +28557,7 @@
      "creator": "Karen Valby",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28684,7 +28565,7 @@
      "creator": "Sy Montgomery ; illustrated by Matt Patterson",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28692,7 +28573,7 @@
      "creator": "Júlia Sardà ; illustrated by Júlia Sardà",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28700,7 +28581,7 @@
      "creator": "Wendy Cross",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28708,7 +28589,7 @@
      "creator": "Brittney Morris",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28716,7 +28597,7 @@
      "creator": "Ebony LaDelle",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28724,7 +28605,7 @@
      "creator": "Rachel Poliquin ; illustrated by Julie Morstad",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28732,7 +28613,7 @@
      "creator": "Mariko Tamaki ; illustrated by Nicole Goux",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28740,7 +28621,7 @@
      "creator": "Frederick Joseph",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28748,7 +28629,7 @@
      "creator": "Zoey Abbott ; illustrated by Zoey Abbott",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28756,7 +28637,7 @@
      "creator": "Kiera Azar",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28764,7 +28645,7 @@
      "creator": "Matthew Cordell ; illustrated by Matthew Cordell",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28772,7 +28653,7 @@
      "creator": "Patricia Morris Buckley ; illustrated by E.B. Lewis",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28780,7 +28661,7 @@
      "creator": "Tami Charles ; illustrated by Bryan Collier",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28788,7 +28669,7 @@
      "creator": "Moira Buffini",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28796,7 +28677,7 @@
      "creator": "Hannah V. Sawyerr",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28804,7 +28685,7 @@
      "creator": "Nathan W. Pyle ; illustrated by Nathan W. Pyle",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28812,7 +28693,7 @@
      "creator": "SF Said ; illustrated by Dave McKean",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28820,7 +28701,7 @@
      "creator": "Jacqueline Alcántara ; illustrated by Jacqueline Alcántara",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28828,7 +28709,7 @@
      "creator": "Geraldine McCaughrean",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28836,7 +28717,7 @@
      "creator": "Libba Bray",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28844,7 +28725,7 @@
      "creator": "Lili Wilkinson",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28852,7 +28733,7 @@
      "creator": "Duncan Tonatiuh ; illustrated by Duncan Tonatiuh",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28860,7 +28741,7 @@
      "creator": "Rebekah Taussig ; illustrated by Kirbi Fagan",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28868,7 +28749,7 @@
      "creator": "Sarah Tagholm ; illustrated by Jane McGuinness",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28876,7 +28757,7 @@
      "creator": "E. Lockhart",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28884,7 +28765,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28892,7 +28773,7 @@
      "creator": "Cheryl Willis Hudson ; illustrated by London Ladd",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28900,7 +28781,7 @@
      "creator": "Tomie dePaola ; illustrated by Barbara McClintock",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28908,7 +28789,7 @@
      "creator": "Katey Howes ; illustrated by Beth Krommes",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28916,7 +28797,7 @@
      "creator": "Sarah Crossan",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28924,7 +28805,7 @@
      "creator": "Ann Bausum",
      "count": 1,
      "sources": [
-      138
+      137
      ]
     },
     {
@@ -28932,7 +28813,7 @@
      "creator": "Rachel Vail ; illustrated by Chris Raschka",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     },
     {
@@ -28940,7 +28821,7 @@
      "creator": "Jon Klassen ; illustrated by Jon Klassen",
      "count": 1,
      "sources": [
-      139
+      138
      ]
     }
    ]
@@ -28954,9 +28835,9 @@
      "creator": "",
      "count": 3,
      "sources": [
+      139,
       140,
-      141,
-      142
+      141
      ]
     },
     {
@@ -28964,8 +28845,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      140,
-      141
+      139,
+      140
      ]
     },
     {
@@ -28973,8 +28854,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      140,
-      142
+      139,
+      141
      ]
     },
     {
@@ -28982,8 +28863,8 @@
      "creator": "",
      "count": 2,
      "sources": [
-      140,
-      142
+      139,
+      141
      ]
     },
     {
@@ -28991,7 +28872,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -28999,7 +28880,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29007,7 +28888,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29015,7 +28896,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29023,7 +28904,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29031,7 +28912,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29039,7 +28920,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29047,7 +28928,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29055,7 +28936,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29063,7 +28944,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29071,7 +28952,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29079,7 +28960,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29087,7 +28968,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29095,7 +28976,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29103,7 +28984,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29111,7 +28992,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29119,7 +29000,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29127,7 +29008,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29135,7 +29016,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29143,7 +29024,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29151,7 +29032,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29159,7 +29040,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29167,7 +29048,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29175,7 +29056,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29183,7 +29064,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29191,7 +29072,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29199,7 +29080,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29207,7 +29088,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29215,7 +29096,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29223,7 +29104,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29231,7 +29112,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29239,7 +29120,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29247,7 +29128,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29255,7 +29136,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29263,7 +29144,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29271,7 +29152,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29279,7 +29160,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29287,7 +29168,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29295,7 +29176,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      141
+      140
      ]
     },
     {
@@ -29303,7 +29184,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29311,7 +29192,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29319,7 +29200,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29327,7 +29208,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29335,7 +29216,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      142
+      141
      ]
     },
     {
@@ -29343,7 +29224,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     },
     {
@@ -29351,7 +29232,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      140
+      139
      ]
     }
    ]
@@ -29365,8 +29246,8 @@
      "creator": "Mimi Pond",
      "count": 2,
      "sources": [
-      143,
-      144
+      142,
+      143
      ]
     },
     {
@@ -29374,8 +29255,8 @@
      "creator": "Alison Bechdel",
      "count": 2,
      "sources": [
-      143,
-      144
+      142,
+      143
      ]
     },
     {
@@ -29383,8 +29264,8 @@
      "creator": "Joe Sacco",
      "count": 2,
      "sources": [
-      143,
-      144
+      142,
+      143
      ]
     },
     {
@@ -29392,7 +29273,7 @@
      "creator": "Chris Harnan",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29400,7 +29281,7 @@
      "creator": "Ben Passmore",
      "count": 1,
      "sources": [
-      144
+      143
      ]
     },
     {
@@ -29408,7 +29289,7 @@
      "creator": "Eagle Valiant Brosi",
      "count": 1,
      "sources": [
-      144
+      143
      ]
     },
     {
@@ -29416,7 +29297,7 @@
      "creator": "Lee Lai",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29424,7 +29305,7 @@
      "creator": "Joris Mertens",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29432,7 +29313,7 @@
      "creator": "Jewell Parker Rhodes and Setor Fiadzigbey",
      "count": 1,
      "sources": [
-      145
+      144
      ]
     },
     {
@@ -29440,7 +29321,7 @@
      "creator": "Craig Thompson",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29448,7 +29329,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      145
+      144
      ]
     },
     {
@@ -29456,7 +29337,7 @@
      "creator": "Angela Hsieh",
      "count": 1,
      "sources": [
-      145
+      144
      ]
     },
     {
@@ -29464,7 +29345,7 @@
      "creator": "Michael D Kennedy",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29472,7 +29353,7 @@
      "creator": "Yvan Alagbé",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29480,7 +29361,7 @@
      "creator": "Bill Griffith",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29488,7 +29369,7 @@
      "creator": "Kayla E",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29496,7 +29377,7 @@
      "creator": "Briana Loewinsohn",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29504,7 +29385,7 @@
      "creator": "Gareth Brookes",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29512,7 +29393,7 @@
      "creator": "Melissa Mendes",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29520,7 +29401,7 @@
      "creator": "Donya Todd",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29528,7 +29409,7 @@
      "creator": "Mariko Tamaki and Nicole Goux",
      "count": 1,
      "sources": [
-      145
+      144
      ]
     },
     {
@@ -29536,7 +29417,7 @@
      "creator": "Anders Nilsen",
      "count": 1,
      "sources": [
-      143
+      142
      ]
     },
     {
@@ -29544,7 +29425,7 @@
      "creator": "Anders Nilsen",
      "count": 1,
      "sources": [
-      144
+      143
      ]
     }
    ]
@@ -29558,7 +29439,7 @@
      "creator": "Andrea Dominizi",
      "count": 1,
      "sources": [
-      146
+      145
      ]
     },
     {
@@ -29566,7 +29447,7 @@
      "creator": "Musuk Nolte",
      "count": 1,
      "sources": [
-      147
+      146
      ]
     },
     {
@@ -29574,7 +29455,7 @@
      "creator": "Wim van den Heever",
      "count": 1,
      "sources": [
-      146
+      145
      ]
     },
     {
@@ -29582,7 +29463,7 @@
      "creator": "Samar Abu Elouf",
      "count": 1,
      "sources": [
-      147
+      146
      ]
     },
     {
@@ -29590,7 +29471,7 @@
      "creator": "John Moore",
      "count": 1,
      "sources": [
-      147
+      146
      ]
     }
    ]
@@ -29604,7 +29485,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      148
+      147
      ]
     },
     {
@@ -29612,7 +29493,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29620,7 +29501,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29628,7 +29509,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29636,7 +29517,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      148
+      147
      ]
     },
     {
@@ -29644,7 +29525,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29652,7 +29533,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29660,7 +29541,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29668,7 +29549,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29676,7 +29557,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29684,7 +29565,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29692,7 +29573,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29700,7 +29581,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29708,7 +29589,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29716,7 +29597,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29724,7 +29605,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29732,7 +29613,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      148
+      147
      ]
     },
     {
@@ -29740,7 +29621,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      148
+      147
      ]
     },
     {
@@ -29748,7 +29629,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29756,7 +29637,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29764,7 +29645,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      149
+      148
      ]
     },
     {
@@ -29772,7 +29653,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29780,7 +29661,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     },
     {
@@ -29788,7 +29669,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      148
+      147
      ]
     },
     {
@@ -29796,7 +29677,7 @@
      "creator": "Runner-up",
      "count": 1,
      "sources": [
-      150
+      149
      ]
     }
    ]
@@ -29810,7 +29691,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29818,7 +29699,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29826,7 +29707,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29834,7 +29715,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29842,7 +29723,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29850,7 +29731,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29858,7 +29739,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29866,7 +29747,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29874,7 +29755,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29882,7 +29763,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29890,7 +29771,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29898,7 +29779,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29906,7 +29787,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29914,7 +29795,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29922,7 +29803,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29930,7 +29811,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29938,7 +29819,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29946,7 +29827,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29954,7 +29835,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29962,7 +29843,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29970,7 +29851,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -29978,7 +29859,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29986,7 +29867,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -29994,7 +29875,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30002,7 +29883,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30010,7 +29891,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30018,7 +29899,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30026,7 +29907,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30034,7 +29915,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30042,7 +29923,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30050,7 +29931,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30058,7 +29939,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30066,7 +29947,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30074,7 +29955,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30082,7 +29963,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30090,7 +29971,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30098,7 +29979,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30106,7 +29987,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30114,7 +29995,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30122,7 +30003,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30130,7 +30011,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30138,7 +30019,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30146,7 +30027,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30154,7 +30035,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30162,7 +30043,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30170,7 +30051,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30178,7 +30059,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30186,7 +30067,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30194,7 +30075,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30202,7 +30083,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30210,7 +30091,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30218,7 +30099,7 @@
      "creator": "Oklahoma City Thunder",
      "count": 1,
      "sources": [
-      153
+      152
      ]
     },
     {
@@ -30226,7 +30107,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30234,7 +30115,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30242,7 +30123,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30250,7 +30131,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30258,7 +30139,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30266,7 +30147,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30274,7 +30155,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30282,7 +30163,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30290,7 +30171,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30298,7 +30179,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30306,7 +30187,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30314,7 +30195,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30322,7 +30203,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30330,7 +30211,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30338,7 +30219,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30346,7 +30227,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30354,7 +30235,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30362,7 +30243,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      152
+      151
      ]
     },
     {
@@ -30370,7 +30251,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30378,7 +30259,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30386,7 +30267,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30394,7 +30275,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30402,7 +30283,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30410,7 +30291,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30418,7 +30299,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     },
     {
@@ -30426,7 +30307,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      151
+      150
      ]
     }
    ]
@@ -30440,7 +30321,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30448,7 +30329,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30456,7 +30337,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30464,7 +30345,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30472,7 +30353,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30480,7 +30361,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30488,7 +30369,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30496,7 +30377,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30504,7 +30385,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30512,7 +30393,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      154
+      153
      ]
     },
     {
@@ -30520,7 +30401,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      155
+      154
      ]
     },
     {
@@ -30528,7 +30409,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      155
+      154
      ]
     },
     {
@@ -30536,7 +30417,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      155
+      154
      ]
     }
    ]
@@ -30550,7 +30431,7 @@
      "creator": "Hisashi Hayashi",
      "count": 1,
      "sources": [
-      156
+      155
      ]
     },
     {
@@ -30558,7 +30439,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30566,7 +30447,7 @@
      "creator": "Carl de Visser and Jarratt Gray",
      "count": 1,
      "sources": [
-      156
+      155
      ]
     },
     {
@@ -30574,7 +30455,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30582,7 +30463,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30590,7 +30471,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30598,7 +30479,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30606,7 +30487,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30614,7 +30495,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30622,7 +30503,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30630,7 +30511,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     },
     {
@@ -30638,7 +30519,7 @@
      "creator": "Wolfgang Warsch",
      "count": 1,
      "sources": [
-      156
+      155
      ]
     },
     {
@@ -30646,7 +30527,7 @@
      "creator": "",
      "count": 1,
      "sources": [
-      157
+      156
      ]
     }
    ]

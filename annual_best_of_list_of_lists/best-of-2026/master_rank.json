@@ -541,7 +541,7 @@
    "url": "https://www.cntraveler.com/story/gold-list-top-hotels-and-resorts-in-the-world"
   },
   {
-   "name": "CN Traveller (UK): 2026 Readers' Choice Awards Winners",
+   "name": "CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts",
    "outlet": "CN Traveller",
    "url": "https://www.cntraveller.com/article/readers-choice-winners-2026"
   },
@@ -561,6 +561,11 @@
    "url": "https://www.timeout.com/travel/best-cities-2026"
   },
   {
+   "name": "CN Traveller (UK): 2026 Readers' Choice Awards – Destinations",
+   "outlet": "CN Traveller",
+   "url": "https://www.cntraveller.com/article/readers-choice-winners-2026"
+  },
+  {
    "name": "Lonely Planet: Best in Travel 2026 (CNN coverage)",
    "outlet": "CNN (on Lonely Planet)",
    "url": "https://www.cnn.com/2025/10/21/travel/lonely-planet-best-in-travel-2026"
@@ -569,11 +574,6 @@
    "name": "Condé Nast Traveler: Best Places to Go in 2026",
    "outlet": "Condé Nast Traveler",
    "url": "https://www.cntraveler.com/story/the-best-places-to-go-in-2026"
-  },
-  {
-   "name": "Time Out New York: Best of the City 2026",
-   "outlet": "Time Out",
-   "url": "https://www.timeout.com/newyork/things-to-do/best-of-the-city-the-20-best-things-time-out-new-york-editors-saw-ate-and-visited-in-2026"
   },
   {
    "name": "The World's 50 Best Bars 2026",
@@ -23172,8 +23172,8 @@
    ]
   },
   {
-   "topic": "Travel & Hotels",
-   "lists": 9,
+   "topic": "Hotels",
+   "lists": 4,
    "items": [
     {
      "title": "Claridge's",
@@ -23196,26 +23196,6 @@
      ]
     },
     {
-     "title": "Melbourne",
-     "creator": "",
-     "count": 3,
-     "sources": [
-      110,
-      111,
-      108
-     ]
-    },
-    {
-     "title": "Mexico City",
-     "creator": "",
-     "count": 3,
-     "sources": [
-      110,
-      112,
-      111
-     ]
-    },
-    {
      "title": "Amangiri",
      "creator": "",
      "count": 2,
@@ -23231,24 +23211,6 @@
      "sources": [
       106,
       107
-     ]
-    },
-    {
-     "title": "Bangkok",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      111,
-      108
-     ]
-    },
-    {
-     "title": "Barbados",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      112,
-      108
      ]
     },
     {
@@ -23279,48 +23241,12 @@
      ]
     },
     {
-     "title": "Deer Valley, Utah",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      113,
-      108
-     ]
-    },
-    {
-     "title": "Edinburgh",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      111,
-      108
-     ]
-    },
-    {
      "title": "Four Seasons Astir Palace",
      "creator": "",
      "count": 2,
      "sources": [
       106,
       107
-     ]
-    },
-    {
-     "title": "Guadalajara",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      113,
-      111
-     ]
-    },
-    {
-     "title": "Hong Kong",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      113,
-      111
      ]
     },
     {
@@ -23342,38 +23268,11 @@
      ]
     },
     {
-     "title": "Medellín",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      113,
-      111
-     ]
-    },
-    {
      "title": "Mount Nelson",
      "creator": "Cape Town",
      "count": 2,
      "sources": [
       106,
-      108
-     ]
-    },
-    {
-     "title": "Oulu, Finland",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      113,
-      110
-     ]
-    },
-    {
-     "title": "Paris",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      111,
       108
      ]
     },
@@ -23384,24 +23283,6 @@
      "sources": [
       106,
       107
-     ]
-    },
-    {
-     "title": "Porto",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      111,
-      108
-     ]
-    },
-    {
-     "title": "Singapore",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      110,
-      111
      ]
     },
     {
@@ -23439,14 +23320,6 @@
      ]
     },
     {
-     "title": "Adelaide",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Airelles Le Grand Contrôle",
      "creator": "Château de Versailles",
      "count": 1,
@@ -23468,14 +23341,6 @@
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Alberta",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -23503,14 +23368,6 @@
      ]
     },
     {
-     "title": "Amsterdam",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "andBeyond Punakha River Lodge, Bhutan",
      "creator": "",
      "count": 1,
@@ -23527,30 +23384,6 @@
      ]
     },
     {
-     "title": "Andermatt, Switzerland",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Anguilla",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Antwerp",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Aqua Lares",
      "creator": "Aqua Expeditions",
      "count": 1,
@@ -23559,67 +23392,11 @@
      ]
     },
     {
-     "title": "Art of Manga",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Arugam Bay Beach, Sri Lanka",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Arusha, Tanzania",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Asheville, North Carolina",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Asturias, Spain",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Athens",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Atlantis The Royal",
      "creator": "Dubai",
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Auckland",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -23639,91 +23416,11 @@
      ]
     },
     {
-     "title": "Ballyheigue, County Kerry",
-     "creator": "Ireland",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Bar Chucho",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Bath",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Beaverbrook",
      "creator": "U.K.",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Beijing",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Benefit Cosmetics",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Bentonville, Arkansas",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Berlin",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Bilbao",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Bodrum, Turkey",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Bogotá",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -23735,22 +23432,6 @@
      ]
     },
     {
-     "title": "Botswana",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Brazil",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Brilliant Lady",
      "creator": "Virgin Voyages",
      "count": 1,
@@ -23759,43 +23440,11 @@
      ]
     },
     {
-     "title": "Brisbane, Australia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "British Columbia, Canada",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Brussels, Belgium",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
      "title": "Buahan, A Banyan Tree Escape",
      "creator": "Indonesia",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Buenos Aires",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -23823,35 +23472,11 @@
      ]
     },
     {
-     "title": "Bún Chả Hà Nội at Ngon Vietnamese Kitchen",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Cairo",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Canaves Epitome, Canaves Collection, Santorini",
      "creator": "Greece",
      "count": 1,
      "sources": [
       108
-     ]
-    },
-    {
-     "title": "Cape Town",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -23868,22 +23493,6 @@
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Carlsbad, California",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Cartagena, Colombia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -23916,14 +23525,6 @@
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Cathay Pacific The Pier First Class Lounge, Hong Kong International Airport, Hong Kong",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
      ]
     },
     {
@@ -23967,38 +23568,6 @@
      ]
     },
     {
-     "title": "Chiang Mai",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Chicago",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Chiriquí Province, Panama",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Chloe Radcliffe’s Cheat at Joe’s Pub",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
      "title": "Collegio alla Querce, Auberge Collection",
      "creator": "Florence",
      "count": 1,
@@ -24007,27 +23576,11 @@
      ]
     },
     {
-     "title": "Colonial Williamsburg",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Copacabana Palace",
      "creator": "Rio de Janeiro",
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Copenhagen",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -24041,14 +23594,6 @@
     {
      "title": "Corinthia Rome",
      "creator": "Rome",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Costa Rica",
-     "creator": "",
      "count": 1,
      "sources": [
       108
@@ -24071,70 +23616,6 @@
      ]
     },
     {
-     "title": "Culture of Bathe-ing",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Cunard",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Cyprus",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Cádiz, Spain",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Dakar, Senegal",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Dallas-Fort Worth",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Death of a Salesman",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Degenerates",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
      "title": "Desa Potato Head",
      "creator": "Bali",
      "count": 1,
@@ -24151,35 +23632,11 @@
      ]
     },
     {
-     "title": "Doha, Qatar",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Douglas Mawson",
      "creator": "Aurora Expeditions",
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Dublin",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "East Coast, Barbados",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
      ]
     },
     {
@@ -24199,22 +23656,6 @@
      ]
     },
     {
-     "title": "Emilie",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Emirates, UAE",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Estelle Manor",
      "creator": "Witney",
      "count": 1,
@@ -24231,27 +23672,11 @@
      ]
     },
     {
-     "title": "Fiji",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Finca Cortesín, Málaga",
      "creator": "Spain",
      "count": 1,
      "sources": [
       108
-     ]
-    },
-    {
-     "title": "Finland",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -24279,14 +23704,6 @@
      ]
     },
     {
-     "title": "Four Seasons I",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Four Seasons Resort Bali at Jimbaran Bay",
      "creator": "Indonesia",
      "count": 1,
@@ -24297,30 +23714,6 @@
     {
      "title": "Four Seasons Tented Camp Golden Triangle, Chiang Rai",
      "creator": "Thailand",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Fès, Morocco",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Gabon",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Galápagos Islands, Ecuador",
-     "creator": "",
      "count": 1,
      "sources": [
       108
@@ -24340,14 +23733,6 @@
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Grand Cayman",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -24383,59 +23768,11 @@
      ]
     },
     {
-     "title": "Greece",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Guatemala",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Hamburg, Germany",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Hanauma Bay, Hawaii, US",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Hanoi",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Hermitage Bay",
      "creator": "Antigua",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Ho Chi Minh City",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -24511,14 +23848,6 @@
      ]
     },
     {
-     "title": "Hydra, Greece",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Hôtel de Crillon",
      "creator": "Paris",
      "count": 1,
@@ -24540,14 +23869,6 @@
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Ikara-Flinders Ranges and Outback, South Australia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -24591,14 +23912,6 @@
      ]
     },
     {
-     "title": "Ireland",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Island Shangri-La, Hong Kong",
      "creator": "",
      "count": 1,
@@ -24607,51 +23920,11 @@
      ]
     },
     {
-     "title": "Isles of Scilly",
-     "creator": "UK",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Istanbul (IST), Turkey",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Italy",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Jade Mountain, St Lucia",
      "creator": "",
      "count": 1,
      "sources": [
       108
-     ]
-    },
-    {
-     "title": "Jaffna, Sri Lanka",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Jeju-do, South Korea",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -24695,14 +23968,6 @@
      ]
     },
     {
-     "title": "Kraków",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "La Mamounia Marrakech, Morocco",
      "creator": "",
      "count": 1,
@@ -24716,14 +23981,6 @@
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Lagos",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -24743,59 +24000,11 @@
      ]
     },
     {
-     "title": "Liberdade",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
      "title": "Lily of the Valley",
      "creator": "France",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Lima",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Lisbon",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Llanddwyn Beach, Anglesey, Wales",
-     "creator": "UK",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "London",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "London Heathrow (LHR)",
-     "creator": "UK",
-     "count": 1,
-     "sources": [
-      108
      ]
     },
     {
@@ -24815,46 +24024,6 @@
      ]
     },
     {
-     "title": "Madhya Pradesh, India",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Madrid",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Magdalena River, Colombia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Maine",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Malaysia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Mandarin Oriental Qianmen",
      "creator": "Beijing",
      "count": 1,
@@ -24871,43 +24040,11 @@
      ]
     },
     {
-     "title": "Margaret River, Australia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
      "title": "Maroma",
      "creator": "Riviera Maya",
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Marrakech",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Masai Mara, Kenya",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Mauritius",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
      ]
     },
     {
@@ -24935,38 +24072,6 @@
      ]
     },
     {
-     "title": "Miami And Miami Beach",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Milan And The Dolomites",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Minas Gerais, Brazil",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Mongolia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Mount Gahinga Lodge",
      "creator": "Uganda",
      "count": 1,
@@ -24983,35 +24088,11 @@
      ]
     },
     {
-     "title": "Naoshima, Japan",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Naples",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Naples Beach Club, A Four Seasons Resort",
      "creator": "Florida",
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Naples, Florida",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -25039,22 +24120,6 @@
      ]
     },
     {
-     "title": "New York",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "New Zealand",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Nihi Sumba",
      "creator": "Sumba Island",
      "count": 1,
@@ -25068,22 +24133,6 @@
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Northern Chilean Patagonia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Northern Namibia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
      ]
     },
     {
@@ -25111,22 +24160,6 @@
      ]
     },
     {
-     "title": "Okavango Delta, Botswana",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Okinawa, Japan",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "One&Only Mandarina",
      "creator": "Riviera Nayarit",
      "count": 1,
@@ -25151,27 +24184,11 @@
      ]
     },
     {
-     "title": "Osaka",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Our Habitas AlUla",
      "creator": "Saudi Arabia",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Palawan, Philippines",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
      ]
     },
     {
@@ -25239,30 +24256,6 @@
      ]
     },
     {
-     "title": "Peru",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Philadelphia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Phuket",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
      "title": "Plaza Athénée",
      "creator": "Paris",
      "count": 1,
@@ -25287,43 +24280,11 @@
      ]
     },
     {
-     "title": "Potosí, Bolivia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Prince Edward County, Canada",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
      "title": "Pure Amazon, an A&K Sanctuary",
      "creator": "Abercrombie & Kent",
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Quezteltenango (Xela), Guatemala",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Quy Nho’n, Vietnam",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -25375,43 +24336,11 @@
      ]
     },
     {
-     "title": "Return of the Buffalo: Tatanka Owe Akupi",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Reykjavík, Iceland",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Rio de Janeiro",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "Ritz-Carlton Key Biscayne",
      "creator": "Florida",
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Riviera Nayarit, Mexico",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -25447,67 +24376,11 @@
      ]
     },
     {
-     "title": "Route 66, USA",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Royal Caribbean",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Royal Mansour",
      "creator": "Marrakech",
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Royal Scotsman, A Belmond Train, Scotland",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Réunion",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Saadiyat Island, Abu Dhabi",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Saint-Gervais-les-Bains, France",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Salt Lake City",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -25527,83 +24400,11 @@
      ]
     },
     {
-     "title": "San Francisco",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "San Ysidro Ranch",
      "creator": "Santa Barbara",
      "count": 1,
      "sources": [
       106
-     ]
-    },
-    {
-     "title": "Sancerre, France",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Santa Barbara, California",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Santa Fe",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Sardinia, Italy",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Scott Dunn",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Seabourn",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Seattle",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Seoul",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -25615,27 +24416,11 @@
      ]
     },
     {
-     "title": "Seven Seas Prestige",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
      "title": "Shakti Prana",
      "creator": "Uttarakhand",
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Shanghai",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
      ]
     },
     {
@@ -25652,14 +24437,6 @@
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Siem Reap, Cambodia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -25687,59 +24464,11 @@
      ]
     },
     {
-     "title": "Slam Frank",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Solomon Islands",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
      "title": "Somalisa Camp",
      "creator": "Zimbabwe",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Soul Summit Music Festival",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Southern Peru",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Sperlonga, Italy",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "Sri Lanka",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -25783,35 +24512,11 @@
      ]
     },
     {
-     "title": "Sydney",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
      "title": "São Lourenço do Barrocal, Alentejo",
      "creator": "Portugal",
      "count": 1,
      "sources": [
       108
-     ]
-    },
-    {
-     "title": "São Paulo",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Taipei",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
      ]
     },
     {
@@ -25887,14 +24592,6 @@
      ]
     },
     {
-     "title": "The Infinite Table, Oaxaca: Tierra y Tiempo",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
      "title": "The Inn on Biltmore Estate",
      "creator": "North Carolina",
      "count": 1,
@@ -25927,14 +24624,6 @@
      ]
     },
     {
-     "title": "The New Museum reopening",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
      "title": "The Oberoi Rajgarh",
      "creator": "Khajuraho",
      "count": 1,
@@ -25959,14 +24648,6 @@
      ]
     },
     {
-     "title": "The Peloponnese, Greece",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
      "title": "The Peninsula Hong Kong",
      "creator": "Hong Kong",
      "count": 1,
@@ -25988,14 +24669,6 @@
      "count": 1,
      "sources": [
       108
-     ]
-    },
-    {
-     "title": "The Pocket",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
      ]
     },
     {
@@ -26055,35 +24728,11 @@
      ]
     },
     {
-     "title": "The Thinking Traveller",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
-     "title": "The Turquoise Holiday Company",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "The Venice Venice Hotel",
      "creator": "Italy",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Theodore Roosevelt National Park",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
      ]
     },
     {
@@ -26095,75 +24744,11 @@
      ]
     },
     {
-     "title": "Tipperary",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Titán",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
-     ]
-    },
-    {
-     "title": "Tokyo",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Tunisia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
-     "title": "Udaipur, India",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
      "title": "Uga Prava, Tangalle, Sri Lanka",
      "creator": "",
      "count": 1,
      "sources": [
       108
-     ]
-    },
-    {
-     "title": "Uluru, Australia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Umbria, Italy",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Upper Carniola (Gorenjska), Slovenia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
      ]
     },
     {
@@ -26175,14 +24760,6 @@
      ]
     },
     {
-     "title": "Utrecht, Netherlands",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      112
-     ]
-    },
-    {
      "title": "Uxua Casa Hotel & Spa",
      "creator": "Brazil",
      "count": 1,
@@ -26191,59 +24768,11 @@
      ]
     },
     {
-     "title": "Valencia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Vancouver",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Vancouver Island, British Columbia, Canada",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
-     ]
-    },
-    {
      "title": "Verina Astra",
      "creator": "Greece",
      "count": 1,
      "sources": [
       107
-     ]
-    },
-    {
-     "title": "Victoria Falls, Zimbabwe",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      113
-     ]
-    },
-    {
-     "title": "Vienna",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      111
-     ]
-    },
-    {
-     "title": "Viking",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      108
      ]
     },
     {
@@ -26268,22 +24797,6 @@
      "count": 1,
      "sources": [
       109
-     ]
-    },
-    {
-     "title": "Washington, D.C.",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      110
-     ]
-    },
-    {
-     "title": "Watching the Knicks!",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      114
      ]
     },
     {
@@ -26333,13 +24846,1282 @@
      "sources": [
       107
      ]
+    }
+   ]
+  },
+  {
+   "topic": "Destinations",
+   "lists": 5,
+   "items": [
+    {
+     "title": "Melbourne",
+     "creator": "",
+     "count": 3,
+     "sources": [
+      110,
+      111,
+      112
+     ]
+    },
+    {
+     "title": "Mexico City",
+     "creator": "",
+     "count": 3,
+     "sources": [
+      110,
+      113,
+      111
+     ]
+    },
+    {
+     "title": "Bangkok",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      111,
+      112
+     ]
+    },
+    {
+     "title": "Barbados",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      113,
+      112
+     ]
+    },
+    {
+     "title": "Deer Valley, Utah",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      114,
+      112
+     ]
+    },
+    {
+     "title": "Edinburgh",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      111,
+      112
+     ]
+    },
+    {
+     "title": "Guadalajara",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      114,
+      111
+     ]
+    },
+    {
+     "title": "Hong Kong",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      114,
+      111
+     ]
+    },
+    {
+     "title": "Medellín",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      114,
+      111
+     ]
+    },
+    {
+     "title": "Oulu, Finland",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      114,
+      110
+     ]
+    },
+    {
+     "title": "Paris",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      111,
+      112
+     ]
+    },
+    {
+     "title": "Porto",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      111,
+      112
+     ]
+    },
+    {
+     "title": "Singapore",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      110,
+      111
+     ]
+    },
+    {
+     "title": "Adelaide",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Alberta",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Amsterdam",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Andermatt, Switzerland",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Anguilla",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Antwerp",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Arugam Bay Beach, Sri Lanka",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Arusha, Tanzania",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Asheville, North Carolina",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Asturias, Spain",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Athens",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Auckland",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Ballyheigue, County Kerry",
+     "creator": "Ireland",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Bath",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Beijing",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Bentonville, Arkansas",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Berlin",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Bilbao",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Bodrum, Turkey",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Bogotá",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Botswana",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Brazil",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Brisbane, Australia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "British Columbia, Canada",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Brussels, Belgium",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Buenos Aires",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Cairo",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Cape Town",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Carlsbad, California",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Cartagena, Colombia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Chiang Mai",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Chicago",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Chiriquí Province, Panama",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Colonial Williamsburg",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Copenhagen",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Costa Rica",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Cyprus",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Cádiz, Spain",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Dakar, Senegal",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Dallas-Fort Worth",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Doha, Qatar",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Dublin",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "East Coast, Barbados",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Emilie",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Fiji",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Finland",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Four Seasons I",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Fès, Morocco",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Gabon",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Galápagos Islands, Ecuador",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Grand Cayman",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Greece",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Guatemala",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Hamburg, Germany",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Hanauma Bay, Hawaii, US",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Hanoi",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Ho Chi Minh City",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Hydra, Greece",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Ikara-Flinders Ranges and Outback, South Australia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Ireland",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Isles of Scilly",
+     "creator": "UK",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Italy",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Jaffna, Sri Lanka",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Jeju-do, South Korea",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Kraków",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Lagos",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Liberdade",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Lima",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Lisbon",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Llanddwyn Beach, Anglesey, Wales",
+     "creator": "UK",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "London",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Madhya Pradesh, India",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Madrid",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Magdalena River, Colombia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Maine",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Malaysia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Margaret River, Australia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Marrakech",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Masai Mara, Kenya",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Mauritius",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Miami And Miami Beach",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Milan And The Dolomites",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Minas Gerais, Brazil",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Mongolia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Naoshima, Japan",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Naples",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Naples, Florida",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "New York",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "New Zealand",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Northern Chilean Patagonia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Northern Namibia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Okavango Delta, Botswana",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Okinawa, Japan",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Osaka",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Palawan, Philippines",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Peru",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Philadelphia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Phuket",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Potosí, Bolivia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Prince Edward County, Canada",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Quezteltenango (Xela), Guatemala",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Quy Nho’n, Vietnam",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Reykjavík, Iceland",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Rio de Janeiro",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Riviera Nayarit, Mexico",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Route 66, USA",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Réunion",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Saadiyat Island, Abu Dhabi",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Saint-Gervais-les-Bains, France",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Salt Lake City",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "San Francisco",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Sancerre, France",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Santa Barbara, California",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Santa Fe",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Sardinia, Italy",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Seattle",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Seoul",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Seven Seas Prestige",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Shanghai",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Siem Reap, Cambodia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Solomon Islands",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Southern Peru",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Sperlonga, Italy",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Sri Lanka",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Sydney",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "São Paulo",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Taipei",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "The Peloponnese, Greece",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Theodore Roosevelt National Park",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Tipperary",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Tokyo",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Tunisia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Udaipur, India",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Uluru, Australia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Umbria, Italy",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
+    },
+    {
+     "title": "Upper Carniola (Gorenjska), Slovenia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Utrecht, Netherlands",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      113
+     ]
+    },
+    {
+     "title": "Valencia",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Vancouver",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Vancouver Island, British Columbia, Canada",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      112
+     ]
+    },
+    {
+     "title": "Victoria Falls, Zimbabwe",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      114
+     ]
+    },
+    {
+     "title": "Vienna",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      111
+     ]
+    },
+    {
+     "title": "Washington, D.C.",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      110
+     ]
     },
     {
      "title": "Zermatt, Switzerland",
      "creator": "",
      "count": 1,
      "sources": [
-      108
+      112
      ]
     },
     {

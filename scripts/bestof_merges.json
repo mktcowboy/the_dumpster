@@ -16,7 +16,7 @@
   "TV": [
    ["Hal & Harper", "Hal & Hal & Harper"]
   ],
-  "Travel & Hotels": [
+  "Hotels": [
    ["Voaara", "Voaara"],
    ["Chiva-Som Hua Hin, Thailand", "Chiva-Som"],
    ["Eriro", "Eriro Alpine Hide"],
@@ -56,11 +56,12 @@
    ["Google Pixel 9", "Google Pixel 9 Pro"],
    ["Apple iPhone 16 Pro", "Apple iPhone 16 Pro Max"]
   ],
-  "Travel & Hotels": [
+  "Destinations": [
    ["Andermatt, Switzerland", "Zermatt, Switzerland"],
    ["Naples", "Naples, Florida"],
-   ["London", "London Heathrow (LHR)"],
-   ["Vancouver", "Vancouver Island, British Columbia, Canada"],
+   ["Vancouver", "Vancouver Island, British Columbia, Canada"]
+  ],
+  "Hotels": [
    ["Park Hyatt Kyoto", "Park Hyatt Tokyo"]
   ],
   "Video Games": [

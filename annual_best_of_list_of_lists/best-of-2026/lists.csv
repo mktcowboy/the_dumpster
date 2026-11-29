@@ -84,11 +84,11 @@ Eater: Best New Restaurants in America 2026,Restaurants & Food,Eater,2026-11-10,
 Bon Appétit: The 19 Best New Restaurants of 2026,Restaurants & Food,Bon Appétit,2026-08-24,https://www.bonappetit.com/story/best-new-restaurants-2026,HTTP 200 (curl)
 New York Times: The Restaurant List 2026 (coverage),Restaurants & Food,Time Out (on NYT list),,https://www.timeout.com/newyork/news/four-nyc-restaurants-were-just-named-among-the-countrys-best-according-to-the-new-york-times-091526,HTTP 200 (curl)
 The World's 50 Best Restaurants 2026 – Full List,Restaurants & Food,Eater (on 50 Best),,https://www.eater.com/awards-season/998589/worlds-50-best-restaurants-2026-full-list-of-winners,HTTP 200 (curl)
-Condé Nast Traveler: Hot List 2026,Travel & Hotels,Condé Nast Traveler,,https://www.cntraveler.com/story/hot-list-2026-winners,HTTP 200 (curl)
-The World's 50 Best Hotels 2026,Travel & Hotels,The World's 50 Best,,https://www.the50.com/stories/News/the-50-best-hotels-2026-the-list-revealed.html,HTTP 200 (curl)
-Condé Nast Traveler: Best Places to Go in 2026,Travel & Hotels,Condé Nast Traveler,,https://www.cntraveler.com/story/the-best-places-to-go-in-2026,HTTP 200 (curl)
-Travel + Leisure: 50 Best Places to Travel in 2026,Travel & Hotels,Travel + Leisure,,https://www.travelandleisure.com/best-places-to-go-2026-11840319,HTTP 200 (curl)
-Lonely Planet: Best in Travel 2026 (CNN coverage),Travel & Hotels,CNN (on Lonely Planet),2025-10-21,https://www.cnn.com/2025/10/21/travel/lonely-planet-best-in-travel-2026,HTTP 200 (curl)
+Condé Nast Traveler: Hot List 2026,Hotels,Condé Nast Traveler,,https://www.cntraveler.com/story/hot-list-2026-winners,HTTP 200 (curl)
+The World's 50 Best Hotels 2026,Hotels,The World's 50 Best,,https://www.the50.com/stories/News/the-50-best-hotels-2026-the-list-revealed.html,HTTP 200 (curl)
+Condé Nast Traveler: Best Places to Go in 2026,Destinations,Condé Nast Traveler,,https://www.cntraveler.com/story/the-best-places-to-go-in-2026,HTTP 200 (curl)
+Travel + Leisure: 50 Best Places to Travel in 2026,Destinations,Travel + Leisure,,https://www.travelandleisure.com/best-places-to-go-2026-11840319,HTTP 200 (curl)
+Lonely Planet: Best in Travel 2026 (CNN coverage),Destinations,CNN (on Lonely Planet),2025-10-21,https://www.cnn.com/2025/10/21/travel/lonely-planet-best-in-travel-2026,HTTP 200 (curl)
 The World's 50 Best Bars 2026,Bars & Cocktails,The World's 50 Best,,https://www.the50.com/stories/News/the-50-best-bars-2026-list-1-to-50.html,HTTP 200 (curl)
 North America's 50 Best Bars 2026,Bars & Cocktails,The World's 50 Best,,https://www.the50.com/stories/News/north-americas-50-best-bars-2026-the-list.html,HTTP 200 (curl)
 PUNCH: Cocktail Recipes From the Best New Bars of 2026,Bars & Cocktails,PUNCH,,https://punchdrink.com/articles/cocktail-recipes-best-new-bars-2026/,HTTP 200 (curl)
@@ -135,10 +135,11 @@ Condé Nast Traveler: Best New Restaurants in the World (Hot List 2026),Restaura
 Food & Wine: The 2026 Best New Chefs,Restaurants & Food,Food & Wine (GlobeNewswire),2026-09-15,https://www.globenewswire.com/news-release/2026/09/15/3362221/0/en/food-wine-reveals-the-2026-best-new-chefs.html,403 to curl; WebFetch OK
 Wine Spectator: Top 100 Wines of 2026,Wine & Spirits,Wine Spectator,,https://top100.winespectator.com/2026/,200 ×2
 Time Out: Top 500 Bars 2026,Bars & Cocktails,Time Out,2026-11-10,https://www.timeout.com/news/this-pop-culture-inspired-bar-is-officially-the-best-in-the-world-for-2026-111026,200 ×2
-Time Out: 50 Best Cities in the World 2026,Travel & Hotels,Time Out,,https://www.timeout.com/travel/best-cities-2026,200 ×2
-Condé Nast Traveler: The Gold List 2026,Travel & Hotels,Condé Nast Traveler,,https://www.cntraveler.com/story/gold-list-top-hotels-and-resorts-in-the-world,200 ×2
-CN Traveller (UK): 2026 Readers' Choice Awards Winners,Travel & Hotels,CN Traveller,,https://www.cntraveller.com/article/readers-choice-winners-2026,200 ×2
-Time Out New York: Best of the City 2026,Travel & Hotels,Time Out,,https://www.timeout.com/newyork/things-to-do/best-of-the-city-the-20-best-things-time-out-new-york-editors-saw-ate-and-visited-in-2026,200 ×2
+Time Out: 50 Best Cities in the World 2026,Destinations,Time Out,,https://www.timeout.com/travel/best-cities-2026,200 ×2
+Condé Nast Traveler: The Gold List 2026,Hotels,Condé Nast Traveler,,https://www.cntraveler.com/story/gold-list-top-hotels-and-resorts-in-the-world,200 ×2
+CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts,Hotels,CN Traveller,,https://www.cntraveller.com/article/readers-choice-winners-2026,200 ×2
+CN Traveller (UK): 2026 Readers' Choice Awards – Destinations,Destinations,CN Traveller,,https://www.cntraveller.com/article/readers-choice-winners-2026,200 ×2
+Time Out New York: Best of the City 2026,City Guides,Time Out,,https://www.timeout.com/newyork/things-to-do/best-of-the-city-the-20-best-things-time-out-new-york-editors-saw-ate-and-visited-in-2026,200 ×2
 Allure: Best of Beauty 2026 Winners,Beauty,Allure,,https://www.allure.com/story/best-of-beauty-2026-all-winners-index,200 ×2
 Wildlife Photographer of the Year 2026 Winners,Photography,Natural History Museum,,https://www.nhm.ac.uk/press-office/press-releases/heartbreaking-photograph-of-an-elephant-and-deceased-calf-wins-wpy.html,200 ×2
 The Planetary Society: Best of 2026,Science,The Planetary Society,,https://www.planetary.org/best-of-2026,200 ×2
