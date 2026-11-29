@@ -168,10 +168,12 @@ function showView(view, focusTab) {
   $("eyebrow-label").textContent = master ? "Best of __YEAR__ · Master list" : listEyebrow;
   $("hero-sub").textContent = master ? masterSub : listSub;
   $("stats").innerHTML = master ? masterStats : listStats;
-  const url = new URL(location.href);
-  if (master) url.searchParams.set("view", "master");
-  else url.searchParams.delete("view");
-  history.replaceState(null, "", url.pathname + url.search + url.hash);
+  try {
+    const url = new URL(location.href);
+    if (master) url.searchParams.set("view", "master");
+    else url.searchParams.delete("view");
+    history.replaceState(null, "", url.pathname + url.search + url.hash);
+  } catch (e) {}
   if (master) renderMaster(false);
   else window.dispatchEvent(new Event("resize"));
 }

@@ -1,0 +1,16 @@
+# Annual Best-Of Lists (2024–2026)
+
+Standalone multi-year HTML directory ([`index.html`](index.html)) with year tabs (**2026**, **2025**, **2024**) and two views per year:
+
+- **Lists**: published best-of lists with topic, outlet, source type, and a checked link.
+- **Master list**: every work named in those lists, merged by category and ranked by outlet count, with links back to the lists that name it.
+
+## Rebuild
+
+From this folder:
+
+```bash
+python3 build_combined.py
+```
+
+`build_combined.py` reads `lists.csv` and `master_rank.json` from `best-of-2026/`, `best-of-2025/`, and `best-of-2024/`, inlines the shared styles from `scripts/bestof_assets/hub_style.css`, and writes `index.html`. Each year folder retains its own source data (`lists.csv`, `items.json`, `manual.json`, `custom.py`, `MASTER.md`, and `master_rank.json`) and its `build_master.py` / `extract_lists.py` wrappers.

@@ -8314,7 +8314,7 @@
     },
     {
      "title": "Trying Times",
-     "creator": "",
+     "creator": "James",
      "count": 2,
      "sources": [
       41,
@@ -12710,6 +12710,16 @@
      ]
     },
     {
+     "title": "Man on the Run",
+     "creator": "",
+     "count": 3,
+     "sources": [
+      50,
+      51,
+      59
+     ]
+    },
+    {
      "title": "Pompei: Below the Clouds",
      "creator": "",
      "count": 3,
@@ -13013,6 +13023,15 @@
      ]
     },
     {
+     "title": "The Good Boy",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      51,
+      59
+     ]
+    },
+    {
      "title": "Hokum",
      "creator": "",
      "count": 2,
@@ -13091,15 +13110,6 @@
      "sources": [
       51,
       54
-     ]
-    },
-    {
-     "title": "Man on the Run",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      50,
-      59
      ]
     },
     {
@@ -13759,14 +13769,6 @@
      ]
     },
     {
-     "title": "Heel (The Good Boy)",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      51
-     ]
-    },
-    {
      "title": "Hellcat",
      "creator": "",
      "count": 1,
@@ -14127,14 +14129,6 @@
      ]
     },
     {
-     "title": "Paul McCartney: Man on the Run",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      51
-     ]
-    },
-    {
      "title": "Peaky Blinders: The Immortal Man",
      "creator": "",
      "count": 1,
@@ -14375,14 +14369,6 @@
      ]
     },
     {
-     "title": "The Good Boy",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      59
-     ]
-    },
-    {
      "title": "The Kidnapping of Arabella",
      "creator": "",
      "count": 1,
@@ -14610,7 +14596,7 @@
     },
     {
      "title": "Industry",
-     "creator": "HBO",
+     "creator": "",
      "count": 12,
      "sources": [
       63,
@@ -14629,7 +14615,7 @@
     },
     {
      "title": "Widow’s Bay",
-     "creator": "Apple TV",
+     "creator": "",
      "count": 12,
      "sources": [
       63,
@@ -14665,7 +14651,7 @@
     },
     {
      "title": "Beef",
-     "creator": "Netflix",
+     "creator": "",
      "count": 9,
      "sources": [
       63,
@@ -14681,7 +14667,7 @@
     },
     {
      "title": "The Fall and Rise of Reggie Dinkins",
-     "creator": "NBC",
+     "creator": "",
      "count": 9,
      "sources": [
       65,
@@ -14757,7 +14743,7 @@
     },
     {
      "title": "The Vampire Lestat",
-     "creator": "AMC",
+     "creator": "",
      "count": 8,
      "sources": [
       63,
@@ -14914,7 +14900,7 @@
     },
     {
      "title": "Sterling Point",
-     "creator": "Prime Video",
+     "creator": "",
      "count": 5,
      "sources": [
       67,
@@ -14962,7 +14948,7 @@
     },
     {
      "title": "Adults",
-     "creator": "FX",
+     "creator": "",
      "count": 4,
      "sources": [
       67,
@@ -15017,7 +15003,7 @@
     },
     {
      "title": "Spider-Noir",
-     "creator": "Prime Video",
+     "creator": "",
      "count": 4,
      "sources": [
       63,
@@ -15142,7 +15128,7 @@
     },
     {
      "title": "Half Man",
-     "creator": "HBO",
+     "creator": "",
      "count": 3,
      "sources": [
       65,
@@ -15570,7 +15556,7 @@
     },
     {
      "title": "The Lowdown Season 2",
-     "creator": "FX",
+     "creator": "",
      "count": 2,
      "sources": [
       72,
@@ -18370,6 +18356,15 @@
      ]
     },
     {
+     "title": "Dell XPS 13",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      97,
+      93
+     ]
+    },
+    {
      "title": "Framework Laptop 13 Pro",
      "creator": "",
      "count": 2,
@@ -18884,14 +18879,6 @@
      ]
     },
     {
-     "title": "Asus",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
-     ]
-    },
-    {
      "title": "Atoco Reticular Materials",
      "creator": "",
      "count": 1,
@@ -19316,22 +19303,6 @@
      ]
     },
     {
-     "title": "Dell XPS 13 (2026)",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
-     ]
-    },
-    {
-     "title": "Dell's XPS 13, revisited",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      97
-     ]
-    },
-    {
      "title": "Denon Home 400",
      "creator": "",
      "count": 1,
@@ -19700,14 +19671,6 @@
      ]
     },
     {
-     "title": "Garmin",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
-     ]
-    },
-    {
      "title": "Garmin Fenix 9 Pro",
      "creator": "",
      "count": 1,
@@ -19868,14 +19831,6 @@
      ]
     },
     {
-     "title": "Honor",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
-     ]
-    },
-    {
      "title": "Honor Magic V6",
      "creator": "",
      "count": 1,
@@ -19953,14 +19908,6 @@
      "count": 1,
      "sources": [
       96
-     ]
-    },
-    {
-     "title": "iFi",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
      ]
     },
     {
@@ -20612,14 +20559,6 @@
      ]
     },
     {
-     "title": "Nvidia",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
-     ]
-    },
-    {
      "title": "Nvidia DLSS 4.5",
      "creator": "",
      "count": 1,
@@ -20789,14 +20728,6 @@
     },
     {
      "title": "Philips Baristina",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
-     ]
-    },
-    {
-     "title": "Philips Hue",
      "creator": "",
      "count": 1,
      "sources": [
@@ -21076,19 +21007,19 @@
      ]
     },
     {
+     "title": "Samsung Galaxy Tab S12 Ultra",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      91
+     ]
+    },
+    {
      "title": "Samsung Odyssey G8 G80HS",
      "creator": "",
      "count": 1,
      "sources": [
       96
-     ]
-    },
-    {
-     "title": "Samsung Samsung Galaxy Tab S12 Ultra",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      91
      ]
     },
     {
@@ -21169,14 +21100,6 @@
      "count": 1,
      "sources": [
       95
-     ]
-    },
-    {
-     "title": "SharkNinja",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      92
      ]
     },
     {
@@ -21265,14 +21188,6 @@
      "count": 1,
      "sources": [
       91
-     ]
-    },
-    {
-     "title": "Sony",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      93
      ]
     },
     {
