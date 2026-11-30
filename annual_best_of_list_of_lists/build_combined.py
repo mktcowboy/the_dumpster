@@ -28,7 +28,7 @@ TYPE = {
         'BBC', 'CBS Sports', 'CNN', 'CNN (on Lonely Planet)', 'Chicago Tribune',
         'Eater (on 50 Best)', 'Financial Times', 'Los Angeles Times', 'NPR',
         'NPR (via WBUR)', 'New York Times', 'The Current (MPR)',
-        'The Economist', 'The Guardian', 'The Telegraph',
+        'The Economist', 'The Globe and Mail', 'The Guardian', 'The Telegraph',
         'Time Out (on NYT list)', 'Wall Street Journal', 'Washington Post',
     ],
     'Library': ['New York Public Library', 'Chicago Public Library'],

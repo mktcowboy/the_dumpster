@@ -628,3 +628,77 @@ def _(s,h,md):
         title=re.sub(r'^\d+\.\s+','',C(line))
         if title: out.append((title,C(m.group(1))))
     return uniq(out)
+@reg('PopMatters: The 80 Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for h2 in s.select('h2.pmb-head'):
+        num=h2.select_one('.pmb-num')
+        box=h2.select_one('.pmb-title')
+        if not num or not box: continue
+        try: rank=int(C(num.get_text()))
+        except ValueError: continue
+        em=box.find('em')
+        title=C(em.get_text(' ',strip=True)) if em else ''
+        bits=[]
+        for child in list(box.children):
+            if getattr(child,'name',None)=='em': break
+            if getattr(child,'name',None)=='span' and 'pmb-label' in (child.get('class') or []): continue
+            bits.append(child.get_text(' ',strip=True) if hasattr(child,'get_text') else str(child))
+        artist=C(' '.join(bits)).strip(' –—-')
+        if title and artist and 1<=rank<=80: d.setdefault(rank,(title,artist))
+    if not (len(d)==80 and 1 in d and 80 in d): return []
+    return [d[n] for n in sorted(d)]
+@reg('Dazed: The 20 Best Albums of 2026, Ranked')
+def _(s,h,md):
+    d={}
+    for x in s.find_all('h1'):
+        em=x.find('em')
+        if not em: continue
+        raw=re.sub(r'\s+',' ',x.get_text('',strip=True))
+        m=re.match(r'^(\d+)\.\s+',raw)
+        if not m: continue
+        rank=int(m.group(1))
+        title=C(em.get_text('',strip=True))
+        head=raw[m.end():]
+        if not title or not head.endswith(title): continue
+        artist=C(head[:-len(title)].strip(' ,'))
+        if artist and 1<=rank<=20: d.setdefault(rank,(title,artist))
+    if len(d)!=20 or 1 not in d: return []
+    return [d[n] for n in sorted(d)]
+@reg('Oprah Daily: The Best Books of 2026')
+def _(s,h,md):
+    out=[]
+    root=s.find('article') or s
+    for h2 in root.find_all('h2'):
+        title=C(h2.get_text(' ',strip=True))
+        p=h2.find_next(['p','h2'])
+        if not p or p.name!='p' or not ok(title): continue
+        m=re.match(r'^By\s+(.+?)\s*[·•]\s+',p.get_text(' ',strip=True))
+        if m: out.append((title,C(m.group(1))))
+    return uniq(out)
+@reg('The Globe and Mail: The 100 Best Books of 2026')
+def _(s,h,md):
+    # Titles are not in the article HTML. Genre sections list book ids; the page's
+    # own script loads titles and authors from this public sheet.
+    ids=[]
+    for sec in s.select('section.gi-genre-section'):
+        for i in (sec.get('data-books') or '').split(','):
+            i=i.strip()
+            if i and i not in ids: ids.append(i)
+    if len(ids)!=100: return []
+    sheet='https://google-sheets-prod-dc5q4g5x5w7l.s3.ca-central-1.amazonaws.com/1f3QuoaBH3_SuUCTNHAyMh1H9jXsRZ40aDwO5j0GRa6Y.json'
+    try:
+        import urllib.request
+        req=urllib.request.Request(sheet,headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'})
+        with urllib.request.urlopen(req,timeout=40) as resp:
+            data=json.loads(resp.read().decode('utf-8'))
+        rows=data['data'][0]['rows']
+    except Exception:
+        return []
+    by={str(r[0]):r for r in rows}
+    out=[]
+    for i in ids:
+        r=by.get(i)
+        if not r or str(r[1])!='2026' or not r[2]: return []
+        out.append((C(r[2]),C(r[3] or '')))
+    return out if len(out)==100 else []

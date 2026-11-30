@@ -2,14 +2,14 @@
 
 Every list in the Best of 2026 directory, grouped by topic, with the items each list names. Ranked lists keep their order (numbered); unranked lists are bulleted. Where a list could not be read, its heading stays with the reason. An overlap section at the end shows items that appear on two or more lists within the same topic.
 
-Lists: 157 total, 144 with items extracted, 13 not retrievable.
+Lists: 162 total, 149 with items extracted, 13 not retrievable.
 
 ## Contents
 
-- [Books](#books) (37 lists)
+- [Books](#books) (39 lists)
 - [Comics & Graphic Novels](#comics--graphic-novels) (2 lists)
 - [Cookbooks](#cookbooks) (2 lists)
-- [Albums](#albums) (21 lists)
+- [Albums](#albums) (23 lists)
 - [Songs](#songs) (5 lists)
 - [Movies](#movies) (14 lists)
 - [TV](#tv) (14 lists)
@@ -17,13 +17,15 @@ Lists: 157 total, 144 with items extracted, 13 not retrievable.
 - [Video Games](#video-games) (7 lists)
 - [Tech & Gadgets](#tech--gadgets) (9 lists)
 - [Restaurants & Food](#restaurants--food) (10 lists)
-- [Travel & Hotels](#travel--hotels) (9 lists)
+- [Hotels](#hotels) (4 lists)
+- [Destinations](#destinations) (5 lists)
 - [Bars & Cocktails](#bars--cocktails) (4 lists)
 - [Theater](#theater) (2 lists)
 - [Kids & YA Books](#kids--ya-books) (1 list)
 - [Documentaries](#documentaries) (3 lists)
 - [Apps](#apps) (2 lists)
 - [Wine & Spirits](#wine--spirits) (1 list)
+- [City Guides](#city-guides) (1 list)
 - [Beauty](#beauty) (1 list)
 - [Photography](#photography) (1 list)
 - [Science](#science) (1 list)
@@ -1437,6 +1439,145 @@ Kirkus Reviews · [link](https://www.kirkusreviews.com/news-and-features/article
 - Catch the Devil: A True Story of Murder, Deception, and Injustice — Pamela Colloff
 - Anger Is Only a Shadow — Elizabeth Acevedo
 
+### Oprah Daily: The Best Books of 2026
+Oprah Daily · [link](https://www.oprahdaily.com/entertainment/books/a74337098/best-books-2026/)
+
+- This Is Not About Us — Allegra Goodman
+- Partita — Barbara Kingsolver
+- American Hagwon — Min Jin Lee
+- Sunrise — Téa Obreht
+- Whistler — Ann Patchett
+- The Brightness — Chad Harbach
+- Contrapposto — Dave Eggers
+- Lost Lambs — Madeline Cash
+- Heavy Cream — Sarah Blakley-Cartwright
+- The Missed Connection — Tia Williams
+- Dear Monica Lewinsky — Julia Langbein
+- The Four Wives and Five Deaths of Richard Milford — Nafissa Thompson-Spires
+- The Calamity Club — Kathryn Stockett
+- Switzy — Emma Cline
+- The Beheading Game — Rebecca Lehmann
+- The Pirate Queen — Ariel Lawhon
+- Exit Party — Emily St. John Mandel
+- Etna — Paul Yoon
+- Waiting on a Friend — Natalie Adler
+- Passengers — Alexander Maksik
+- The Solo Honeymoon — Laura Murphy
+- The Strangers — Naomi Alderman
+- The Birthing Tree — Amanda Peters
+- Whidbey — T Kira Madden
+- Body Language — Meg Howrey
+- The Castle — Jon Ronson
+- Famesick — Lena Dunham
+- London Falling — Patrick Radden Keefe
+- The Wound Is Where the Light Enters — Chris Young
+- Between the River and the Railroad Tracks — Nicole R. Fleetwood
+- Keeper of My Kin — Ada Ferrer
+
+### The Globe and Mail: The 100 Best Books of 2026
+The Globe and Mail · [link](https://www.theglobeandmail.com/culture/books/article-globe-and-mail-best-books-2026/)
+
+1. Daphnis and Chloe — Colin McAdam
+2. Dodge City — Patrick DeWitt
+3. Exit Party — Emily St. John Mandel
+4. Fancy Gap — Zak Jones
+5. Good Guys — Sharon Bala
+6. Good People — Patmeena Sabit
+7. Hovel — Alisa Ross
+8. Inheritance — Jane Park
+9. Is this a cry for help? — Emily Austin
+10. Lords of Serendipity — Randy Boyagoda
+11. Our Perfect Storm — Carley Fortune
+12. Riverwork — Lisa Robertson
+13. Queen Mab — Emily McBride
+14. Seasons of Glass and Iron — Amal El-Mohtar
+15. Seven Heavens Away — Ashraf Zaghal
+16. The Birthing Tree — Amanda Peters
+17. The Good Eye — Jess Gibson
+18. The Range Rules — Darren Greer
+19. The Typing Lady — Ruth Ozeki
+20. The Winter Witch — Jennifer Chevalier
+21. Treat Them As Buffalo — Blair Palmer Yoxall
+22. Wild People Quiet — Tara Gereaux
+23. Your Breath in Charcoal — Nicholas Herring
+24. American Hagwon — Min Jin Lee
+25. Beginning Middle End — Valeria Luiselli
+26. Black Bag — Luke Kennard
+27. Cool Machine — Colson Whitehead
+28. Etna — Paul Yoon
+29. John of John — Douglas Stuart
+30. Kin — Tayari Jones
+31. Life out of Order — Audrey Niffenegger
+32. May We Feed the King — Rebecca Perry
+33. Night of a Thousand Hells — Intan Paramaditha, translated from Indonesian by Stephen J. Epstein and Tiffany Tsao
+34. Off the Reservation — Stephen Graham Jones
+35. Our Noble Selves — Kate Atkinson
+36. Partita — Barbara Kingsolver
+37. Peck & Peck — Bonnie Garmus
+38. She Who Remains — Rene Karabash, translated by Ido Angel
+39. The End of Everything — M. John Harrison
+40. The Disappearers — Marlon James
+41. The Things We Never Say — Elizabeth Strout
+42. This Is Where the Serpent Lives — Daniyal Mueenuddin
+43. Transcription — Ben Lerner
+44. Whistler — Ann Patchett
+45. Under Story — Chloe Benjamin
+46. Yesteryear — Caro Claire Burke
+47. Decadence — Richard Kelly Kemick
+48. Endings — Neil Griffin
+49. End Times Fascism — Naomi Klein and Astra Taylor
+50. Even the Good Girls Will Cry — Melissa Auf der Maur
+51. Legs Hearts Minds — Chris Jones
+52. Oblivious — Elaine Dewar
+53. Our Wild Familiars — Dan Werb
+54. Out of the Sky — Matti Friedman
+55. Trash! — Simon Paré-Poupart, translated by Pablo Strauss
+56. Wild Fire — Jesse Winter
+57. Interregnum — Jordan Himelfarb
+58. The Girl with No Name — Catherine Fogarty
+59. The Lost Season — Stacey May Fowles
+60. The Reverse Centaur’s Guide to Life After AI — Cory Doctorow
+61. The Story of Your Life — Kathryn Jezer-Morton
+62. The Typewriter and the Guillotine — Mark Braude
+63. Seventy — Ian Brown
+64. In Fertility — Kathryn Blaze Baum
+65. Live to See The Day — Mark Medley
+66. RFK Jr — Isabel Vincent
+67. In Trees — Robert Moor
+68. Black Bear — Trina Moyles
+69. Korean Messiah — Jonathan Cheng
+70. A Hymn to Life — Gisèle Pelicot
+71. Attention — Anne Enright
+72. Catch the Devil — Pamela Colloff
+73. Hotel Exile — Jane Rogoyska
+74. How to Change a Memory — Steve Ramirez
+75. London Falling — Patrick Radden Keefe
+76. Redwood — Ben Macintyre
+77. Strangers — Belle Burden
+78. Said the Dead — Doireann Ni Ghriofa
+79. Stolen Revolution — Yeganeh Torbati and Bozorgmehr Sharafedin
+80. The Age of Alchemy — Kit Chapman
+81. The Ghost of the Mountains — Kulbhushansingh Suryawanshi
+82. Murder in Paris ’68 — Edward Chisholm
+83. The Intangibles — Nick Paumgarten
+84. The AGI Chronicles — Kevin Roose
+85. The Book of Birds — Robert Macfarlane and Jackie Morris
+86. Stay Alive: Berlin, 1939-1945 — Ian Buruma
+87. John Doe Chinaman — Beth Lew-Williams
+88. The Glorians — Terry Tempest Williams
+89. A Gift Before Dying — Malcolm Kempt
+90. Before You Were Anne — Emiko Jean
+91. Cherry Beach — Don Gillmor
+92. Getting Away With Murder — Shari Lapena
+93. Guilt — Keigo Higashino, translated by Giles Murray
+94. Heather — Caitlin Mullen
+95. Last One Out — Jane Harper
+96. Miss Wolcott’s Ghost — Louise Penny
+97. Not A Word — Linwood Barclay
+98. The Lover — Mary Watson
+99. The Keeper — Tana French
+100. Restless Bones — Gillian French
+
 ## Comics & Graphic Novels
 
 ### Publishers Weekly: Best Comics 2026
@@ -2368,6 +2509,114 @@ Time Out · [link](https://www.timeout.com/music/best-albums-of-2026)
 27. Shhugar — Baby Nova
 28. Somewhere Good — Tara Clerkin Trio
 29. Piss in the Wind — Joji
+
+### PopMatters: The 80 Best Albums of 2026
+PopMatters · [link](https://www.popmatters.com/80-best-albums-of-2026)
+
+1. Emotional Junglist — Nia Archives
+2. Popstar — Tinashe
+3. Wor$t Girl in America — Slayyyter
+4. Nature’s Pill — Wishy
+5. Digitise — HAAi
+6. You Seem Pretty Sad for a Girl So in Love — Olivia Rodrigo
+7. If This Is It — DJ Seinfeld
+8. U — Underscores
+9. Sunshine — Jungle
+10. you made me / skin on linen — PISS
+11. The Fatal Flaw — Paris Paloma
+12. Who Loves the Sun — Chat Pile
+13. Play Me — Kim Gordon
+14. Fenian — Kneecap
+15. Massa — Fatoumata Diawara
+16. An Undying Love for a Burning World — Neurosis
+17. Chopping Mountain — Ibibio Sound Machine
+18. Vol. II — Angine de Poitrine
+19. New Avatar — Kelela
+20. Petal — Ariana Grande
+21. I Thought We Were the Same — Ane Brun
+22. Solstice — A.A. Williams
+23. Redstar Wu & the Worldwide Scourge — Genesis Owusu
+24. Ö — Fcukers
+25. Superbloom — Jessie Ware
+26. Little Wide Open — Kevin Morby
+27. Forever Ends Someday — Wesley Joseph
+28. Deface the Currency — The Messthetics and James Brandon Lewis
+29. Pure Devotion — Overmono
+30. Singin’ to an Empty Chair — Ratboys
+31. American Rough — Andrew Sa
+32. Creature of Habit — Courtney Barnett
+33. Shallow Hits — Ebbb
+34. Lost Weekend — Phoebe Bridgers
+35. Blame the Clown/Florida Water Blues/The Holy Cross Tigers — Twisted Teens
+36. Mercury — Upper Wilds
+37. RRRomeo — Girl Ultra
+38. American Football (LP4) — American Football
+39. Unified Field — Emperor X
+40. In the Hour of Chaos — Allison Russell
+41. It Goes On — Westside Cowboy
+42. Under My Umbrella — Miss Grit
+43. All Set the Bone — Greg Freeman
+44. The Thread — Willow
+45. Come Closer — Tomora
+46. Livin in the USA — Low Cut Connie
+47. Cry Baby — Vince Staples
+48. Chasing Shadows — Nubiyan Twist
+49. Do You Love the Color of the Sky? — Dummy
+50. I Am Both — Margaret Glaspy
+51. Dopamine Chamber — Fontaines D.C.
+52. Future Nausea — Spanish Love Songs
+53. Hope Is a Heavy Thing — Joy Oladokun
+54. Surface, Echo & Sound — Editors
+55. Here I Am No I — Patrick Shiroishi and Jason Nazary
+56. Age of the Exhibitionist — Rebecca Black
+57. Zero — Alewya
+58. Year of the Horse — Cor de Lux
+59. Cerulean — Danny L Harle
+60. Flame Folclòre — Cocanha
+61. How to Perform Magic — Sofy
+62. Say It — The Overlook
+63. Hope Is the Thing with Feathers — Rhiannon Giddens
+64. Nine — Russian Circles
+65. New Roots — Ayanna Witter-Johnson
+66. Ambiguous Desire — Arlo Parks
+67. Manifeste — Tigran Hamasyan
+68. Equilibrivm — Anitta
+69. Who Asked? — DOMi & JD Beck
+70. Perfect Place — Lemoncello
+71. Som Sistema — Da Cruz
+72. The Mountain — Gorillaz
+73. Drama — Nicole Atkins
+74. Fenceline — Mildred
+75. Marrow Deep — Mastodon
+76. The Set Up — The Delines
+77. Onward — Lammoth
+78. Ritual — Icona Pop
+79. Pink Pocket Pistol — Willow Avalon
+80. All Thieves, Vol. 1 — A Place for Owls
+
+### Dazed: The 20 Best Albums of 2026, Ranked
+Dazed · [link](https://www.dazeddigital.com/music/article/71423/1/the-20-best-albums-of-2026-ranked-underscores-charli-xcx-kelela-tinashe)
+
+1. U — UNDERSCORES
+2. POPSTAR — TINASHE
+3. KHAZNA — KISS FACILITY
+4. NEW AVATAR — KELELA
+5. GREATEST ALBUM OF ALL TIME — SOPHIA STEL
+6. YOU SEEM PRETTY SAD FOR A GIRL SO IN LOVE — OLIVIA RODRIGO
+7. MUSIC, FASHION, FILM — CHARLI XCX
+8. DETOUR — KIM PETRAS
+9. EMOTIONAL JUNGLIST — NIA ARCHIVES
+10. ECHO — ECCO2K
+11. OH YEAH? — STEVE LACY
+12. ? — BASSVICTIM
+13. RUMSPRINGA — EAR
+14. A SUNFLOWER GARDEN IS HARD TO FIND — LIIM
+15. EVERYDAY, EVERYTHING IS AT STAKE — THOOM
+16. KWENGLETARIA:RAGAMYFF — KIBO
+17. LOST WEEKEND — PHOEBE BRIDGERS
+18. F.I.G. — NAOMI SCOTT
+19. I HAVE TO GET HOTTER — FEMCELS
+20. XAVIER — XAVIERSOBASED
 
 ## Songs
 
@@ -5002,7 +5251,7 @@ Yelp · [link](https://www.yelp.com/article/best-new-restaurants-of-2026)
 - Palm Palm — Pittsburgh, Pennsylvania
 - The Chapman — Winter Park, Florida
 
-## Travel & Hotels
+## Hotels
 
 ### Condé Nast Traveler: Hot List 2026
 Condé Nast Traveler · [link](https://www.cntraveler.com/story/hot-list-2026-winners)
@@ -5112,6 +5361,138 @@ The World's 50 Best · [link](https://www.the50.com/stories/News/the-50-best-hot
 47. Maroma — Riviera Maya
 48. Aman Nai Lert — Bangkok
 49. San Domenico Palace — Taormina
+
+### Condé Nast Traveler: The Gold List 2026
+Condé Nast Traveler · [link](https://www.cntraveler.com/story/gold-list-top-hotels-and-resorts-in-the-world)
+
+- Al Moudira Hotel — Egypt
+- Bvlgari Resort Dubai
+- Kinondo Kwetu — Kenya
+- Mount Gahinga Lodge — Uganda
+- Our Habitas AlUla — Saudi Arabia
+- Raffles Doha
+- The St. Regis Saadiyat Island Resort, Abu Dhabi
+- The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert — UAE
+- Somalisa Camp — Zimbabwe
+- Sterrekopje Farm — South Africa
+- Sussurro — Mozambique
+- Wilderness Bisate Lodge — Rwanda
+- Buahan, A Banyan Tree Escape — Indonesia
+- Cape Weligama — Sri Lanka
+- Cempedak Private Island — Indonesia
+- Capella Singapore
+- Chiva-Som — Thailand
+- The Happy House — Nepal
+- Island Shangri-La, Hong Kong
+- Nay Palad Hideaway — Philippines
+- The Oberoi, Mumbai
+- The Peninsula Manila
+- Raya Heritage — Thailand
+- The Ritz-Carlton, Kyoto
+- Samode Palace — India
+- SUJÁN Sher Bagh — India
+- Welcomhotel By ITC Hotels, Pine N Peak, Pahalgam — India
+- Zannier Hotels Bãi San Hô — Vietnam
+- El Questro Homestead — Australia
+- Huka Lodge — New Zealand
+- Park Hyatt Sydney
+- Akelarre — Spain
+- Badrutt’s Palace — Switzerland
+- Beaverbrook — U.K.
+- Castelfalfi — Italy
+- Claridge's — U.K.
+- Coworth Park, Dorchester Collection — U.K.
+- Forestis — Italy
+- Four Seasons Astir Palace Hotel Athens — Greece
+- Grand Hotel Excelsior Vittoria — Italy
+- Grand Hotel Son Net — Spain
+- Grand Hôtel — Sweden
+- Hotel Il Pellicano — Italy
+- Il Salviatino — Italy
+- Lily of the Valley — France
+- Maçakizi — Türkiye
+- Passalacqua — Italy
+- La Réserve Paris - Hotel and Spa — France
+- Six Senses Douro Valley — Portugal
+- The Venice Venice Hotel — Italy
+- Verina Astra — Greece
+- Weissenhaus Private Nature Luxury Resort — Germany
+- Inkaterra La Casona — Peru
+- Posada Ayana — Uruguay
+- Naviva, A Four Seasons Resort, Punta Mita, Mexico
+- Refugia Chiloé — Chile
+- Ser Casasandra — Mexico
+- Uxua Casa Hotel & Spa — Brazil
+- Amangiri — Utah
+- The Beverly Hills Hotel, Dorchester Collection
+- Coral Sands Inn & Cottages — Bahamas
+- The Gasparilla Inn & Club — Florida
+- Hermitage Bay — Antigua
+- Hotel Le Toiny — St. Barts
+- The Inn on Biltmore Estate — North Carolina
+- Kona Village, a Rosewood Resort — Hawaii
+- The Lodge at Primland, Auberge Collection — Virginia
+- The Lowell — New York
+- Mayfair House Hotel & Garden — Florida
+- The Point — New York
+- Sheldon Chalet — Alaska
+- Wickaninnish Inn — British Columbia, Canada
+
+### CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+CN Traveller · [link](https://www.cntraveller.com/article/readers-choice-winners-2026)
+
+- Claridge’s — London
+- Lucknam Park Hotel & Spa, Wiltshire
+- Le Bristol Paris — Paris
+- Airelles Le Grand Contrôle, Château de Versailles
+- Ballyfin, Co Laois — Ireland
+- Corinthia Rome — Rome
+- Il Tornabuoni Hotel — Florence
+- The Gritti Palace, a Luxury Collection Hotel — Venice
+- Grand Hotel Timeo, a Belmond Hotel, Taormina, Sicily
+- Canaves Epitome, Canaves Collection, Santorini — Greece
+- Finca Cortesín, Málaga — Spain
+- São Lourenço do Barrocal, Alentejo — Portugal
+- The Peninsula Istanbul — Turkey
+- Storfjord Hotel, Ålesund, Norway
+- Botanic Sanctuary Antwerp, Belgium
+- Capella Sydney, Australia
+- Hotel Fasano Rio de Janeiro, Brazil
+- La Mamounia Marrakech, Morocco
+- Mount Nelson, A Belmond Hotel, Cape Town, South Africa
+- The Carlyle, A Rosewood Hotel — New York City
+- The St Regis Chicago, Illinois
+- The Hazelton Hotel, Toronto, Ontario
+- Casa Polanco, Mexico City
+- The Ritz-Carlton, Turks & Caicos
+- The Peninsula Shanghai — China
+- Mandarin Oriental The Landmark, Hong Kong — Hong Kong
+- Park Hyatt Tokyo — Japan
+- Capella Singapore — Singapore
+- Mandarin Oriental, Bangkok, Thailand
+- Uga Prava, Tangalle, Sri Lanka
+- The Imperial, New Delhi
+- Jumeirah Marsa Al Arab, Dubai, UAE
+- Hotel Esencia, Riviera Maya, Quintana Roo — Mexico
+- Fairmont Banff Springs, Alberta, Canada
+- Awasi Atacama, San Pedro de Atacama, Chile
+- Jade Mountain, St Lucia
+- Suján Sher Bagh, Rajasthan — India
+- Ikos Odisia, Corfu — Greece
+- Vila Vita Parc, Algarve, Portugal
+- Four Seasons Resort Bali at Jimbaran Bay — Indonesia
+- Four Seasons Tented Camp Golden Triangle, Chiang Rai — Thailand
+- andBeyond Punakha River Lodge, Bhutan
+- Joali Maldives
+- Six Senses Fiji
+- Singita Lebombo Lodge, Kruger National Park — South Africa
+- Time + Tide Chinzombo, South Luangwa National Park, Zambia
+- Nujuma, a Ritz-Carlton Reserve, Ummahat Islands, Saudi Arabia
+- Gleneagles, Perthshire — UK
+- Palazzo Fiuggi, Italy
+- Chiva-Som Hua Hin, Thailand
+
+## Destinations
 
 ### Condé Nast Traveler: Best Places to Go in 2026
 Condé Nast Traveler · [link](https://www.cntraveler.com/story/the-best-places-to-go-in-2026)
@@ -5281,132 +5662,9 @@ Time Out · [link](https://www.timeout.com/travel/best-cities-2026)
 49. Lisbon
 50. Bogotá
 
-### Condé Nast Traveler: The Gold List 2026
-Condé Nast Traveler · [link](https://www.cntraveler.com/story/gold-list-top-hotels-and-resorts-in-the-world)
-
-- Al Moudira Hotel — Egypt
-- Bvlgari Resort Dubai
-- Kinondo Kwetu — Kenya
-- Mount Gahinga Lodge — Uganda
-- Our Habitas AlUla — Saudi Arabia
-- Raffles Doha
-- The St. Regis Saadiyat Island Resort, Abu Dhabi
-- The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert — UAE
-- Somalisa Camp — Zimbabwe
-- Sterrekopje Farm — South Africa
-- Sussurro — Mozambique
-- Wilderness Bisate Lodge — Rwanda
-- Buahan, A Banyan Tree Escape — Indonesia
-- Cape Weligama — Sri Lanka
-- Cempedak Private Island — Indonesia
-- Capella Singapore
-- Chiva-Som — Thailand
-- The Happy House — Nepal
-- Island Shangri-La, Hong Kong
-- Nay Palad Hideaway — Philippines
-- The Oberoi, Mumbai
-- The Peninsula Manila
-- Raya Heritage — Thailand
-- The Ritz-Carlton, Kyoto
-- Samode Palace — India
-- SUJÁN Sher Bagh — India
-- Welcomhotel By ITC Hotels, Pine N Peak, Pahalgam — India
-- Zannier Hotels Bãi San Hô — Vietnam
-- El Questro Homestead — Australia
-- Huka Lodge — New Zealand
-- Park Hyatt Sydney
-- Akelarre — Spain
-- Badrutt’s Palace — Switzerland
-- Beaverbrook — U.K.
-- Castelfalfi — Italy
-- Claridge's — U.K.
-- Coworth Park, Dorchester Collection — U.K.
-- Forestis — Italy
-- Four Seasons Astir Palace Hotel Athens — Greece
-- Grand Hotel Excelsior Vittoria — Italy
-- Grand Hotel Son Net — Spain
-- Grand Hôtel — Sweden
-- Hotel Il Pellicano — Italy
-- Il Salviatino — Italy
-- Lily of the Valley — France
-- Maçakizi — Türkiye
-- Passalacqua — Italy
-- La Réserve Paris - Hotel and Spa — France
-- Six Senses Douro Valley — Portugal
-- The Venice Venice Hotel — Italy
-- Verina Astra — Greece
-- Weissenhaus Private Nature Luxury Resort — Germany
-- Inkaterra La Casona — Peru
-- Posada Ayana — Uruguay
-- Naviva, A Four Seasons Resort, Punta Mita, Mexico
-- Refugia Chiloé — Chile
-- Ser Casasandra — Mexico
-- Uxua Casa Hotel & Spa — Brazil
-- Amangiri — Utah
-- The Beverly Hills Hotel, Dorchester Collection
-- Coral Sands Inn & Cottages — Bahamas
-- The Gasparilla Inn & Club — Florida
-- Hermitage Bay — Antigua
-- Hotel Le Toiny — St. Barts
-- The Inn on Biltmore Estate — North Carolina
-- Kona Village, a Rosewood Resort — Hawaii
-- The Lodge at Primland, Auberge Collection — Virginia
-- The Lowell — New York
-- Mayfair House Hotel & Garden — Florida
-- The Point — New York
-- Sheldon Chalet — Alaska
-- Wickaninnish Inn — British Columbia, Canada
-
-### CN Traveller (UK): 2026 Readers' Choice Awards Winners
+### CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 CN Traveller · [link](https://www.cntraveller.com/article/readers-choice-winners-2026)
 
-- Claridge’s — London
-- Lucknam Park Hotel & Spa, Wiltshire
-- Le Bristol Paris — Paris
-- Airelles Le Grand Contrôle, Château de Versailles
-- Ballyfin, Co Laois — Ireland
-- Corinthia Rome — Rome
-- Il Tornabuoni Hotel — Florence
-- The Gritti Palace, a Luxury Collection Hotel — Venice
-- Grand Hotel Timeo, a Belmond Hotel, Taormina, Sicily
-- Canaves Epitome, Canaves Collection, Santorini — Greece
-- Finca Cortesín, Málaga — Spain
-- São Lourenço do Barrocal, Alentejo — Portugal
-- The Peninsula Istanbul — Turkey
-- Storfjord Hotel, Ålesund, Norway
-- Botanic Sanctuary Antwerp, Belgium
-- Capella Sydney, Australia
-- Hotel Fasano Rio de Janeiro, Brazil
-- La Mamounia Marrakech, Morocco
-- Mount Nelson, A Belmond Hotel, Cape Town, South Africa
-- The Carlyle, A Rosewood Hotel — New York City
-- The St Regis Chicago, Illinois
-- The Hazelton Hotel, Toronto, Ontario
-- Casa Polanco, Mexico City
-- The Ritz-Carlton, Turks & Caicos
-- The Peninsula Shanghai — China
-- Mandarin Oriental The Landmark, Hong Kong — Hong Kong
-- Park Hyatt Tokyo — Japan
-- Capella Singapore — Singapore
-- Mandarin Oriental, Bangkok, Thailand
-- Uga Prava, Tangalle, Sri Lanka
-- The Imperial, New Delhi
-- Jumeirah Marsa Al Arab, Dubai, UAE
-- Hotel Esencia, Riviera Maya, Quintana Roo — Mexico
-- Fairmont Banff Springs, Alberta, Canada
-- Awasi Atacama, San Pedro de Atacama, Chile
-- Jade Mountain, St Lucia
-- Suján Sher Bagh, Rajasthan — India
-- Ikos Odisia, Corfu — Greece
-- Vila Vita Parc, Algarve, Portugal
-- Four Seasons Resort Bali at Jimbaran Bay — Indonesia
-- Four Seasons Tented Camp Golden Triangle, Chiang Rai — Thailand
-- andBeyond Punakha River Lodge, Bhutan
-- Joali Maldives
-- Six Senses Fiji
-- Singita Lebombo Lodge, Kruger National Park — South Africa
-- Time + Tide Chinzombo, South Luangwa National Park, Zambia
-- Nujuma, a Ritz-Carlton Reserve, Ummahat Islands, Saudi Arabia
 - Edinburgh, Scotland
 - Paris, France
 - Bangkok, Thailand
@@ -5429,45 +5687,8 @@ CN Traveller · [link](https://www.cntraveller.com/article/readers-choice-winner
 - Isles of Scilly — UK
 - Hydra, Greece
 - Mauritius
-- Gleneagles, Perthshire — UK
-- Palazzo Fiuggi, Italy
-- Chiva-Som Hua Hin, Thailand
 - Zermatt, Switzerland
 - Deer Valley, Utah, United States
-- Emirates, UAE
-- Istanbul (IST), Turkey
-- London Heathrow (LHR) — UK
-- Cathay Pacific The Pier First Class Lounge, Hong Kong International Airport, Hong Kong
-- Royal Scotsman, A Belmond Train, Scotland
-- Royal Caribbean
-- Cunard
-- Seabourn
-- Seabourn
-- Viking
-- Viking
-- The Thinking Traveller
-- The Turquoise Holiday Company
-- Scott Dunn
-- Benefit Cosmetics
-
-### Time Out New York: Best of the City 2026
-Time Out · [link](https://www.timeout.com/newyork/things-to-do/best-of-the-city-the-20-best-things-time-out-new-york-editors-saw-ate-and-visited-in-2026)
-
-- Art of Manga — Best Exhibition of the Year
-- Titán — Best New Restaurant
-- Soul Summit Music Festival — Best Event of the Year
-- Degenerates — Best New Play
-- The New Museum reopening — Best New Gallery
-- Bún Chả Hà Nội at Ngon Vietnamese Kitchen — Best New Dish
-- Slam Frank — Best New Musical
-- The Infinite Table, Oaxaca: Tierra y Tiempo — Best Immersive Experience of the Year
-- Chloe Radcliffe’s Cheat at Joe’s Pub — Best New Comedy Show
-- Watching the Knicks! — Best Nightlife Event
-- Bar Chucho — Best New Bar
-- Death of a Salesman — Best Revival
-- Culture of Bathe-ing — Best Pop-Up of the Year
-- The Pocket — Best New Music Venue
-- Return of the Buffalo: Tatanka Owe Akupi — Best New Public Artwork
 
 ## Bars & Cocktails
 
@@ -5822,6 +6043,27 @@ Apple · [link](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-a
 Wine Spectator · [link](https://top100.winespectator.com/2026/)
 
 *items not retrievable: wine names load by JavaScript; only rank numbers come through*
+
+## City Guides
+
+### Time Out New York: Best of the City 2026
+Time Out · [link](https://www.timeout.com/newyork/things-to-do/best-of-the-city-the-20-best-things-time-out-new-york-editors-saw-ate-and-visited-in-2026)
+
+- Art of Manga — Best Exhibition of the Year
+- Titán — Best New Restaurant
+- Soul Summit Music Festival — Best Event of the Year
+- Degenerates — Best New Play
+- The New Museum reopening — Best New Gallery
+- Bún Chả Hà Nội at Ngon Vietnamese Kitchen — Best New Dish
+- Slam Frank — Best New Musical
+- The Infinite Table, Oaxaca: Tierra y Tiempo — Best Immersive Experience of the Year
+- Chloe Radcliffe’s Cheat at Joe’s Pub — Best New Comedy Show
+- Watching the Knicks! — Best Nightlife Event
+- Bar Chucho — Best New Bar
+- Death of a Salesman — Best Revival
+- Culture of Bathe-ing — Best Pop-Up of the Year
+- The Pocket — Best New Music Venue
+- Return of the Buffalo: Tatanka Owe Akupi — Best New Public Artwork
 
 ## Beauty
 
@@ -6269,65 +6511,75 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Books
 
-- **John of John** (Douglas Stuart) — 10 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
-- **Kin** (Tayari Jones) — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
-- **London Falling** (Patrick Radden Keefe) — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
-- **The Disappearers** — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); Audible: The Best Audiobooks of 2026
-- **Cool Machine** — 8 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
-- **Transcription** — 8 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
-- **American Hagwon** (Min Jin Lee) — 7 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
-- **Whistler** (Ann Patchett) — 7 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
+- **John of John** (Douglas Stuart) — 11 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **London Falling** (Patrick Radden Keefe) — 11 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Kin** (Tayari Jones) — 10 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **The Disappearers** — 10 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **American Hagwon** (Min Jin Lee) — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Cool Machine** — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
+- **Transcription** — 9 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
+- **Whistler** (Ann Patchett) — 9 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Exit Party** (Emily St. John Mandel) — 8 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Yesteryear** (Caro Claire Burke) — 7 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **A Hymn to Life** (Gisèle Pelicot) — 6 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **A Tender Age** — 6 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
-- **Exit Party** (Emily St. John Mandel) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far)
 - **Land** — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **Luna, Phoenix, Queen** (Julie Orringer) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far
 - **On Morrison** — 6 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far)
-- **Yesteryear** (Caro Claire Burke) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
-- **A Hymn to Life** (Gisèle Pelicot) — 5 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
+- **Partita** (Barbara Kingsolver) — 6 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Strangers** (Belle Burden) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026 So Far; Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **This Is Where the Serpent Lives** (Daniyal Mueenuddin) — 6 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
+- **Catch the Devil** (Pamela Colloff) — 5 lists: TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; BookPage: The Best Nonfiction of 2026; Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **Dèy** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far
+- **Etna** (Paul Yoon) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Lost Lambs** (Madeline Cash) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
+- **May We Feed the King** (Rebecca Perry) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **Music Against the Night** (Yiyun Li) — 5 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **Paradiso 17** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); National Book Awards 2026 Winners
 - **Public Access Afterworld** — 5 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
-- **Strangers** (Belle Burden) — 5 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026 So Far; Audible: The Best Audiobooks of 2026
+- **Switzy** (Emma Cline) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Oprah Daily: The Best Books of 2026
+- **The Things We Never Say** (Elizabeth Strout) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **The Vanishing Family** (Robert Kolker) — 5 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
-- **This Is Where the Serpent Lives** (Daniyal Mueenuddin) — 5 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far
-- **Catch the Devil** (Pamela Colloff) — 4 lists: TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; BookPage: The Best Nonfiction of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
+- **Famesick** (Lena Dunham) — 4 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026
 - **Fruit Fly** — 4 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Audible: The Best Audiobooks of 2026
-- **Lost Lambs** (Madeline Cash) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
-- **May We Feed the King** (Rebecca Perry) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
+- **In Trees** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far; NPR: Staffers' Favorite Nonfiction of the Year So Far; The Globe and Mail: The 100 Best Books of 2026
+- **Keeper of My Kin** (Ada Ferrer) — 4 lists: Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Oprah Daily: The Best Books of 2026
 - **Mazywood** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026
-- **Partita** (Barbara Kingsolver) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
-- **Switzy** (Emma Cline) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
+- **Redwood** (Ben Macintyre) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **Sunrise** (Téa Obreht) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Esquire: The Best Books of 2026 (So Far); Oprah Daily: The Best Books of 2026
+- **The Castle** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026
+- **The End of Everything** (M. John Harrison) — 4 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Booker Prize 2026 Winner; The Globe and Mail: The 100 Best Books of 2026
 - **The Nightingales** — 4 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); BookPage: The Best Fiction of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **The Rise and Fall of the Artificial State** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Rush** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
-- **The Things We Never Say** (Elizabeth Strout) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
 - **This Vast Enterprise: A New History of Lewis & Clark** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Vigil** (George Saunders) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; NPR: Staffers' Favorite Fiction of the Year So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **We** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Electric Lit: Top 10 Poetry Collections of 2026
+- **Whidbey** (T Kira Madden) — 4 lists: TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **American Scoundrel** (Kai Bird with Susan Goldmark) — 3 lists: TIME: 100 Must-Read Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
+- **Beginning Middle End** (Valeria Luiselli) — 3 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
+- **Between the River and the Railroad Tracks** (Nicole R. Fleetwood) — 3 lists: BookPage: The Best Nonfiction of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **Brawler** (Lauren Groff) — 3 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Country People** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far
 - **Dangerous, Dirty, Violent, and Young** (Zayd Ayers Dohrn) — 3 lists: Chicago Public Library: Top 10 Favorite Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Days of Love and Rage** (Anand Gopal) — 3 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Departure(s)** (Julian Barnes) — 3 lists: The New Yorker: The Best Books of 2026 So Far; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
 - **Eating Ashes** — 3 lists: Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
-- **Etna** (Paul Yoon) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far
-- **Famesick** (Lena Dunham) — 3 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; Audible: The Best Audiobooks of 2026
+- **End Times Fascism** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
+- **Good People** (Patmeena Sabit) — 3 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
 - **In the Days of My Youth I Was Told What It Means to Be a Man** (Tom Junod) — 3 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
-- **In Trees** (Robert Moor (Simon & Schuster)) — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far; NPR: Staffers' Favorite Nonfiction of the Year So Far
-- **Keeper of My Kin** (Ada Ferrer) — 3 lists: Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026
 - **Kids, Wait Till You Hear This!** — 3 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
+- **Korean Messiah** (Jonathan Cheng) — 3 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **Last Night in Brooklyn** (Xochitl Gonzalez) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Life of M** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The Telegraph: The Best Books of 2026
 - **One Leg on Earth** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far)
 - **One Sun Only** (Camille Bordas) — 3 lists: The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026
 - **Python’s Kiss** — 3 lists: The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page)
 - **Questions 27 & 28** (Karen Tei Yamashita) — 3 lists: The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far
-- **Redwood** (Ben Macintyre) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The Telegraph: The Best Books of 2026
-- **Sunrise** (Téa Obreht) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Esquire: The Best Books of 2026 (So Far)
-- **The Castle** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Audible: The Best Audiobooks of 2026
-- **The End of Everything** (M. John Harrison) — 3 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Booker Prize 2026 Winner
+- **Stay Alive** (Ian Buruma) — 3 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
+- **The AGI Chronicles** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
+- **The Birthing Tree** (Amanda Peters) — 3 lists: Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **The Calamity Club** (Kathryn Stockett) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026
 - **The Frenchmen** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Occidental Book of the Dead** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026
 - **The Palm House** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far; BBC Culture: 14 of the Best Books of 2026 So Far
@@ -6337,11 +6589,13 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The True Confessions of First Lady Freeman** (Deesha Philyaw) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **The Yahoo Boys** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
 - **They Stole a City** (Lauren Collins) — 3 lists: BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
+- **This Is Not About Us** (Allegra Goodman) — 3 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **Tree of Knowledge** (Victoria Chang) — 3 lists: TIME: 100 Must-Read Books of 2026; The Telegraph: The Best Books of 2026; Electric Lit: Top 10 Poetry Collections of 2026
+- **Under Story** (Chloe Benjamin) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **Villa Coco** — 3 lists: BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; NPR: Staffers' Favorite Fiction of the Year So Far
+- **Waiting on a Friend** (Natalie Adler) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026
 - **We Were Forbidden** (Jacqueline Harpman ; translated by Ros Schwartz) — 3 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far
 - **Whale Harbor** (Mary Beth Keane) — 3 lists: Amazon Editors: Best Books of 2026 (Top 20); BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026
-- **Whidbey** (T Kira Madden) — 3 lists: TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page)
 - **1873** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
 - **A Violent Masterpiece** (Jordan Harper (Mulholland)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
 - **Air** — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
@@ -6353,27 +6607,25 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Babylon, South Dakota** (Tom Lin) — 2 lists: BookPage: The Best Fiction of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Backtalker** (Kimberlé Williams Crenshaw) — 2 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026
 - **Bad Words** (Ríoghnach Robinson (St. Martin’s)) — 2 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150)
-- **Beginning Middle End** (Valeria Luiselli) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
-- **Between the River and the Railroad Tracks** (Nicole R. Fleetwood) — 2 lists: BookPage: The Best Nonfiction of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Big Little Truths** — 2 lists: Amazon Editors: Best Books of 2026 (Top 20); Barnes & Noble: The Best Fiction Books of 2026
 - **Centroeuropa** — 2 lists: Kirkus: Best Fiction of 2026 (full list page); National Book Awards 2026 Winners
 - **Death of the Soccer God** (Dimitry Elias Léger) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **Dooneen** (Keith Ridgway (New Directions)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
-- **End Times Fascism: And the Fight for the Living World** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
 - **Endless Endings** — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
 - **Go Gentle** (Maria Semple) — 2 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026
-- **Good People** (Patmeena Sabit) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
+- **Guilt** (Keigo Higashino, translated by Giles Murray) — 2 lists: The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **Here Where We Live Is Our Country: The Story of the Jewish Bund** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
 - **Holding Lightning** (Emily Lordi (Mariner)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); BookPage: The Best Nonfiction of 2026
 - **Homebound** (Portia Elan) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); The New Yorker: The Best Books of 2026 So Far
 - **Horses** (Jake Skeets) — 2 lists: TIME: 100 Must-Read Books of 2026; Electric Lit: Top 10 Poetry Collections of 2026
+- **Hotel Exile** (Jane Rogoyska) — 2 lists: Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **How Flowers Made Our World** (David George Haskell) — 2 lists: BookPage: The Best Nonfiction of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Huna: A Memoir of Revolution, Prison, and Becoming** — 2 lists: Kirkus: Best Nonfiction of 2026 (full list page); National Book Awards 2026 Winners
 - **If This Be Magic** (Daniel Hahn) — 2 lists: Kirkus: Best Nonfiction of 2026 (full list page); The New Yorker: The Best Books of 2026 So Far
 - **Island at the Edge of the World** (Mike Pitts) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Esquire: The Best Books of 2026 (So Far)
 - **It Will Come Back to You** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026
 - **Kings and Pawns: Jackie Robinson and Paul Robeson in America** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
-- **Korean Messiah** (Jonathan Cheng) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
+- **Last One Out** (Jane Harper) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **Look What You Made Me Do** (John Lanchester) — 2 lists: The New Yorker: The Best Books of 2026 So Far; BBC Culture: 14 of the Best Books of 2026 So Far
 - **Lázár** — 2 lists: Barnes & Noble: The Best Fiction Books of 2026; The Telegraph: The Best Books of 2026
 - **Man in the Mirror** (Anand Giridharadas (Knopf)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
@@ -6384,92 +6636,106 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **On the Calculation of Volume (Book V)** — 2 lists: Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026
 - **On Witness and Respair** (Jesmyn Ward) — 2 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Palaces of the Crow** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Esquire: The Best Books of 2026 (So Far)
+- **Passengers** (Alexander Maksik) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Oprah Daily: The Best Books of 2026
+- **Peck & Peck** (Bonnie Garmus) — 2 lists: Barnes & Noble: The Best Fiction Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **Ply** (Hernan Diaz) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026
 - **Presence** (Erin Maglaque) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
+- **Queen Mab** (Emily McBride) — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
 - **Radical Duke** (Danielle Allen) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Rebel English Academy** (Mohammed Hanif) — 2 lists: NPR: Staffers' Favorite Fiction of the Year So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **Sacred Betrayal** (Aliza Luft) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
+- **Said the Dead** (Doireann Ni Ghriofa) — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
 - **Scale Boy** (Patrice Nganang) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Score** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page)
 - **Seasons of Fury** (Rozina Ali) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
+- **Seasons of Glass and Iron** (Amal El-Mohtar) — 2 lists: Esquire: The Best Books of 2026 (So Far); The Globe and Mail: The 100 Best Books of 2026
 - **Sisters in Yellow** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
 - **Small Town Girls** (Jayne Anne Phillips (Knopf)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
 - **Spawning Season** (Joseph Osmundson (Bloomsbury)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
 - **Stations** — 2 lists: Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026 So Far
-- **Stay Alive** (Ian Buruma) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Staying Still** (Hieu Minh Nguyen) — 2 lists: TIME: 100 Must-Read Books of 2026; Electric Lit: Top 10 Poetry Collections of 2026
 - **Still House in the Desert: An Eco-Contemplation** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); National Book Awards 2026 Winners
+- **Stolen Revolution** (Yeganeh Torbati and Bozorgmehr Sharafedin) — 2 lists: Esquire: The Best Books of 2026 (So Far); The Globe and Mail: The 100 Best Books of 2026
 - **Taipei Story** (R.F. Kuang) — 2 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026
 - **Take What You Can** (Naima Coster) — 2 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **The Absent Woman** — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
-- **The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
+- **The Beheading Game** (Rebecca Lehmann) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **The Black Shield** (Wilbert L. Cooper) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
-- **The Calamity Club** (Kathryn Stockett) — 2 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026
+- **The Book of Birds** — 2 lists: Barnes & Noble: Book of the Year 2026 (Whale Harbor); The Globe and Mail: The 100 Best Books of 2026
+- **The Brightness** (Chad Harbach) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **The Complete Stories** (Ingeborg Bachmann ; translated by Philip Boehm & Tess Lewis) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); The New Yorker: The Best Books of 2026 So Far
 - **The Cruelest Game** (Matthew Futterman) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Danger to Be Sane: Creativity and the Eccentric Mind** (Rosa Montero ; translated by Lindsey Ford) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Fight of Our Lives: AIDS in America** (Gabriel Duckels and David Levithan (Knopf)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); National Book Awards 2026 Winners
+- **The Four Wives and Five Deaths of Richard Milford** (Nafissa Thompson-Spires) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **The Frenzy** (Joyce Carol Oates (Hogarth)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026 So Far
+- **The Ghost of the Mountains** (Kulbhushansingh Suryawanshi) — 2 lists: The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **The Infinity Machine** — 2 lists: The New Yorker: The Best Books of 2026 So Far; NPR: Staffers' Favorite Nonfiction of the Year So Far
+- **The Intangibles** (Nick Paumgarten) — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
+- **The Keeper** (Tana French) — 2 lists: BBC Culture: 14 of the Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
 - **The Life You Want** — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
 - **The Nerd Reich** (Gil Durán) — 2 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The New Dark Age** (James Marriott) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The News from Dublin** — 2 lists: The New Yorker: The Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
+- **The Pirate Queen** (Ariel Lawhon) — 2 lists: Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026
 - **The Renoir Girls** (Catherine Ostler) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
 - **The Renovation** (Kenan Orhan) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
 - **The Theater** (James Verini) — 2 lists: NPR: Staffers' Favorite Nonfiction of the Year So Far; Kirkus: Best Nonfiction of 2026 (full list page)
+- **The Typing Lady** (Ruth Ozeki) — 2 lists: TIME: 100 Must-Read Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **The Village on the Edge of the World** (Herta Müller) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Wall Dancers** (Yi-Ling Liu) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026 So Far
 - **The War Within a War** (Wil Haygood) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **This Cursed Beautiful Land** — 2 lists: Amazon Editors: Best Books of 2026 (Top 20); The New Yorker: The Best Books of 2026 So Far
 - **This Is a Door** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: Book of the Year 2026 (Whale Harbor)
-- **This Is Not About Us** (Allegra Goodman) — 2 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **To God** (Esther Yi) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Electric Lit: Top 10 Short Story Collections of 2026
-- **Under Story** (Chloe Benjamin) — 2 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026
 - **Volga Blues** — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
-- **Waiting on a Friend** (Natalie Adler) — 2 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026
 - **Weimar** (Katja Hoyer) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **What We Are Seeking** (Cameron Reed) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **You Won’t Get Free of It** (Rachel Aviv) — 2 lists: The New Yorker: The Best Books of 2026 So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 
 ### Albums
 
-- **An Undying Love for a Burning World** (Neurosis) — 10 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NPR/MPR: Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
+- **An Undying Love for a Burning World** (Neurosis) — 11 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NPR/MPR: Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026
+- **U** — 11 lists: Billboard: 50 Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NPR/MPR: Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
+- **WOR$T GIRL IN AMERICA** — 11 lists: Rough Trade: Albums of the Year 2026; Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026
+- **You Seem Pretty Sad for a Girl So in Love** — 11 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
 - **My New Band Believe** (My New Band Believe) — 10 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
+- **Singin’ to an Empty Chair** (Ratboys) — 10 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **Train on the Island** (Aldous Harding) — 10 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **WOR$T GIRL IN AMERICA** — 10 lists: Rough Trade: Albums of the Year 2026; Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
+- **Vol. II** (Angine de Poitrine) — 10 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Polaris Music Prize 2026 Winner; PopMatters: The 80 Best Albums of 2026
 - **Nothing’s About to Happen to Me** (Mitski) — 9 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Singin’ to an Empty Chair** (Ratboys) — 9 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **U** — 9 lists: Billboard: 50 Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NPR/MPR: Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Vol. II** (Angine de Poitrine) — 9 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Polaris Music Prize 2026 Winner
-- **You Seem Pretty Sad for a Girl So in Love** (Olivia Rodrigo) — 9 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
 - **Girlfriend** (Grace Ives) — 8 lists: Billboard: 50 Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
 - **Inferno** (Boards of Canada) — 8 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Sexistential** (Robyn) — 8 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Little Wide Open** (Kevin Morby) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026
+- **Lost Weekend** — 7 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
 - **Middle of Nowhere** (Kacey Musgraves) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Mutiny After Midnight** — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; Mojo: The Best Albums of 2026... So Far
 - **My Days of 58** (Bill Callahan) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Play Me** (Kim Gordon) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Rolling Stone: Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
 - **Secret Love** (Dry Cleaning) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **The Mountain** (Gorillaz) — 7 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **This Music May Contain Hope** — 7 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); Mercury Prize 2026 Winner; Time Out: The 29 Best Albums of 2026
 - **To Whom This May Concern** (Jill Scott) — 7 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **URGH** (Mandy, Indiana) — 7 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The Best Music of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
 - **Wendy Eisenberg** (Wendy Eisenberg) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Little Wide Open** (Kevin Morby) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
-- **Play Me** (Kim Gordon) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Rolling Stone: Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **Ö** (Fcukers) — 7 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **the apple tree under the sea** — 6 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **The Boys of Dungeon Lane** (Paul McCartney) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
-- **The Mountain** (Gorillaz) — 6 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far
 - **Written Into Changes** — 6 lists: Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); Time Out: The 29 Best Albums of 2026
-- **Ö** (Fcukers) — 6 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Doctrine of Love** (Jalen Ngonda) — 5 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Clash: The 60 Best Albums of 2026 (So Far)
+- **Fenian** — 5 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; NME: The Best Albums of 2026... So Far; PopMatters: The 80 Best Albums of 2026
 - **Happy Today** — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The Best Music of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
-- **Lost Weekend** (Phoebe Bridgers) — 5 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Time Out: The 29 Best Albums of 2026
+- **It Goes On** (Westside Cowboy) — 5 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; PopMatters: The 80 Best Albums of 2026
+- **new avatar** — 5 lists: Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The Best Music of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
+- **Ambiguous Desire** (Arlo Parks) — 4 lists: Billboard: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
 - **Beauty Land** (Greg Mendez) — 4 lists: Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Confessions II** (Madonna) — 4 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); Time Out: The 29 Best Albums of 2026
-- **Fenian** — 4 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; NME: The Best Albums of 2026... So Far
+- **Cry Baby** (Vince Staples) — 4 lists: Rough Trade: Albums of the Year 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
 - **Frozen Charlotte** (Jack White) — 4 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
-- **It Goes On** (Westside Cowboy) — 4 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Look for Your Mind!** (The Lemon Twigs) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; The Guardian: The Best Albums of 2026 So Far
+- **Music, Fashion, Film** — 4 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Time Out: The 29 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
+- **Redstar Wu & The Worldwide Scourge** (Genesis Owusu) — 4 lists: Consequence: 33 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
 - **Something Worth Waiting For** (Friko) — 4 lists: Rough Trade: Albums of the Year 2026; Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Somewhere Good** (Tara Clerkin Trio) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Time Out: The 29 Best Albums of 2026
 - **Sunn O)))** (Sunn O)))) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far
@@ -6478,16 +6744,18 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Singer in My Band** (This Is Lorelei) — 4 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Theft World** (Lip Critic) — 4 lists: Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far
 - **With Heaven on Top** (Zach Bryan) — 4 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Xavier** — 4 lists: Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Dazed: The 20 Best Albums of 2026, Ranked
 - **388** (The Coral) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **All Clouds Bring Not Rain** — 3 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Rolling Stone: Best Albums of 2026 So Far
-- **Ambiguous Desire** (Arlo Parks) — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Arirang** (BTS) — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far
 - **Beckoning the Void of Eternal Silence** (Funebrarum) — 3 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Time Out: The 29 Best Albums of 2026
 - **Before the World Blows** — 3 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Time Out: The 29 Best Albums of 2026
 - **Birds of Paradise** (Thomas Dollbaum) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Rolling Stone: Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Companion** (Sluice) — 3 lists: Rolling Stone: Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Cry Baby** (Vince Staples) — 3 lists: Rough Trade: Albums of the Year 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **Creature of Habit** (Courtney Barnett) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Consequence: 33 Best Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **Crystalpunk** (Chalk) — 3 lists: The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **Detour** — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far; Dazed: The 20 Best Albums of 2026, Ranked
+- **Dopamine Chamber** — 3 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026
 - **Foreign Tongues** (The Rolling Stones) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Hard Life** (The Tubs) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Here Because of Hope** (Ezra Collective) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
@@ -6498,42 +6766,44 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Limbo** (Namasenda) — 3 lists: Stereogum: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Love Is Not Enough** (Converge) — 3 lists: Decibel: Top 40 Albums of 2026; Consequence: 33 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Masquerade** (Cardinals) — 3 lists: Rolling Stone: Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Music, Fashion, Film** — 3 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The Best Music of 2026 So Far; Time Out: The 29 Best Albums of 2026
 - **My Name** (Tony Bontana) — 3 lists: Paste: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
-- **new avatar** (Kelela) — 3 lists: Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The Best Music of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Nine Inch Noize** — 3 lists: Rolling Stone: Best Albums of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Of the Earth** (Shabaka) — 3 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **Popstar** — 3 lists: Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
 - **Punching the Clown** (Lambchop) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
-- **Redstar Wu & The Worldwide Scourge** (Genesis Owusu) — 3 lists: Consequence: 33 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Renascent** (The Durutti Column) — 3 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Ride Lonesome** (Beck) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Second Song** — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Spatial, No Problem** — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **The Great Divide** (Noah Kahan) — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far; NPR/MPR: Best Albums of 2026 So Far
 - **TIGRAY FUNK** (Sideshow) — 3 lists: Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
+- **Who Loves the Sun** (Chat Pile) — 3 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; PopMatters: The 80 Best Albums of 2026
 - **WIRED** (Basement) — 3 lists: Rough Trade: Albums of the Year 2026; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Xavier** — 3 lists: Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far
 - **656** (Roc Marciano) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **A ? of When** (Panda Bear and Sonic Boom) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **A Rush to Nowhere** (Arima Ederra) — 2 lists: Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far
 - **Almost Waking** — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); The Guardian: The Best Albums of 2026 So Far
 - **Amaro** (Bibi Club) — 2 lists: BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Polaris Music Prize 2026 Winner
+- **American Football (LP4)** (American Football) — 2 lists: Pitchfork: The Best Music of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **Apples for Isaac** (Echo & the Bunnymen) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Archives** (Vanishing Twin) — 2 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **bitknot** — 2 lists: Pitchfork: The Best Music of 2026 So Far; Stereogum: 50 Best Albums of 2026 So Far
 - **Blame the Clown** (Twisted Teens) — 2 lists: Pitchfork: The Best Music of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Cancel Me (I'm Tired)** (Fat Dog) — 2 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **Casino** (Baby Keem) — 2 lists: Rolling Stone: Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **Cerulean** (Danny L Harle) — 2 lists: Stereogum: 50 Best Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **Cloud 9** (Megan Moroney) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far
 - **Cost of Living Adjustment** (Cola) — 2 lists: Rolling Stone: Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
-- **Creature of Habit** (Courtney Barnett) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Consequence: 33 Best Albums of 2026 So Far
 - **Dandelion** (Ella Langley) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far
+- **Deface the Currency** — 2 lists: Paste: 50 Best Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
 - **Detached From The Rest of You** (Loraine James) — 2 lists: Paste: 50 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
-- **Detour** (Kim Petras) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Devotion** (The Keening) — 2 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **Distracted** (Thundercat) — 2 lists: The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Donde Es El After?** — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far
-- **Dopamine Chamber** — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Time Out: The 29 Best Albums of 2026
+- **Echo** — 2 lists: Time Out: The 29 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
+- **Emotional Junglist** — 2 lists: PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
+- **F.I.G** — 2 lists: Pitchfork: The Best Music of 2026 So Far; Dazed: The 20 Best Albums of 2026, Ranked
+- **Fenceline** (Mildred) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); PopMatters: The 80 Best Albums of 2026
 - **Fold** (Jump Source) — 2 lists: Stereogum: 50 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **For Love Of Grace The Hereafter** (Iceage) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Consequence: 33 Best Albums of 2026 So Far
 - **For The First Time, Again** (Tyler Ballgame) — 2 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
@@ -6547,13 +6817,16 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **in filth your mystery is kingdom / far smile peasant in yellow music** (Dagmar Zuniga) — 2 lists: Pitchfork: The Best Music of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Injury Episode** (Static Dress) — 2 lists: NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Kiss All the Time. Disco, Occasionally** (Harry Styles) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far
+- **Kwengletaria: Ragamyff** — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Dazed: The 20 Best Albums of 2026, Ranked
 - **Lavender Networks** (Fire-Toolz) — 2 lists: Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Looking Glass Hymnal Blue** (The Silver) — 2 lists: Decibel: Top 40 Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Luck… or Something** (Hilary Duff) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: Best Albums of 2026 So Far
 - **Maid of Honour** (Drake) — 2 lists: Rolling Stone: Best Albums of 2026 So Far; Pitchfork: The Best Music of 2026 So Far
+- **Marrow Deep** (Mastodon) — 2 lists: Decibel: Top 40 Albums of 2026; PopMatters: The 80 Best Albums of 2026
 - **Massive Champion** (Getdown Services) — 2 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Necropalace** (Worm) — 2 lists: Decibel: Top 40 Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Of Earth Wires** (Dua Saleh) — 2 lists: Consequence: 33 Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far
+- **Oh yeah?** — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Dazed: The 20 Best Albums of 2026, Ranked
 - **Paddywhackery** — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Time Out: The 29 Best Albums of 2026
 - **Peanut** (Otto Benson) — 2 lists: Pitchfork: The Best Music of 2026 So Far; The Guardian: The Best Albums of 2026 So Far
 - **Perfecth** (Queens of the Stone Age) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
@@ -6561,6 +6834,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Poem 1** (Ana Roxanne) — 2 lists: Pitchfork: The Best Music of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **Remember the Humans** (Broken Social Scene) — 2 lists: Pitchfork: The Best Music of 2026 So Far; Time Out: The 29 Best Albums of 2026
 - **Role Model Hermit** (mary in the junkyard) — 2 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate
+- **Rumspringa** — 2 lists: Stereogum: 50 Best Albums of 2026 So Far; Dazed: The 20 Best Albums of 2026, Ranked
 - **Sd-3** (Loukeman) — 2 lists: Stereogum: 50 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Setting** (Setting) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **So Much for Goodbyes** (Billy Strings) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
@@ -6577,14 +6851,14 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Womack Sisters** (The Womack Sisters) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **There Near** (Dinosaur Jr) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Total Dive** (Brown Horse) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Trying Times** — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Trying Times** (James) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Two Wheels Move The Soul** (Robber Robber) — 2 lists: Stereogum: 50 Best Albums of 2026 So Far; Paste: 50 Best Albums of 2026 So Far
 - **We Are Together Again** (Bonnie “Prince” Billy) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **westside trapped** (heavensouls) — 2 lists: Paste: 50 Best Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026
-- **Who Loves the Sun** (Chat Pile) — 2 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **World's Gone Wrong** (Lucinda Williams) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The Best Albums of 2026... So Far
 - **Wuthering Heights** — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Your Day Will Come** (Chanel Beads) — 2 lists: Pitchfork: The Best Music of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
+- **Zero** (Alewya) — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
 
 ### Songs
 
@@ -6958,35 +7232,38 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Yamada** (New York City) — 2 lists: New York Times: The Restaurant List 2026 (coverage); Robb Report: The 10 Best New Restaurants in America for 2026
 - **Zaranda** (Houston) — 2 lists: Robb Report: The 10 Best New Restaurants in America for 2026; The Infatuation: America's Best New Restaurants of 2026
 
-### Travel & Hotels
+### Hotels
 
-- **Claridge's** — 3 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Jumeirah Marsa Al Arab** (Dubai) — 3 lists: Condé Nast Traveler: Hot List 2026; The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Melbourne** — 3 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Mexico City** — 3 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Lonely Planet: Best in Travel 2026 (CNN coverage); Time Out: 50 Best Cities in the World 2026
+- **Claridge's** — 3 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **Jumeirah Marsa Al Arab** (Dubai) — 3 lists: Condé Nast Traveler: Hot List 2026; The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
 - **Amangiri** — 2 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026
 - **Badrutt's Palace** — 2 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026
-- **Bangkok** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Barbados** — 2 lists: Lonely Planet: Best in Travel 2026 (CNN coverage); CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Capella Singapore** (Singapore) — 2 lists: Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Capella Sydney** (Sydney) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Chiva-Som** (Thailand) — 2 lists: Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Deer Valley, Utah** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Edinburgh** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
+- **Capella Singapore** (Singapore) — 2 lists: Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **Capella Sydney** (Sydney) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **Chiva-Som** (Thailand) — 2 lists: Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
 - **Four Seasons Astir Palace** — 2 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026
+- **Le Bristol** (Paris) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **Mandarin Oriental Bangkok** (Bangkok) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **Mount Nelson** (Cape Town) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **Passalacqua** — 2 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026
+- **SUJÁN Sher Bagh** (India) — 2 lists: Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+- **The Peninsula Istanbul** — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Hotels & Resorts
+
+### Destinations
+
+- **Melbourne** — 3 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
+- **Mexico City** — 3 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Lonely Planet: Best in Travel 2026 (CNN coverage); Time Out: 50 Best Cities in the World 2026
+- **Bangkok** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
+- **Barbados** — 2 lists: Lonely Planet: Best in Travel 2026 (CNN coverage); CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
+- **Deer Valley, Utah** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
+- **Edinburgh** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 - **Guadalajara** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Time Out: 50 Best Cities in the World 2026
 - **Hong Kong** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Time Out: 50 Best Cities in the World 2026
-- **Le Bristol** (Paris) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Mandarin Oriental Bangkok** (Bangkok) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
 - **Medellín** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Time Out: 50 Best Cities in the World 2026
-- **Mount Nelson** (Cape Town) — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
 - **Oulu, Finland** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Travel + Leisure: 50 Best Places to Travel in 2026
-- **Paris** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **Passalacqua** — 2 lists: The World's 50 Best Hotels 2026; Condé Nast Traveler: The Gold List 2026
-- **Porto** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
+- **Paris** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
+- **Porto** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 - **Singapore** — 2 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Time Out: 50 Best Cities in the World 2026
-- **SUJÁN Sher Bagh** (India) — 2 lists: Condé Nast Traveler: The Gold List 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
-- **The Peninsula Istanbul** — 2 lists: The World's 50 Best Hotels 2026; CN Traveller (UK): 2026 Readers' Choice Awards Winners
 
 ### Bars & Cocktails
 
