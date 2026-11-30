@@ -1,4 +1,4 @@
-import re, json, os, glob, html
+import re, json, glob, html
 
 FILES = {
  'GEN':('genesis','Genesis','בְּרֵאשִׁית','torah',1,['Genesis']),

@@ -1,4 +1,4 @@
-import csv,subprocess,sys
+import csv,subprocess
 rows=[l.rstrip('\n').split('\t') for l in open('candidates.tsv') if l.strip()]
 out=[]
 for r in rows:

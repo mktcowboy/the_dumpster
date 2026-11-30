@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, re, base64, datetime, sys
+import json, os, re, base64, datetime
 
 ROOT=os.path.dirname(os.path.abspath(__file__))
 def load(p, default=None):

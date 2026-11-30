@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Run the analyzer over all Nasdaq-100 names -> output/results.json (+ per-ticker CSV/PNG/JSON).
 Usage: python batch.py [--no-snapshot] [--limit N] [TICKER ...]"""
-import sys, os, json, time, traceback
+import sys, json, time
 from core import analyze, now_chi
 from n100 import get_n100
 import analyze as A

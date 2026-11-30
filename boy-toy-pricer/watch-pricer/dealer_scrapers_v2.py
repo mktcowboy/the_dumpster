@@ -22,7 +22,6 @@ import re
 import sys
 import time
 from datetime import datetime, timezone
-from urllib.parse import urljoin
 
 from models_v2 import MODELS
 from watch_common_v2 import (FIELDS, UA, ScrapeError, box_papers_from, get, keep_row,

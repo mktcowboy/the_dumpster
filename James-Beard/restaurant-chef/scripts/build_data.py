@@ -12,7 +12,6 @@ import json
 import re
 from pathlib import Path
 from html import unescape
-from collections import Counter
 from difflib import SequenceMatcher
 import unicodedata
 

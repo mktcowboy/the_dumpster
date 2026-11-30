@@ -16,7 +16,6 @@ import sys
 import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from generate_report import client_rows
@@ -111,7 +110,7 @@ def _payload(slug, job):
         "as_of": format_as_of(meta.get("scraped_at")),
         "warnings": [] if running else ((job or {}).get("warnings") or meta.get("warnings") or []),
         "meta": {
-            "slug": SLUG,
+            "slug": slug,
             "title": meta.get("title") or search.get("title") or slug,
             "scraped_at": meta.get("scraped_at") or "",
             "as_of": format_as_of(meta.get("scraped_at")),

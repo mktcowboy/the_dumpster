@@ -13,7 +13,6 @@ case counts; every wine links to its full review on winespectator.com.
 Usage: python3 build.py
 """
 import csv
-import html
 import json
 import re
 import statistics

@@ -28,7 +28,6 @@ import porsche_911
 from bat_sold_scraper import FIELDS as BAT_FIELDS
 from merge_listings_v2 import FIELDS, merge_rows
 from saved_store_v2 import (
-    SAVED_DIR,
     fresh_days as resolve_fresh_days,
     is_fresh,
     load_meta,

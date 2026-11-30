@@ -13,8 +13,7 @@ sys.path.insert(0, str(HERE))
 from fetch import challenge_reason  # noqa: E402
 from listings import apply_listing, blank_row  # noqa: E402
 from refresh_searches import refresh_search  # noqa: E402
-from saved_store import fresh_days, is_fresh, load_meta, read_csv, source_path, write_csv  # noqa: E402
-from listings import FIELDS  # noqa: E402
+from saved_store import fresh_days, is_fresh, load_meta, read_csv, source_path  # noqa: E402
 from fetch import ScrapeError  # noqa: E402
 
 NOW = datetime(2026, 10, 24, 18, 0, tzinfo=timezone.utc)

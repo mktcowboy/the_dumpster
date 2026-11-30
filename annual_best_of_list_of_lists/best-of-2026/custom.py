@@ -1,6 +1,5 @@
 """Per-list parsers. Each returns a list of (title, creator) tuples, in page order."""
 import re,json,html as H
-from bs4 import BeautifulSoup
 def C(t): 
     t=H.unescape(re.sub(r'<[^>]+>','',t or '')); t=re.sub(r'\s+',' ',t).strip()
     t=t.replace('*','')
@@ -62,7 +61,6 @@ def _(s,h,md):
     for x in s.find_all('h3'):
         t=C(x.get_text(' ',strip=True))
         if not ok(t): continue
-        nxt=x.find_next(string=re.compile(r'^\s*By '))
         out.append((t,''))
     return uniq(out)
 @reg('Barnes & Noble: Book of the Year 2026 (Whale Harbor)')
@@ -325,7 +323,6 @@ def _(s,h,md):
 @reg('Wildlife Photographer of the Year 2026 Winners')
 def _(s,h,md):
     out=[('Overall winner (elephant carrying deceased calf, Namibia)','Federico Veronesi'),("Labour of Love (Young WPY overall)",'Oscar Whitfield')]
-    i=md.find('The category winners across young and adult categories are:')
     return out
 @reg('Complex: The 20 Best Sports Moments of 2026 (So Far)')
 def _(s,h,md):

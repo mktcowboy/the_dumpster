@@ -1,0 +1,14 @@
+# Starter Ruff config: correctness checks only (no style rules yet).
+# Run locally with:  uvx ruff check .
+target-version = "py310"
+
+extend-exclude = [
+  ".venv-*",
+  # Loads data.py / lit_meta.py / charts.py via exec(), so names look undefined to Ruff.
+  "research/food-ingredients/gs/build.py",
+]
+
+[lint]
+# F  = Pyflakes (undefined names, unused imports/variables, etc.)
+# E9 = syntax / IO errors
+select = ["F", "E9"]
