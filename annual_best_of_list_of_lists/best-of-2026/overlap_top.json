@@ -18,6 +18,42 @@
 " (HBO)"
 ],
 [
+11,
+"Books",
+"London Falling",
+" (Patrick Radden Keefe)"
+],
+[
+11,
+"Books",
+"John of John",
+" (Douglas Stuart)"
+],
+[
+11,
+"Albums",
+"You Seem Pretty Sad for a Girl So in Love",
+""
+],
+[
+11,
+"Albums",
+"WOR$T GIRL IN AMERICA",
+""
+],
+[
+11,
+"Albums",
+"U",
+""
+],
+[
+11,
+"Albums",
+"An Undying Love for a Burning World",
+" (Neurosis)"
+],
+[
 10,
 "TV",
 "A Knight of the Seven Kingdoms",
@@ -26,14 +62,20 @@
 [
 10,
 "Books",
-"John of John",
-" (Douglas Stuart)"
+"The Disappearers",
+""
+],
+[
+10,
+"Books",
+"Kin",
+" (Tayari Jones)"
 ],
 [
 10,
 "Albums",
-"WOR$T GIRL IN AMERICA",
-""
+"Vol. II",
+" (Angine de Poitrine)"
 ],
 [
 10,
@@ -44,14 +86,14 @@
 [
 10,
 "Albums",
-"My New Band Believe",
-" (My New Band Believe)"
+"Singin’ to an Empty Chair",
+" (Ratboys)"
 ],
 [
 10,
 "Albums",
-"An Undying Love for a Burning World",
-" (Neurosis)"
+"My New Band Believe",
+" (My New Band Believe)"
 ],
 [
 9,
@@ -92,44 +134,26 @@
 [
 9,
 "Books",
-"The Disappearers",
+"Whistler",
+" (Ann Patchett)"
+],
+[
+9,
+"Books",
+"Transcription",
 ""
 ],
 [
 9,
 "Books",
-"London Falling",
-" (Patrick Radden Keefe)"
-],
-[
-9,
-"Books",
-"Kin",
-" (Tayari Jones)"
-],
-[
-9,
-"Albums",
-"You Seem Pretty Sad for a Girl So in Love",
-" (Olivia Rodrigo)"
-],
-[
-9,
-"Albums",
-"Vol. II",
-" (Angine de Poitrine)"
-],
-[
-9,
-"Albums",
-"U",
+"Cool Machine",
 ""
 ],
 [
 9,
-"Albums",
-"Singin’ to an Empty Chair",
-" (Ratboys)"
+"Books",
+"American Hagwon",
+" (Min Jin Lee)"
 ],
 [
 9,
@@ -182,14 +206,8 @@
 [
 8,
 "Books",
-"Transcription",
-""
-],
-[
-8,
-"Books",
-"Cool Machine",
-""
+"Exit Party",
+" (Emily St. John Mandel)"
 ],
 [
 8,
@@ -220,23 +238,5 @@
 "TV",
 "Maximum Pleasure Guaranteed",
 ""
-],
-[
-7,
-"TV",
-"DTF St. Louis",
-""
-],
-[
-7,
-"Movies",
-"The Invite",
-" (Olivia Wilde)"
-],
-[
-7,
-"Movies",
-"The Christophers",
-" (Steven Soderbergh)"
 ]
 ]

@@ -24,6 +24,9 @@ def fetch(url):
     return open(p,encoding='utf8',errors='ignore').read() if os.path.exists(p) else ''
 BLOCK=re.compile(r'(Just a moment|Security Verification|captcha|Access Denied|Request Rejected)',re.I)
 def expand(url, html):
+    """Pull later pages when a list continues past the first URL."""
+    return expand_popmatters(url, expand_kirkus(url, html))
+def expand_kirkus(url, html):
     """Kirkus best-of book lists continue on ?page=2, ?page=3, and so on. Pull every page that adds books."""
     if not html or 'kirkusreviews.com/best-of/' not in url or '/books' not in url or 'page=' in url:
         return html
@@ -35,6 +38,27 @@ def expand(url, html):
             break
         nxt=fetch(base+f'?page={n}')
         found=set(re.findall(r'href="(/book-reviews/[^"]+)" class="card-text"', nxt or ''))
+        if not found-seen:
+            break
+        seen |= found
+        parts.append(nxt)
+    return '\n'.join(parts)
+def expand_popmatters(url, html):
+    """The 80 Best Albums of 2026 is ten albums per page, linked by rel=next."""
+    if not html or 'popmatters.com/' not in url or '/80-best-albums-of-2026' not in url:
+        return html
+    if re.search(r'/80-best-albums-of-2026/\d+', url):
+        return html
+    parts=[html]
+    seen=set(re.findall(r'class="pmb-num">(\d+)<', html))
+    for n in range(2, 12):
+        m=re.search(r'<link rel="next" href="(https://www\.popmatters\.com/80-best-albums-of-2026/\d+)"', parts[-1])
+        if not m:
+            break
+        nxt=fetch(m.group(1))
+        if not nxt or len(nxt)<3000:
+            break
+        found=set(re.findall(r'class="pmb-num">(\d+)<', nxt))
         if not found-seen:
             break
         seen |= found
