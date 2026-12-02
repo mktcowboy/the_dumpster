@@ -5,4 +5,4 @@ Usage: python3 extract_lists.py [lists.csv] [cache_dir]
 """
 import runpy
 from pathlib import Path
-runpy.run_path(str(Path(__file__).resolve().parents[1] / 'scripts' / 'bestof_extract.py'), run_name='__main__')
+runpy.run_path(str(Path(__file__).resolve().parents[2] / 'scripts' / 'bestof_extract.py'), run_name='__main__')
