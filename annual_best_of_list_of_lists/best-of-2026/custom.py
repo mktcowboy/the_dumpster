@@ -702,3 +702,170 @@ def _(s,h,md):
         if not r or str(r[1])!='2026' or not r[2]: return []
         out.append((C(r[2]),C(r[3] or '')))
     return out if len(out)==100 else []
+def alias(new, old):
+    if old in PARSERS: PARSERS[new]=PARSERS[old]
+alias('Pitchfork: The 50 Best Albums of 2026','Pitchfork: The Best Music of 2026 So Far')
+alias('Pitchfork: The 100 Best Songs of 2026','Pitchfork: The Best Music of 2026 So Far')
+alias('Rolling Stone: The 100 Best Albums of 2026','Rolling Stone: Best Albums of 2026 So Far')
+alias('Stereogum: The 50 Best Albums of 2026','Stereogum: 50 Best Albums of 2026 So Far')
+alias('Consequence: The 50 Best Albums of 2026','Consequence: 33 Best Albums of 2026 So Far')
+alias('IndieWire: The 25 Best Movies of 2026','IndieWire: Best Movies of 2026 (So Far)')
+alias('Rolling Stone: The 20 Best Movies of 2026','Rolling Stone: Best Movies of 2026 So Far')
+def md_lines(md):
+    return [l.strip() for l in md.splitlines() if l.strip()]
+def unstar(t):
+    return C(re.sub(r'[*_#]+','',t))
+@reg('Paste: The 50 Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for m in re.finditer(r'^## (\d+)\.\s+(.+?):\s+\*(.+?)\*', md, re.M):
+        d[int(m.group(1))]=(C(m.group(3)), C(m.group(2)))
+    return [d[n] for n in sorted(d)]
+@reg('Vulture: The Best Movies of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for x in root.find_all('h2'):
+        m=re.match(r'^\d+\.\s+(.+)$', x.get_text(' ',strip=True))
+        if m: out.append((C(m.group(1)),''))
+    return uniq(out)
+@reg('John Waters: The Best Films of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for x in root.find_all('h2'):
+        m=re.match(r'^\d+\.\s+(.+?)(?:\s*\(([^)]+)\))?$', x.get_text(' ',strip=True))
+        if m: out.append((C(m.group(1)), C(m.group(2) or '')))
+    return out
+@reg('NPR: 10 Top Novels of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for p in root.find_all('p'):
+        m=re.match(r'^(.{2,80}), by ([^.]{2,60})$', p.get_text(' ',strip=True))
+        if m: out.append((C(m.group(1)), C(m.group(2))))
+    return uniq(out)
+@reg('NPR: Books We Love 2026')
+def _(s,h,md):
+    out=[]
+    for sc in s.find_all('script', type='application/ld+json'):
+        t=sc.string or ''
+        if '"Book"' not in t: continue
+        try: d=json.loads(t)
+        except Exception: continue
+        for e in d.get('itemListElement') or []:
+            it=e.get('item') or {}
+            name=C(it.get('name') or '')
+            author=it.get('author') or ''
+            if isinstance(author, dict): author=author.get('name') or ''
+            if isinstance(author, list): author=', '.join(a.get('name','') if isinstance(a, dict) else str(a) for a in author)
+            if name: out.append((name, C(str(author))))
+    return uniq(out)
+@reg('Electric Literature: Top 10 Novels of 2026','Electric Literature: Top 10 Nonfiction Books of 2026')
+def _(s,h,md):
+    return [(C(m.group(1)), C(m.group(2))) for m in re.finditer(r'^#{2,6}\s+\*(.+?)\*\s+by (.+)$', md, re.M)]
+@reg('Chicago Tribune: 10 Best Books of 2026')
+def _(s,h,md):
+    return [(C(m.group(1)), C(m.group(2))) for m in re.finditer(r'^#{2,6}\s+[“"](.+?)[”"] by (.+)$', md, re.M)]
+@reg('The Observer: The Best Fiction Books of 2026','The Observer: The Best Nonfiction Books of 2026')
+def _(s,h,md):
+    out=[]
+    for l in md_lines(md):
+        m=re.match(r'^(.+?) by ([^()]{2,80}?) \([^)]+\)', l)
+        if m and len(m.group(1))<90 and not l.lower().startswith('subscriber'):
+            out.append((C(m.group(1)), C(m.group(2))))
+    return uniq(out)
+@reg('Billboard: 2026 Year-End Billboard 200 Albums','Billboard: 2026 Year-End Hot 100 Songs')
+def _(s,h,md):
+    out=[]
+    for r in s.select('.o-chart-results-list-row-container'):
+        t=r.select_one('h3#title-of-a-story')
+        if not t: continue
+        a=t.find_next_sibling('span')
+        out.append((C(t.get_text(' ',strip=True)), C(a.get_text(' ',strip=True)) if a else ''))
+    return out
+@reg('Crack Magazine: The Top 50 Albums of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for x in root.find_all('h2'):
+        album=x.find_next('h3')
+        if not album: continue
+        title=C(album.get_text(' ',strip=True)); artist=C(x.get_text(' ',strip=True))
+        if title and artist and title.lower() not in ('the top 50 albums of 2026',) and len(title)<80:
+            out.append((title, artist))
+    return uniq(out)
+@reg('Exclaim: 50 Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for m in re.finditer(r'\*\*(\d+)\.\s+(.+?)\*\*\s+\*\*(.+?)\*\*', md):
+        d[int(m.group(1))]=(C(m.group(3)), C(m.group(2)))
+    return [d[n] for n in sorted(d, reverse=True)]
+@reg('Louder Than War: Top 100 Albums of 2026')
+def _(s,h,md):
+    d={}
+    for m in re.finditer(r'\*\*(\d+)\.\s+(.+?):\s+(.+?)\.?\*\*', md):
+        d[int(m.group(1))]=(C(m.group(3)), C(m.group(2)))
+    return [d[n] for n in sorted(d, reverse=True)]
+@reg('Loud and Quiet: Albums of the Year 2026')
+def _(s,h,md):
+    d={}
+    for m in re.finditer(r'^## (\d+)\.\s+\*(.+?)\*\s+by (.+)$', md, re.M):
+        d[int(m.group(1))]=(C(m.group(2)), C(m.group(3)))
+    return [d[n] for n in sorted(d, reverse=True)]
+@reg('The Line of Best Fit: The Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for x in s.find_all('h2'):
+        m=re.match(r'^(\d+)\s+(.+?)\s+by\s+(.+)$', x.get_text(' ',strip=True))
+        if m: d[int(m.group(1))]=(C(m.group(2)), C(m.group(3)))
+    return [d[n] for n in sorted(d, reverse=True)]
+@reg('Glide: 20 Best Albums of 2026')
+def _(s,h,md):
+    out=[]
+    for l in md_lines(md):
+        t=re.sub(r'\*+','', l).strip()
+        if re.match(r'^(\d+\s+)?honorable mentions?$', t, re.I): break
+        m=re.match(r'^(.+?)\s*[–—-]\s+(.+)$', t)
+        if m and 1<len(m.group(1))<70 and 1<len(m.group(2))<90:
+            out.append((C(m.group(2)), C(m.group(1))))
+    return uniq(out)
+@reg('Gorilla vs. Bear: Albums of 2026')
+def _(s,h,md):
+    d={}
+    for m in re.finditer(r'(\d+)\s+<strong>([^<]+)</strong>\s*\|\s*<em>(.*?)</em>', h, re.S):
+        title=C(re.sub(r'<[^>]+>','', m.group(3)))
+        d[int(m.group(1))]=(title, C(m.group(2)))
+    return [d[n] for n in sorted(d, reverse=True)]
+@reg('Los Angeles Times: The 20 Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for x in s.find_all('h2'):
+        t=x.get_text(' ',strip=True).strip('"“”')
+        m=re.match(r"^(\d+)\.\s+(.+?),\s+['‘](.+?)['’]\s*$", t)
+        if m: d[int(m.group(1))]=(C(m.group(3)), C(m.group(2)))
+    return [d[n] for n in sorted(d)] if d else None
+@reg('Ultimate Classic Rock: Top 20 Rock Albums of 2026')
+def _(s,h,md):
+    return []
+@reg('Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks')
+def _(s,h,md):
+    out=[]; sec=None; glob=False
+    for l in md_lines(md):
+        if l.startswith('#'):
+            t=unstar(l); g=re.search(r'global', t, re.I)
+            if g and l.startswith('## ') and 'top lists' in t.lower():
+                glob=True; sec=None; continue
+            if re.search(r'U\.S\.|US top', t):
+                glob=False; sec=None; continue
+            sec=t if (glob or g) else None
+            continue
+        m=re.match(r'^\d+\.\s+(.+)$', l)
+        if m and sec:
+            t=m.group(1)
+            mm=re.match(r'^[“"*](.+?)[”"*],?\s+by (.+)$', t)
+            out.append((C(mm.group(1)), C(mm.group(2))) if mm else (unstar(t), ''))
+    return out
+@reg('Sight & Sound: The 50 Best Films of 2026','Vanity Fair: The 17 Best Movies of 2026','Vanity Fair: The 20 Best TV Shows of 2026','Los Angeles Times: The Best TV Shows of 2026','TIME: The 10 Best Video Games of 2026','Los Angeles Times: The 21 Best Fiction Books of 2026','Los Angeles Times: The 21 Best Nonfiction Books of 2026','Mother Jones: The Books We Loved Most in 2026','Book Riot: Best Books of 2026')
+def _(s,h,md):
+    return None

@@ -6,4 +6,4 @@ Usage: python3 build_master.py [MASTER.md]
 import runpy, sys
 from pathlib import Path
 sys.argv[1:1] = ['2026']
-runpy.run_path(str(Path(__file__).resolve().parents[1] / 'scripts' / 'bestof_master.py'), run_name='__main__')
+runpy.run_path(str(Path(__file__).resolve().parents[2] / 'scripts' / 'bestof_master.py'), run_name='__main__')

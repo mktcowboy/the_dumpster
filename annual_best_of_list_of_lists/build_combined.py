@@ -25,10 +25,10 @@ TYPE = {
         'Letterboxd', 'Rough Trade', 'Spotify', 'Waterstones', 'iHeartRadio',
     ],
     'Newspaper & broadcaster': [
-        'BBC', 'CBS Sports', 'CNN', 'CNN (on Lonely Planet)', 'Chicago Tribune',
+        'Associated Press', 'BBC', 'CBS Sports', 'CNN', 'CNN (on Lonely Planet)', 'Chicago Tribune',
         'Eater (on 50 Best)', 'Financial Times', 'Los Angeles Times', 'NPR',
         'NPR (via WBUR)', 'New York Times', 'The Current (MPR)',
-        'The Economist', 'The Globe and Mail', 'The Guardian', 'The Telegraph',
+        'The Economist', 'The Globe and Mail', 'The Guardian', 'The Observer', 'The Telegraph',
         'Time Out (on NYT list)', 'Wall Street Journal', 'Washington Post',
     ],
     'Library': ['New York Public Library', 'Chicago Public Library'],
@@ -62,13 +62,13 @@ TAGS = [
 ]
 
 PENDING_2026 = [
-    ['Books', 'NYT 10 Best Books and 100 Notable Books, Washington Post 10 Best, New Yorker and Guardian year-end lists; Goodreads Choice winners on Dec 3 (nominees only so far).'],
-    ['Albums', 'Pitchfork, Rolling Stone, Billboard, Stereogum, Paste, NPR and Consequence year-end lists (only mid-year versions so far); Apple Music year-end.'],
-    ['Songs', 'Spotify Wrapped (expected early Dec); Pitchfork, Rolling Stone and Billboard year-end song lists.'],
-    ['Movies', 'TIME, NYT, Variety, IndieWire, Vulture, Rolling Stone, Guardian and AV Club year-end lists; Sight and Sound poll.'],
+    ['Books', 'Washington Post 10 Best, New Yorker and Guardian year-end lists; Goodreads Choice winners on Dec 3 (nominees only so far).'],
+    ['Albums', 'Billboard and NPR editorial year-end lists; Apple Music year-end.'],
+    ['Songs', 'Rolling Stone year-end song list.'],
+    ['Movies', 'TIME, Variety, Guardian and AV Club year-end lists.'],
     ['TV', 'TIME, NYT, Variety, IndieWire, Vulture, Rolling Stone and Guardian year-end lists.'],
-    ['Podcasts', 'Vulture, Guardian, New Yorker and Esquire year-end lists; Spotify Wrapped top podcasts.'],
-    ['Video Games', 'The Game Awards winners on Dec 10; IGN, Polygon, GameSpot and TIME Game of the Year lists.'],
+    ['Podcasts', 'Vulture, Guardian, New Yorker and Esquire year-end lists.'],
+    ['Video Games', 'The Game Awards winners on Dec 10; IGN, Polygon and GameSpot year-end lists.'],
     ['Tech & Gadgets', 'Popular Science Best of What\u2019s New (by Dec 10); Wired and CNET year-end picks.'],
     ['Restaurants & Food', 'Esquire Best New Restaurants (early Dec).'],
     ['Theater', 'No full-year 2026 best-of lists yet; NYT and Guardian critics\u2019 picks usually land in December.'],
