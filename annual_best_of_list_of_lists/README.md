@@ -5,7 +5,7 @@ Standalone multi-year HTML directory ([`index.html`](index.html)) with year tabs
 - **Lists**: published best-of lists with topic, outlet, source type, and a checked link.
 - **Master list**: every work named in those lists, merged by category and ranked by outlet count, with links back to the lists that name it.
 
-2026 has 197 lists and 4,358 ranked titles. 2025 has 202 lists and 3,533 titles. 2024 has 199 lists and 3,553 titles.
+2026 has 206 lists and 4,502 ranked titles. 2025 has 202 lists and 3,533 titles. 2024 has 199 lists and 3,553 titles.
 
 ## Rebuild
 
