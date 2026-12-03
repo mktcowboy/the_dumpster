@@ -2209,853 +2209,857 @@
   "note": "items not retrievable: site blocks automated fetches"
  },
  {
-  "list": "The New Yorker: The Best Books of 2026 So Far",
+  "list": "The New Yorker: The Best Books of 2026",
   "topic": "Books",
   "outlet": "The New Yorker",
   "url": "https://www.newyorker.com/best-books-2026",
   "items": [
    [
-    "After the Flush",
-    ""
-   ],
-   [
-    "Learning",
-    ""
-   ],
-   [
-    "Said the Dead",
-    ""
-   ],
-   [
-    "The Absent Woman",
-    ""
-   ],
-   [
-    "Valiant Men of War",
-    ""
-   ],
-   [
-    "Stations",
-    ""
-   ],
-   [
-    "The End of Everything",
-    ""
-   ],
-   [
-    "The Intangibles",
-    ""
-   ],
-   [
-    "Shakespeare at Thirty",
-    ""
-   ],
-   [
-    "Music Against the Night",
-    ""
-   ],
-   [
-    "The Telephone",
-    ""
-   ],
-   [
-    "A World We Share",
-    ""
-   ],
-   [
-    "The Channel",
-    ""
-   ],
-   [
-    "The Rush",
-    ""
-   ],
-   [
-    "To God",
-    ""
-   ],
-   [
-    "May We Feed the King",
-    ""
-   ],
-   [
-    "Broadway in Black & White",
-    ""
-   ],
-   [
-    "The Bottom of the Harbor",
-    ""
-   ],
-   [
-    "Ausländer",
-    ""
-   ],
-   [
-    "Nobody Broke Your Heart",
-    ""
-   ],
-   [
-    "Sophie, Standing There",
-    ""
-   ],
-   [
-    "Will and Attention",
-    ""
-   ],
-   [
-    "Exhibit G",
-    ""
-   ],
-   [
-    "Blockers: Rebels in the Deep State",
-    ""
-   ],
-   [
-    "Passengers",
-    ""
-   ],
-   [
-    "In the Belly of the Whale",
-    ""
-   ],
-   [
-    "Luna, Phoenix, Queen",
-    ""
-   ],
-   [
-    "Yakuza",
-    ""
-   ],
-   [
-    "The Decadent Movement",
-    ""
-   ],
-   [
-    "The Vanishing Family",
-    ""
-   ],
-   [
-    "Days & Chances",
-    ""
-   ],
-   [
-    "Kobuk the Destroyer",
-    ""
-   ],
-   [
-    "American Hagwon",
-    ""
-   ],
-   [
-    "A Shadow Over the World",
-    ""
-   ],
-   [
-    "The Complete Stories",
-    ""
-   ],
-   [
-    "Man in the Mirror",
-    ""
-   ],
-   [
-    "This Cursed Beautiful Land",
-    ""
-   ],
-   [
-    "Jean Toomer",
-    ""
-   ],
-   [
-    "Seasons of Fury",
-    ""
-   ],
-   [
-    "Exit Party",
-    ""
-   ],
-   [
-    "That Summer’s End",
-    ""
-   ],
-   [
-    "The Everywhere Millionaire",
-    ""
-   ],
-   [
-    "Dèy",
-    ""
-   ],
-   [
-    "Etna",
-    ""
-   ],
-   [
-    "Switzy",
-    ""
-   ],
-   [
-    "Unbelonging",
-    ""
-   ],
-   [
-    "Israel: What Went Wrong?",
-    ""
-   ],
-   [
-    "All Them Dogs",
-    ""
-   ],
-   [
-    "American Sophistication",
-    ""
-   ],
-   [
-    "Sex and Dissent",
-    ""
-   ],
-   [
-    "The Disappearers",
-    ""
-   ],
-   [
-    "Solstice",
-    ""
-   ],
-   [
-    "Endless Endings",
-    ""
-   ],
-   [
-    "The Black Shield",
-    ""
-   ],
-   [
-    "Supremacy",
-    ""
-   ],
-   [
-    "I Was Bonnie & Clyde",
-    ""
-   ],
-   [
-    "The Rise and Fall of the Artificial State",
-    ""
-   ],
-   [
-    "The Anniversary",
-    ""
-   ],
-   [
-    "A Tender Age",
-    ""
-   ],
-   [
-    "The Yahoo Boys",
-    ""
-   ],
-   [
-    "A Scandal in Königsberg",
-    ""
-   ],
-   [
-    "Unsayable",
-    ""
-   ],
-   [
-    "A Violent Masterpiece",
-    ""
-   ],
-   [
-    "Presence",
-    ""
-   ],
-   [
-    "The Shampoo Effect",
-    ""
-   ],
-   [
-    "The Savage Landscape: How We Made the Wilderness",
-    ""
-   ],
-   [
-    "The Ego Trip",
-    ""
-   ],
-   [
-    "Queen Mab",
-    ""
-   ],
-   [
-    "Daylight Come",
-    ""
-   ],
-   [
-    "We Were Forbidden",
-    ""
-   ],
-   [
-    "Dooneen",
-    ""
-   ],
-   [
-    "The Frenchmen",
-    ""
-   ],
-   [
-    "Beginning Middle End",
-    ""
-   ],
-   [
-    "The Renoir Girls",
-    ""
-   ],
-   [
-    "Air",
-    ""
-   ],
-   [
-    "I Want You to Be Happy",
-    ""
-   ],
-   [
-    "The Miraculous Season",
-    ""
-   ],
-   [
-    "Glyph",
-    ""
-   ],
-   [
-    "Cool Machine",
-    ""
-   ],
-   [
-    "Élisabeth",
-    ""
-   ],
-   [
-    "The Cruelty of Nice Folks",
-    ""
-   ],
-   [
-    "Death of the Soccer God",
-    ""
-   ],
-   [
-    "They Stole a City",
-    ""
-   ],
-   [
-    "Spawning Season",
-    ""
-   ],
-   [
-    "The Perfect Moment",
-    ""
-   ],
-   [
-    "Nebraska",
-    ""
-   ],
-   [
-    "Axe in Blossom",
-    ""
-   ],
-   [
-    "Muskism",
-    ""
-   ],
-   [
     "You Won’t Get Free of It",
-    ""
-   ],
-   [
-    "The Infinity Machine",
-    ""
-   ],
-   [
-    "While We Were Waiting",
-    ""
-   ],
-   [
-    "Morbid",
-    ""
-   ],
-   [
-    "If This Be Magic",
-    ""
-   ],
-   [
-    "The Sexual Evolution",
-    ""
-   ],
-   [
-    "A Terrible Intimacy",
-    ""
-   ],
-   [
-    "Whistler",
-    ""
-   ],
-   [
-    "The Frenzy",
-    ""
-   ],
-   [
-    "Newcomers",
-    ""
-   ],
-   [
-    "Nonstop Bodies",
-    ""
-   ],
-   [
-    "Ghost-Eye",
-    ""
-   ],
-   [
-    "Yuppies",
-    ""
-   ],
-   [
-    "Baby in a Box",
-    ""
-   ],
-   [
-    "Once upon a Time There Was Truth",
-    ""
-   ],
-   [
-    "The Lost Soldiers",
-    ""
-   ],
-   [
-    "Radical Duke",
-    ""
-   ],
-   [
-    "My World Is Melting",
-    ""
-   ],
-   [
-    "Homebound",
-    ""
-   ],
-   [
-    "Land",
-    ""
-   ],
-   [
-    "This Vast Enterprise",
-    ""
-   ],
-   [
-    "Adrift in the South",
-    ""
-   ],
-   [
-    "Magadh",
-    ""
-   ],
-   [
-    "The Dog’s Gaze",
-    ""
-   ],
-   [
-    "The Story of Birds",
-    ""
-   ],
-   [
-    "Look What You Made Me Do",
-    ""
-   ],
-   [
-    "John of John",
-    ""
-   ],
-   [
-    "Unvaccinated Under God",
-    ""
-   ],
-   [
-    "three six five",
-    ""
-   ],
-   [
-    "The Land and Its People",
-    ""
-   ],
-   [
-    "The Rolling Stones",
-    ""
-   ],
-   [
-    "The Family Man",
-    ""
-   ],
-   [
-    "Paradiso 17",
-    ""
-   ],
-   [
-    "Dangerous, Dirty, Violent, and Young",
-    ""
-   ],
-   [
-    "Transcendence for Beginners",
-    ""
-   ],
-   [
-    "The Monuments of Paris",
-    ""
-   ],
-   [
-    "Fast and Furious Franchising",
-    ""
-   ],
-   [
-    "Underlake",
-    ""
-   ],
-   [
-    "Being Reasonable",
-    ""
+    "Rachel Aviv"
    ],
    [
     "The Hill",
-    ""
+    "Harriet Clark"
    ],
    [
-    "Korean Messiah",
-    ""
+    "Switzy",
+    "Emma Cline"
    ],
    [
-    "Freedom Round the Globe",
-    ""
+    "They Stole a City",
+    "Lauren Collins"
    ],
    [
-    "Small Town Girls",
-    ""
-   ],
-   [
-    "August, September, October",
-    ""
-   ],
-   [
-    "Republic and Empire",
-    ""
-   ],
-   [
-    "Questions 27 & 28",
-    ""
-   ],
-   [
-    "Nothing Random",
-    ""
-   ],
-   [
-    "The Palm House",
-    ""
-   ],
-   [
-    "Of Loss and Lavender",
-    ""
+    "Catch the Devil",
+    "Pamela Colloff"
    ],
    [
     "Famesick",
-    ""
+    "Lena Dunham"
    ],
    [
-    "Exemplary Humans",
-    ""
+    "The Frenchmen",
+    "Emily Eakin"
    ],
    [
-    "Project Maven",
-    ""
-   ],
-   [
-    "How It Feels to Be Alive",
-    ""
-   ],
-   [
-    "The Power of Life",
-    ""
-   ],
-   [
-    "Vermeer",
-    ""
-   ],
-   [
-    "Safe Passage",
-    ""
-   ],
-   [
-    "Cinematic Immunity",
-    ""
-   ],
-   [
-    "London Falling",
-    ""
-   ],
-   [
-    "The Witch",
-    ""
-   ],
-   [
-    "In Trees",
-    ""
-   ],
-   [
-    "In the Days of My Youth I Was Told What It Means to Be a Man",
-    ""
-   ],
-   [
-    "What We Are Seeking",
-    ""
-   ],
-   [
-    "The Dark Frontier",
-    ""
-   ],
-   [
-    "John McPhee: Encounters in Wild America",
-    ""
-   ],
-   [
-    "Transcription",
-    ""
-   ],
-   [
-    "Kids, Wait Till You Hear This!",
-    ""
-   ],
-   [
-    "The News from Dublin",
-    ""
-   ],
-   [
-    "A Beautiful Loan",
-    ""
-   ],
-   [
-    "Judy Blume",
-    ""
-   ],
-   [
-    "Kin",
-    ""
-   ],
-   [
-    "Returning",
-    ""
-   ],
-   [
-    "Elizabeth Cady Stanton",
-    ""
-   ],
-   [
-    "Python’s Kiss",
-    ""
-   ],
-   [
-    "Arsenio",
-    ""
-   ],
-   [
-    "On Morrison",
-    ""
-   ],
-   [
-    "White River Crossing",
-    ""
-   ],
-   [
-    "Scale Boy",
-    ""
-   ],
-   [
-    "The Life You Want",
-    ""
-   ],
-   [
-    "Sisters in Yellow",
-    ""
-   ],
-   [
-    "Stay Alive",
-    ""
-   ],
-   [
-    "End of Days",
-    ""
-   ],
-   [
-    "The Complex",
-    ""
-   ],
-   [
-    "An Arrow in Flight",
-    ""
-   ],
-   [
-    "Tiny Gardens Everywhere",
-    ""
-   ],
-   [
-    "Down Time",
-    ""
-   ],
-   [
-    "Floodlines",
-    ""
-   ],
-   [
-    "Simple Heart",
-    ""
+    "The Telephone",
+    "James Gleick"
    ],
    [
     "Days of Love and Rage",
-    ""
+    "Anand Gopal"
    ],
    [
-    "The Last Kings of Hollywood",
-    ""
+    "The Disappearers",
+    "Marlon James"
    ],
    [
-    "The Renovation",
-    ""
+    "London Falling",
+    "Patrick Radden Keefe"
    ],
    [
-    "The War Within a War",
-    ""
+    "A Tender Age",
+    "Chang-rae Lee"
    ],
    [
-    "World Cup Fever",
-    ""
+    "American Hagwon",
+    "Min Jin Lee"
    ],
    [
-    "Why I Am Not an Atheist",
-    ""
+    "Transcription",
+    "Ben Lerner"
    ],
    [
-    "Good People",
-    ""
+    "Beginning Middle End",
+    "Valeria Luiselli"
    ],
    [
-    "To Catch a Fascist",
-    ""
-   ],
-   [
-    "The Pain Brokers",
-    ""
-   ],
-   [
-    "Every One Still Here",
-    ""
-   ],
-   [
-    "Injustice Town",
-    ""
-   ],
-   [
-    "Southern Imagining",
-    ""
-   ],
-   [
-    "A Hymn to Life",
-    ""
-   ],
-   [
-    "The Boundless Deep",
-    ""
-   ],
-   [
-    "One Sun Only",
-    ""
-   ],
-   [
-    "Leaving Guantanamo",
-    ""
-   ],
-   [
-    "Eating Ashes",
-    ""
-   ],
-   [
-    "The Wall Dancers",
-    ""
-   ],
-   [
-    "Bonfire of the Murdochs",
-    ""
-   ],
-   [
-    "Strangers",
-    ""
-   ],
-   [
-    "A Very Cold Winter",
-    ""
-   ],
-   [
-    "The Copywriter",
-    ""
-   ],
-   [
-    "The Revolutionists",
-    ""
-   ],
-   [
-    "The Death and Life of Gentrification",
-    ""
-   ],
-   [
-    "Lost Lambs",
-    ""
-   ],
-   [
-    "Departure(s)",
-    ""
-   ],
-   [
-    "Volga Blues",
-    ""
-   ],
-   [
-    "The Snakes That Ate Florida",
-    ""
-   ],
-   [
-    "Island at the Edge of the World",
-    ""
-   ],
-   [
-    "Jean",
-    ""
-   ],
-   [
-    "Hated",
-    "All the Right People"
-   ],
-   [
-    "One Bad Mother",
-    ""
-   ],
-   [
-    "Bernie for Burlington",
-    ""
-   ],
-   [
-    "Everything Is Photograph",
-    ""
+    "In Trees",
+    "Robert Moor"
    ],
    [
     "This Is Where the Serpent Lives",
-    ""
+    "Daniyal Mueenuddin"
+   ],
+   [
+    "The Intangibles",
+    "Nick Paumgarten"
+   ],
+   [
+    "Freedom Round the Globe",
+    "Sarah M. S. Pearsall"
+   ],
+   [
+    "The Copywriter",
+    "Daniel Poppick"
+   ],
+   [
+    "The Channel",
+    "Jana Prikryl"
+   ],
+   [
+    "The Palm House",
+    "Gwendoline Riley"
+   ],
+   [
+    "On Morrison",
+    "Namwali Serpell"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ],
+   [
+    "After the Flush",
+    "Nick Kawa"
+   ],
+   [
+    "Learning",
+    "Courtney Bush"
+   ],
+   [
+    "Said the Dead",
+    "Doireann Ní Ghríofa"
+   ],
+   [
+    "The Absent Woman",
+    "Eve Sneider"
+   ],
+   [
+    "Valiant Men of War",
+    "Jonathan Lande"
+   ],
+   [
+    "Stations",
+    "Louise Kennedy"
+   ],
+   [
+    "The End of Everything",
+    "M. John Harrison"
+   ],
+   [
+    "Shakespeare at Thirty",
+    "Rory Loughnane"
+   ],
+   [
+    "Music Against the Night",
+    "Yiyun Li"
+   ],
+   [
+    "A World We Share",
+    "Roger Berkowitz"
+   ],
+   [
+    "The Rush",
+    "Nathaniel Philbrick"
+   ],
+   [
+    "To God",
+    "Esther Yi"
+   ],
+   [
+    "May We Feed the King",
+    "Rebecca Perry"
+   ],
+   [
+    "Broadway in Black & White",
+    "John Mauceri John H. McWhorter"
+   ],
+   [
+    "The Bottom of the Harbor",
+    "Joseph Mitchell"
+   ],
+   [
+    "Ausländer",
+    "Michael Moritz"
+   ],
+   [
+    "Nobody Broke Your Heart",
+    "Jamie Fisher"
+   ],
+   [
+    "Sophie, Standing There",
+    "Meg Mason"
+   ],
+   [
+    "Will and Attention",
+    "Meghan O'Gieblyn"
+   ],
+   [
+    "Exhibit G",
+    "Fady Joudah"
+   ],
+   [
+    "Blockers: Rebels in the Deep State",
+    "Michael Lewis"
+   ],
+   [
+    "Passengers",
+    "Alexander Maksik"
+   ],
+   [
+    "In the Belly of the Whale",
+    "Ruth Margalit"
+   ],
+   [
+    "Luna, Phoenix, Queen",
+    "Julie Orringer"
+   ],
+   [
+    "Yakuza",
+    "Andrew Rankin"
+   ],
+   [
+    "The Decadent Movement",
+    "Laura Kolbe"
+   ],
+   [
+    "The Vanishing Family",
+    "Robert Kolker"
+   ],
+   [
+    "Days & Chances",
+    "Joanna Klink"
+   ],
+   [
+    "Kobuk the Destroyer",
+    "Alex Davies"
+   ],
+   [
+    "A Shadow Over the World",
+    "William I. Hitchcock"
+   ],
+   [
+    "The Complete Stories",
+    "Ingeborg Bachmann"
+   ],
+   [
+    "Man in the Mirror",
+    "Anand Giridharadas"
+   ],
+   [
+    "This Cursed Beautiful Land",
+    "Evan Gershkovich"
+   ],
+   [
+    "Jean Toomer",
+    "George Hutchinson"
+   ],
+   [
+    "Seasons of Fury",
+    "Rozina Ali"
+   ],
+   [
+    "Exit Party",
+    "Emily St. John Mandel"
+   ],
+   [
+    "That Summer’s End",
+    "Lee Seong-bok"
+   ],
+   [
+    "The Everywhere Millionaire",
+    "Owen Zidar Eric Zwick"
+   ],
+   [
+    "Dèy",
+    "Edwidge Danticat"
+   ],
+   [
+    "Etna",
+    "Paul Yoon"
+   ],
+   [
+    "Unbelonging",
+    "Catherine Jagoe"
+   ],
+   [
+    "Israel: What Went Wrong?",
+    "Omer Bartov"
+   ],
+   [
+    "All Them Dogs",
+    "Djamel White"
+   ],
+   [
+    "American Sophistication",
+    "Ross Posnock"
+   ],
+   [
+    "Sex and Dissent",
+    "Meaghan Beatley"
+   ],
+   [
+    "Solstice",
+    "Carol Gilligan"
+   ],
+   [
+    "Endless Endings",
+    "Ricard Solé"
+   ],
+   [
+    "The Black Shield",
+    "Wilbert L. Cooper"
+   ],
+   [
+    "Supremacy",
+    "Nikolas Bowie Daphna Renan"
+   ],
+   [
+    "I Was Bonnie & Clyde",
+    "Laura Kasischke"
+   ],
+   [
+    "The Rise and Fall of the Artificial State",
+    "Jill Lepore"
+   ],
+   [
+    "The Anniversary",
+    "Andrea Bajani"
+   ],
+   [
+    "The Yahoo Boys",
+    "Carlos Barragán"
+   ],
+   [
+    "A Scandal in Königsberg",
+    "Christopher Clark"
+   ],
+   [
+    "Unsayable",
+    "Michael Cunningham"
+   ],
+   [
+    "A Violent Masterpiece",
+    "Jordan Harper"
+   ],
+   [
+    "Presence",
+    "Erin Maglaque"
+   ],
+   [
+    "The Shampoo Effect",
+    "Jenny Jackson"
+   ],
+   [
+    "The Savage Landscape",
+    "Cal Flyn"
+   ],
+   [
+    "The Ego Trip",
+    "Kimon de Greef"
+   ],
+   [
+    "Queen Mab",
+    "Emily McBride"
+   ],
+   [
+    "Daylight Come",
+    "Joshua Jelly-Schapiro"
+   ],
+   [
+    "We Were Forbidden",
+    "Jacqueline Harpman"
+   ],
+   [
+    "Dooneen",
+    "Keith Ridgway"
+   ],
+   [
+    "The Renoir Girls",
+    "Catherine Ostler"
+   ],
+   [
+    "Air",
+    "Christian Kracht"
+   ],
+   [
+    "I Want You to Be Happy",
+    "Jem Calder"
+   ],
+   [
+    "The Miraculous Season",
+    "V. R. “Bunny” Lang"
+   ],
+   [
+    "Glyph",
+    "Ali Smith"
+   ],
+   [
+    "Élisabeth",
+    "Éric Rohmer"
+   ],
+   [
+    "The Cruelty of Nice Folks",
+    "Justin Ellis"
+   ],
+   [
+    "Death of the Soccer God",
+    "Dimitry Elias Léger"
+   ],
+   [
+    "Spawning Season",
+    "Joseph Osmundson"
+   ],
+   [
+    "The Perfect Moment",
+    "Isaac Butler"
+   ],
+   [
+    "Nebraska",
+    "Monica Datta"
+   ],
+   [
+    "Axe in Blossom",
+    "Franz Wright"
+   ],
+   [
+    "Muskism",
+    "Quinn Slobodian Ben Tarnoff"
+   ],
+   [
+    "The Infinity Machine",
+    "Sebastian Mallaby"
+   ],
+   [
+    "While We Were Waiting",
+    "Katherine Nouri Hughes"
+   ],
+   [
+    "Morbid",
+    "Saul Justin Newman"
+   ],
+   [
+    "If This Be Magic",
+    "Daniel Hahn"
+   ],
+   [
+    "The Sexual Evolution",
+    "Nathan H. Lents"
+   ],
+   [
+    "A Terrible Intimacy",
+    "Melvin Patrick Ely"
+   ],
+   [
+    "Whistler",
+    "Ann Patchett"
+   ],
+   [
+    "The Frenzy",
+    "Joyce Carol Oates"
+   ],
+   [
+    "Newcomers",
+    "Alan Mikhail"
+   ],
+   [
+    "Nonstop Bodies",
+    "Rennie McDougall"
+   ],
+   [
+    "Ghost-Eye",
+    "Amitav Ghosh"
+   ],
+   [
+    "Yuppies",
+    "Dylan Gottlieb"
+   ],
+   [
+    "Baby in a Box",
+    "Sarah Braunstein"
+   ],
+   [
+    "Once upon a Time There Was Truth",
+    "Jack Zipes"
+   ],
+   [
+    "The Lost Soldiers",
+    "Andrey Kurkov"
+   ],
+   [
+    "Radical Duke",
+    "Danielle Allen"
+   ],
+   [
+    "My World Is Melting",
+    "Line Nagell Ylvisåker"
+   ],
+   [
+    "Homebound",
+    "Portia Elan"
+   ],
+   [
+    "Land",
+    "Maggie O’Farrell"
+   ],
+   [
+    "This Vast Enterprise",
+    "Craig Fehrman"
+   ],
+   [
+    "Adrift in the South",
+    "Xiao Hai"
+   ],
+   [
+    "Magadh",
+    "Shrikant Verma"
+   ],
+   [
+    "The Dog’s Gaze",
+    "Thomas W. Laqueur"
+   ],
+   [
+    "The Story of Birds",
+    "Steve Brusatte"
+   ],
+   [
+    "Look What You Made Me Do",
+    "John Lanchester"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "Unvaccinated Under God",
+    "Kira Ganga Kieffer"
+   ],
+   [
+    "three six five",
+    "Lucy Ives"
+   ],
+   [
+    "The Land and Its People",
+    "David Sedaris"
+   ],
+   [
+    "The Rolling Stones",
+    "Bob Spitz"
+   ],
+   [
+    "The Family Man",
+    "James Lasdun"
+   ],
+   [
+    "Paradiso 17",
+    "Hannah Lillith Assadi"
+   ],
+   [
+    "Dangerous, Dirty, Violent, and Young",
+    "Zayd Ayers Dohrn"
+   ],
+   [
+    "Transcendence for Beginners",
+    "Clare Carlisle"
+   ],
+   [
+    "The Monuments of Paris",
+    "Violaine Huisman"
+   ],
+   [
+    "Fast and Furious Franchising",
+    "Dan Hassler-Forest"
+   ],
+   [
+    "Underlake",
+    "Erin L. McCoy"
+   ],
+   [
+    "Being Reasonable",
+    "Krista Lawlor"
+   ],
+   [
+    "Korean Messiah",
+    "Jonathan Cheng"
+   ],
+   [
+    "Small Town Girls",
+    "Jayne Anne Phillips"
+   ],
+   [
+    "August, September, October",
+    "Craig Morgan Teicher"
+   ],
+   [
+    "Republic and Empire",
+    "Trevor Burnard Andrew Jackson O'Shaughnessy"
+   ],
+   [
+    "Questions 27 & 28",
+    "Karen Tei Yamashita"
+   ],
+   [
+    "Nothing Random",
+    "Gayle Feldman"
+   ],
+   [
+    "Of Loss and Lavender",
+    "Sinan Antoon"
+   ],
+   [
+    "Exemplary Humans",
+    "Juliana Leite"
+   ],
+   [
+    "Project Maven",
+    "Katrina Manson"
+   ],
+   [
+    "How It Feels to Be Alive",
+    "Megan O’Grady"
+   ],
+   [
+    "The Power of Life",
+    "Jessica Riskin"
+   ],
+   [
+    "Vermeer",
+    "Andrew Graham-Dixon"
+   ],
+   [
+    "Safe Passage",
+    "Evelyn Iritani"
+   ],
+   [
+    "Cinematic Immunity",
+    "Michael Lee Nirenberg"
+   ],
+   [
+    "The Witch",
+    "Marie NDiaye"
+   ],
+   [
+    "In the Days of My Youth I Was Told What It Means to Be a Man",
+    "Tom Junod"
+   ],
+   [
+    "What We Are Seeking",
+    "Cameron Reed"
+   ],
+   [
+    "The Dark Frontier",
+    "Jeffrey Marlow"
+   ],
+   [
+    "John McPhee: Encounters in Wild America",
+    "John McPhee"
+   ],
+   [
+    "Kids, Wait Till You Hear This!",
+    "Liza Minnelli"
+   ],
+   [
+    "The News from Dublin",
+    "Colm Tóibín"
+   ],
+   [
+    "A Beautiful Loan",
+    "Mary Costello"
+   ],
+   [
+    "Judy Blume",
+    "Mark Oppenheimer"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "Returning",
+    "Nicholas Lemann"
+   ],
+   [
+    "Elizabeth Cady Stanton",
+    "Ellen Carol DuBois"
+   ],
+   [
+    "Python’s Kiss",
+    "Louise Erdrich"
+   ],
+   [
+    "Arsenio",
+    "Arsenio Hall"
+   ],
+   [
+    "White River Crossing",
+    "Ian McGuire"
+   ],
+   [
+    "Scale Boy",
+    "Patrice Nganang"
+   ],
+   [
+    "The Life You Want",
+    "Adam Phillips"
+   ],
+   [
+    "Sisters in Yellow",
+    "Mieko Kawakami"
+   ],
+   [
+    "Stay Alive",
+    "Ian Buruma"
+   ],
+   [
+    "End of Days",
+    "Chris Jennings"
+   ],
+   [
+    "The Complex",
+    "Karan Mahajan"
+   ],
+   [
+    "An Arrow in Flight",
+    "Mary Lavin"
+   ],
+   [
+    "Tiny Gardens Everywhere",
+    "Kate Brown"
+   ],
+   [
+    "Down Time",
+    "Andrew Martin"
+   ],
+   [
+    "Floodlines",
+    "Saleem Haddad"
+   ],
+   [
+    "Simple Heart",
+    "Cho Haejin"
+   ],
+   [
+    "The Last Kings of Hollywood",
+    "Paul Fischer"
+   ],
+   [
+    "The Renovation",
+    "Kenan Orhan"
+   ],
+   [
+    "The War Within a War",
+    "Wil Haygood"
+   ],
+   [
+    "World Cup Fever",
+    "Simon Kuper"
+   ],
+   [
+    "Why I Am Not an Atheist",
+    "Christopher Beha"
+   ],
+   [
+    "Good People",
+    "Patmeena Sabit"
+   ],
+   [
+    "To Catch a Fascist",
+    "Christopher Mathias"
+   ],
+   [
+    "The Pain Brokers",
+    "Elizabeth Chamblee Burch"
+   ],
+   [
+    "Every One Still Here",
+    "Liadan Ní Chuinn"
+   ],
+   [
+    "Injustice Town",
+    "Rick Tulsky"
+   ],
+   [
+    "Southern Imagining",
+    "Elleke Boehmer"
+   ],
+   [
+    "A Hymn to Life",
+    "Gisèle Pelicot"
+   ],
+   [
+    "The Boundless Deep",
+    "Richard Holmes"
+   ],
+   [
+    "One Sun Only",
+    "Camille Bordas"
+   ],
+   [
+    "Leaving Guantanamo",
+    "Eric L. Lewis"
+   ],
+   [
+    "Eating Ashes",
+    "Brenda Navarro"
+   ],
+   [
+    "The Wall Dancers",
+    "Yi-Ling Liu"
+   ],
+   [
+    "Bonfire of the Murdochs",
+    "Gabriel Sherman"
+   ],
+   [
+    "Strangers",
+    "Belle Burden"
+   ],
+   [
+    "A Very Cold Winter",
+    "Fausta Cialente"
+   ],
+   [
+    "The Revolutionists",
+    "Jason Burke"
+   ],
+   [
+    "The Death and Life of Gentrification",
+    "Japonica Brown-Saracino"
+   ],
+   [
+    "Lost Lambs",
+    "Madeline Cash"
+   ],
+   [
+    "Departure(s)",
+    "Julian Barnes"
+   ],
+   [
+    "Volga Blues",
+    "Marzio G. Mian"
+   ],
+   [
+    "The Snakes That Ate Florida",
+    "Ian Frazier"
+   ],
+   [
+    "Island at the Edge of the World",
+    "Mike Pitts"
+   ],
+   [
+    "Jean",
+    "Madeleine Dunnigan"
+   ],
+   [
+    "Hated by All the Right People",
+    "Jason Zengerle"
+   ],
+   [
+    "One Bad Mother",
+    "Ej Dickson"
+   ],
+   [
+    "Bernie for Burlington",
+    "Dan Chiasson"
+   ],
+   [
+    "Everything Is Photograph",
+    "Patricia Albers"
    ]
   ],
-  "how": "structured data",
+  "how": "site parser",
   "note": ""
  },
  {
@@ -3247,7 +3251,7 @@
     "Gwendoline Riley"
    ]
   ],
-  "how": "recovered from MASTER.md",
+  "how": "site parser",
   "note": ""
  },
  {
@@ -3446,7 +3450,7 @@
    ],
    [
     "Mutiny After Midnight",
-    "Johnny Blue Skies"
+    "Johnny Blue Skies & the Dark Clouds"
    ],
    [
     "Foreign Tongues",
@@ -5694,98 +5698,210 @@
   "note": ""
  },
  {
-  "list": "Mojo: The Best Albums of 2026... So Far",
+  "list": "Mojo: The 50 Best Albums of 2026",
   "topic": "Albums",
   "outlet": "Mojo",
-  "url": "https://www.mojo4music.com/articles/the-mojo-list/the-best-albums-of-2026-so-far/",
+  "url": "https://www.mojo4music.com/articles/stories/best-albums-of-2026/",
   "items": [
    [
-    "Secret Love",
-    "Dry Cleaning"
-   ],
-   [
-    "World’s Gone Wrong",
-    "Lucinda Williams"
-   ],
-   [
-    "For The First Time, Again",
-    "Tyler Ballgame"
-   ],
-   [
-    "My Days Of 58",
-    "Bill Callahan"
-   ],
-   [
-    "The Mountain",
-    "Gorillaz"
-   ],
-   [
-    "Of The Earth",
-    "Shabaka"
-   ],
-   [
-    "Trixies",
-    "Squeeze"
-   ],
-   [
-    "Mutiny After Midnight",
-    "Johnny Blue Skies & The Dark Clouds"
-   ],
-   [
-    "Sunn O)))",
-    "Sunn O)))"
-   ],
-   [
-    "Look For Your Mind!",
-    "The Lemon Twigs"
-   ],
-   [
-    "Train On The Island",
-    "Aldous Harding"
-   ],
-   [
-    "388",
-    "The Coral"
+    "Ride Lonesome",
+    "Beck"
    ],
    [
     "Inferno",
     "Boards Of Canada"
    ],
    [
-    "The Boys Of Dungeon Lane",
-    "Paul McCartney"
+    "Train On The Island",
+    "Aldous Harding"
    ],
    [
-    "The Ground Above",
-    "Beth Orton"
+    "Secret Love",
+    "Dry Cleaning"
    ],
    [
-    "Frozen Charlotte",
-    "Jack White"
+    "Dopamine Chamber",
+    "Fontaines D.C."
    ],
    [
-    "Confessions II",
-    "Madonna"
+    "Hippies, Thugs And Heroes",
+    "Richard Thompson"
    ],
    [
-    "A ? Of When",
-    "Panda Bear And Sonic Boom"
+    "My Days Of 58",
+    "Bill Callahan"
    ],
    [
-    "Lost Weekend",
-    "Phoebe Bridgers"
+    "Second Song",
+    "Neil Young"
+   ],
+   [
+    "Look For Your Mind!",
+    "The Lemon Twigs"
+   ],
+   [
+    "388",
+    "The Coral"
    ],
    [
     "Hard Life",
     "The Tubs"
    ],
    [
-    "Ride Lonesome",
-    "Beck"
+    "The Holy Cross Tigers",
+    "Twisted Teens"
    ],
    [
-    "Second Song",
-    "Neil Young & The Chrome Hearts"
+    "The Boys Of Dungeon Lane",
+    "Paul McCartney"
+   ],
+   [
+    "The Womack Sisters",
+    "The Womack Sisters"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Happy Today",
+    "Jeff Parker’s ETA IVtet"
+   ],
+   [
+    "Here Because Of Hope",
+    "Ezra Collective"
+   ],
+   [
+    "Sunn O)))",
+    "Sunn O)))"
+   ],
+   [
+    "Foreign Tongues",
+    "The Rolling Stones"
+   ],
+   [
+    "A ? Of When",
+    "Panda Bear & Sonic Boom"
+   ],
+   [
+    "Little Wide Open",
+    "Kevin Morby"
+   ],
+   [
+    "Frozen Charlotte",
+    "Jack White"
+   ],
+   [
+    "Renascent",
+    "The Durutti Column"
+   ],
+   [
+    "Punching The Clown",
+    "Lambchop"
+   ],
+   [
+    "Love",
+    "Dexys Midnight Runners"
+   ],
+   [
+    "Wendy Eisenberg",
+    "Wendy Eisenberg"
+   ],
+   [
+    "Of The Earth",
+    "Shabaka"
+   ],
+   [
+    "A Pound Of Feathers",
+    "The Black Crowes"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "The Ground Above",
+    "Beth Orton"
+   ],
+   [
+    "Apples For Isaac",
+    "Echo & The Bunnymen"
+   ],
+   [
+    "Spatial, No Problem",
+    "Lee 'Scratch' Perry & Mouse On Mars"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "Half-Told Tales",
+    "Arab Strap"
+   ],
+   [
+    "You Seem Pretty Sad For A Girl So In Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "For The First Time, Again",
+    "Tyler Ballgame"
+   ],
+   [
+    "In Times Of Dragons",
+    "Tori Amos"
+   ],
+   [
+    "Almost Waking",
+    "Bill Orcutt & Mabe Fratti"
+   ],
+   [
+    "Trixies",
+    "Squeeze"
+   ],
+   [
+    "Philadelphia's Been Good To Me",
+    "Kurt Vile"
+   ],
+   [
+    "Fenian",
+    "Kneecap"
+   ],
+   [
+    "There Near",
+    "Dinosaur Jr"
+   ],
+   [
+    "Vol. II",
+    "Angine De Poitrine"
+   ],
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "Somewhere Good",
+    "Tara Clerkin Trio"
+   ],
+   [
+    "Massive Champion",
+    "Getdown Services"
+   ],
+   [
+    "Play Me",
+    "Kim Gordon"
+   ],
+   [
+    "Nothing’s About To Happen To Me",
+    "Mitski"
+   ],
+   [
+    "Honora",
+    "Flea"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
    ]
   ],
   "how": "site parser",
@@ -6406,6 +6522,10 @@
     ""
    ],
    [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
     "I See Buildings Fall Like Lightning",
     ""
    ],
@@ -6463,6 +6583,10 @@
    ],
    [
     "Rose of Nevada",
+    ""
+   ],
+   [
+    "To Hold a Mountain",
     ""
    ],
    [
@@ -8187,198 +8311,222 @@
   "note": ""
  },
  {
-  "list": "Vulture: Best New TV Shows and Returning Series of 2026",
+  "list": "Vulture: The Best TV Shows of 2026",
   "topic": "TV",
   "outlet": "Vulture",
   "url": "https://www.vulture.com/article/best-tv-shows-2026-series.html",
   "items": [
    [
-    "East of Eden (Netflix)",
-    ""
+    "Riot Women",
+    "BritBox"
    ],
    [
-    "Trespasses (PBS)",
-    ""
+    "Nemesis",
+    "Netflix"
    ],
    [
-    "Youth (HBO)",
-    ""
+    "Bait",
+    "Prime Video"
    ],
    [
-    "Colin From Accounts season three (Paramount+)",
-    ""
+    "One Hundred Years of Solitude season two",
+    "Netflix"
    ],
    [
-    "Adults, season two (FX and Hulu)",
-    ""
+    "The Fall and Rise of Reggie Dinkins",
+    "NBC"
    ],
    [
-    "One Hundred Years of Solitude, season two (Netflix)",
-    ""
+    "The Lowdown season two",
+    "FX"
    ],
    [
-    "Sterling Point (Prime Video)",
-    ""
+    "The Vampire Lestat",
+    "AMC"
    ],
    [
-    "Furious (Hulu)",
-    ""
+    "East of Eden",
+    "Netflix"
    ],
    [
-    "King of the Hill season 15 (Hulu)",
-    ""
+    "Furious",
+    "Hulu"
    ],
    [
-    "The Five Star Weekend (Peacock)",
-    ""
+    "Industry season four",
+    "HBO"
    ],
    [
-    "Little House on the Prairie (Netflix)",
-    ""
+    "The Gilded Age season four",
+    "HBO"
    ],
    [
-    "X-Men ’97, season two (Disney+)",
-    ""
+    "Sterling Point",
+    "Prime Video"
    ],
    [
-    "The Bear season five (FX)",
-    ""
+    "Youth",
+    "HBO"
    ],
    [
-    "House of the Dragon season three (HBO)",
-    ""
+    "Adults season two",
+    "FX"
    ],
    [
-    "The Agency season two (Paramount+)",
-    ""
+    "House of the Dragon season three",
+    "HBO"
    ],
    [
-    "Sugar season two (Apple TV)",
-    ""
+    "Elsbeth",
+    "CBS"
    ],
    [
-    "The Vampire Lestat (AMC)",
-    ""
+    "Widow’s Bay",
+    "Apple TV"
    ],
    [
-    "Maximum Pleasure Guaranteed (Apple TV)",
-    ""
+    "The Comeback season three",
+    "HBO"
    ],
    [
-    "Couples Therapy season five (Showtime)",
-    ""
+    "Figure Skating at the 2026 Winter Olympics",
+    "NBC"
    ],
    [
-    "Nemesis (Netflix)",
-    ""
+    "Sugar season two",
+    "Apple TV"
    ],
    [
-    "Amadeus (Starz)",
-    ""
+    "Lanterns",
+    "HBO"
    ],
    [
-    "Legends (Netflix)",
-    ""
+    "Cupertino",
+    "CBS"
    ],
    [
-    "The Other Bennet Sister (Britbox)",
-    ""
+    "A Knight of the Seven Kingdoms",
+    "HBO"
    ],
    [
-    "Conbody vs Everybody (Criterion Channel)",
-    ""
+    "Summer House season 10",
+    "Bravo"
    ],
    [
-    "Widow’s Bay (Apple TV)",
-    ""
+    "Little House on the Prairie",
+    "Netflix"
    ],
    [
-    "This Is a Gardening Show (Netflix)",
-    ""
+    "The Other Bennet Sister",
+    "BritBox"
    ],
    [
-    "Beef season two (Netflix)",
-    ""
+    "Trespasses",
+    "PBS"
    ],
    [
-    "Big Mistakes (Netflix)",
-    ""
+    "Colin From Accounts season three",
+    "Paramount+"
    ],
    [
-    "The Real Housewives of Rhode Island (Bravo)",
-    ""
+    "King of the Hill season 15",
+    "Hulu"
    ],
    [
-    "For All Mankind season five (Apple TV)",
-    ""
+    "The Five-Star Weekend",
+    "Peacock"
    ],
    [
-    "Bait (Prime Video)",
-    ""
+    "X-Men ’97, season two",
+    "Disney+"
    ],
    [
-    "The Comeback season three (HBO)",
-    ""
+    "The Bear season five",
+    "FX"
    ],
    [
-    "Rooster (HBO)",
-    ""
+    "The Agency season two",
+    "Paramount+"
    ],
    [
-    "Vladimir (Netflix)",
-    ""
+    "Maximum Pleasure Guaranteed",
+    "Apple TV"
    ],
    [
-    "Elsbeth season three (CBS)",
-    ""
+    "Couples Therapy season five",
+    "Showtime"
    ],
    [
-    "Dark Winds (AMC)",
-    ""
+    "Amadeus",
+    "Starz"
    ],
    [
-    "How to Get to Heaven From Belfast (Netflix)",
-    ""
+    "Legends",
+    "Netflix"
    ],
    [
-    "Bridgerton season four (Netflix)",
-    ""
+    "Conbody vs. Everybody",
+    "Criterion Channel"
    ],
    [
-    "A Knight of the Seven Kingdoms (HBO)",
-    ""
+    "This Is a Gardening Show",
+    "Netflix"
    ],
    [
-    "The Fall and Rise of Reggie Dinkins (NBC)",
-    ""
+    "Beef season two",
+    "Netflix"
    ],
    [
-    "Ponies (Peacock)",
-    ""
+    "Big Mistakes",
+    "Netflix"
    ],
    [
-    "Riot Women (Britbox)",
-    ""
+    "The Real Housewives of Rhode Island",
+    "Bravo"
    ],
    [
-    "Primal season three (Adult Swim)",
-    ""
+    "For All Mankind season five",
+    "Apple TV"
    ],
    [
-    "Industry season four (HBO)",
-    ""
+    "Rooster",
+    "HBO"
    ],
    [
-    "A Thousand Blows season two (Hulu)",
-    ""
+    "Vladimir",
+    "Netflix"
    ],
    [
-    "The Pitt season two (HBO Max)",
-    ""
+    "Dark Winds season four",
+    "AMC"
    ],
    [
-    "The Traitors season four (Peacock)",
-    ""
+    "How to Get to Heaven From Belfast",
+    "Netflix"
+   ],
+   [
+    "Bridgerton season four",
+    "Netflix"
+   ],
+   [
+    "Ponies",
+    "Peacock"
+   ],
+   [
+    "Primal season three",
+    "Adult Swim"
+   ],
+   [
+    "A Thousand Blows season two",
+    "Hulu"
+   ],
+   [
+    "The Pitt season two",
+    "HBO Max"
+   ],
+   [
+    "The Traitors season four",
+    "Peacock"
    ]
   ],
   "how": "site parser",
@@ -9205,19 +9353,15 @@
     ""
    ],
    [
-    "The Body: Season 1",
-    ""
-   ],
-   [
-    "Below: Limited Series",
-    ""
-   ],
-   [
     "Daredevil: Born Again: Season 2",
     ""
    ],
    [
     "The Gentlemen: Season 2",
+    ""
+   ],
+   [
+    "The Lord of the Rings: The Rings of Power: Season 3",
     ""
    ],
    [
@@ -9229,7 +9373,11 @@
     ""
    ],
    [
-    "The Lord of the Rings: The Rings of Power: Season 3",
+    "The Body: Season 1",
+    ""
+   ],
+   [
+    "Below: Limited Series",
     ""
    ],
    [
@@ -9265,10 +9413,6 @@
     ""
    ],
    [
-    "Nobody Wants This: Season 3",
-    ""
-   ],
-   [
     "Bridgerton: Season 4",
     ""
    ],
@@ -9278,10 +9422,6 @@
    ],
    [
     "Reality Check: Inside America's Next Top Model: Season 1",
-    ""
-   ],
-   [
-    "Yellowjackets: Season 4",
     ""
    ],
    [
@@ -9309,11 +9449,19 @@
     ""
    ],
    [
+    "Nobody Wants This: Season 3",
+    ""
+   ],
+   [
     "The Paper: Season 2",
     ""
    ],
    [
     "Malcolm in the Middle: Life's Still Unfair: Limited Series",
+    ""
+   ],
+   [
+    "Yellowjackets: Season 4",
     ""
    ],
    [
@@ -9334,6 +9482,10 @@
    ],
    [
     "The Audacity: Season 1",
+    ""
+   ],
+   [
+    "Dig: Season 1",
     ""
    ],
    [
@@ -10422,6 +10574,10 @@
     ""
    ],
    [
+    "Queen's Domain",
+    ""
+   ],
+   [
     "The Mermaid Mask",
     ""
    ],
@@ -10523,6 +10679,10 @@
    ],
    [
     "Void/Breaker",
+    ""
+   ],
+   [
+    "Warhammer 40,000: Dawn of War IV",
     ""
    ]
   ],
@@ -23333,7 +23493,7 @@
     "Kevin Atwater"
    ],
    [
-    "The Great Destroyer",
+    "Great Destroyer",
     "Racing Mount Pleasant"
    ],
    [
@@ -24088,7 +24248,7 @@
    ],
    [
     "Hovel",
-    "Alisa Ross"
+    "Ailsa Ross"
    ],
    [
     "Inheritance",
@@ -30621,6 +30781,1319 @@
    [
     "Harry Potter and the Philosopher’s Stone",
     "J.K. Rowling\\"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "TIME: The 10 Best TV Shows of 2026",
+  "topic": "TV",
+  "outlet": "TIME",
+  "url": "https://time.com/article/2026/12/02/the-10-best-tv-shows-of-2026/",
+  "items": [
+   [
+    "Adults",
+    "FX"
+   ],
+   [
+    "It Gets Worse",
+    "Paramount+"
+   ],
+   [
+    "Riot Women",
+    "BritBox"
+   ],
+   [
+    "Furious",
+    "Hulu"
+   ],
+   [
+    "Margo’s Got Money Troubles",
+    "Apple TV"
+   ],
+   [
+    "The Pitt",
+    "HBO Max"
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    "NBC"
+   ],
+   [
+    "The Lowdown",
+    "FX"
+   ],
+   [
+    "The Vampire Lestat",
+    "AMC"
+   ],
+   [
+    "Industry",
+    "HBO"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "ELLE: The 25 Best TV Shows of 2026",
+  "topic": "TV",
+  "outlet": "ELLE",
+  "url": "https://www.elle.com/culture/movies-tv/a74479950/best-new-tv-shows-of-2026/",
+  "items": [
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Industry Season 4",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "Hacks Season 5",
+    ""
+   ],
+   [
+    "Love Story: John F. Kennedy Jr. & Carolyn Bessette",
+    ""
+   ],
+   [
+    "Beef Season 2",
+    ""
+   ],
+   [
+    "The Pitt Season 2",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "Adults Season 2",
+    ""
+   ],
+   [
+    "The Hunting Wives Season 2",
+    ""
+   ],
+   [
+    "The Gilded Age Season 4",
+    ""
+   ],
+   [
+    "The Diplomat Season 4",
+    ""
+   ],
+   [
+    "Blade Runner 2099",
+    ""
+   ],
+   [
+    "The Great British Baking Show Collection 14",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "Nobody Wants This Season 3",
+    ""
+   ],
+   [
+    "Off Campus",
+    ""
+   ],
+   [
+    "Silo Season 3",
+    ""
+   ]
+  ],
+  "how": "site parser",
+  "note": "partial: the page title says 25 shows; the article HTML contains 20 show headings"
+ },
+ {
+  "list": "IndieWire: Best New TV Series of 2026, Ranked (Top 20)",
+  "topic": "TV",
+  "outlet": "IndieWire",
+  "url": "https://www.indiewire.com/lists/best-new-tv-series-2026-ranked-top-20/",
+  "items": [
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Something Very Bad Is Going to Happen",
+    ""
+   ],
+   [
+    "My Brilliant Career",
+    ""
+   ],
+   [
+    "Avatar: Seven Havens",
+    ""
+   ],
+   [
+    "Star City",
+    ""
+   ],
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "How to Get to Heaven from Belfast",
+    ""
+   ],
+   [
+    "Riot Women",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "It Gets Worse",
+    ""
+   ],
+   [
+    "Little House on the Prairie",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ],
+   [
+    "Small Prophets",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "DTF St. Louis",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Album of the Year: Best Songs of 2026 Aggregate",
+  "topic": "Songs",
+  "outlet": "AlbumOfTheYear.org",
+  "url": "https://www.albumoftheyear.org/songs/best/2026/",
+  "items": [
+   [
+    "Melatonin",
+    "Tinashe"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "Nicole Kidman",
+    "ADÉLA"
+   ],
+   [
+    "the cure",
+    "Olivia Rodrigo"
+   ],
+   [
+    "brand new chanel$",
+    "Slayyyter"
+   ],
+   [
+    "expectations",
+    "Olivia Rodrigo feat. Chappell Roan"
+   ],
+   [
+    "Where Is Gone?",
+    "Fontaines D.C., ROSALÍA"
+   ],
+   [
+    "blocking a scene you can't remember",
+    "PISS"
+   ],
+   [
+    "Fabienk",
+    "Angine de Poitrine"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "The Ballad of St Nick's Park",
+    "Jenny Sparks, 300skullsandcounting"
+   ],
+   [
+    "White Feather Hawk Tail Deer Hunter",
+    "Lana Del Rey"
+   ],
+   [
+    "idea 1",
+    "Kelela"
+   ],
+   [
+    "stupid song",
+    "Olivia Rodrigo"
+   ],
+   [
+    "The Peace",
+    "underscores"
+   ],
+   [
+    "Marianne",
+    "Fontaines D.C."
+   ],
+   [
+    "Born Again",
+    "Star Moles"
+   ],
+   [
+    "Stupid Bitches",
+    "Grace Ives"
+   ],
+   [
+    "soulless cycle",
+    "L'Rain"
+   ],
+   [
+    "BEAT UP CHANEL$",
+    "Slayyyter"
+   ],
+   [
+    "Spend Dat",
+    "Yung Miami"
+   ],
+   [
+    "Bring Your Love",
+    "Madonna, Sabrina Carpenter"
+   ],
+   [
+    "Bobby",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Wink Wink",
+    "Charli xcx"
+   ],
+   [
+    "Everything in the shade",
+    "Fine"
+   ],
+   [
+    "Warning",
+    "Cameron Winter"
+   ],
+   [
+    "Blow The Speaker .",
+    "fakemink"
+   ],
+   [
+    "Rock Music",
+    "Charli xcx"
+   ],
+   [
+    "Caught In A Jam",
+    "Portraits Of Tracy"
+   ],
+   [
+    "Después de ti",
+    "Greg Gonzalez, KAROL G"
+   ],
+   [
+    "Emperor XIII in Shades",
+    "Cameron Winter"
+   ],
+   [
+    "Talk to Me",
+    "Robyn"
+   ],
+   [
+    "DANCE...",
+    "Slayyyter"
+   ],
+   [
+    "Love Story",
+    "My New Band Believe"
+   ],
+   [
+    "One Stop",
+    "Aldous Harding"
+   ],
+   [
+    "STAMPEDE",
+    "Genesis Owusu"
+   ],
+   [
+    "STORM II",
+    "Yung Lean, GENER8ION"
+   ],
+   [
+    "SS26",
+    "Charli xcx"
+   ],
+   [
+    "Can't Get Over Losing You",
+    "The Avalanches feat. Portraits Of Tracy"
+   ],
+   [
+    "Molly In The Club",
+    "Sophia Stel"
+   ],
+   [
+    "We Were Never the Same",
+    "Converge"
+   ],
+   [
+    "Lucky Day",
+    "Ally Evenson"
+   ],
+   [
+    "Shattered",
+    "Jump Source"
+   ],
+   [
+    "Exalted Eagles",
+    "Protomartyr"
+   ],
+   [
+    "L.U.C.K.Y",
+    ""
+   ],
+   [
+    "Brutalist",
+    "Kim Petras"
+   ],
+   [
+    "Orange County",
+    "Gorillaz feat. Anoushka Shankar, Bizarrap, Kara Jackson"
+   ],
+   [
+    "Double Trio 2",
+    "By Storm"
+   ],
+   [
+    "She Knows Too Much",
+    "Thundercat, Mac Miller"
+   ],
+   [
+    "Risk It All",
+    "Bruno Mars"
+   ]
+  ],
+  "how": "page reader (site blocks curl)",
+  "note": ""
+ },
+ {
+  "list": "Los Angeles Times: Best Songs of 2026, Ranked",
+  "topic": "Songs",
+  "outlet": "Los Angeles Times",
+  "url": "https://www.latimes.com/entertainment-arts/music/list/best-songs-of-2026",
+  "items": [
+   [
+    "Nicole Kidman",
+    "Adéla"
+   ],
+   [
+    "Después de Ti",
+    "Karol G"
+   ],
+   [
+    "Lucky Day",
+    "Ally Evenson"
+   ],
+   [
+    "Back of a Truck",
+    "Rostam"
+   ],
+   [
+    "Beat Up Chanel$",
+    "Slayyyter"
+   ],
+   [
+    "Don’t Make Me Love U",
+    "Lizzo"
+   ],
+   [
+    "SS26",
+    "Charli XCX"
+   ],
+   [
+    "B.B.B.",
+    "Juvenile and Megan Thee Stallion"
+   ],
+   [
+    "Risk It All",
+    "Bruno Mars"
+   ],
+   [
+    "Die on This Hill",
+    "Sienna Spiro"
+   ],
+   [
+    "L.U.C.K.Y.",
+    "Fcukers"
+   ],
+   [
+    "Cloud 9",
+    "Megan Moroney"
+   ],
+   [
+    "The Cure",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Janice STFU",
+    "Drake"
+   ],
+   [
+    "Are You Listening Yet?",
+    "Harry Styles"
+   ],
+   [
+    "E85",
+    "Don Toliver"
+   ],
+   [
+    "None of Them Were You",
+    "Susanna Hoffs"
+   ],
+   [
+    "Hell on Me",
+    "Kacey Musgraves"
+   ],
+   [
+    "How Love’s Supposed to Go",
+    "Alabama Shakes"
+   ],
+   [
+    "Babylon",
+    "Taylor Swift"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Stereogum: The 50 Best Songs of 2026",
+  "topic": "Songs",
+  "outlet": "Stereogum",
+  "url": "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review",
+  "items": [
+   [
+    "Chance To Bleed",
+    "Kurt Vile"
+   ],
+   [
+    "Ghetto Love Story",
+    "BabyChiefDoit"
+   ],
+   [
+    "View From Nemeton",
+    "Hulder"
+   ],
+   [
+    "What If",
+    "Grace Ives"
+   ],
+   [
+    "Hum Of The City",
+    "Jess Williamson"
+   ],
+   [
+    "I'm The Outside",
+    "Angel Du$t"
+   ],
+   [
+    "KGB",
+    "Adéla"
+   ],
+   [
+    "off that!",
+    "OsamaSon"
+   ],
+   [
+    "Figurine",
+    "Gouge Away"
+   ],
+   [
+    "DANCE...",
+    "Slayyyter"
+   ],
+   [
+    "Won't Be Disgraced",
+    "God's Hate"
+   ],
+   [
+    "Janice STFU",
+    "Drake"
+   ],
+   [
+    "maggots for brains",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Wants For Everyone",
+    "Slippers"
+   ],
+   [
+    "Jeep",
+    "Kim Petras"
+   ],
+   [
+    "Lovesick",
+    "Wishy"
+   ],
+   [
+    "Dry Spell",
+    "Kacey Musgraves"
+   ],
+   [
+    "PQC",
+    "daine"
+   ],
+   [
+    "qué les pasó a mis amigos?",
+    "Ela Minus & Nick León"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "The Payoff",
+    "Father John Misty"
+   ],
+   [
+    "Where Have All The Good Men Gone?",
+    "Debbii Dawson"
+   ],
+   [
+    "Billboard Style",
+    "Billboard Style"
+   ],
+   [
+    "WTF Goin",
+    "Belly Gang Kushington & 21 Savage"
+   ],
+   [
+    "Yeah",
+    "Charli XCX"
+   ],
+   [
+    "Who's That",
+    "The War On Drugs"
+   ],
+   [
+    "Ne Plus Ultra",
+    "ear"
+   ],
+   [
+    "White Feather Hawk Tail Deer Hunter",
+    "Lana Del Rey"
+   ],
+   [
+    "The Peace",
+    "underscores"
+   ],
+   [
+    "Even God Gets Stuck In Devotion",
+    "Dagmar Zuniga feat. Austyn Wohlers"
+   ],
+   [
+    "Bobby",
+    "Phoebe Bridgers"
+   ],
+   [
+    "The Drums",
+    "SML"
+   ],
+   [
+    "Real Here Now",
+    "Nick Hakim"
+   ],
+   [
+    "idea 1",
+    "Kelela"
+   ],
+   [
+    "Talk To Me",
+    "Robyn"
+   ],
+   [
+    "I'll Change For You",
+    "Mitski"
+   ],
+   [
+    "Look Like My Mama",
+    "AZ Chike feat. Tyler, The Creator"
+   ],
+   [
+    "stupid song",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Femme Hysteria",
+    "Haute & Freddy"
+   ],
+   [
+    "Screwdark",
+    "RIP Magic"
+   ],
+   [
+    "I Do",
+    "Sophia Stel"
+   ],
+   [
+    "Spend Dat",
+    "Yung Miami"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "expectations",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Kid",
+    "DIIV"
+   ],
+   [
+    "Melatonin",
+    "Tinashe"
+   ],
+   [
+    "Oh No Now My",
+    "This Is Lorelei"
+   ],
+   [
+    "Shattered",
+    "Jump Source feat. Helena Deland & Ross Meen"
+   ],
+   [
+    "Rock Music",
+    "Charli XCX"
+   ],
+   [
+    "soulless cycle",
+    "L'Rain"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Los Angeles Times: Best of 2026 (TV, movies, songs, art, books, comedy, theater)",
+  "topic": "Culture",
+  "outlet": "Los Angeles Times",
+  "url": "https://www.latimes.com/entertainment-arts/story/2026-12-02/best-of-2026",
+  "items": [],
+  "how": "",
+  "note": "items not retrievable: this hub links out to the separate Los Angeles Times lists (songs, albums, TV, fiction, nonfiction) and a theater essay; those lists are entered on their own"
+ },
+ {
+  "list": "Qobuz: The Qobuz Guide to the Best of 2026",
+  "topic": "Music",
+  "outlet": "Qobuz",
+  "url": "https://www.qobuz.com/us-en/magazine/story/2026/12/01/the-qobuz-guide-to-the-best-of-2026/",
+  "items": [
+   [
+    "Here Because of Hope",
+    "Ezra Collective"
+   ],
+   [
+    "SWALLOW!",
+    "Shygirl"
+   ],
+   [
+    "Back To Belle Vue",
+    "Arkayla"
+   ],
+   [
+    "The Pleasure Is Yours",
+    "GENA"
+   ],
+   [
+    "Visitor",
+    "SIENNA SPIRO"
+   ],
+   [
+    "Nothing's About to Happen to Me",
+    "Mitski"
+   ],
+   [
+    "Superbloom",
+    "Jessie Ware"
+   ],
+   [
+    "Ceremony",
+    "Emmanuel Pahud"
+   ],
+   [
+    "A Few Reflect the Heart",
+    "Seán Morgan-Rooney"
+   ],
+   [
+    "Beethoven: Piano Sonatas, Opp. 109, 110 & 111",
+    "Mitsuko Uchida"
+   ],
+   [
+    "Bloodhorse!",
+    "Grace Cummings"
+   ],
+   [
+    "Terra Ignota",
+    "Krakatau"
+   ],
+   [
+    "Confession",
+    "Carla dal Forno"
+   ],
+   [
+    "In Light of Recent Events",
+    "Eddy Current Suppression Ring"
+   ],
+   [
+    "Please",
+    "DJ Plead"
+   ],
+   [
+    "Glass and Bones",
+    "Makthaverskan"
+   ],
+   [
+    "Things We Only Say When The Moon Is Up",
+    "Sweden"
+   ],
+   [
+    "Can You Keep A Secret?",
+    "Plastic Tones"
+   ],
+   [
+    "Razor Tongue",
+    "Vero"
+   ],
+   [
+    "Spaghetti Soul",
+    "Sunnan"
+   ],
+   [
+    "An Undying Love for a Burning World",
+    "Neurosis"
+   ],
+   [
+    "Birds of Paradise",
+    "Thomas Dollbaum"
+   ],
+   [
+    "Hate Island",
+    "Teller Bank$"
+   ],
+   [
+    "FATHERS",
+    "Nate Smith"
+   ],
+   [
+    "Demand to Be Taken to Heaven Alive!",
+    "Horse Lords"
+   ],
+   [
+    "A Portal To Here",
+    "Work Money Death"
+   ],
+   [
+    "All Clouds Bring Not Rain",
+    "MEMORIALS"
+   ],
+   [
+    "Kehlani",
+    "Kehlani"
+   ],
+   [
+    "Hoopla",
+    "Weird Nightmare"
+   ],
+   [
+    "New Season",
+    "Sylvie"
+   ],
+   [
+    "Somewhere Good",
+    "Tara Clerkin Trio"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Jazz dreams",
+    "Fine"
+   ],
+   [
+    "MY SKYSCRAPER",
+    "Nirosta Steel"
+   ],
+   [
+    "Wendy Eisenberg",
+    "Wendy Eisenberg"
+   ],
+   [
+    "From The Toolkit Of Lovers",
+    "Loidis"
+   ],
+   [
+    "Dark Forest Theory",
+    "Phasmid"
+   ],
+   [
+    "Garip",
+    "Altin Gün"
+   ],
+   [
+    "If You Wanna Laugh, You Gotta Cry Sometimes",
+    "Robert Lester Folsom"
+   ],
+   [
+    "Juncture",
+    "Javano"
+   ],
+   [
+    "Massa",
+    "Fatoumata Diawara"
+   ],
+   [
+    "FENIAN",
+    "KNEECAP"
+   ],
+   [
+    "LA NUEVA VIOLENCIA",
+    "Dillom"
+   ],
+   [
+    "NO ME ARREPIENTO DE SENTIR TANTO",
+    "Karol G"
+   ],
+   [
+    "FREE SPIRITS",
+    "Ca7riel & Paco Amoroso"
+   ],
+   [
+    "9 months & 50 hours",
+    "Fred again.."
+   ],
+   [
+    "Taracá",
+    "Jorge Drexler"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Apple Podcasts: Top Shows of 2026",
+  "topic": "Podcasts",
+  "outlet": "Apple Podcasts",
+  "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+  "items": [
+   [
+    "Crime Junkie",
+    "Top Shows"
+   ],
+   [
+    "The Daily",
+    "Top Shows"
+   ],
+   [
+    "The Joe Rogan Experience",
+    "Top Shows"
+   ],
+   [
+    "The Mel Robbins Podcast",
+    "Top Shows"
+   ],
+   [
+    "Good Hang with Amy Poehler",
+    "Top Shows"
+   ],
+   [
+    "Dateline NBC",
+    "Top Shows"
+   ],
+   [
+    "SmartLess",
+    "Top Shows"
+   ],
+   [
+    "This American Life",
+    "Top Shows"
+   ],
+   [
+    "Call Her Daddy",
+    "Top Shows"
+   ],
+   [
+    "The Shawn Ryan Show",
+    "Top Shows"
+   ],
+   [
+    "Giggly Squad",
+    "Top Video Shows"
+   ],
+   [
+    "IMO with Michelle Obama and Craig Robinson",
+    "Top Video Shows"
+   ],
+   [
+    "Khloé in Wonder Land",
+    "Top Video Shows"
+   ],
+   [
+    "Let’s Be Honest with Kristin Cavallari",
+    "Top Video Shows"
+   ],
+   [
+    "Las Culturistas with Matt Rogers and Bowen Yang",
+    "Top Video Shows"
+   ],
+   [
+    "Baby, this is Keke Palmer",
+    "Top Video Shows"
+   ],
+   [
+    "Pablo Torre Finds Out",
+    "Top Video Shows"
+   ],
+   [
+    "Friends Keep Secrets",
+    "Top Video Shows"
+   ],
+   [
+    "How to Be a Better Human",
+    "Top Video Shows"
+   ],
+   [
+    "The MeatEater Podcast",
+    "Top Video Shows"
+   ],
+   [
+    "Love Trapped",
+    "Top New Shows"
+   ],
+   [
+    "Trace of Suspicion",
+    "Top New Shows"
+   ],
+   [
+    "Five Miles From Home",
+    "Top New Shows"
+   ],
+   [
+    "Something About Cari",
+    "Top New Shows"
+   ],
+   [
+    "The Idiot",
+    "Top New Shows"
+   ],
+   [
+    "World War II with Tom Hanks",
+    "Top New Shows"
+   ],
+   [
+    "Rachel Maddow Presents: Burn Order",
+    "Top New Shows"
+   ],
+   [
+    "Blood and Water",
+    "Top New Shows"
+   ],
+   [
+    "Bridge of Lies",
+    "Top New Shows"
+   ],
+   [
+    "What Happened to the McStays?",
+    "Top New Shows"
+   ],
+   [
+    "MURDERED: Brittany McGlone",
+    "Crime Junkie"
+   ],
+   [
+    "America’s Most Hated Bachelor | EP 1",
+    "Love Trapped"
+   ],
+   [
+    "Steve Carell",
+    "Good Hang with Amy Poehler"
+   ],
+   [
+    "#2404 - Elon Musk",
+    "The Joe Rogan Experience"
+   ],
+   [
+    "A Good Night for Democrats",
+    "The Daily"
+   ],
+   [
+    "Jennifer Lawrence",
+    "SmartLess"
+   ],
+   [
+    "Breaking Point",
+    "Dateline NBC"
+   ],
+   [
+    "Jessi Draper: Blackmail, Orgies & Escorts",
+    "Call Her Daddy"
+   ],
+   [
+    "A Death in the Family",
+    "Trace of Suspicion"
+   ],
+   [
+    "In The Dark | EP 1 | Saskia’s Story",
+    "Betrayal"
+   ],
+   [
+    "Love Trapped",
+    "Top Series"
+   ],
+   [
+    "Betrayal",
+    "Top Series"
+   ],
+   [
+    "In The Dark",
+    "Top Series"
+   ],
+   [
+    "Serial",
+    "Top Series"
+   ],
+   [
+    "Dateline Originals",
+    "Top Series"
+   ],
+   [
+    "The Binge Cases",
+    "Top Series"
+   ],
+   [
+    "The Telepathy Tapes",
+    "Top Series"
+   ],
+   [
+    "Trace of Suspicion",
+    "Top Series"
+   ],
+   [
+    "Dr. Death",
+    "Top Series"
+   ],
+   [
+    "CounterClock",
+    "Top Series"
+   ],
+   [
+    "The Daily",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Apple News+ Narrated",
+    "Top Subscriber Shows"
+   ],
+   [
+    "The Ezra Klein Show",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Adrift",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Unicorn Girl",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Dateline NBC",
+    "Top Subscriber Shows"
+   ],
+   [
+    "The New York Times Narrated",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Serial",
+    "Top Subscriber Shows"
+   ],
+   [
+    "The Interview",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Scamtown",
+    "Top Subscriber Shows"
+   ],
+   [
+    "Good Hang with Amy Poehler",
+    "Most Followed Shows"
+   ],
+   [
+    "The Mel Robbins Podcast",
+    "Most Followed Shows"
+   ],
+   [
+    "Crime Junkie",
+    "Most Followed Shows"
+   ],
+   [
+    "The Joe Rogan Experience",
+    "Most Followed Shows"
+   ],
+   [
+    "Love Trapped",
+    "Most Followed Shows"
+   ],
+   [
+    "The Diary Of A CEO with Steven Bartlett",
+    "Most Followed Shows"
+   ],
+   [
+    "The Shawn Ryan Show",
+    "Most Followed Shows"
+   ],
+   [
+    "The Daily",
+    "Most Followed Shows"
+   ],
+   [
+    "The Rest Is History",
+    "Most Followed Shows"
+   ],
+   [
+    "Live Free with Josh Howerton",
+    "Most Followed Shows"
+   ],
+   [
+    "Love Trapped",
+    "Most Shared Shows"
+   ],
+   [
+    "The Telepathy Tapes",
+    "Most Shared Shows"
+   ],
+   [
+    "The Daily",
+    "Most Shared Shows"
+   ],
+   [
+    "The Mel Robbins Podcast",
+    "Most Shared Shows"
+   ],
+   [
+    "The Bible in a Year (with Fr. Mike Schmitz)",
+    "Most Shared Shows"
+   ],
+   [
+    "Dolly Parton’s America",
+    "Most Shared Shows"
+   ],
+   [
+    "Crime Junkie",
+    "Most Shared Shows"
+   ],
+   [
+    "Live Free with Josh Howerton",
+    "Most Shared Shows"
+   ],
+   [
+    "Huberman Lab",
+    "Most Shared Shows"
+   ],
+   [
+    "The Rest Is History",
+    "Most Shared Shows"
+   ],
+   [
+    "A.I. Is Outsmarting Its Creators",
+    "The Daily"
+   ],
+   [
+    "The Ultimate Guide to Women’s Sexual Health, Hormone Replacement Therapy (HRT) & Menopause",
+    "The Mel Robbins Podcast"
+   ],
+   [
+    "The Biggest THREAT to Christianity is Happening RIGHT NOW (ft. Philip Anthony Mitchell)",
+    "Live Free with Josh Howerton"
+   ],
+   [
+    "#293: Jeremiah Johnston - Codex Vaticanus, Book of Enoch and the Resurrection of Jesus",
+    "The Shawn Ryan Show"
+   ],
+   [
+    "Can James Talarico Reclaim Christianity for the Left?",
+    "The Ezra Klein Show"
+   ],
+   [
+    "Trader Joe’s",
+    "Acquired"
+   ],
+   [
+    "Women’s sexual health: desire, arousal, and orgasms, navigating perimenopause, and enhancing satisfaction | Sally Greenwald, M.D., M.P.H.",
+    "The Peter Attia Drive"
+   ],
+   [
+    "WARNING: AI Voice Cloning and Virtual Kidnappings",
+    "Crime Junkie"
+   ],
+   [
+    "Unveiling the Hidden World of Telepathic Communication in a Silenced Community",
+    "The Telepathy Tapes"
    ]
   ],
   "how": "site parser",

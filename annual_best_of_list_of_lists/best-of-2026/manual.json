@@ -1670,5 +1670,216 @@
  },
  "Glide: 20 Best Albums of 2026": {
   "partial": "the page write-up names 10 albums before a separate honorable-mentions section"
+ },
+ "Album of the Year: Best Songs of 2026 Aggregate": {
+  "items": [
+   [
+    "Melatonin",
+    "Tinashe"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "Nicole Kidman",
+    "ADÉLA"
+   ],
+   [
+    "the cure",
+    "Olivia Rodrigo"
+   ],
+   [
+    "brand new chanel$",
+    "Slayyyter"
+   ],
+   [
+    "expectations",
+    "Olivia Rodrigo feat. Chappell Roan"
+   ],
+   [
+    "Where Is Gone?",
+    "Fontaines D.C., ROSALÍA"
+   ],
+   [
+    "blocking a scene you can't remember",
+    "PISS"
+   ],
+   [
+    "Fabienk",
+    "Angine de Poitrine"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "The Ballad of St Nick's Park",
+    "Jenny Sparks, 300skullsandcounting"
+   ],
+   [
+    "White Feather Hawk Tail Deer Hunter",
+    "Lana Del Rey"
+   ],
+   [
+    "idea 1",
+    "Kelela"
+   ],
+   [
+    "stupid song",
+    "Olivia Rodrigo"
+   ],
+   [
+    "The Peace",
+    "underscores"
+   ],
+   [
+    "Marianne",
+    "Fontaines D.C."
+   ],
+   [
+    "Born Again",
+    "Star Moles"
+   ],
+   [
+    "Stupid Bitches",
+    "Grace Ives"
+   ],
+   [
+    "soulless cycle",
+    "L'Rain"
+   ],
+   [
+    "BEAT UP CHANEL$",
+    "Slayyyter"
+   ],
+   [
+    "Spend Dat",
+    "Yung Miami"
+   ],
+   [
+    "Bring Your Love",
+    "Madonna, Sabrina Carpenter"
+   ],
+   [
+    "Bobby",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Wink Wink",
+    "Charli xcx"
+   ],
+   [
+    "Everything in the shade",
+    "Fine"
+   ],
+   [
+    "Warning",
+    "Cameron Winter"
+   ],
+   [
+    "Blow The Speaker .",
+    "fakemink"
+   ],
+   [
+    "Rock Music",
+    "Charli xcx"
+   ],
+   [
+    "Caught In A Jam",
+    "Portraits Of Tracy"
+   ],
+   [
+    "Después de ti",
+    "Greg Gonzalez, KAROL G"
+   ],
+   [
+    "Emperor XIII in Shades",
+    "Cameron Winter"
+   ],
+   [
+    "Talk to Me",
+    "Robyn"
+   ],
+   [
+    "DANCE...",
+    "Slayyyter"
+   ],
+   [
+    "Love Story",
+    "My New Band Believe"
+   ],
+   [
+    "One Stop",
+    "Aldous Harding"
+   ],
+   [
+    "STAMPEDE",
+    "Genesis Owusu"
+   ],
+   [
+    "STORM II",
+    "Yung Lean, GENER8ION"
+   ],
+   [
+    "SS26",
+    "Charli xcx"
+   ],
+   [
+    "Can't Get Over Losing You",
+    "The Avalanches feat. Portraits Of Tracy"
+   ],
+   [
+    "Molly In The Club",
+    "Sophia Stel"
+   ],
+   [
+    "We Were Never the Same",
+    "Converge"
+   ],
+   [
+    "Lucky Day",
+    "Ally Evenson"
+   ],
+   [
+    "Shattered",
+    "Jump Source"
+   ],
+   [
+    "Exalted Eagles",
+    "Protomartyr"
+   ],
+   [
+    "L.U.C.K.Y",
+    ""
+   ],
+   [
+    "Brutalist",
+    "Kim Petras"
+   ],
+   [
+    "Orange County",
+    "Gorillaz feat. Anoushka Shankar, Bizarrap, Kara Jackson"
+   ],
+   [
+    "Double Trio 2",
+    "By Storm"
+   ],
+   [
+    "She Knows Too Much",
+    "Thundercat, Mac Miller"
+   ],
+   [
+    "Risk It All",
+    "Bruno Mars"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "ELLE: The 25 Best TV Shows of 2026": {
+  "partial": "partial: the page title says 25 shows; the article HTML contains 20 show headings"
+ },
+ "Los Angeles Times: Best of 2026 (TV, movies, songs, art, books, comedy, theater)": {
+  "note": "items not retrievable: this hub links out to the separate Los Angeles Times lists (songs, albums, TV, fiction, nonfiction) and a theater essay; those lists are entered on their own"
  }
 }

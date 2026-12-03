@@ -22,7 +22,7 @@ Barnes & Noble: The Best Cookbooks of 2026,Cookbooks,Barnes & Noble,,https://www
 Waterstones: The Best Food & Drink Books of 2026,Cookbooks,Waterstones,,https://www.waterstones.com/blog/the-best-food-and-drink-books-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
 Goodreads Choice Awards 2026 – Nominees (voting open),Books,Goodreads,,https://www.goodreads.com/choiceawards/best-books-2026,HTTP 200 (curl)
 New York Times: 10 Best Books of 2026,Books,New York Times,2026-12-01,https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html,HTTP 403 to bot; page content confirmed via web fetch/search
-The New Yorker: The Best Books of 2026 So Far,Books,The New Yorker,,https://www.newyorker.com/best-books-2026,HTTP 200 (curl)
+The New Yorker: The Best Books of 2026,Books,The New Yorker,2026-12-02,https://www.newyorker.com/best-books-2026,HTTP 200 (curl)
 Esquire: The Best Books of 2026 (So Far),Books,Esquire,,https://www.esquire.com/entertainment/books/g73826787/best-new-books-2026/,HTTP 200 (curl)
 BBC Culture: 14 of the Best Books of 2026 So Far,Books,BBC,2026-08-26,https://www.bbc.com/culture/article/20260522-the-best-books-of-2026,HTTP 200 (curl)
 Book Riot: Best Graphic Novels and Comics of 2026,Comics & Graphic Novels,Book Riot,,https://bookriot.com/best-graphic-novels-and-comics-of-2026/,HTTP 200 (curl)
@@ -39,7 +39,7 @@ Stereogum: The 50 Best Albums of 2026,Albums,Stereogum,2026-12-01,https://stereo
 Consequence: The 50 Best Albums of 2026,Albums,Consequence,2026-12-01,https://consequence.net/list/50-best-albums-of-2026/,HTTP 200 (curl)
 Paste: The 50 Best Albums of 2026,Albums,Paste,2026-11-30,https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
 NPR/MPR: Best Albums of 2026 So Far,Albums,NPR (via WBUR),,https://www.wbur.org/npr/nx-s1-5875441/mpr-music-best-albums-of-2026-so-far,HTTP 200 (curl)
-Mojo: The Best Albums of 2026... So Far,Albums,Mojo,,https://www.mojo4music.com/articles/the-mojo-list/the-best-albums-of-2026-so-far/,HTTP 200 (curl)
+Mojo: The 50 Best Albums of 2026,Albums,Mojo,2026-12-03,https://www.mojo4music.com/articles/stories/best-albums-of-2026/,HTTP 200 (curl)
 Rolling Stone: Best Songs of 2026 So Far,Songs,Rolling Stone,,https://www.rollingstone.com/music/music-lists/best-songs-of-2026-so-far-1235571412/,HTTP 200 (curl)
 Billboard: 50 Best Songs of 2026 So Far,Songs,Billboard,,https://www.billboard.com/lists/best-songs-2026-so-far/,HTTP 200 (curl)
 iHeartRewind 2026: Top Artists & Songs of the Year,Songs,iHeartRadio,2026-11-12,https://www.iheart.com/content/2026-11-11-iheartrewind-2026-check-out-iheartradios-top-artists-songs-of-the-year/,HTTP 200 (curl)
@@ -56,7 +56,7 @@ Time Out: 39 Best TV Shows of 2026 (So Far),TV,Time Out,,https://www.timeout.com
 Empire: The Best TV Shows of 2026 (So Far),TV,Empire,,https://www.empireonline.com/tv/features/best-tv-2026/,HTTP 200 (curl)
 Variety: 20 Best Shows of 2026 (So Far),TV,Variety,,https://variety.com/lists/best-tv-shows-of-2026-so-far/,HTTP 200 (curl)
 IndieWire: Best TV Series of 2026 (So Far),TV,IndieWire,,https://www.indiewire.com/lists/best-tv-series-2026/,HTTP 200 (curl)
-Vulture: Best New TV Shows and Returning Series of 2026,TV,Vulture,,https://www.vulture.com/article/best-tv-shows-2026-series.html,HTTP 200 (curl)
+Vulture: The Best TV Shows of 2026,TV,Vulture,2026-12-01,https://www.vulture.com/article/best-tv-shows-2026-series.html,HTTP 200 (curl)
 Rolling Stone: Best TV Shows of 2026 So Far,TV,Rolling Stone,,https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-shows-of-2026-so-far-1235580429/,HTTP 200 (curl)
 Esquire: Best TV Shows of 2026 So Far,TV,Esquire,,https://www.esquire.com/entertainment/tv/a73820242/best-new-tv-shows-of-2026/,HTTP 200 (curl)
 The Guardian: The Best TV of 2026 So Far,TV,The Guardian,2026-06-08,https://www.theguardian.com/tv-and-radio/ng-interactive/2026/jun/08/the-best-tv-of-2026-so-far,HTTP 200 (curl)
@@ -196,3 +196,12 @@ Entertainment Weekly: The 10 Best TV Shows of 2026,TV,Entertainment Weekly,2026-
 Los Angeles Times: The Best TV Shows of 2026,TV,Los Angeles Times,2026-12-01,https://www.latimes.com/entertainment-arts/tv/story/2026-12-01/best-tv-shows-of-2026,HTTP 200 (curl)
 TIME: The 10 Best Video Games of 2026,Video Games,TIME,2026-12-01,https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/,HTTP 200 (curl)
 "Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks",Songs,Spotify,2026-12-02,https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/,HTTP 200 (curl)
+TIME: The 10 Best TV Shows of 2026,TV,TIME,2026-12-02,https://time.com/article/2026/12/02/the-10-best-tv-shows-of-2026/,HTTP 200 (curl)
+ELLE: The 25 Best TV Shows of 2026,TV,ELLE,2026-12-01,https://www.elle.com/culture/movies-tv/a74479950/best-new-tv-shows-of-2026/,HTTP 200 (curl)
+"IndieWire: Best New TV Series of 2026, Ranked (Top 20)",TV,IndieWire,2026-12-02,https://www.indiewire.com/lists/best-new-tv-series-2026-ranked-top-20/,HTTP 200 (curl)
+Album of the Year: Best Songs of 2026 Aggregate,Songs,AlbumOfTheYear.org,,https://www.albumoftheyear.org/songs/best/2026/,HTTP 403 to bot; page content confirmed via web fetch/search
+"Los Angeles Times: Best Songs of 2026, Ranked",Songs,Los Angeles Times,2026-12-02,https://www.latimes.com/entertainment-arts/music/list/best-songs-of-2026,HTTP 200 (curl)
+Stereogum: The 50 Best Songs of 2026,Songs,Stereogum,2026-12-02,https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review,HTTP 200 (curl)
+"Los Angeles Times: Best of 2026 (TV, movies, songs, art, books, comedy, theater)",Culture,Los Angeles Times,2026-12-02,https://www.latimes.com/entertainment-arts/story/2026-12-02/best-of-2026,HTTP 200 (curl)
+Qobuz: The Qobuz Guide to the Best of 2026,Music,Qobuz,2026-12-01,https://www.qobuz.com/us-en/magazine/story/2026/12/01/the-qobuz-guide-to-the-best-of-2026/,HTTP 200 (curl)
+Apple Podcasts: Top Shows of 2026,Podcasts,Apple Podcasts,2026-11,https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/,HTTP 200 (curl)
