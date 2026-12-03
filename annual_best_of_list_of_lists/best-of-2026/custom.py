@@ -109,8 +109,47 @@ def _(s,h,md):
                 title=slug[len(a)+1:] if slug.startswith(a) else slug
                 out.append((title.replace('-',' ').title(),art))
     return out
-@reg('Mojo: The Best Albums of 2026... So Far')
-def _(s,h,md): return [split_dash(t) for t in hs(s,'h2')+hs(s,'h3') if (' - ' in t or ' – ' in t) and ok(t)]
+@reg('Mojo: The 50 Best Albums of 2026')
+def _(s,h,md):
+    def take(n, title, nxt):
+        title=title.replace('\xa0',' ')
+        parts=re.split(r'\s+[–—-]\s+', title, maxsplit=1)
+        if len(parts)==2: return (C(parts[1]), C(parts[0]))
+        p=nxt.find_next('p') if nxt else None
+        pt=p.get_text(' ',strip=True) if p else ''
+        if pt and not pt.startswith('(') and len(pt)<80 and ' ' in pt and not pt.endswith('.'):
+            return (C(pt), C(title))
+        review=''
+        if nxt:
+            for p2 in nxt.find_all_next('p'):
+                tx=p2.get_text(' ',strip=True)
+                if len(tx)>80: review=tx; break
+        words=title.split()
+        for k in range(1, min(4, len(words))):
+            album=' '.join(words[-k:]); artist=' '.join(words[:-k])
+            if artist and review and re.search(r'\b'+re.escape(album)+r'\b', review):
+                return (C(album), C(artist))
+        return (C(title), '')
+    d={}
+    for h3 in s.find_all('h3'):
+        t=h3.get_text(' ',strip=True).replace('\xa0',' ')
+        if not re.fullmatch(r'\d+\.', t): continue
+        n=int(t[:-1])
+        if not 1<=n<=50: continue
+        nxt=h3.find_next('h3')
+        if not nxt: continue
+        title=nxt.get_text(' ',strip=True)
+        if re.fullmatch(r'\d+\.', title.replace('\xa0',' ')): continue
+        d[n]=take(n, title, nxt)
+    for strong in s.find_all('strong'):
+        t=strong.get_text(strip=True)
+        if not re.fullmatch(r'\d+\.', t): continue
+        n=int(t[:-1])
+        if n in d or not 1<=n<=50: continue
+        nxt=strong.find_next('h3')
+        if not nxt: continue
+        d[n]=take(n, nxt.get_text(' ',strip=True), nxt)
+    return [d[n] for n in sorted(d)] if len(d)>=45 else []
 @reg('iHeartRewind 2026: Top Artists & Songs of the Year')
 def _(s,h,md):
     i=md.find('Top Overall Songs'); seg=md[i:i+3000] if i>=0 else ''
@@ -123,7 +162,7 @@ def _(s,h,md):
     for m in re.finditer(r'^\*\*(.+?) - “(.+?)”\*\*',md,re.M): out.append((C(m.group(2)),C(m.group(1))))
     for m in re.finditer(r'^\*\*(.+?) -\*\* \*\*\*(.+?)\*\*\*',md,re.M): out.append((C(m.group(2))+' (album)',C(m.group(1))))
     return out
-@reg('Vulture: Best New Movies of 2026 (So Far)','Vulture: Best New TV Shows and Returning Series of 2026','Vulture: Best New Podcasts of 2026 (So Far)')
+@reg('Vulture: Best New Movies of 2026 (So Far)','Vulture: Best New Podcasts of 2026 (So Far)')
 def _(s,h,md):
     out=[]; L=md.splitlines()
     for k,l in enumerate(L):
@@ -837,7 +876,7 @@ def _(s,h,md):
         title=C(re.sub(r'<[^>]+>','', m.group(3)))
         d[int(m.group(1))]=(title, C(m.group(2)))
     return [d[n] for n in sorted(d, reverse=True)]
-@reg('Los Angeles Times: The 20 Best Albums of 2026')
+@reg('Los Angeles Times: The 20 Best Albums of 2026','Los Angeles Times: Best Songs of 2026, Ranked')
 def _(s,h,md):
     d={}
     for x in s.find_all('h2'):
@@ -869,3 +908,105 @@ def _(s,h,md):
 @reg('Sight & Sound: The 50 Best Films of 2026','Vanity Fair: The 17 Best Movies of 2026','Vanity Fair: The 20 Best TV Shows of 2026','Los Angeles Times: The Best TV Shows of 2026','TIME: The 10 Best Video Games of 2026','Los Angeles Times: The 21 Best Fiction Books of 2026','Los Angeles Times: The 21 Best Nonfiction Books of 2026','Mother Jones: The Books We Loved Most in 2026','Book Riot: Best Books of 2026')
 def _(s,h,md):
     return None
+@reg('TIME: The 10 Best TV Shows of 2026')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        m=re.match(r'^(\d+)\s*(?:\(tie\))?\.\s+(.+)$', t)
+        if not m or not 1<=int(m.group(1))<=10: continue
+        body=m.group(2)
+        parts=re.split(r'\s+and\s+', body)
+        if len(parts)==2 and all(re.search(r'\([^)]+\)$', p) for p in parts):
+            chunk=parts
+        else:
+            chunk=[body]
+        for p in chunk:
+            mm=re.match(r'^(.+?)\s+\(([^)]+)\)$', p)
+            if mm: out.append((C(mm.group(1)), C(mm.group(2))))
+    return out
+@reg('ELLE: The 25 Best TV Shows of 2026')
+def _(s,h,md):
+    out=[]
+    for x in s.find_all('h2'):
+        if x.get('data-fp-listicle-slide-item-title')!='true': continue
+        t=C(x.get_text(' ',strip=True))
+        if t and t not in ('Related Stories','You Might Also Like'): out.append((t,''))
+    return out
+@reg('IndieWire: Best New TV Series of 2026, Ranked (Top 20)')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        if ok(t) and len(t)<80 and not re.search(r'IndieWire|Newsletter|Most Popular|You may also', t):
+            out.append((t,''))
+    return uniq(out)
+@reg('Stereogum: The 50 Best Songs of 2026')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        m=re.match(r'^(.+?)\s+[–—-]\s+([“"‘\'])(.+?)\2\s*(.*)$', t)
+        if not m: continue
+        artist, title, rest=C(m.group(1)), C(m.group(3)), m.group(4) or ''
+        feat=re.match(r'^\((?:feat\.|ft\.)\s*([^)]+)\)', rest, re.I)
+        if feat: artist=C(artist+' feat. '+feat.group(1))
+        if title and artist: out.append((title, artist))
+    return out if len(out)>=40 else []
+@reg('Qobuz: The Qobuz Guide to the Best of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for el in root.find_all(['li','h2']):
+        if el.name=='h2' and 'playlist' in el.get_text(' ',strip=True).lower(): break
+        if el.name!='li' or 'item' not in (el.get('class') or []): continue
+        spans=el.select('span.custom-embed-element-title')
+        if len(spans)<2: continue
+        artist=C(spans[0].get_text(' ',strip=True)); title=C(spans[1].get_text(' ',strip=True))
+        if artist and title: out.append((title, artist))
+    return uniq(out)
+@reg('Apple Podcasts: Top Shows of 2026')
+def _(s,h,md):
+    want={'Top Shows','Top Video Shows','Top New Shows','Top Episodes','Top Series','Top Subscriber Shows','Most Followed Shows','Most Shared Shows','Most Shared Episodes'}
+    seen=set(); out=[]
+    for st in s.find_all('strong'):
+        name=C(st.get_text(' ',strip=True))
+        if name not in want: continue
+        ol=st.find_next_sibling('ol')
+        if not ol: continue
+        items=tuple(re.sub(r'\s+',' ',li.get_text(' ',strip=True)) for li in ol.find_all('li', recursive=False))
+        key=(name, items)
+        if key in seen or len(items)<5: continue
+        seen.add(key)
+        for it in items:
+            if 'Episode' in name:
+                m=re.match(r'^(.+?)\s+:\s+[“"]?(.+?)[”"]?$', it)
+                out.append((C(m.group(2)), C(m.group(1))) if m else (C(it), name))
+            else:
+                out.append((C(it), name))
+    return out
+@reg('Vulture: The Best TV Shows of 2026')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        m=re.match(r'^(?:\d+\.\s*)?\.?\s*(.+?)\s+\(([^)]+)\)\s*$', t)
+        if m and len(m.group(1))<90: out.append((C(re.sub(r'\s+,', ',', m.group(1))), C(m.group(2))))
+    return uniq(out)
+@reg('The New Yorker: The Best Books of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    mode=None; out=[]
+    for el in root.find_all(['h2','h3']):
+        t=C(el.get_text(' ',strip=True))
+        if el.name=='h2':
+            mode=t; continue
+        if mode not in ('The Essential Reads','Also Recommended') or not t: continue
+        author=''
+        for nxt in el.find_all_next():
+            if nxt.name in ('h2','h3'): break
+            tx=re.sub(r'\s+',' ', nxt.get_text(' ',strip=True))
+            m=re.match(r'^by (.+)$', tx)
+            if m and len(tx)<180:
+                author=re.sub(r'\s*\([^)]*\)\s*$','', m.group(1))
+                author=re.sub(r'\s*,?\s*translated\b.*','', author, flags=re.I)
+                author=C(re.sub(r'\s+,', ',', author).strip(' ,'))
+                break
+        out.append((t, author))
+    return uniq(out)
