@@ -8876,7 +8876,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **There Near** (Dinosaur Jr) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **THIS IS SPA TOWN!** — 2 lists: Pitchfork: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026
 - **Total Dive** (Brown Horse) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **Trying Times** — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Trying Times** (James) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **ULTIMATE LOVE FOREVER** (Lex Walton) — 2 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026
 - **Uuuuuuuu** (Picture) — 2 lists: Pitchfork: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026
 - **We Are Together Again** (Bonnie “Prince” Billy) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
