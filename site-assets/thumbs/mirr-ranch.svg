@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450">
+  <rect width="720" height="450" fill="#f8f5ed"/>
+  <rect width="720" height="241" fill="#19392f"/>
+  <text x="48" y="55" fill="#e3e9df" font-family="Georgia,serif" font-size="22">Mirr Ranch Group · Property Index</text>
+  <path d="M48 75H672" stroke="#8da79a" stroke-width="1" opacity=".6"/>
+  <text x="48" y="148" fill="#fffdf8" font-family="Georgia,serif" font-size="49">Land worth a</text>
+  <text x="48" y="204" fill="#fffdf8" font-family="Georgia,serif" font-size="49">closer look.</text>
+  <text x="48" y="287" fill="#254c3e" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">PORTFOLIO AT A GLANCE</text>
+  <path d="M48 310H672" stroke="#254c3e" stroke-width="2"/>
+  <text x="48" y="368" fill="#19392f" font-family="Georgia,serif" font-size="35">Ranches</text>
+  <text x="48" y="395" fill="#55625b" font-family="Arial,sans-serif" font-size="14">source-linked profiles</text>
+  <path d="M226 326V407" stroke="#d8ddd2" stroke-width="1"/>
+  <text x="253" y="350" fill="#55625b" font-family="Arial,sans-serif" font-size="14">Location</text>
+  <rect x="344" y="340" width="174" height="11" fill="#254c3e"/>
+  <text x="253" y="381" fill="#55625b" font-family="Arial,sans-serif" font-size="14">Price</text>
+  <rect x="344" y="371" width="92" height="11" fill="#254c3e"/>
+  <text x="253" y="412" fill="#55625b" font-family="Arial,sans-serif" font-size="14">Acreage</text>
+  <rect x="344" y="402" width="46" height="11" fill="#254c3e"/>
+</svg>

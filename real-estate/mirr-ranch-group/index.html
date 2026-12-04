@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Mirr Ranch Group — Property Index</title>
+  <meta name="description" content="A searchable, source-linked profile of Mirr Ranch Group's current ranch and land listings.">
+  <style>
+    :root { --ink:#1e2824; --muted:#55625b; --forest:#254c3e; --forest-deep:#19392f; --paper:#f8f5ed; --surface:#fffdf8; --line:#d8ddd2; --gold:#bd9a58; --focus:#98630f; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 "Segoe UI",Arial,sans-serif; }
+    ::selection { background:#d6e7d9; color:#122820; }
+    a { color:var(--forest-deep); text-underline-offset:3px; }
+    a:hover { color:#346e55; }
+    :focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+    .shell { width:min(100% - 48px, 1280px); margin-inline:auto; }
+    .mast { background:var(--forest-deep); color:#f7f5ed; overflow:hidden; position:relative; }
+    .mast::after { content:""; position:absolute; right:-10%; bottom:-65%; width:60%; aspect-ratio:1; border:1px solid #ffffff20; border-radius:50%; box-shadow:0 0 0 70px #ffffff08,0 0 0 140px #ffffff08,0 0 0 210px #ffffff06; pointer-events:none; }
+    .mast-inner { position:relative; z-index:1; padding:27px 0 64px; }
+    .topline { display:flex; justify-content:space-between; align-items:center; gap:24px; border-bottom:1px solid #ffffff30; padding-bottom:20px; }
+    .brand { font-family:Georgia,"Times New Roman",serif; font-size:1.15rem; letter-spacing:.02em; font-weight:700; }
+    .topline a { color:#f7f5ed; font-size:.88rem; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(2.8rem,6.2vw,5.5rem); line-height:1.04; letter-spacing:-.025em; max-width:11ch; margin:65px 0 24px; font-weight:400; text-wrap:balance; }
+    .intro { max-width:67ch; font-size:1.1rem; line-height:1.65; color:#e6ece6; margin-bottom:34px; }
+    .meta { display:flex; flex-wrap:wrap; gap:10px 27px; font-size:.89rem; color:#e0e9dd; }
+    .meta strong { color:white; font-weight:650; }
+    .main { padding-top:40px; padding-bottom:70px; }
+    .stats { margin-bottom:49px; }
+    .stats-heading { display:flex; justify-content:space-between; align-items:end; gap:20px; margin-bottom:20px; }
+    .stats-heading p { color:var(--muted); font-size:.85rem; margin:0 0 3px; }
+    .stat-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:2px solid var(--forest); border-bottom:1px solid var(--line); }
+    .stat { padding:20px 18px 22px 0; }
+    .stat + .stat { border-left:1px solid var(--line); padding-left:19px; }
+    .stat-value { display:block; font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.7rem,3.2vw,2.65rem); line-height:1.1; letter-spacing:-.025em; color:var(--forest-deep); font-variant-numeric:tabular-nums; white-space:nowrap; }
+    .stat-label { display:block; color:var(--muted); font-size:.84rem; line-height:1.35; margin-top:7px; }
+    .stats-subnote { color:var(--muted); font-size:.84rem; line-height:1.5; margin:11px 0 0; }
+    .chart-grid { display:grid; grid-template-columns:1fr 1fr; gap:42px; margin-top:29px; }
+    .chart-group h3 { font-family:Georgia,"Times New Roman",serif; font-size:1.35rem; font-weight:400; margin:0 0 13px; }
+    .bars { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+    .bars li { display:grid; grid-template-columns:110px minmax(0,1fr) 28px; align-items:center; gap:12px; font-size:.83rem; }
+    .bar-label { white-space:nowrap; }
+    .bar-track { display:block; height:10px; background:#e5e9df; overflow:hidden; }
+    .bar-fill { display:block; height:100%; width:var(--bar-width); background:var(--forest); }
+    .bar-count { font-variant-numeric:tabular-nums; text-align:right; font-weight:700; color:var(--forest-deep); }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:20px; }
+    h2 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.8rem,3vw,2.5rem); font-weight:400; letter-spacing:-.02em; margin-bottom:0; }
+    .count { color:var(--muted); font-variant-numeric:tabular-nums; margin:0 0 3px; }
+    .controls { display:grid; grid-template-columns:minmax(220px,1fr) 190px 190px; gap:12px; padding:18px; background:#e9eee7; border-radius:15px; margin-bottom:17px; }
+    label { display:block; color:var(--forest-deep); font-size:.76rem; text-transform:uppercase; letter-spacing:.08em; font-weight:750; margin-bottom:5px; }
+    input,select { width:100%; min-height:44px; border:1px solid #b7c4b7; border-radius:7px; background:var(--surface); color:var(--ink); padding:9px 12px; font:inherit; caret-color:var(--forest); }
+    input::placeholder { color:#68766d; opacity:1; }
+    .result-note { min-height:26px; color:var(--muted); font-size:.86rem; margin:0 0 12px; }
+    .list { display:grid; gap:12px; }
+    .property { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(135px,.5fr) minmax(145px,.5fr); gap:18px 26px; padding:25px 28px; background:var(--surface); border:1px solid var(--line); border-radius:13px; box-shadow:0 4px 18px #152b1e0a; transition:box-shadow .25s cubic-bezier(.2,.8,.2,1), transform .25s cubic-bezier(.2,.8,.2,1); }
+    .property:hover { box-shadow:0 12px 30px #152b1e17; transform:translateY(-2px); }
+    .region { color:var(--forest); font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; font-weight:800; margin-bottom:8px; }
+    h3 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.35rem,2.4vw,1.75rem); line-height:1.18; letter-spacing:-.015em; margin-bottom:6px; font-weight:400; }
+    .place { color:var(--muted); font-size:.9rem; margin-bottom:12px; }
+    .summary { max-width:75ch; margin-bottom:11px; color:#36443b; }
+    .listing-link { font-weight:700; font-size:.88rem; text-decoration-thickness:1px; }
+    .figure { align-self:start; border-left:1px solid var(--line); padding-left:18px; }
+    .figure-label { color:var(--muted); font-size:.75rem; text-transform:uppercase; letter-spacing:.08em; font-weight:750; margin-bottom:6px; }
+    .figure-value { font-size:1.08rem; font-weight:700; line-height:1.35; font-variant-numeric:tabular-nums; }
+    .figure-detail { color:var(--muted); font-size:.83rem; line-height:1.4; margin-top:4px; }
+    .empty { padding:38px; text-align:center; border:1px dashed #acbbaa; border-radius:13px; color:var(--muted); }
+    .empty strong { display:block; color:var(--ink); font-size:1.15rem; margin-bottom:6px; }
+    .notes { margin-top:35px; padding:23px 26px; border-top:2px solid var(--forest); background:#eef0e8; color:#3e4c42; font-size:.9rem; }
+    .notes h2 { font-size:1.38rem; margin-bottom:9px; }
+    .notes p:last-child { margin-bottom:0; }
+    footer { border-top:1px solid var(--line); padding:27px 0 40px; color:var(--muted); font-size:.82rem; }
+    @media (max-width:800px) { .stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; padding-left:0; border-top:1px solid var(--line); } .stat:nth-child(4) { border-top:1px solid var(--line); } .chart-grid { gap:25px; } .controls { grid-template-columns:1fr 1fr; } .controls .search { grid-column:1/-1; } .property { grid-template-columns:1fr 1fr; } .property-main { grid-column:1/-1; } }
+    @media (max-width:550px) { .shell { width:min(100% - 30px,1280px); } .mast-inner { padding-bottom:43px; } h1 { margin-top:43px; } .topline { align-items:flex-start; } .topline a { text-align:right; } .main { padding-top:30px; } .stats { margin-bottom:39px; } .stats-heading { align-items:start; } .stats-heading p { text-align:right; } .stat { padding:14px 8px 15px 0; } .stat + .stat { padding-left:12px; } .stat:nth-child(3) { padding-left:0; } .stat-value { font-size:clamp(1.4rem,7vw,2rem); } .stat-label { font-size:.78rem; } .chart-grid { grid-template-columns:1fr; gap:27px; } .section-head { align-items:start; } .controls { grid-template-columns:1fr; padding:14px; } .controls .search { grid-column:auto; } .property { padding:21px; gap:19px 10px; } .figure { padding-left:12px; } .figure-value { font-size:.95rem; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .property { transition:none; } .property:hover { transform:none; } }
+    @media print { body { background:white; font-size:11pt; } .shell { width:100%; } .mast { color:var(--ink); background:white; } .mast::after,.topline a,.controls { display:none; } .mast-inner { padding:0 0 20px; } .topline { border-color:#aaa; } h1 { margin:25px 0 10px; font-size:36pt; } .intro,.meta { color:var(--ink); } .stats,.chart-group { break-inside:avoid; } .property { box-shadow:none; break-inside:avoid; padding:14px 0; border:0; border-bottom:1px solid #aaa; border-radius:0; } .property:hover { box-shadow:none; transform:none; } .main { padding-top:12px; } .notes { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <div class="topline"><div class="brand">Mirr Ranch Group · Property Index</div><a href="https://www.mirrranchgroup.com/ranches-for-sale/" target="_blank" rel="noopener noreferrer">Explore the source site ↗</a></div>
+      <h1>Land worth a closer look.</h1>
+      <p class="intro">A working index of Mirr Ranch Group’s advertised ranch, farm, and land listings. Browse the entire portfolio, compare headline figures, and follow each profile to its source listing.</p>
+      <div class="meta"><span><strong id="total-count">44</strong> property profiles</span><span>Last reviewed <strong>December 1, 2026</strong></span><span>Prices shown in USD</span></div>
+    </div>
+  </header>
+  <main class="shell main">
+    <section class="stats" aria-labelledby="statistics-heading">
+      <div class="stats-heading"><h2 id="statistics-heading">Portfolio at a glance</h2><p>All advertised listings</p></div>
+      <div class="stat-grid">
+        <div class="stat"><strong class="stat-value" id="stat-listings">—</strong><span class="stat-label">Listings profiled</span></div>
+        <div class="stat"><strong class="stat-value" id="stat-priced">—</strong><span class="stat-label">With a public asking price</span></div>
+        <div class="stat"><strong class="stat-value" id="stat-deeded">—</strong><span class="stat-label">With disclosed deeded acreage</span></div>
+        <div class="stat"><strong class="stat-value" id="stat-ratio">—</strong><span class="stat-label">With price and deeded acreage</span></div>
+      </div>
+      <p class="stats-subnote" id="stats-subnote"></p>
+      <div class="chart-grid">
+        <div class="chart-group"><h3>Listings by location</h3><ul class="bars" id="location-bars" aria-label="Number of listings by location"></ul></div>
+        <div class="chart-group"><h3>Asking-price bands</h3><ul class="bars" id="price-bars" aria-label="Number of listings by asking-price band"></ul></div>
+        <div class="chart-group"><h3 id="acreage-heading">Deeded-acreage bands</h3><ul class="bars" id="acreage-bars" aria-labelledby="acreage-heading"></ul></div>
+        <div class="chart-group"><h3 id="ratio-heading">Ask per deeded acre</h3><ul class="bars" id="ratio-bars" aria-labelledby="ratio-heading"></ul></div>
+      </div>
+    </section>
+    <div class="section-head"><h2>Current listings</h2><p class="count" id="visible-count" aria-live="polite">44 shown</p></div>
+    <div class="controls" role="search" aria-label="Filter properties">
+      <div class="search"><label for="search">Search properties</label><input id="search" type="search" placeholder="Name, location, creek, hunting…" autocomplete="off"></div>
+      <div><label for="region">Location</label><select id="region"><option value="all">All locations</option></select></div>
+      <div><label for="sort">Sort by</label><select id="sort"><option value="region">Location, then name</option><option value="name">Property name</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></div>
+    </div>
+    <p class="result-note" id="result-note">Asking prices and acreage reflect the advertised listing; see source for the latest details.</p>
+    <div class="list" id="list"></div>
+    <section class="notes" aria-labelledby="reading-notes">
+      <h2 id="reading-notes">Reading the figures</h2>
+      <p>“Deeded” identifies land owned outright; “total” may include leased or otherwise controlled acreage. Elk Creek entries refer to individual home sites within a roughly 15,000-acre shared ranch, and the Torres del Paine entry offers small parcels within a larger reserve. Shared ranch or reserve acreage is not the parcel size. Figures are approximate and should be confirmed with the listing broker.</p>
+      <p>This independent research index is based on <a href="https://www.mirrranchgroup.com/ranches-for-sale/" target="_blank" rel="noopener noreferrer">Mirr Ranch Group’s listings</a> and individual property pages. It is not an official Mirr Ranch Group publication.</p>
+    </section>
+  </main>
+  <footer><div class="shell">Prepared as a browsable research reference · Source: Mirr Ranch Group · Reviewed December 1, 2026</div></footer>
+  <script>
+    const properties = [
+      {name:"Beracah Ranch",place:"Durango, Colorado",region:"Colorado",price:3000000,acres:"273 deeded acres",summary:"Working ranch with roughly half a mile of Dry Creek, hay and grazing land, two homes, barns, and horse and cattle facilities.",slug:"beracah-ranch"},
+      {name:"Bonito Canyon Ranch",place:"Stonewall, Colorado",region:"Colorado",price:6900000,acres:"566 deeded acres",summary:"An off-grid log home sits among meadows and timber in an area marketed for elk and mule deer hunting (GMU 851).",slug:"bonito-canyon-ranch"},
+      {name:"Canyon River Ranch",place:"La Jara, Colorado",region:"Colorado",price:3200000,acres:"434 deeded acres",summary:"More than a mile of both banks of the Alamosa River, with a yurt residence, shop, and access to surrounding public land.",slug:"canyon-river-ranch"},
+      {name:"Colorado Headwaters Ranch",place:"Grand Lake, Colorado",region:"Colorado",price:3350000,acres:"68 deeded acres",summary:"Nearly 2,000 feet of Colorado River frontage, a five-acre lake, two building sites, and neighboring federal land.",slug:"colorado-headwaters-ranch"},
+      {name:"Confluence at ECR",place:"Meeker, Colorado",region:"Colorado",price:3100000,acres:"Individual shared-ranch site",detail:"Within a ~15,000-acre ranch",summary:"Vacant Elk Creek Ranch home site with White River and pond frontage, plus access to the ranch’s shared amenities.",slug:"confluence-at-ecr"},
+      {name:"Elizabeth Creek Ranch",place:"Elizabeth, Colorado",region:"Colorado",price:9500000,acres:"957 deeded acres",summary:"About two miles of Running Creek, roughly 190 acres of hay ground, four residences, and associated water rights.",slug:"elizabeth-creek-ranch"},
+      {name:"Evans Ridge Ranch",place:"Evergreen, Colorado",region:"Colorado",price:5400000,acres:"643 total acres",summary:"Corral Creek, a cabin and barn, and a conservation easement that allows three additional residences within defined areas.",slug:"evans-ridge-ranch"},
+      {name:"Ghost Rider Ranch",place:"Larkspur, Colorado",region:"Colorado",price:22000000,acres:"458 deeded acres",summary:"Equestrian estate with main and guest residences, indoor and outdoor riding arenas, and a conservation easement.",slug:"ghost-rider-ranch"},
+      {name:"Huntsman Ranch",place:"Somerset, Colorado",region:"Colorado",price:3950000,acres:"320 deeded acres",summary:"Off-grid retreat bordered by national forest on three sides, with a five-bedroom lodge and guest cabins.",slug:"huntsman-ranch"},
+      {name:"Karagas Lodge",place:"Granby, Colorado",region:"Colorado",price:1325000,acres:"20 total acres",summary:"Multi-unit lodge with nine bedrooms near Granby and Winter Park, positioned for recreation or hospitality use.",slug:"karagas-lodge"},
+      {name:"Knapp Ranch",place:"Edwards, Colorado",region:"Colorado",price:59900000,acres:"277 deeded acres",summary:"Large mountain estate near Vail and Beaver Creek, with approximately 17,261 square feet of improvements across its compound.",slug:"knapp-ranch"},
+      {name:"Liberty Ranch",place:"Sedalia, Colorado",region:"Colorado",price:5500000,acres:"111 deeded acres",summary:"Furnished log home of roughly 7,500 square feet, caretaker accommodation, hay ground, and proximity to Pike National Forest.",slug:"liberty-ranch"},
+      {name:"Minnesota Creek Retreat",place:"Paonia, Colorado",region:"Colorado",price:3995000,acres:"160 deeded acres",summary:"More than a mile of Minnesota Creek, roughly 20 irrigated acres, an off-grid log home and cabin, and public-land access.",slug:"minnesota-creek-retreat"},
+      {name:"Reeder Creek Ranch",place:"Kremmling, Colorado",region:"Colorado",price:34000000,acres:"5,566 deeded acres",summary:"Colorado River frontage, more than four miles of Reeder Creek, irrigated ground, and a partial conservation easement.",slug:"reeder-creek-ranch"},
+      {name:"Roxborough Reserve",place:"Sedalia, Colorado",region:"Colorado",price:1775000,acres:"27 deeded acres",summary:"Vacant land with a well and two potential home sites, bordered by protected open space near Roxborough State Park.",slug:"roxborough-reserve"},
+      {name:"Shawnee Anglers Retreat",place:"Shawnee, Colorado",region:"Colorado",price:1350000,acres:"39 deeded acres",summary:"Fishing-oriented holding with access to the North Fork South Platte River, public land, a barn, and a well.",slug:"shawnee-anglers-retreat"},
+      {name:"Stream View at ECR",place:"Meeker, Colorado",region:"Colorado",price:2100000,acres:"Individual shared-ranch site",detail:"Within a ~15,000-acre ranch",summary:"Vacant Elk Creek Ranch site near the White River’s Buckles Beat, with access to the shared club and amenities.",slug:"stream-view-at-ecr"},
+      {name:"Taylor River Lodge",place:"Almont, Colorado",region:"Colorado",price:19950000,acres:"8 total acres",summary:"Operating hospitality retreat on the Taylor River with a main lodge, six cabins, two homes, and wellness facilities.",slug:"taylor-river-lodge"},
+      {name:"Upper Bear Headwaters Ranch",place:"Evergreen, Colorado",region:"Colorado",price:5900000,acres:"844 total acres",summary:"About 1.5 miles of Vance Creek, irrigated meadows, and three defined building envelopes under a conservation easement.",slug:"upper-bear-headwaters-ranch"},
+      {name:"The Gates at Stonegate",place:"Saratoga, Wyoming",region:"Wyoming",price:8500000,acres:"35 deeded acres",summary:"Remodeled and furnished estate with a hay meadow and more than 17,000 acres of adjoining BLM land.",slug:"the-gates-at-stonegate"},
+      {name:"Bear Creek Ranch",place:"Laramie area, Wyoming",region:"Wyoming",price:5950000,acres:"2,390 deeded acres",summary:"More than two miles of Sybille Creek and 3.5 miles of Bear Creek, irrigation, and an associated BLM grazing lease.",slug:"bear-creek-ranch"},
+      {name:"Mountain Sheep Meadows",place:"Garrett, Wyoming",region:"Wyoming",price:950000,acres:"160 deeded acres",summary:"Cabin property with live water and access to surrounding public land in the Laramie Mountains.",slug:"mountain-sheep-meadows"},
+      {name:"Big Red Creek Ranch",place:"Casper, Wyoming",region:"Wyoming",price:3500000,acres:"8,940 total acres",detail:"About 943 deeded acres; remainder leased",summary:"Seasonal cattle ranch on Casper Mountain with grazing for about 440 cow/calf pairs, a new hangar, barn and corrals, and BLM and state leases.",slug:"big-red-creek-ranch"},
+      {name:"Upper Big Red Creek Ranch",place:"Casper, Wyoming",region:"Wyoming",price:2950000,acres:"520 deeded acres",summary:"Unimproved Muddy Mountain property along Big Red Creek with highway access, hunting potential, and no conservation easement.",slug:"upper-big-red-creek-ranch"},
+      {name:"Fish Creek Camp Haven",place:"Wheatland area, Wyoming",region:"Wyoming",price:900000,acres:"160 deeded acres",summary:"Medicine Bow National Forest setting with a remodeled residence, lodge or shop building, and recreation access.",slug:"fish-creek-camp-haven"},
+      {name:"Sunbreak Basin Ranch",place:"Saratoga, Wyoming",region:"Wyoming",price:3950000,acres:"2,979 total acres",detail:"About 779 deeded acres",summary:"Working and recreational holding with roughly three miles of creeks, forest access, and grazing ground.",slug:"sunbreak-basin-ranch"},
+      {name:"Thieves’ Den Ranch",place:"Casper, Wyoming",region:"Wyoming",price:8950000,acres:"8,481 total acres",detail:"About 3,040 deeded acres",summary:"Cattle and recreation ranch with a 2021 home, Bates Creek, working facilities, and a hangar and airstrip.",slug:"thieves-den-ranch"},
+      {name:"Fremont Valley Farm",place:"Riverton, Wyoming",region:"Wyoming",price:2800000,acres:"250 total acres",summary:"Irrigated farm with more than half a mile of Wind River frontage and a roughly 16,000-square-foot equestrian center.",slug:"fremont-valley-farm"},
+      {name:"Wild Horse Basin Ranch",place:"Casper, Wyoming",region:"Wyoming",price:45000000,acres:"92,351 total acres",detail:"About 31,893 deeded acres",summary:"Large cattle operation with leased range, five creeks, more than 50 ponds, and advertised capacity for about 1,000 head.",slug:"wild-horse-basin-ranch"},
+      {name:"Henrys Lake Ranch",place:"Island Park, Idaho",region:"Idaho",price:9750000,acres:"629 deeded acres",summary:"Irrigated land near Henrys Lake with roughly 500 irrigated acres, historic surface-water rights, and potential home sites.",slug:"henrys-lake-ranch"},
+      {name:"Cooper Ranch",place:"Albion, Idaho",region:"Idaho",price:1990000,acres:"100 total acres",detail:"Includes about 80 leased BLM acres",summary:"Fenced grazing property with irrigation and stock water plus an associated BLM lease.",slug:"cooper-ranch"},
+      {name:"Six-S Ranch",place:"Albion, Idaho",region:"Idaho",price:16400000,acres:"3,280 deeded acres",summary:"Livestock and recreation ranch with streams, springs, stock water, and roughly nine miles of national-forest boundary.",slug:"six-s"},
+      {name:"North Canyon Ranch",place:"Fillmore, Utah",region:"Utah",price:4950000,acres:"1,300 deeded acres",summary:"Home and irrigated pasture below the Pahvant Mountains, supported by priority water rights.",slug:"north-canyon-ranch"},
+      {name:"T 7 Ranch",place:"Oakley, Utah",region:"Utah",price:22500000,acres:"517 deeded acres",summary:"Multigenerational ranch with about 150 irrigated pasture acres and water rights dating to the 1870s.",slug:"t-7-ranch"},
+      {name:"Flying T Ranch",place:"Moroni, Utah",region:"Utah",price:11750000,acres:"811 deeded acres",summary:"Sanpitch River frontage, pasture, a geothermal well, and potential development opportunities subject to approvals.",slug:"flying-t-ranch"},
+      {name:"Happy Trails 2 U Ranch",place:"New Harmony, Utah",region:"Utah",price:2650000,acres:"50 deeded acres",summary:"Residence, barn, fenced pasture, pond, and RV pads near southern Utah recreation areas.",slug:"happy-trails-2-u-ranch"},
+      {name:"East Canyon Ranch",place:"Porterville, Utah",region:"Utah",price:19950000,acres:"5,052 total acres",summary:"Cattle and hunting ranch with springs, streams, ponds, and planned home sites.",slug:"east-canyon-ranch"},
+      {name:"Cinco Verde Ranch",place:"Medina County, Texas",region:"Texas",price:21517750,acres:"1,411 deeded acres",summary:"Hill Country ranch with 2.25 miles of West Verde Creek, spring-fed water, stocked lakes, residences and working improvements beside Hill Country State Natural Area.",slug:"cinco-verde-ranch"},
+      {name:"Allison Menard Ranch",place:"Menard County, Texas",region:"Texas",price:15795000,acres:"5,400 deeded acres",summary:"Mixed cattle and hunting ranch divided into six pastures, with six wells, oak savanna habitat, an older headquarters and a historic rock barn.",slug:"allison-menard-ranch"},
+      {name:"Caldwell Ranch",place:"Jeff Davis County, Texas",region:"Texas",price:null,acres:"29,294 deeded acres",summary:"Davis Mountains ranch with lodging and operating improvements, developed water, and wildlife habitat; price on request.",slug:"caldwell-ranch"},
+      {name:"Koehn Ranch and Farm",place:"Culberson County, Texas",region:"Texas",price:38000000,acres:"11,893 deeded acres",summary:"Irrigated farm and ranch with water rights, pecan production, wells, and an airstrip.",slug:"koehn-ranch-and-farm"},
+      {name:"Eagle and Carrizo Mountain Ranches",place:"Hudspeth County, Texas",region:"Texas",price:null,acres:"77,261 total acres",summary:"Two large mountain ranches with wildlife habitat, livestock water, and Rio Grande frontage; price on request.",slug:"eagle-and-carrizo-mountain-ranches"},
+      {name:"Finca Cerrito",place:"San Rafael, Argentina",region:"Argentina",price:700000,acres:"270 deeded acres",summary:"Irrigated agricultural property planted in garlic and olives, with former vineyard ground and cattle facilities.",slug:"finca-cerrito"},
+      {name:"The Parcels at Torres del Paine Conservation Reserve",place:"Puerto Natales, Chile",region:"Chile",price:1000000,acres:"Individual 3–5 acre parcels",detail:"Within a ~14,800-acre reserve",summary:"Small home sites in a conservation reserve with membership and access to shared facilities near Torres del Paine.",slug:"parcels-torres-del-paine-conservation-reserve"}
+    ];
+    const list = document.querySelector('#list');
+    const search = document.querySelector('#search');
+    const region = document.querySelector('#region');
+    const sort = document.querySelector('#sort');
+    const count = document.querySelector('#visible-count');
+    const note = document.querySelector('#result-note');
+    const regionOrder = ['Colorado','Wyoming','Idaho','Utah','Texas','Argentina','Chile'];
+    const money = value => value == null ? 'Price on request' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(value);
+    function el(tag, className, content) { const node=document.createElement(tag); if(className)node.className=className; if(content != null)node.textContent=content; return node; }
+    function makeBars(target, rows) {
+      const peak=Math.max(...rows.map(row=>row.count),1);
+      target.replaceChildren(...rows.map(row=>{
+        const item=el('li');
+        const track=el('span','bar-track');
+        const fill=el('span','bar-fill');
+        fill.style.setProperty('--bar-width',Math.max(row.count/peak*100,0)+'%');
+        track.append(fill);
+        item.append(el('span','bar-label',row.label),track,el('span','bar-count',row.count));
+        return item;
+      }));
+    }
+    function renderStatistics() {
+      const prices=properties.map(p=>p.price).filter(Number.isFinite).sort((a,b)=>a-b);
+      const acreageFor=p=>{const match=(p.acres+' '+(p.detail||'')).match(/([\d,]+)\s+deeded acres/i);return match?Number(match[1].replaceAll(',','')):null;};
+      const deeded=properties.map(acreageFor).filter(Number.isFinite);
+      const ratios=properties.map(p=>{const acres=acreageFor(p);return acres&&Number.isFinite(p.price)?p.price/acres:null;}).filter(Number.isFinite);
+      document.querySelector('#stat-listings').textContent=properties.length;
+      document.querySelector('#stat-priced').textContent=prices.length;
+      document.querySelector('#stat-deeded').textContent=deeded.length;
+      document.querySelector('#stat-ratio').textContent=ratios.length;
+      document.querySelector('#stats-subnote').textContent=`${properties.length-prices.length} listings show price on request. Acreage charts use only listings with stated deeded acreage. “Ask per deeded acre” is advertised price divided by deeded acres; it does not isolate land value or adjust for buildings, water rights, and other assets.`;
+      makeBars(document.querySelector('#location-bars'),regionOrder.map(label=>({label,count:properties.filter(p=>p.region===label).length})).filter(row=>row.count));
+      const bands=[
+        {label:'Under $1M',count:prices.filter(price=>price<1000000).length},
+        {label:'$1M–$2.5M',count:prices.filter(price=>price>=1000000&&price<2500000).length},
+        {label:'$2.5M–$5M',count:prices.filter(price=>price>=2500000&&price<5000000).length},
+        {label:'$5M–$10M',count:prices.filter(price=>price>=5000000&&price<10000000).length},
+        {label:'$10M–$25M',count:prices.filter(price=>price>=10000000&&price<25000000).length},
+        {label:'$25M+',count:prices.filter(price=>price>=25000000).length},
+        {label:'On request',count:properties.length-prices.length}
+      ];
+      makeBars(document.querySelector('#price-bars'),bands);
+      makeBars(document.querySelector('#acreage-bars'),[
+        {label:'Under 100',count:deeded.filter(acres=>acres<100).length},
+        {label:'100–499',count:deeded.filter(acres=>acres>=100&&acres<500).length},
+        {label:'500–1,999',count:deeded.filter(acres=>acres>=500&&acres<2000).length},
+        {label:'2,000–9,999',count:deeded.filter(acres=>acres>=2000&&acres<10000).length},
+        {label:'10,000+',count:deeded.filter(acres=>acres>=10000).length}
+      ]);
+      makeBars(document.querySelector('#ratio-bars'),[
+        {label:'Under $5K',count:ratios.filter(ratio=>ratio<5000).length},
+        {label:'$5K–$10K',count:ratios.filter(ratio=>ratio>=5000&&ratio<10000).length},
+        {label:'$10K–$25K',count:ratios.filter(ratio=>ratio>=10000&&ratio<25000).length},
+        {label:'$25K–$50K',count:ratios.filter(ratio=>ratio>=25000&&ratio<50000).length},
+        {label:'$50K+',count:ratios.filter(ratio=>ratio>=50000).length}
+      ]);
+    }
+    function makeProperty(p) {
+      const card=el('article','property');
+      const main=el('div','property-main');
+      main.append(el('div','region',p.region),el('h3','',p.name),el('p','place',p.place),el('p','summary',p.summary));
+      const link=el('a','listing-link','View source listing ↗'); link.href='https://www.mirrranchgroup.com/ranches/'+p.slug+'/'; link.target='_blank'; link.rel='noopener noreferrer'; link.setAttribute('aria-label','View source listing for '+p.name); main.append(link);
+      const acres=el('div','figure'); acres.append(el('div','figure-label','Acreage'),el('div','figure-value',p.acres)); if(p.detail)acres.append(el('div','figure-detail',p.detail));
+      const price=el('div','figure'); price.append(el('div','figure-label','Asking price'),el('div','figure-value',money(p.price)));
+      card.append(main,acres,price); return card;
+    }
+    function render() {
+      const q=search.value.trim().toLocaleLowerCase(); const r=region.value;
+      const shown=properties.filter(p=>(r==='all'||p.region===r)&&(!q||[p.name,p.place,p.region,p.summary,p.acres,p.detail||''].join(' ').toLocaleLowerCase().includes(q)));
+      shown.sort((a,b)=>{ switch(sort.value){ case 'name': return a.name.localeCompare(b.name); case 'price-asc': return (a.price??Infinity)-(b.price??Infinity)||a.name.localeCompare(b.name); case 'price-desc': return (b.price??-1)-(a.price??-1)||a.name.localeCompare(b.name); default: return regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region)||a.name.localeCompare(b.name); } });
+      list.replaceChildren(...shown.map(makeProperty));
+      if(!shown.length) { const empty=el('div','empty'); empty.append(el('strong','','No properties found'),el('span','','Try a different search or location.')); list.append(empty); }
+      count.textContent=shown.length+' of '+properties.length+' shown';
+      note.textContent=shown.length===properties.length?'Asking prices and acreage reflect the advertised listing; see source for the latest details.':`Showing ${shown.length} matching ${shown.length===1?'property':'properties'}.`;
+    }
+    regionOrder.forEach(name=>{ if(properties.some(p=>p.region===name)){ const option=el('option','',name); option.value=name; region.append(option); } });
+    document.querySelector('#total-count').textContent=properties.length;
+    [search,region,sort].forEach(control=>control.addEventListener(control===search?'input':'change',render));
+    renderStatistics();
+    render();
+  </script>
+</body>
+</html>

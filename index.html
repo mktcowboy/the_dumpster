@@ -191,6 +191,8 @@ const PAGES = [
   // Real estate
   { g: "estate", t: "Texas Triangle land", thumb: "texas", href: "real-estate/texas-triangle/texas-triangle-land.html",
     d: "16,048 parcels of 5+ acres inside the Dallas, San Antonio, Houston triangle and its 50-mile ring." },
+  { g: "estate", t: "Mirr Ranch Group property index", thumb: "mirr-ranch.svg", href: "real-estate/mirr-ranch-group/",
+    d: "Independent, source-linked profiles of 44 advertised ranch and land listings, with location, asking-price, acreage, and price-per-acre distributions. Reviewed December 1, 2026." },
 
   // Business & infrastructure
   { g: "biz", t: "Data center deals", thumb: "datacenters", href: "biz-other/data-center-deals/data-center-deals-all.html",
@@ -283,10 +285,11 @@ function renderChips() {
 
 function card(p) {
   const c = GROUPS[p.g].c;
+  const thumbSrc = `site-assets/thumbs/${p.thumb}${p.thumb.endsWith(".svg") ? "" : ".webp"}`;
   const extras = p.x ? `<div class="extras">${p.x.map(([l, h]) => `<a href="${h}">${esc(l)}</a>`).join("")}</div>` : "";
   const note = p.note ? `<span class="note">${esc(p.note)}</span>` : "";
   return `<article class="card" style="--c:${c}">
-    <div class="thumb"><img src="site-assets/thumbs/${p.thumb}.webp" alt="" loading="lazy" width="720" height="450"></div>
+    <div class="thumb"><img src="${thumbSrc}" alt="" loading="lazy" width="720" height="450"></div>
     <div class="body">
       <span class="tag">${esc(GROUPS[p.g].name)}</span>
       <h3><a href="${p.href}">${esc(p.t)}</a></h3>
