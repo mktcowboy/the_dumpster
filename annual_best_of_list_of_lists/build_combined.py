@@ -64,9 +64,8 @@ TAGS = [
 PENDING_2026 = [
     ['Books', 'Washington Post 10 Best, New Yorker and Guardian year-end lists; Goodreads Choice winners on Dec 3 (nominees only so far).'],
     ['Albums', 'Billboard and NPR editorial year-end lists; Apple Music year-end.'],
-    ['Songs', 'Rolling Stone year-end song list.'],
     ['Movies', 'TIME, Variety, Guardian and AV Club year-end lists.'],
-    ['TV', 'TIME, NYT, Variety, IndieWire, Vulture, Rolling Stone and Guardian year-end lists.'],
+    ['TV', 'NYT and Guardian year-end lists.'],
     ['Podcasts', 'Vulture, Guardian, New Yorker and Esquire year-end lists.'],
     ['Video Games', 'The Game Awards winners on Dec 10; IGN, Polygon and GameSpot year-end lists.'],
     ['Tech & Gadgets', 'Popular Science Best of What\u2019s New (by Dec 10); Wired and CNET year-end picks.'],

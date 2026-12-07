@@ -25,7 +25,23 @@ def fetch(url):
 BLOCK=re.compile(r'(Just a moment|Security Verification|captcha|Access Denied|Request Rejected)',re.I)
 def expand(url, html):
     """Pull later pages when a list continues past the first URL."""
-    return expand_popmatters(url, expand_kirkus(url, html))
+    return expand_pmc_gallery(url, expand_popmatters(url, expand_kirkus(url, html)))
+def expand_pmc_gallery(url, html):
+    """Rolling Stone's 100 Best Songs of 2026 is 50 songs per page. Follow nextPageLink."""
+    if not html or 'rollingstone.com/' not in url or 'best-songs-of-2026-1235657548' not in url:
+        return html
+    parts=[html]
+    seen={url.split('?')[0].rstrip('/')}
+    for _ in range(4):
+        m=re.search(r'"nextPageLink":"(https://www\.rollingstone\.com/[^"]+)"', parts[-1])
+        if not m: break
+        nxt_url=m.group(1).replace('\\/','/').split('?')[0]
+        if nxt_url.rstrip('/') in seen: break
+        seen.add(nxt_url.rstrip('/'))
+        nxt=fetch(nxt_url)
+        if not nxt or 'pmcGalleryExports' not in nxt: break
+        parts.append(nxt)
+    return '\n'.join(parts)
 def expand_kirkus(url, html):
     """Kirkus best-of book lists continue on ?page=2, ?page=3, and so on. Pull every page that adds books."""
     if not html or 'kirkusreviews.com/best-of/' not in url or '/books' not in url or 'page=' in url:
