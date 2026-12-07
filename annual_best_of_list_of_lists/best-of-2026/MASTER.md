@@ -2,17 +2,17 @@
 
 Every list in the Best of 2026 directory, grouped by topic, with the items each list names. Ranked lists keep their order (numbered); unranked lists are bulleted. Where a list could not be read, its heading stays with the reason. An overlap section at the end shows items that appear on two or more lists within the same topic.
 
-Lists: 206 total, 186 with items extracted, 20 not retrievable.
+Lists: 210 total, 190 with items extracted, 20 not retrievable.
 
 ## Contents
 
-- [Books](#books) (51 lists)
+- [Books](#books) (53 lists)
 - [Comics & Graphic Novels](#comics--graphic-novels) (2 lists)
 - [Cookbooks](#cookbooks) (2 lists)
 - [Albums](#albums) (34 lists)
 - [Songs](#songs) (12 lists)
-- [Movies](#movies) (18 lists)
-- [TV](#tv) (20 lists)
+- [Movies](#movies) (19 lists)
+- [TV](#tv) (21 lists)
 - [Podcasts](#podcasts) (8 lists)
 - [Video Games](#video-games) (8 lists)
 - [Tech & Gadgets](#tech--gadgets) (9 lists)
@@ -2162,6 +2162,44 @@ Chicago Tribune · [link](https://www.chicagotribune.com/2026/11/24/best-books-2
 9. Assorted Crisis Events — Deniz Camp and Eric Zawadzki
 10. Just a Shot Away: Martin Scorsese’s Life in Film — Mark Binelli
 
+### Slate: 10 Best Books of 2026
+Slate · [link](https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html)
+
+1. American Scoundrel: Roy Cohn’s Dark Journey From Joe McCarthy to Donald Trump — Kai Bird with Susan Goldmark
+2. Switzy — Emma Cline
+3. Contrapposto — Dave Eggers
+4. The Boundless Deep: Young Tennyson, Science and the Crisis of Belief — Richard Holmes
+5. The Disappearers — Marlon James
+6. The Vanishing Family: Love, Fate, and the Quest to End Dementia — Robert Kolker
+7. Transcription — Ben Lerner
+8. London Falling: A Mysterious Death in a Gilded City and a Family’s Search for Truth — Patrick Radden Keefe
+9. On Morrison — Namwali Serpell
+10. Cool Machine — Colson Whitehead
+
+### Town & Country: The 20 Best Books of 2026
+Town & Country · [link](https://www.townandcountrymag.com/leisure/arts-and-culture/a74275490/best-books-2026/)
+
+1. Whidbey — T Kira Madden
+2. London Falling — Patrick Radden Keefe
+3. Exit Party — Emily St. John Mandel
+4. Whistler — Ann Patchett
+5. The Kennedys and the Windsors: The Story of Two Dynasties, One Born, One Made — Caroline Hallemann
+6. American Hagwon — Min Jin Lee
+7. Now I Surrender — Álvaro Enrigue
+8. The Savage Landscape: How We Made the Wilderness — Cal Flyn
+9. John of John — Douglas Stuart
+10. Strangers: A Memoir of Marriage — Belle Burden
+11. Peck & Peck
+12. The Disappearers
+13. The Brightness — Chad Harbach
+14. Kin — Tayari Jones
+15. Bodies of Magic — Freya Marske
+16. American Pope: Leo XIV's Road from the South Side of Chicago to Vatican City — Daniel Burke and Scott Detrow
+17. The Four Wives and Five Deaths of Richard Milford — Nafissa Thompson-Spires
+18. The Names of the New World — Kawai Strong Washburn
+19. Partita — Barbara Kingsolver
+20. Go Gentle — Maria Semple
+
 ## Comics & Graphic Novels
 
 ### Publishers Weekly: Best Comics 2026
@@ -3854,56 +3892,109 @@ Glide · [link](https://glidemagazine.com/333503/the-glide-20-glides-20-best-alb
 
 ## Songs
 
-### Rolling Stone: Best Songs of 2026 So Far
-Rolling Stone · [link](https://www.rollingstone.com/music/music-lists/best-songs-of-2026-so-far-1235571412/)
+### Rolling Stone: The 100 Best Songs of 2026
+Rolling Stone · [link](https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/)
 
-- SS26 — Charli xcx
-- Streets of Minneapolis — Bruce Springsteen
-- Choosin’ Texas — Ella Langley
-- Drop Dead — Olivia Rodrigo
-- Season 2 Weight Loss — Harry Styles
-- BIAF — Young Miko
-- L.U.C.K.Y. — Fcukers
-- I Just Might — Bruno Mars
-- Leak It — FLO
-- Jackpot — Lip Critic
-- B.B.B. — Juvenile feat. Meg Thee Stallion
-- Ever Since You Left Me — Max B and French Montana
-- Let ’Em Know — T.I.
-- Motion Party — Bossman Dlow
-- Ran to Atlanta — Drake feat. Future and Molly Santana
-- E85 — Don Toliver
-- Who’s Got a Problem With GENA — GENA
-- The Manifesto — Gorillaz feat. Trueno and Proof
-- Tonto — J Balvin, Ryan Castro, and DJ Snake
-- Homewrecker — Sombr
-- Thank God — The Kid LAROI
-- Handle — Ravyn Lenae
-- Klouds Will Carry Me to Sleep — Gelli Haha
-- Hollywood Forever — Underscores
-- Out My Body — Memphis LK
-- Mexico Honey — Kacey Musgraves
-- True Black — Jay Buchanan
-- Born to Kill — Social Distortion
-- Alcohol of Fame — Luke Combs
-- I Hate Nashville — Ashley Monroe
-- White Feather Hawk Tail Deer Hunter — Lana Del Rey
-- Despues de Ti — Karol G and Greg Gonzalez
-- My Life — Julia Cumming
-- Idea 1 — Kelela
-- Real Magic — Star Moles
-- All I Did Was Dream of You — Beabadoobee feat. the Marías
-- I Know! — Swapmeet
-- iloveitiloveitiloveit — Bella Kay
-- Deep End — Julia Wolf
-- Stupid Bitches — Grace Ives
-- To Love Somebody — Holly Humberstone
-- Afraid of the Dark — Halsey
-- Blow the Speaker . — Fakemink
-- Hit the Wall — Gracie Abrams
-- Self Aware — Temper City
-- Death of Love — James
-- Heaven2 — Lala Lala
+1. Melatonin — Tinashe
+2. BbY WOW — Karol G feat. Judeline and Rusowsky
+3. Choosin’ Texas — Ella Langley
+4. I Can’t Wait — Phoebe Bridgers
+5. Janice STFU — Drake
+6. Streets of Minneapolis — Bruce Springsteen
+7. Dai Dai — Shakira and Burna Boy
+8. Aperture — Harry Styles
+9. u + me = \< 3 — Olivia Rodrigo
+10. Spend Dat — Yung Miami
+11. The Bridge — Kelela feat. PinkPantheress
+12. SS26 — Charli XCX
+13. WTF GOIN — Belly Gang Kushington feat. 21 Savage
+14. Brand New Chanel$ — Slayyyter
+15. Cuerpo (Tumbao) — Beyoncé feat. Maluma
+16. I Know! — Swapmeet
+17. Danceteria — Madonna
+18. Lovefield — Underscores
+19. Hooligan — BTS
+20. Stateside (Remix) — PinkPantheress and Zara Larsson
+21. Ain’t in LA — Adéla
+22. E85 — Don Toliver
+23. Dracula (Jennie Remix) — Tame Impala feat. Jennie
+24. BIAF\<3 — Young Miko
+25. Good Flirts — Baby Keem feat. Kendrick Lamar and Momo Boyd
+26. Sexistential — Robyn
+27. Quebec — Drake
+28. American Cars — Noah Kahan
+29. That Girl — Tyla
+30. Kamikazi — D’Angelo and Slingbaum
+31. Tonto — J Balvin, DJ Snake, and Ryan Castro
+32. Nosedive — Man/Woman/Chainsaw
+33. It All Fell in the River — Cameron Winter
+34. Safety — J Cole
+35. Mi Gran Amor — Becky G and Santana
+36. SaWaDiKa — Lisa
+37. My Life — Julia Cumming
+38. Punk Rocky — A$AP Rocky
+39. The Greatest Show on Earth — U2
+40. White Feather Hawk Tail Deer Hunter — Lana Del Rey
+41. Real Magic — Star Moles
+42. I Hate Nashville — Ashley Monroe
+43. Dine N’Dash — The Strokes
+44. Mexico Honey — Kacey Musgraves
+45. All I Did Was Dream of You — Beabadoobee feat. the Marías
+46. Aces — Fall Out Boy
+47. i deserve better — Bella Kay
+48. Ever Since U Left Me (I Went Deaf) — Max B and French Montana
+49. Kid With the Crown — This Is Lorelei
+50. I Knew It, I Knew You — Taylor Swift
+51. Afraid of the Dark — Halsey
+52. Blow the Speaker — fakemink
+53. Homewrecker — Sombr
+54. Who’s Got a Problem With GENA — GENA
+55. Leak It — FLO
+56. Low Life — Lucinda Williams
+57. Ghetto Love Story — BabyChiefDoIt
+58. Deep End — Julia Wolf
+59. Danger — Nia Archives
+60. Jackpot — Lip Critic
+61. Apple Juice — Rapsody
+62. I Feel Hope Coming — Alabama Shakes
+63. L.U.C.K.Y — Fcukers
+64. Born to Kill — Social Distortion
+65. Tiger Tiger — iKeda
+66. Stupid Bitches — Grace Ives
+67. Tom and Jerry — John Mayer
+68. PQC — Daine
+69. idk idk — Jim Legxacy
+70. You Will Never Be Alone in Barcelona — 2charm
+71. Alcohol of Fame — Luke Combs
+72. Let ‘Em Know — T.I.
+73. End of an Era — Niall Horan
+74. Sugar Trap — Jae Stephens
+75. Twiggy — Remi Wolf
+76. Black Paint — Ty Segall
+77. Hot & Talking — Say Now
+78. Thank God — The Kid Laroi
+79. Reverse!! — MNEK
+80. Jack Harlow Meal — Prairie Princess
+81. Church Girl — Carly Pearce
+82. I Wanna Love You Babe — Laundry Day
+83. Free Byrd — Lily Konigsberg
+84. Self Aware — Temper City
+85. Growing Underground — Team Dresch
+86. Long Long Road — Ringo Starr
+87. Klouds Will Carry Me to Sleep — Gelli Haha
+88. B.B.B. — Juvenile feat. Megan Thee Stallion
+89. Heaven 2 — Lala Lala
+90. Hipster Runoff — Lex Walton
+91. Everything in the Shade — Fine
+92. Whole Lot Coming for You — Eddie 9V
+93. Me vs. Mothra — Paulie Swan
+94. R.I.P Peace — Liim
+95. True Black — Jay Buchanan
+96. Lies — Zach Bryan feat. Lana Del Rey
+97. To Love Somebody — Holly Humberstone
+98. Thank You — Mike D
+99. Out My Body — Memphis LK
+100. Boston — Stella Lefty
 
 ### Billboard: 50 Best Songs of 2026 So Far
 Billboard · [link](https://www.billboard.com/lists/best-songs-2026-so-far/)
@@ -5180,6 +5271,20 @@ Vulture · [link](https://www.vulture.com/article/john-waters-best-movies-2026.h
 - Fjord — Cristian Mungiu
 - You Can See Everything — Nathan Fielder and Lance Oppenheim
 
+### Los Angeles Times: Best Movies of 2026
+Los Angeles Times · [link](https://www.latimes.com/entertainment-arts/movies/list/movies-best-of-2026-where-to-find-them-backrooms-debut-you-can-see-everything-invite)
+
+- Backrooms
+- The Invite
+- Digger
+- Josephine
+- I Love Boosters
+- Teenage Sex and Death at Camp Miasma
+- You Can See Everything
+- The Debut
+- The Blue Trail
+- Coyote vs. Acme
+
 ## TV
 
 ### Time Out: 39 Best TV Shows of 2026 (So Far)
@@ -5239,49 +5344,55 @@ Empire · [link](https://www.empireonline.com/tv/features/best-tv-2026/)
 9. House Of The Dragon: Season 3
 10. Cape Fear
 
-### Variety: 20 Best Shows of 2026 (So Far)
-Variety · [link](https://variety.com/lists/best-tv-shows-of-2026-so-far/)
+### Variety: The Best TV Shows of 2026
+Variety · [link](https://variety.com/lists/best-tv-shows-2026/)
 
-1. The ‘Burbs
-2. Half Man
-3. The House of the Spirits
-4. Imperfect Women
-5. Jury Duty: Company Retreat
-6. Rivals
-7. Star City
-8. The Testaments
-9. Young Sherlock
-10. Your Friends & Neighbors
-11. The Audacity
-12. DTF St. Louis
-13. The Fall and Rise of Reggie Dinkins
-14. Industry
-15. A Knight of the Seven Kingdoms
-16. Lord of the Flies
-17. Neighbors
-18. The Pitt
-19. The Vampire Lestat
-20. Widow’s Bay
-
-### IndieWire: Best TV Series of 2026 (So Far)
-IndieWire · [link](https://www.indiewire.com/lists/best-tv-series-2026/)
-
-- Beef Season 2
-- The Comeback Season 3
-- DTF St. Louis
-- The Fall and Rise of Reggie Dinkins
-- Hacks Season 5
-- How to Get to Heaven from Belfast
-- Industry Season 4
-- Margo’s Got Money Troubles
-- The Other Bennet Sister
-- The Pitt Season 2
-- Riot Women
-- Something Very Bad Is Going to Happen
+- The Gilded Age
+- The Body
+- Power Book III: Raising Kanan
+- East of Eden
 - Star City
-- The Vampire Lestat
+- The Testaments
+- Sterling Point
+- Carrie
+- The Greatest
+- Rivals
+- Youth
+- Slow Horses
+- Black Doves
+- Legends
+- DTF St. Louis
+- A Knight of the Seven Kingdoms
+- The Lowdown
+- Industry
+- The Pitt
+- Tip Toe
+- Cupertino
 - Widow’s Bay
-- Wonder Man
+
+### IndieWire: The Best Shows of 2026, Ranked
+IndieWire · [link](https://www.indiewire.com/lists/best-tv-shows-2026-ranked/)
+
+1. Industry Season 4
+2. The Lowdown Season 2
+3. The Fall and Rise of Reggie Dinkins Seasons 1-2
+4. East of Eden
+5. DTF St. Louis
+6. Cupertino
+7. Widow’s Bay
+8. The Vampire Lestat
+9. The Comeback Season 3
+10. Furious
+11. Small Prophets
+12. Youth
+13. Little House on the Prairie
+14. It Gets Worse
+15. Lanterns
+16. Beef Season 2
+17. Riot Women
+18. How to Get to Heaven from Belfast
+19. Colin From Accounts Season 3
+20. Sugar Season 2
 
 ### Vulture: The Best TV Shows of 2026
 Vulture · [link](https://www.vulture.com/article/best-tv-shows-2026-series.html)
@@ -5340,21 +5451,29 @@ Vulture · [link](https://www.vulture.com/article/best-tv-shows-2026-series.html
 - The Pitt season two — HBO Max
 - The Traitors season four — Peacock
 
-### Rolling Stone: Best TV Shows of 2026 So Far
-Rolling Stone · [link](https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-shows-of-2026-so-far-1235580429/)
+### Rolling Stone: The Best TV Shows of 2026
+Rolling Stone · [link](https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-shows-of-2026-1235663404)
 
-- A Knight of the Seven Kingdoms
-- Bait
-- Beef’ Season 2
-- Big Mistakes
-- The Comeback’ Season 3
-- The Fall and Rise of Reggie Dinkins
-- Hacks’ Season 5
-- Industry’ Season 4
-- Margo’s Got Money Troubles
-- The Pitt’ Season 2
 - Widow’s Bay
+- Furious
+- The Pitt Season 2
 - Wonder Man
+- Beef Season 2
+- Industry Season 4
+- The Lowdown Season 2
+- A Knight of the Seven Kingdoms
+- East of Eden
+- Lanterns
+- Youth
+- Margo’s Got Money Troubles
+- Slow Horses Season 6
+- Half Man
+- Legends
+- The Bear Season 5
+- The Body
+- The Fall and Rise of Reggie Dinkins
+- Cupertino
+- Adults Season 2
 
 ### Esquire: Best TV Shows of 2026 So Far
 Esquire · [link](https://www.esquire.com/entertainment/tv/a73820242/best-new-tv-shows-of-2026/)
@@ -5796,6 +5915,25 @@ IndieWire · [link](https://www.indiewire.com/lists/best-new-tv-series-2026-rank
 18. DTF St. Louis
 19. East of Eden
 20. The Fall and Rise of Reggie Dinkins
+
+### Slate: Best TV Shows of 2026
+Slate · [link](https://slate.com/culture/2026/12/best-tv-shows-2026-widows-bay-a-knight-of-the-seven-kingdoms-lanterns.html)
+
+- Widow’s Bay
+- Furious
+- A Knight of the Seven Kingdoms
+- The Other Bennet Sister
+- Lanterns
+- The Body
+- Cupertino
+- Sterling Point
+- The Real Housewives of Rhode Island
+- Beef
+- The Vampire Lestat
+- Proud
+- Lord of the Flies
+- Carrie
+- Off Campus
 
 ## Podcasts
 
@@ -8455,19 +8593,21 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Books
 
-- **John of John** (Douglas Stuart) — 14 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; Book Riot: Best Books of 2026
-- **London Falling** (Patrick Radden Keefe) — 14 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026; Book Riot: Best Books of 2026
-- **The Disappearers** — 14 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026
-- **Transcription** — 12 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026
-- **American Hagwon** (Min Jin Lee) — 11 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026
-- **Kin** (Tayari Jones) — 11 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026
-- **Cool Machine** — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
-- **Exit Party** (Emily St. John Mandel) — 9 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026
-- **On Morrison** — 9 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Los Angeles Times: The 21 Best Nonfiction Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026; Book Riot: Best Books of 2026
-- **Whistler** (Ann Patchett) — 9 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
-- **Switzy** (Emma Cline) — 8 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026
+- **London Falling** (Patrick Radden Keefe) — 16 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **The Disappearers** — 16 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **John of John** (Douglas Stuart) — 15 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **Transcription** — 13 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026
+- **American Hagwon** (Min Jin Lee) — 12 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026; Town & Country: The 20 Best Books of 2026
+- **Kin** (Tayari Jones) — 12 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **Cool Machine** — 10 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Slate: 10 Best Books of 2026
+- **Exit Party** (Emily St. John Mandel) — 10 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Town & Country: The 20 Best Books of 2026
+- **On Morrison** — 10 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Los Angeles Times: The 21 Best Nonfiction Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026
+- **Whistler** (Ann Patchett) — 10 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **Switzy** (Emma Cline) — 9 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026; Slate: 10 Best Books of 2026
+- **Partita** (Barbara Kingsolver) — 8 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **Yesteryear** (Caro Claire Burke) — 8 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026
-- **Partita** (Barbara Kingsolver) — 7 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026
+- **Strangers** (Belle Burden) — 7 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026; Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **Whidbey** (T Kira Madden) — 7 lists: TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **A Hymn to Life** (Gisèle Pelicot) — 6 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **A Tender Age** — 6 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Catch the Devil** (Pamela Colloff) — 6 lists: TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
@@ -8477,9 +8617,8 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Luna, Phoenix, Queen** (Julie Orringer) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026
 - **May We Feed the King** (Rebecca Perry) — 6 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026
 - **Public Access Afterworld** — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Chicago Tribune: 10 Best Books of 2026
-- **Strangers** (Belle Burden) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026; Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **The Vanishing Family** (Robert Kolker) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Slate: 10 Best Books of 2026
 - **This Is Where the Serpent Lives** (Daniyal Mueenuddin) — 6 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
-- **Whidbey** (T Kira Madden) — 6 lists: TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Book Riot: Best Books of 2026
 - **Country People** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; NPR: 10 Top Novels of 2026; Chicago Tribune: 10 Best Books of 2026
 - **Etna** (Paul Yoon) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **Famesick** (Lena Dunham) — 5 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
@@ -8492,11 +8631,12 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The End of Everything** — 5 lists: The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Booker Prize 2026 Winner; The Globe and Mail: The 100 Best Books of 2026; The Observer: The Best Fiction Books of 2026
 - **The Rush** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **The Things We Never Say** (Elizabeth Strout) — 5 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
-- **The Vanishing Family** (Robert Kolker) — 5 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
+- **American Scoundrel** (Kai Bird with Susan Goldmark) — 4 lists: TIME: 100 Must-Read Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Slate: 10 Best Books of 2026
 - **Beginning Middle End** (Valeria Luiselli) — 4 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Chicago Tribune: 10 Best Books of 2026
 - **Black Bag** (Luke Kennard) — 4 lists: The Globe and Mail: The 100 Best Books of 2026; The Observer: The Best Fiction Books of 2026; Book Riot: Best Books of 2026; Chicago Tribune: 10 Best Books of 2026
 - **Dangerous, Dirty, Violent, and Young** (Zayd Ayers Dohrn) — 4 lists: Chicago Public Library: Top 10 Favorite Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Chicago Tribune: 10 Best Books of 2026
 - **End Times Fascism: And the Fight for the Living World** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
+- **Go Gentle** (Maria Semple) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **In Trees** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; NPR: Staffers' Favorite Nonfiction of the Year So Far; The Globe and Mail: The 100 Best Books of 2026
 - **Keeper of My Kin** (Ada Ferrer) — 4 lists: Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Oprah Daily: The Best Books of 2026
 - **Questions 27 & 28** (Karen Tei Yamashita) — 4 lists: The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; Los Angeles Times: The 21 Best Fiction Books of 2026
@@ -8512,7 +8652,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Vigil** (George Saunders) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; NPR: Staffers' Favorite Fiction of the Year So Far; Kirkus: Best Fiction of 2026 (full list page)
 - **We** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Electric Lit: Top 10 Poetry Collections of 2026
 - **A Violent Masterpiece** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026
-- **American Scoundrel** (Kai Bird with Susan Goldmark) — 3 lists: TIME: 100 Must-Read Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Anger Is Only a Shadow** (Elizabeth Acevedo) — 3 lists: Audible: The Best Audiobooks of 2026; Kirkus Prize 2026 Winners; Book Riot: Best Books of 2026
 - **Anita Brookner: Art & Life** (Hermione Lee) — 3 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); The Observer: The Best Nonfiction Books of 2026
 - **Bad Words** (Ríoghnach Robinson (St. Martin’s)) — 3 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Book Riot: Best Books of 2026
@@ -8523,7 +8662,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Departure(s)** (Julian Barnes) — 3 lists: The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
 - **Eating Ashes** — 3 lists: Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026
 - **Famous Men** (Julie Buntin) — 3 lists: Kirkus: Best Fiction of 2026 (full list page); Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026
-- **Go Gentle** (Maria Semple) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Book Riot: Best Books of 2026
 - **Here Where We Live Is Our Country** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); Book Riot: Best Books of 2026
 - **In the Days of My Youth I Was Told What It Means to Be a Man** (Tom Junod) — 3 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Kids, Wait Till You Hear This!** (Liza Minnelli) — 3 lists: The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
@@ -8536,13 +8674,16 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **On Witness and Respair** (Jesmyn Ward) — 3 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **One Leg on Earth** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far)
 - **One Sun Only** (Camille Bordas) — 3 lists: The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026
+- **Peck & Peck** (Bonnie Garmus) — 3 lists: Barnes & Noble: The Best Fiction Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **Python’s Kiss** — 3 lists: The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page)
 - **Seasons of Glass and Iron** (Amal El-Mohtar) — 3 lists: Esquire: The Best Books of 2026 (So Far); The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026
 - **Spawning Season** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026
 - **Stay Alive** (Ian Buruma) — 3 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **The AGI Chronicles** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **The Birthing Tree** (Amanda Peters) — 3 lists: Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
+- **The Brightness** (Chad Harbach) — 3 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **The Calamity Club** (Kathryn Stockett) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026
+- **The Four Wives and Five Deaths of Richard Milford** (Nafissa Thompson-Spires) — 3 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **The Frenchmen** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Great Wherever** (Shannon Sanders) — 3 lists: Esquire: The Best Books of 2026 (So Far); NPR: 10 Top Novels of 2026; Electric Literature: Top 10 Novels of 2026
 - **The Occidental Book of the Dead** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026
@@ -8570,6 +8711,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Big Little Truths** — 2 lists: Amazon Editors: Best Books of 2026 (Top 20); Barnes & Noble: The Best Fiction Books of 2026
 - **Centroeuropa** — 2 lists: Kirkus: Best Fiction of 2026 (full list page); National Book Awards 2026 Winners
 - **Charity and Sylvia** (Tillie Walden (Drawn & Quarterly)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Book Riot: Best Books of 2026
+- **Contrapposto** (Dave Eggers) — 2 lists: Oprah Daily: The Best Books of 2026; Slate: 10 Best Books of 2026
 - **Cosmic Music: The Life, Art, and Transcendence of Alice Coltrane** (Andy Beta) — 2 lists: Kirkus: Best Nonfiction of 2026 (full list page); Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **Death of the Soccer God** (Dimitry Elias Léger) — 2 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Dooneen** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
@@ -8599,11 +8741,11 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Nightjar** (Emily Ruskovich) — 2 lists: Electric Lit: Top 10 Short Story Collections of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Nobody Broke Your Heart** (Jamie Fisher) — 2 lists: The New Yorker: The Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **Nothing Random** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
+- **Now I Surrender** (Álvaro Enrigue) — 2 lists: Los Angeles Times: The 21 Best Fiction Books of 2026; Town & Country: The 20 Best Books of 2026
 - **On the Calculation of Volume (Book V)** — 2 lists: Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026
 - **One & Only** (Maurene Goo) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Book Riot: Best Books of 2026
 - **Palaces of the Crow** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Esquire: The Best Books of 2026 (So Far)
 - **Passengers** (Alexander Maksik) — 2 lists: The New Yorker: The Best Books of 2026; Oprah Daily: The Best Books of 2026
-- **Peck & Peck** (Bonnie Garmus) — 2 lists: Barnes & Noble: The Best Fiction Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **Ply** (Hernan Diaz) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026
 - **Presence** (Erin Maglaque) — 2 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **Queen Mab** (Emily McBride) — 2 lists: The New Yorker: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
@@ -8627,12 +8769,11 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Beheading Game** (Rebecca Lehmann) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **The Black Shield** (Wilbert L. Cooper) — 2 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Book of Birds** — 2 lists: Barnes & Noble: Book of the Year 2026 (Whale Harbor); The Globe and Mail: The 100 Best Books of 2026
-- **The Brightness** (Chad Harbach) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
+- **The Boundless Deep** (Richard Holmes) — 2 lists: The New Yorker: The Best Books of 2026; Slate: 10 Best Books of 2026
 - **The Complete Stories** — 2 lists: Kirkus: Best Fiction of 2026 (full list page); The New Yorker: The Best Books of 2026
 - **The Cruelest Game** (Matthew Futterman) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Danger to Be Sane: Creativity and the Eccentric Mind** (Rosa Montero ; translated by Lindsey Ford) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Fight of Our Lives: AIDS in America** (Gabriel Duckels and David Levithan (Knopf)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); National Book Awards 2026 Winners
-- **The Four Wives and Five Deaths of Richard Milford** (Nafissa Thompson-Spires) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026
 - **The Frenzy** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
 - **The Ghost of the Mountains** (Kulbhushansingh Suryawanshi) — 2 lists: The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **The Glorians** (Terry Tempest Williams) — 2 lists: The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
@@ -8645,6 +8786,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Make-Believe** (Mac Barnett) — 2 lists: The Telegraph: The Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **The Missed Connection** (Tia Williams) — 2 lists: Oprah Daily: The Best Books of 2026; NPR: 10 Top Novels of 2026
 - **The Moon Without Stars** (Chanel Miller (Philomel)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); Book Riot: Best Books of 2026
+- **The Names of the New World** (Kawai Strong Washburn) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); Town & Country: The 20 Best Books of 2026
 - **The Nerd Reich** (Gil Durán) — 2 lists: TIME: 100 Must-Read Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The New Dark Age** (James Marriott) — 2 lists: The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The News from Dublin** (Colm Tóibín) — 2 lists: The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026
@@ -8652,6 +8794,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Radiance** (Ayad Akhtar) — 2 lists: Esquire: The Best Books of 2026 (So Far); Los Angeles Times: The 21 Best Fiction Books of 2026
 - **The Renoir Girls** (Catherine Ostler) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026
 - **The Renovation** (Kenan Orhan) — 2 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026
+- **The Savage Landscape** (Cal Flyn) — 2 lists: The New Yorker: The Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **The Strangers** (Naomi Alderman) — 2 lists: Oprah Daily: The Best Books of 2026; The Observer: The Best Fiction Books of 2026
 - **The Theater** (James Verini) — 2 lists: NPR: Staffers' Favorite Nonfiction of the Year So Far; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Typing Lady** (Ruth Ozeki) — 2 lists: TIME: 100 Must-Read Books of 2026; The Globe and Mail: The 100 Best Books of 2026
@@ -8886,106 +9029,112 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 ### Songs
 
 - **the cure** (Olivia Rodrigo) — 6 lists: Billboard: 2026 Year-End Hot 100 Songs; The Current: Top 89 of 2026 – Gannon's Top Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
-- **idea 1** (Kelela) — 5 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **White Feather Hawk Tail Deer Hunter** (Lana Del Rey) — 5 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **Janice STFU** (Drake) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Los Angeles Times: Best Songs of 2026, Ranked; Stereogum: The 50 Best Songs of 2026
+- **Melatonin** (Tinashe) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **Spend Dat** (Yung Miami) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **White Feather Hawk Tail Deer Hunter** (Lana Del Rey) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **Danceteria** (Madonna) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **DANCE…** (Slayyyter) — 4 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **E85** (Don Toliver) — 4 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs; Pitchfork: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked
-- **Janice STFU** (Drake) — 4 lists: Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Los Angeles Times: Best Songs of 2026, Ranked; Stereogum: The 50 Best Songs of 2026
-- **L.U.C.K.Y.** (Fcukers) — 4 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 50 Best Songs of 2026 So Far; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
-- **Melatonin** (Tinashe) — 4 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **Spend Dat** (Yung Miami) — 4 lists: Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **E85** (Don Toliver) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Pitchfork: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked
+- **idea 1** (Kelela) — 4 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **L.U.C.K.Y** (Fcukers) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Talk to Me** (Robyn) — 4 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **The Peace** (underscores) — 4 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **Aperture** (Harry Styles) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs
 - **Autosmile** (@) — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **B.B.B.** — 3 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 50 Best Songs of 2026 So Far; Los Angeles Times: Best Songs of 2026, Ranked
+- **B.B.B.** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far; Los Angeles Times: Best Songs of 2026, Ranked
 - **back to friends** (sombr) — 3 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
-- **Blow the Speaker .** — 3 lists: Rolling Stone: Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
+- **Blow the Speaker** (fakemink) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
+- **brand new chanel$** (Slayyyter) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate
 - **Chance to Bleed** (Kurt Vile) — 3 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
-- **Choosin' Texas** (Ella Langley) — 3 lists: Rolling Stone: Best Songs of 2026 So Far; iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
-- **Danceteria** (Madonna) — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **Despues de Ti** — 3 lists: Rolling Stone: Best Songs of 2026 So Far; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
+- **Choosin' Texas** (Ella Langley) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
 - **Dry Spell** (Kacey Musgraves) — 3 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
-- **I Just Might** (Bruno Mars) — 3 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs; iHeartRewind 2026: Top Artists & Songs of the Year
+- **Everything in the shade** (Fine) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Man I Need** (Olivia Dean) — 3 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **Nicole Kidman** — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Risk It All** (Bruno Mars) — 3 lists: Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Shattered** — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **SS26** — 3 lists: Rolling Stone: Best Songs of 2026 So Far; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
-- **Stupid Bitches** (Grace Ives) — 3 lists: Rolling Stone: Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
+- **SS26** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
+- **Stupid Bitches** (Grace Ives) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **stupid song** (Olivia Rodrigo) — 3 lists: Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **The Great Divide** (Noah Kahan) — 3 lists: Billboard: 2026 Year-End Hot 100 Songs; The Current: Top 89 of 2026 – Gannon's Top Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **Wink Wink** (Charli xcx) — 3 lists: The Current: Top 89 of 2026 – Gannon's Top Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
-- **Aperture** (Harry Styles) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs
+- **WTF Goin** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
 - **Babydoll** (Dominic Fike) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **Beat Up Chanel$** (Slayyyter) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Billy Came Back** (This Is Lorelei) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026
 - **Bobby** (Phoebe Bridgers) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **Born Again** (Star Moles) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
-- **brand new chanel$** (Slayyyter) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate
+- **Boston** (Stella Lefty) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
 - **Brutalist** (Kim Petras) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Caught in a Jam** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Certainty** (Friko) — 2 lists: The Current: Top 89 of 2026 – Gannon's Top Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs
+- **Dai Dai** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
+- **Después de ti** — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Die On This Hill** (Sienna Spiro) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Los Angeles Times: Best Songs of 2026, Ranked
-- **Drop Dead** (Olivia Rodrigo) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
+- **Dracula** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
 - **DtMF** (Bad Bunny) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **Emperor XIII in Shades** (Cameron Winter) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **End Of Beginning** (Djo) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
-- **Everything in the shade** (Fine) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **expectations** — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **Folded** (Kehlani) — 2 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
+- **Free Byrd** (Lily Konigsberg) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
+- **Ghetto Love Story** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
+- **Good Flirts** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far
 - **Hellbent** (Naomi Scott) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026
-- **Hit the Wall** (Gracie Abrams) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
-- **Homewrecker** — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
-- **iloveitiloveitiloveit** (Bella Kay) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
+- **Homewrecker** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
+- **I Just Might** (Bruno Mars) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; iHeartRewind 2026: Top Artists & Songs of the Year
+- **I Knew It, I Knew You** (Taylor Swift) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
 - **Javelin** (Kevin Morby) — 2 lists: The Current: Top 89 of 2026 – Gannon's Top Songs; Pitchfork: The 100 Best Songs of 2026
-- **Klouds Will Carry Me to Sleep** (Gelli Haha) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026
-- **Let 'Em Know** (T.I.) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
+- **Klouds Will Carry Me to Sleep** (Gelli Haha) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
+- **Let 'Em Know** (T.I.) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
 - **Love Story** (My New Band Believe) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Lucky Day** (Ally Evenson) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Marianne** (Fontaines D.C.) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate
 - **Midnight Sun** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
-- **Motion Party** — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
 - **Mutt** (Leon Thomas) — 2 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
 - **Ne Plus Ultra** (ear) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
 - **One Stop** (Aldous Harding) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Ordinary** (Alex Warren) — 2 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
-- **Ran to Atlanta** — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
+- **PQC** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
+- **R.I.P Peace** (Liim) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
 - **Rock Music** — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **Self Aware** (Temper City) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 2026 Year-End Hot 100 Songs
+- **Self Aware** (Temper City) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
 - **So Easy (To Fall In Love)** (Olivia Dean) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; iHeartRewind 2026: Top Artists & Songs of the Year
 - **soulless cycle** (L'Rain) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **STAMPEDE** (Genesis Owusu) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate
-- **Streets of Minneapolis** (Bruce Springsteen) — 2 lists: Rolling Stone: Best Songs of 2026 So Far; Billboard: 50 Best Songs of 2026 So Far
+- **Stateside** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
+- **Streets of Minneapolis** (Bruce Springsteen) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far
 - **Swim** (BTS) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **The Ballad of St Nick's Park** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **The Fate Of Ophelia** (Taylor Swift) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **Who's That** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
-- **WTF Goin** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
 - **Yeah** — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Stereogum: The 50 Best Songs of 2026
 - **Yukon** (Justin Bieber) — 2 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
 
 ### Movies
 
 - **The Odyssey** (Christopher Nolan) — 12 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
+- **You Can See Everything** — 12 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **Obsession** (Curry Barker) — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); Rolling Stone: The 20 Best Movies of 2026; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; John Waters: The Best Films of 2026
-- **You Can See Everything** — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
+- **The Invite** (Olivia Wilde) — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **Blue Heron** (Sophy Romvari) — 10 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **The Invite** (Olivia Wilde) — 10 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **28 Years Later: The Bone Temple** (Nia DaCosta) — 9 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **Backrooms** (Kane Parsons) — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; John Waters: The Best Films of 2026
+- **Backrooms** (Kane Parsons) — 9 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; John Waters: The Best Films of 2026; Los Angeles Times: Best Movies of 2026
 - **NAZA** — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **Paper Tiger** (James Gray) — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026
+- **Teenage Sex and Death at Camp Miasma** (Jane Schoenbrun) — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026
 - **Nirvanna the Band the Show the Movie** — 7 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
 - **Project Hail Mary** — 7 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026
-- **Teenage Sex and Death at Camp Miasma** (Jane Schoenbrun) — 7 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
 - **Club Kid** — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
+- **Digger** (Alejandro González Iñárritu) — 6 lists: Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026
 - **My Father’s Shadow** — 6 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far
 - **Possible Love** (Lee Chang-dong) — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **Tender Loving Care** (Mike Leigh) — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
+- **The Debut** (Jesse Eisenberg) — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **The Drama** — 6 lists: Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
 - **Wild Horse Nine** — 6 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **All of a Sudden** (Ryusuke Hamaguchi) — 5 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
-- **Digger** (Alejandro González Iñárritu) — 5 lists: Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026
 - **Fatherland** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; John Waters: The Best Films of 2026
 - **Is God Is** (Aleshea Harris) — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **La Bola Negra** (Javier Ambrossi and Javier Calvo) — 5 lists: Time Out: Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
@@ -8995,11 +9144,13 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Rose** (Markus Schleinzer) — 5 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026
 - **Send Help** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Vanity Fair: The 17 Best Movies of 2026
 - **The Christophers** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
-- **The Debut** (Jesse Eisenberg) — 5 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Vanity Fair: The 17 Best Movies of 2026
 - **Two Prosecutors** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
 - **Wildwood** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026
+- **Coyote vs. Acme** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026
 - **Everytime** (Sandra Wollner) — 4 lists: IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
 - **Hoppers** — 4 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
+- **I Love Boosters** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026
+- **Josephine** (Beth de Araújo) — 4 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **Minotaur** (Andrey Zvyagintsev) — 4 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026
 - **Our Land** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
 - **Resident Evil** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
@@ -9011,16 +9162,13 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Boorman and the Devil** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **Buddy** (Casper Kelly) — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); John Waters: The Best Films of 2026
 - **Chronovisor** — 3 lists: Vulture: The Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **Coyote vs. Acme** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
 - **Crime 101** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **Disclosure Day** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
 - **EPiC: Elvis Presley in Concert** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far
 - **Everybody To Kenmure Street** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far
 - **Exit 8** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
 - **Hope** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far)
-- **I Love Boosters** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
 - **Ink** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
-- **Josephine** (Beth de Araújo) — 3 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026
 - **Kokuho** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **La Gradiva** (Marine Atlan) — 3 lists: IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
 - **Miroirs No. 3** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
@@ -9069,6 +9217,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Silent Friend** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far)
 - **Sound of Falling** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
 - **The Beloved** — 2 lists: Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
+- **The Blue Trail** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **The Bride!** — 2 lists: The Guardian: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
 - **The Further Mis-Adventures of Cliff Booth** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **The Incomer** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
@@ -9091,74 +9240,75 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### TV
 
-- **The Pitt** (HBO Max) — 14 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best TV Series of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
-- **Industry** (HBO) — 13 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best TV Series of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
-- **Widow’s Bay** (Apple TV) — 13 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best New TV Series of 2026, Ranked (Top 20); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; ELLE: The 25 Best TV Shows of 2026
-- **A Knight of the Seven Kingdoms** (HBO) — 11 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **The Fall and Rise of Reggie Dinkins** (NBC) — 11 lists: Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best New TV Series of 2026, Ranked (Top 20); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026; Vanity Fair: The 20 Best TV Shows of 2026; Los Angeles Times: The Best TV Shows of 2026
-- **Beef Season 2** (Netflix) — 10 lists: Time Out: 39 Best TV Shows of 2026 (So Far); IndieWire: Best TV Series of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far; TV Guide: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
-- **Bait** (Prime Video) — 9 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; Los Angeles Times: The Best TV Shows of 2026
-- **Furious** (Hulu) — 8 lists: Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **Margo’s Got Money Troubles** (Apple TV) — 8 lists: IndieWire: Best TV Series of 2026 (So Far); Rolling Stone: Best TV Shows of 2026 So Far; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026
-- **The Comeback** (HBO) — 8 lists: IndieWire: Best TV Series of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far
-- **The Other Bennet Sister** (BritBox) — 8 lists: IndieWire: Best New TV Series of 2026, Ranked (Top 20); Vulture: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far
-- **The Vampire Lestat** (AMC) — 8 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best TV Series of 2026 (So Far); Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026
-- **DTF St. Louis** — 7 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best New TV Series of 2026, Ranked (Top 20); Esquire: Best TV Shows of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far
-- **Hacks** — 7 lists: IndieWire: Best TV Series of 2026 (So Far); Rolling Stone: Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far; ELLE: The 25 Best TV Shows of 2026
+- **Widow’s Bay** (Apple TV) — 14 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; ELLE: The 25 Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **Industry** (HBO) — 13 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
+- **The Pitt** (HBO Max) — 13 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
+- **A Knight of the Seven Kingdoms** (HBO) — 12 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; IndieWire: Best New TV Series of 2026, Ranked (Top 20); Slate: Best TV Shows of 2026
+- **Beef Season 2** (Netflix) — 11 lists: Time Out: 39 Best TV Shows of 2026 (So Far); IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far; TV Guide: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **Furious** (Hulu) — 10 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **The Fall and Rise of Reggie Dinkins** (NBC) — 10 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026; Vanity Fair: The 20 Best TV Shows of 2026; Los Angeles Times: The Best TV Shows of 2026
+- **Cupertino** (CBS) — 9 lists: Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; Los Angeles Times: The Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **Sterling Point** (Prime Video) — 9 lists: Variety: The Best TV Shows of 2026; Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; TV Guide: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20); Slate: Best TV Shows of 2026
+- **The Other Bennet Sister** (BritBox) — 9 lists: Vulture: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far; IndieWire: Best New TV Series of 2026, Ranked (Top 20); Slate: Best TV Shows of 2026
+- **Bait** (Prime Video) — 8 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; Los Angeles Times: The Best TV Shows of 2026
+- **East of Eden** (Netflix) — 8 lists: Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; ELLE: The 25 Best TV Shows of 2026
+- **The Vampire Lestat** (AMC) — 8 lists: Time Out: 39 Best TV Shows of 2026 (So Far); IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **Youth** (HBO) — 8 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **DTF St. Louis** — 7 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Esquire: Best TV Shows of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far
+- **Lanterns** (HBO) — 7 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **Margo’s Got Money Troubles** (Apple TV) — 7 lists: Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The 10 Best TV Shows of 2026
 - **Maximum Pleasure Guaranteed** (Apple TV) — 7 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
-- **Star City** — 7 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); IndieWire: Best New TV Series of 2026, Ranked (Top 20); The Guardian: The Best TV of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
-- **Sterling Point** (Prime Video) — 7 lists: Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; TV Guide: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **Cupertino** (CBS) — 6 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; Los Angeles Times: The Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **East of Eden** (Netflix) — 6 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; ELLE: The 25 Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **How to Get to Heaven from Belfast** (Netflix) — 6 lists: IndieWire: Best New TV Series of 2026, Ranked (Top 20); Vulture: The Best TV Shows of 2026; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
-- **Lord of the Flies** — 6 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: 20 Best Shows of 2026 (So Far); BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
-- **Small Prophets** — 6 lists: The Guardian: The Best TV of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; Los Angeles Times: The Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **Youth** (HBO) — 6 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **Adults** (FX) — 5 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; TIME: The 10 Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
+- **Star City** — 7 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
+- **The Comeback** (HBO) — 7 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far
+- **Adults** (FX) — 6 lists: Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; TIME: The 10 Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
+- **How to Get to Heaven from Belfast** (Netflix) — 6 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **Lord of the Flies** — 6 lists: Time Out: 39 Best TV Shows of 2026 (So Far); BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; Slate: Best TV Shows of 2026
+- **Small Prophets** — 6 lists: IndieWire: The Best Shows of 2026, Ranked; The Guardian: The Best TV of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; Los Angeles Times: The Best TV Shows of 2026
+- **The Bear: Season 5** (FX) — 6 lists: Empire: The Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
+- **The Lowdown** (FX) — 6 lists: Variety: The Best TV Shows of 2026; IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); TIME: The 10 Best TV Shows of 2026
+- **Carrie** — 5 lists: Variety: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; ELLE: The 25 Best TV Shows of 2026; Slate: Best TV Shows of 2026
+- **Hacks** — 5 lists: TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; TIME: The Best TV Shows of 2026 So Far; ELLE: The 25 Best TV Shows of 2026
 - **House Of The Dragon: Season 3** (HBO) — 5 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
-- **Lanterns** (HBO) — 5 lists: Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **Riot Women** (BritBox) — 5 lists: IndieWire: Best New TV Series of 2026, Ranked (Top 20); Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The 10 Best TV Shows of 2026
-- **Rivals** — 5 lists: Variety: 20 Best Shows of 2026 (So Far); The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
+- **Riot Women** (BritBox) — 5 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The 10 Best TV Shows of 2026
+- **Rivals** — 5 lists: Variety: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
 - **Rooster** (HBO) — 5 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
 - **Silo: Season 3** — 5 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
-- **The Bear: Season 5** (FX) — 5 lists: Empire: The Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
-- **Wonder Man** — 5 lists: IndieWire: Best TV Series of 2026 (So Far); Rolling Stone: Best TV Shows of 2026 So Far; The Guardian: The Best TV of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **Slow Horses** — 5 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
+- **Tip Toe** — 5 lists: Empire: The Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **Colin From Accounts Season 3** (Paramount+) — 4 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
+- **Legends** (Netflix) — 4 lists: Variety: The Best TV Shows of 2026; Vulture: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
 - **My Brilliant Career** — 4 lists: TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
+- **Off Campus** — 4 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026; Slate: Best TV Shows of 2026
 - **Ponies** (Peacock) — 4 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
 - **Spider-Noir** (Prime Video) — 4 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026
+- **The Body** — 4 lists: Variety: The Best TV Shows of 2026; Rolling Stone: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; Slate: Best TV Shows of 2026
 - **The Five-Star Weekend** (Peacock) — 4 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
-- **The Testaments** — 4 lists: Variety: 20 Best Shows of 2026 (So Far); The Guardian: The Best TV of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **The Gilded Age** (HBO) — 4 lists: Variety: The Best TV Shows of 2026; Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
+- **The Testaments** — 4 lists: Variety: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **This Is a Gardening Show** (Netflix) — 4 lists: Vulture: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); TIME: The Best TV Shows of 2026 So Far
-- **Tip Toe** — 4 lists: Empire: The Best TV Shows of 2026 (So Far); TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **Wonder Man** — 4 lists: Rolling Stone: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **Alice and Steve** — 3 lists: BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **Avatar: Seven Havens** — 3 lists: TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
-- **Big Mistakes** (Netflix) — 3 lists: Vulture: The Best TV Shows of 2026; Rolling Stone: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
 - **Cape Fear** — 3 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Empire: The Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
-- **Carrie** — 3 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far; ELLE: The 25 Best TV Shows of 2026
-- **Colin from Accounts: Season 3** (Paramount+) — 3 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
 - **Dark Winds** (AMC) — 3 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); The A.V. Club: The Best TV of 2026 So Far
 - **For All Mankind: Season 5** (Apple TV) — 3 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
-- **Half Man** (HBO) — 3 lists: Variety: 20 Best Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026
-- **Jury Duty: Company Retreat** — 3 lists: Variety: 20 Best Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far
+- **Half Man** (HBO) — 3 lists: Rolling Stone: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; TV Guide: The 10 Best TV Shows of 2026
 - **King of the Hill season 15** (Hulu) — 3 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); TIME: The Best TV Shows of 2026 So Far
-- **Little House on the Prairie** (Netflix) — 3 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
+- **Little House on the Prairie** (Netflix) — 3 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
 - **Mel Brooks: The 99 Year Old Man** — 3 lists: TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
-- **Off Campus** — 3 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
 - **Paradise** — 3 lists: Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far
-- **Slow Horses: Season 6** — 3 lists: Time Out: 39 Best TV Shows of 2026 (So Far); TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026
-- **Something Very Bad Is Going to Happen** — 3 lists: IndieWire: Best New TV Series of 2026, Ranked (Top 20); Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far
+- **Something Very Bad Is Going To Happen** — 3 lists: Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
+- **Sugar Season 2** (Apple TV) — 3 lists: IndieWire: The Best Shows of 2026, Ranked; Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
 - **Ted Lasso** — 3 lists: Time Out: 39 Best TV Shows of 2026 (So Far); BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
-- **The Audacity** — 3 lists: Variety: 20 Best Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **The Diplomat Season 4** — 3 lists: TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
-- **The Gilded Age Season 4** (HBO) — 3 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
-- **The Lowdown** (FX) — 3 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); TIME: The 10 Best TV Shows of 2026
 - **The Night Manager** — 3 lists: Time Out: 39 Best TV Shows of 2026 (So Far); BBC Culture: 19 of the Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
 - **The Traitors** (Peacock) — 3 lists: Vulture: The Best TV Shows of 2026; The Guardian: The Best TV of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic)
-- **The 'Burbs** — 3 lists: Variety: 20 Best Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **Vladimir** (Netflix) — 3 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **A Different World** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **A Thousand Blows season two** (Hulu) — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Vulture: The Best TV Shows of 2026
 - **Amadeus** (Starz) — 2 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
+- **Big Mistakes** (Netflix) — 2 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
+- **Black Doves** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Variety: The Best TV Shows of 2026
 - **Bookish** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); TIME: The Best TV Shows of 2026 So Far
 - **Bridgerton: Season 4** (Netflix) — 2 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
 - **Conbody vs. Everybody** (Criterion Channel) — 2 lists: Vulture: The Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
@@ -9166,9 +9316,9 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Deli Boys Season 2** — 2 lists: TV Guide: Best Reviewed TV Shows of 2026 (Metacritic); TIME: The Best TV Shows of 2026 So Far
 - **Dutton Ranch** — 2 lists: Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
 - **Heated Rivalry** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); The Guardian: The Best TV of 2026 So Far
-- **It Gets Worse** (Paramount+) — 2 lists: TIME: The 10 Best TV Shows of 2026; IndieWire: Best New TV Series of 2026, Ranked (Top 20)
+- **It Gets Worse** (Paramount+) — 2 lists: IndieWire: The Best Shows of 2026, Ranked; TIME: The 10 Best TV Shows of 2026
 - **Jo Nesbo's Detective Hole: Season 1** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
-- **Legends** (Netflix) — 2 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
+- **Jury Duty Presents: Company Retreat** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; The A.V. Club: The Best TV of 2026 So Far
 - **Love Story: John F. Kennedy Jr. & Carolyn Bessette** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; ELLE: The 25 Best TV Shows of 2026
 - **Lucky** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **Malcolm in the Middle: Life's Still Unfair: Limited Series** — 2 lists: The Guardian: The Best TV of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
@@ -9183,18 +9333,19 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Star Wars: Visions Presents – The Ninth Jedi** — 2 lists: Esquire: Best TV Shows of 2026 So Far; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic)
 - **Steal: Season 1** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
 - **Stuart Fails to Save the Universe: Season 1** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; Los Angeles Times: The Best TV Shows of 2026
-- **Sugar: Season 2** (Apple TV) — 2 lists: Vulture: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
+- **The 'Burbs** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
+- **The Audacity** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **The Beauty** — 2 lists: BBC Culture: 19 of the Best TV Shows of 2026 So Far; TIME: The Best TV Shows of 2026 So Far
 - **The Boroughs (Netflix)** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
 - **The Boys: Season 5** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
+- **The Greatest** — 2 lists: Variety: The Best TV Shows of 2026; Rotten Tomatoes: Best TV Shows of 2026
 - **The Miniature Wife** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **The One About Matthew Perry** — 2 lists: Rotten Tomatoes: Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **The Paper: Season 2** — 2 lists: Esquire: Best TV Shows of 2026 So Far; Rotten Tomatoes: Best TV Shows of 2026
+- **The Real Housewives of Rhode Island** (Bravo) — 2 lists: Vulture: The Best TV Shows of 2026; Slate: Best TV Shows of 2026
 - **Trespasses** (PBS) — 2 lists: Vulture: The Best TV Shows of 2026; TIME: The Best TV Shows of 2026 So Far
 - **Waiting for the Out** — 2 lists: Time Out: 39 Best TV Shows of 2026 (So Far); The Guardian: The Best TV of 2026 So Far
 - **X-Men '97 Season 2 (Disney+)** (Disney+) — 2 lists: Vulture: The Best TV Shows of 2026; TV Guide: Best Reviewed TV Shows of 2026 (Metacritic)
-- **Young Sherlock** — 2 lists: Variety: 20 Best Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
-- **Your Friends & Neighbors** — 2 lists: Variety: 20 Best Shows of 2026 (So Far); Rotten Tomatoes: Best TV Shows of 2026
 
 ### Podcasts
 

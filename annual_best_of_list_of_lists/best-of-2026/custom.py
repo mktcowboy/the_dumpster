@@ -1010,3 +1010,144 @@ def _(s,h,md):
                 break
         out.append((t, author))
     return uniq(out)
+def pmc_items(h):
+    key='pmcGalleryExports = '
+    out=[]; i=0
+    while True:
+        j=(h or '').find(key, i)
+        if j<0: break
+        try: data,_=json.JSONDecoder().raw_decode(h[j+len(key):])
+        except Exception: break
+        out.extend(data.get('gallery') or [])
+        i=j+len(key)
+    return out
+def plain(t):
+    return re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',H.unescape(t or ''))).strip()
+_OPEN={'‘':'’',"'":"'",'“':'”','"':'"'}
+def show_title(t):
+    t=plain(t)
+    t=re.sub(r'\s*\([^)]*\)\s*$','',t).strip()
+    if t[:1] in _OPEN:
+        close=_OPEN[t[0]]
+        idxs=[i for i,c in enumerate(t) if c==close and i]
+        for i in reversed(idxs):
+            rest=t[i+1:].strip()
+            if rest=='' or re.match(r'(?i)^seasons?\b', rest):
+                t=(t[1:i]+(' '+rest if rest else '')).strip()
+                break
+    return C(t)
+@reg('Rolling Stone: The 100 Best Songs of 2026')
+def _(s,h,md):
+    rows=[]
+    for item in pmc_items(h):
+        try: n=int(item.get('positionDisplay'))
+        except (TypeError, ValueError): continue
+        title,artist=split_comma_quote(plain(item.get('title') or ''))
+        title=re.sub(r'\s+\.$','',title)
+        if title and artist and 1<=n<=100: rows.append((n,title,artist))
+    rows.sort(key=lambda r:r[0])
+    seen=set(); out=[]
+    for n,t,a in rows:
+        if n in seen: continue
+        seen.add(n); out.append((t,a))
+    return out
+@reg('Rolling Stone: The Best TV Shows of 2026')
+def _(s,h,md):
+    rows=[]
+    for item in pmc_items(h):
+        try: n=int(item.get('positionDisplay'))
+        except (TypeError, ValueError): continue
+        t=show_title(item.get('title') or '')
+        if t and 1<=n<=40: rows.append((n,t))
+    rows.sort(key=lambda r:r[0])
+    return [(t,'') for n,t in rows]
+@reg('Variety: The Best TV Shows of 2026')
+def _(s,h,md):
+    out=[]
+    for item in pmc_items(h):
+        raw=plain(item.get('title') or '')
+        m=re.match(r'^\d+\.\s+(?:TIE:\s*)?(.+)$', raw)
+        if not m: continue
+        body=re.sub(r'\s*\([^)]*\)\s*$','',m.group(1)).strip()
+        for part in re.split(r'\s+/\s+', body):
+            t=C(part)
+            if t: out.append((t,''))
+    return uniq(out)
+@reg('IndieWire: The Best Shows of 2026, Ranked')
+def _(s,h,md):
+    rows=[]
+    for item in pmc_items(h):
+        try: n=int(item.get('positionDisplay'))
+        except (TypeError, ValueError): continue
+        t=show_title(item.get('title') or '')
+        if t and 1<=n<=40: rows.append((n,t))
+    rows.sort(key=lambda r:r[0])
+    return [(t,'') for n,t in rows]
+@reg('Slate: Best TV Shows of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]; mode=None
+    for el in root.find_all(['h3','h4','p']):
+        if el.name=='h3':
+            t=C(el.get_text(' ',strip=True))
+            mode='top' if t=='The Top 10' else 'hon' if t.startswith('Honorable') else None
+            continue
+        if mode=='top' and el.name=='h4':
+            t=C(el.get_text(' ',strip=True))
+            if t: out.append((t,''))
+        elif mode=='hon' and el.name=='p':
+            b=el.find(['strong','b'])
+            if not b: continue
+            t=C(re.sub(r'\s*:\s*$','',b.get_text(' ',strip=True)))
+            if t and 'read more' not in t.lower() and len(t)<70: out.append((t,''))
+    return uniq(out)
+@reg('Slate: 10 Best Books of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    return [split_by(x.get_text(' ',strip=True)) for x in root.find_all('h3') if re.search(r'\bby\b', x.get_text(' ',strip=True), re.I)]
+_TC_WORD=r"[A-ZÁÉÍÓÚÜÑ][\w.''’-]*"
+_TC_NAME=_TC_WORD+r"(?:\s+"+_TC_WORD+r"){1,3}"
+_TC_AUTHORS=[
+    r"Memoirist ("+_TC_NAME+r") makes",
+    r"anything ("+_TC_NAME+r") writes",
+    r"^("+_TC_NAME+r")['’]s ",
+    r"("+_TC_NAME+r") is an automatic read",
+    r"fans of ("+_TC_NAME+r"),",
+    r"("+_TC_NAME+r") tells a sweeping",
+    r"writing today like ("+_TC_NAME+r") \(",
+    r"In ("+_TC_NAME+r")['’]s ",
+    r"("+_TC_NAME+r"), the award-winning",
+    r"("+_TC_NAME+r") and her family",
+    r"("+_TC_NAME+r") goes back",
+    r"("+_TC_NAME+r")['’]s expert",
+    r"NPR['’]s ("+_TC_NAME+r" and "+_TC_NAME+r") set the bar",
+    r"into ("+_TC_NAME+r")['’]s debut",
+    r"("+_TC_NAME+r")['’]s unique",
+    r"winner ("+_TC_NAME+r")['’]s follow",
+    r"brilliant ("+_TC_NAME+r"),",
+]
+def tc_author(blurb):
+    b=re.sub(r'\s+',' ',blurb or '').strip()
+    for pat in _TC_AUTHORS:
+        m=re.search(pat, b)
+        if not m: continue
+        name=C(m.group(1))
+        if 2<=len(name.split())<=8 and len(name)<60: return name
+    return ''
+@reg('Town & Country: The 20 Best Books of 2026')
+def _(s,h,md):
+    out=[]
+    for sl in s.select('.listicle-slides'):
+        h2=sl.find('h2')
+        if not h2: continue
+        title=C(h2.get_text(' ',strip=True))
+        blurb=' '.join(p.get_text(' ',strip=True) for p in sl.find_all('p'))
+        if title and title.lower()!='readers also read': out.append((title, tc_author(blurb)))
+    return uniq(out)
+@reg('Los Angeles Times: Best Movies of 2026')
+def _(s,h,md):
+    d={}
+    for x in s.find_all('h2'):
+        m=re.match(r"^(\d+)\.\s+[‘'“\"](.+?)[’'”\"]\s*$", x.get_text(' ',strip=True))
+        if m and 1<=int(m.group(1))<=20: d[int(m.group(1))]=C(m.group(2))
+    return [(d[n],'') for n in sorted(d)]

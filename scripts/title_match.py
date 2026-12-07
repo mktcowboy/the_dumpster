@@ -206,7 +206,10 @@ CATEGORY_ALIASES = {
 }
 
 _SEASON = re.compile(
-    r'(?:[:\-–—,]\s*|\s+)\b(?:season|series)\s+(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|[ivx]{1,4})\b',
+    r'(?:[:\-–—,]\s*|\s+)\b(?:'
+    r'seasons\s+\d+\s*[-–]\s*\d+'
+    r'|(?:season|series)\s+(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|[ivx]{1,4})'
+    r')\b',
     re.I)
 _QUOTES = (
     ('\u2018', "'"), ('\u2019', "'"), ('\u201a', "'"), ('\u201b', "'"),
@@ -245,6 +248,7 @@ def _legacy_norm(title):
         lambda m: ' s' + WORDN.get(m.group(2).lower(), m.group(2).lower()),
         t, flags=re.I)
     t = re.sub(r'[:\s]*limited series$', '', t, flags=re.I)
+    t = re.sub(r'[:\s,\-–]*seasons\s+\d+\s*[-–]\s*\d+\b', '', t, flags=re.I)
     w = re.sub(r"['’]", '', t)
     w = re.sub(r'&', ' and ', w)
     w = re.split(r'\W+', w.lower())

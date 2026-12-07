@@ -5908,198 +5908,410 @@
   "note": ""
  },
  {
-  "list": "Rolling Stone: Best Songs of 2026 So Far",
+  "list": "Rolling Stone: The 100 Best Songs of 2026",
   "topic": "Songs",
   "outlet": "Rolling Stone",
-  "url": "https://www.rollingstone.com/music/music-lists/best-songs-of-2026-so-far-1235571412/",
+  "url": "https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/",
   "items": [
    [
-    "SS26",
-    "Charli xcx"
+    "Melatonin",
+    "Tinashe"
    ],
    [
-    "Streets of Minneapolis",
-    "Bruce Springsteen"
+    "BbY WOW",
+    "Karol G feat. Judeline and Rusowsky"
    ],
    [
     "Choosin’ Texas",
     "Ella Langley"
    ],
    [
-    "Drop Dead",
-    "Olivia Rodrigo"
+    "I Can’t Wait",
+    "Phoebe Bridgers"
    ],
    [
-    "Season 2 Weight Loss",
+    "Janice STFU",
+    "Drake"
+   ],
+   [
+    "Streets of Minneapolis",
+    "Bruce Springsteen"
+   ],
+   [
+    "Dai Dai",
+    "Shakira and Burna Boy"
+   ],
+   [
+    "Aperture",
     "Harry Styles"
    ],
    [
-    "BIAF",
-    "Young Miko"
+    "u + me = < 3",
+    "Olivia Rodrigo"
    ],
    [
-    "L.U.C.K.Y.",
-    "Fcukers"
+    "Spend Dat",
+    "Yung Miami"
    ],
    [
-    "I Just Might",
-    "Bruno Mars"
+    "The Bridge",
+    "Kelela feat. PinkPantheress"
    ],
    [
-    "Leak It",
-    "FLO"
+    "SS26",
+    "Charli XCX"
    ],
    [
-    "Jackpot",
-    "Lip Critic"
+    "WTF GOIN",
+    "Belly Gang Kushington feat. 21 Savage"
    ],
    [
-    "B.B.B.",
-    "Juvenile feat. Meg Thee Stallion"
+    "Brand New Chanel$",
+    "Slayyyter"
    ],
    [
-    "Ever Since You Left Me",
-    "Max B and French Montana"
-   ],
-   [
-    "Let ’Em Know",
-    "T.I."
-   ],
-   [
-    "Motion Party",
-    "Bossman Dlow"
-   ],
-   [
-    "Ran to Atlanta",
-    "Drake feat. Future and Molly Santana"
-   ],
-   [
-    "E85",
-    "Don Toliver"
-   ],
-   [
-    "Who’s Got a Problem With GENA",
-    "GENA"
-   ],
-   [
-    "The Manifesto",
-    "Gorillaz feat. Trueno and Proof"
-   ],
-   [
-    "Tonto",
-    "J Balvin, Ryan Castro, and DJ Snake"
-   ],
-   [
-    "Homewrecker",
-    "Sombr"
-   ],
-   [
-    "Thank God",
-    "The Kid LAROI"
-   ],
-   [
-    "Handle",
-    "Ravyn Lenae"
-   ],
-   [
-    "Klouds Will Carry Me to Sleep",
-    "Gelli Haha"
-   ],
-   [
-    "Hollywood Forever",
-    "Underscores"
-   ],
-   [
-    "Out My Body",
-    "Memphis LK"
-   ],
-   [
-    "Mexico Honey",
-    "Kacey Musgraves"
-   ],
-   [
-    "True Black",
-    "Jay Buchanan"
-   ],
-   [
-    "Born to Kill",
-    "Social Distortion"
-   ],
-   [
-    "Alcohol of Fame",
-    "Luke Combs"
-   ],
-   [
-    "I Hate Nashville",
-    "Ashley Monroe"
-   ],
-   [
-    "White Feather Hawk Tail Deer Hunter",
-    "Lana Del Rey"
-   ],
-   [
-    "Despues de Ti",
-    "Karol G and Greg Gonzalez"
-   ],
-   [
-    "My Life",
-    "Julia Cumming"
-   ],
-   [
-    "Idea 1",
-    "Kelela"
-   ],
-   [
-    "Real Magic",
-    "Star Moles"
-   ],
-   [
-    "All I Did Was Dream of You",
-    "Beabadoobee feat. the Marías"
+    "Cuerpo (Tumbao)",
+    "Beyoncé feat. Maluma"
    ],
    [
     "I Know!",
     "Swapmeet"
    ],
    [
-    "iloveitiloveitiloveit",
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "Lovefield",
+    "Underscores"
+   ],
+   [
+    "Hooligan",
+    "BTS"
+   ],
+   [
+    "Stateside (Remix)",
+    "PinkPantheress and Zara Larsson"
+   ],
+   [
+    "Ain’t in LA",
+    "Adéla"
+   ],
+   [
+    "E85",
+    "Don Toliver"
+   ],
+   [
+    "Dracula (Jennie Remix)",
+    "Tame Impala feat. Jennie"
+   ],
+   [
+    "BIAF<3",
+    "Young Miko"
+   ],
+   [
+    "Good Flirts",
+    "Baby Keem feat. Kendrick Lamar and Momo Boyd"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "Quebec",
+    "Drake"
+   ],
+   [
+    "American Cars",
+    "Noah Kahan"
+   ],
+   [
+    "That Girl",
+    "Tyla"
+   ],
+   [
+    "Kamikazi",
+    "D’Angelo and Slingbaum"
+   ],
+   [
+    "Tonto",
+    "J Balvin, DJ Snake, and Ryan Castro"
+   ],
+   [
+    "Nosedive",
+    "Man/Woman/Chainsaw"
+   ],
+   [
+    "It All Fell in the River",
+    "Cameron Winter"
+   ],
+   [
+    "Safety",
+    "J Cole"
+   ],
+   [
+    "Mi Gran Amor",
+    "Becky G and Santana"
+   ],
+   [
+    "SaWaDiKa",
+    "Lisa"
+   ],
+   [
+    "My Life",
+    "Julia Cumming"
+   ],
+   [
+    "Punk Rocky",
+    "A$AP Rocky"
+   ],
+   [
+    "The Greatest Show on Earth",
+    "U2"
+   ],
+   [
+    "White Feather Hawk Tail Deer Hunter",
+    "Lana Del Rey"
+   ],
+   [
+    "Real Magic",
+    "Star Moles"
+   ],
+   [
+    "I Hate Nashville",
+    "Ashley Monroe"
+   ],
+   [
+    "Dine N’Dash",
+    "The Strokes"
+   ],
+   [
+    "Mexico Honey",
+    "Kacey Musgraves"
+   ],
+   [
+    "All I Did Was Dream of You",
+    "Beabadoobee feat. the Marías"
+   ],
+   [
+    "Aces",
+    "Fall Out Boy"
+   ],
+   [
+    "i deserve better",
     "Bella Kay"
    ],
    [
-    "Deep End",
-    "Julia Wolf"
+    "Ever Since U Left Me (I Went Deaf)",
+    "Max B and French Montana"
    ],
    [
-    "Stupid Bitches",
-    "Grace Ives"
+    "Kid With the Crown",
+    "This Is Lorelei"
    ],
    [
-    "To Love Somebody",
-    "Holly Humberstone"
+    "I Knew It, I Knew You",
+    "Taylor Swift"
    ],
    [
     "Afraid of the Dark",
     "Halsey"
    ],
    [
-    "Blow the Speaker .",
-    "Fakemink"
+    "Blow the Speaker",
+    "fakemink"
    ],
    [
-    "Hit the Wall",
-    "Gracie Abrams"
+    "Homewrecker",
+    "Sombr"
+   ],
+   [
+    "Who’s Got a Problem With GENA",
+    "GENA"
+   ],
+   [
+    "Leak It",
+    "FLO"
+   ],
+   [
+    "Low Life",
+    "Lucinda Williams"
+   ],
+   [
+    "Ghetto Love Story",
+    "BabyChiefDoIt"
+   ],
+   [
+    "Deep End",
+    "Julia Wolf"
+   ],
+   [
+    "Danger",
+    "Nia Archives"
+   ],
+   [
+    "Jackpot",
+    "Lip Critic"
+   ],
+   [
+    "Apple Juice",
+    "Rapsody"
+   ],
+   [
+    "I Feel Hope Coming",
+    "Alabama Shakes"
+   ],
+   [
+    "L.U.C.K.Y",
+    "Fcukers"
+   ],
+   [
+    "Born to Kill",
+    "Social Distortion"
+   ],
+   [
+    "Tiger Tiger",
+    "iKeda"
+   ],
+   [
+    "Stupid Bitches",
+    "Grace Ives"
+   ],
+   [
+    "Tom and Jerry",
+    "John Mayer"
+   ],
+   [
+    "PQC",
+    "Daine"
+   ],
+   [
+    "idk idk",
+    "Jim Legxacy"
+   ],
+   [
+    "You Will Never Be Alone in Barcelona",
+    "2charm"
+   ],
+   [
+    "Alcohol of Fame",
+    "Luke Combs"
+   ],
+   [
+    "Let ‘Em Know",
+    "T.I."
+   ],
+   [
+    "End of an Era",
+    "Niall Horan"
+   ],
+   [
+    "Sugar Trap",
+    "Jae Stephens"
+   ],
+   [
+    "Twiggy",
+    "Remi Wolf"
+   ],
+   [
+    "Black Paint",
+    "Ty Segall"
+   ],
+   [
+    "Hot & Talking",
+    "Say Now"
+   ],
+   [
+    "Thank God",
+    "The Kid Laroi"
+   ],
+   [
+    "Reverse!!",
+    "MNEK"
+   ],
+   [
+    "Jack Harlow Meal",
+    "Prairie Princess"
+   ],
+   [
+    "Church Girl",
+    "Carly Pearce"
+   ],
+   [
+    "I Wanna Love You Babe",
+    "Laundry Day"
+   ],
+   [
+    "Free Byrd",
+    "Lily Konigsberg"
    ],
    [
     "Self Aware",
     "Temper City"
    ],
    [
-    "Death of Love",
-    "James"
+    "Growing Underground",
+    "Team Dresch"
    ],
    [
-    "Heaven2",
+    "Long Long Road",
+    "Ringo Starr"
+   ],
+   [
+    "Klouds Will Carry Me to Sleep",
+    "Gelli Haha"
+   ],
+   [
+    "B.B.B.",
+    "Juvenile feat. Megan Thee Stallion"
+   ],
+   [
+    "Heaven 2",
     "Lala Lala"
+   ],
+   [
+    "Hipster Runoff",
+    "Lex Walton"
+   ],
+   [
+    "Everything in the Shade",
+    "Fine"
+   ],
+   [
+    "Whole Lot Coming for You",
+    "Eddie 9V"
+   ],
+   [
+    "Me vs. Mothra",
+    "Paulie Swan"
+   ],
+   [
+    "R.I.P Peace",
+    "Liim"
+   ],
+   [
+    "True Black",
+    "Jay Buchanan"
+   ],
+   [
+    "Lies",
+    "Zach Bryan feat. Lana Del Rey"
+   ],
+   [
+    "To Love Somebody",
+    "Holly Humberstone"
+   ],
+   [
+    "Thank You",
+    "Mike D"
+   ],
+   [
+    "Out My Body",
+    "Memphis LK"
+   ],
+   [
+    "Boston",
+    "Stella Lefty"
    ]
   ],
   "how": "site parser",
@@ -8147,33 +8359,25 @@
   "note": ""
  },
  {
-  "list": "Variety: 20 Best Shows of 2026 (So Far)",
+  "list": "Variety: The Best TV Shows of 2026",
   "topic": "TV",
   "outlet": "Variety",
-  "url": "https://variety.com/lists/best-tv-shows-of-2026-so-far/",
+  "url": "https://variety.com/lists/best-tv-shows-2026/",
   "items": [
    [
-    "The ‘Burbs",
+    "The Gilded Age",
     ""
    ],
    [
-    "Half Man",
+    "The Body",
     ""
    ],
    [
-    "The House of the Spirits",
+    "Power Book III: Raising Kanan",
     ""
    ],
    [
-    "Imperfect Women",
-    ""
-   ],
-   [
-    "Jury Duty: Company Retreat",
-    ""
-   ],
-   [
-    "Rivals",
+    "East of Eden",
     ""
    ],
    [
@@ -8185,15 +8389,35 @@
     ""
    ],
    [
-    "Young Sherlock",
+    "Sterling Point",
     ""
    ],
    [
-    "Your Friends & Neighbors",
+    "Carrie",
     ""
    ],
    [
-    "The Audacity",
+    "The Greatest",
+    ""
+   ],
+   [
+    "Rivals",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "Black Doves",
+    ""
+   ],
+   [
+    "Legends",
     ""
    ],
    [
@@ -8201,7 +8425,11 @@
     ""
    ],
    [
-    "The Fall and Rise of Reggie Dinkins",
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "The Lowdown",
     ""
    ],
    [
@@ -8209,23 +8437,15 @@
     ""
    ],
    [
-    "A Knight of the Seven Kingdoms",
-    ""
-   ],
-   [
-    "Lord of the Flies",
-    ""
-   ],
-   [
-    "Neighbors",
-    ""
-   ],
-   [
     "The Pitt",
     ""
    ],
    [
-    "The Vampire Lestat",
+    "Tip Toe",
+    ""
+   ],
+   [
+    "Cupertino",
     ""
    ],
    [
@@ -8237,17 +8457,25 @@
   "note": ""
  },
  {
-  "list": "IndieWire: Best TV Series of 2026 (So Far)",
+  "list": "IndieWire: The Best Shows of 2026, Ranked",
   "topic": "TV",
   "outlet": "IndieWire",
-  "url": "https://www.indiewire.com/lists/best-tv-series-2026/",
+  "url": "https://www.indiewire.com/lists/best-tv-shows-2026-ranked/",
   "items": [
    [
-    "Beef Season 2",
+    "Industry Season 4",
     ""
    ],
    [
-    "The Comeback Season 3",
+    "The Lowdown Season 2",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins Seasons 1-2",
+    ""
+   ],
+   [
+    "East of Eden",
     ""
    ],
    [
@@ -8255,47 +8483,7 @@
     ""
    ],
    [
-    "The Fall and Rise of Reggie Dinkins",
-    ""
-   ],
-   [
-    "Hacks Season 5",
-    ""
-   ],
-   [
-    "How to Get to Heaven from Belfast",
-    ""
-   ],
-   [
-    "Industry Season 4",
-    ""
-   ],
-   [
-    "Margo’s Got Money Troubles",
-    ""
-   ],
-   [
-    "The Other Bennet Sister",
-    ""
-   ],
-   [
-    "The Pitt Season 2",
-    ""
-   ],
-   [
-    "Riot Women",
-    ""
-   ],
-   [
-    "Something Very Bad Is Going to Happen",
-    ""
-   ],
-   [
-    "Star City",
-    ""
-   ],
-   [
-    "The Vampire Lestat",
+    "Cupertino",
     ""
    ],
    [
@@ -8303,7 +8491,55 @@
     ""
    ],
    [
-    "Wonder Man",
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "The Comeback Season 3",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Small Prophets",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ],
+   [
+    "Little House on the Prairie",
+    ""
+   ],
+   [
+    "It Gets Worse",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "Beef Season 2",
+    ""
+   ],
+   [
+    "Riot Women",
+    ""
+   ],
+   [
+    "How to Get to Heaven from Belfast",
+    ""
+   ],
+   [
+    "Colin From Accounts Season 3",
+    ""
+   ],
+   [
+    "Sugar Season 2",
     ""
    ]
   ],
@@ -8533,41 +8769,53 @@
   "note": ""
  },
  {
-  "list": "Rolling Stone: Best TV Shows of 2026 So Far",
+  "list": "Rolling Stone: The Best TV Shows of 2026",
   "topic": "TV",
   "outlet": "Rolling Stone",
-  "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-shows-of-2026-so-far-1235580429/",
+  "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-shows-of-2026-1235663404",
   "items": [
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Pitt Season 2",
+    ""
+   ],
+   [
+    "Wonder Man",
+    ""
+   ],
+   [
+    "Beef Season 2",
+    ""
+   ],
+   [
+    "Industry Season 4",
+    ""
+   ],
+   [
+    "The Lowdown Season 2",
+    ""
+   ],
    [
     "A Knight of the Seven Kingdoms",
     ""
    ],
    [
-    "Bait",
+    "East of Eden",
     ""
    ],
    [
-    "Beef’ Season 2",
+    "Lanterns",
     ""
    ],
    [
-    "Big Mistakes",
-    ""
-   ],
-   [
-    "The Comeback’ Season 3",
-    ""
-   ],
-   [
-    "The Fall and Rise of Reggie Dinkins",
-    ""
-   ],
-   [
-    "Hacks’ Season 5",
-    ""
-   ],
-   [
-    "Industry’ Season 4",
+    "Youth",
     ""
    ],
    [
@@ -8575,15 +8823,35 @@
     ""
    ],
    [
-    "The Pitt’ Season 2",
+    "Slow Horses Season 6",
     ""
    ],
    [
-    "Widow’s Bay",
+    "Half Man",
     ""
    ],
    [
-    "Wonder Man",
+    "Legends",
+    ""
+   ],
+   [
+    "The Bear Season 5",
+    ""
+   ],
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "Adults Season 2",
     ""
    ]
   ],
@@ -32094,6 +32362,266 @@
    [
     "Unveiling the Hidden World of Telepathic Communication in a Silenced Community",
     "The Telepathy Tapes"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Slate: Best TV Shows of 2026",
+  "topic": "TV",
+  "outlet": "Slate",
+  "url": "https://slate.com/culture/2026/12/best-tv-shows-2026-widows-bay-a-knight-of-the-seven-kingdoms-lanterns.html",
+  "items": [
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "The Real Housewives of Rhode Island",
+    ""
+   ],
+   [
+    "Beef",
+    ""
+   ],
+   [
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "Proud",
+    ""
+   ],
+   [
+    "Lord of the Flies",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "Off Campus",
+    ""
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Slate: 10 Best Books of 2026",
+  "topic": "Books",
+  "outlet": "Slate",
+  "url": "https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html",
+  "items": [
+   [
+    "American Scoundrel: Roy Cohn’s Dark Journey From Joe McCarthy to Donald Trump",
+    "Kai Bird with Susan Goldmark"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "Contrapposto",
+    "Dave Eggers"
+   ],
+   [
+    "The Boundless Deep: Young Tennyson, Science and the Crisis of Belief",
+    "Richard Holmes"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "The Vanishing Family: Love, Fate, and the Quest to End Dementia",
+    "Robert Kolker"
+   ],
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "London Falling: A Mysterious Death in a Gilded City and a Family’s Search for Truth",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "On Morrison",
+    "Namwali Serpell"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Town & Country: The 20 Best Books of 2026",
+  "topic": "Books",
+  "outlet": "Town & Country",
+  "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74275490/best-books-2026/",
+  "items": [
+   [
+    "Whidbey",
+    "T Kira Madden"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Exit Party",
+    "Emily St. John Mandel"
+   ],
+   [
+    "Whistler",
+    "Ann Patchett"
+   ],
+   [
+    "The Kennedys and the Windsors: The Story of Two Dynasties, One Born, One Made",
+    "Caroline Hallemann"
+   ],
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ],
+   [
+    "Now I Surrender",
+    "Álvaro Enrigue"
+   ],
+   [
+    "The Savage Landscape: How We Made the Wilderness",
+    "Cal Flyn"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "Strangers: A Memoir of Marriage",
+    "Belle Burden"
+   ],
+   [
+    "Peck & Peck",
+    ""
+   ],
+   [
+    "The Disappearers",
+    ""
+   ],
+   [
+    "The Brightness",
+    "Chad Harbach"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "Bodies of Magic",
+    "Freya Marske"
+   ],
+   [
+    "American Pope: Leo XIV's Road from the South Side of Chicago to Vatican City",
+    "Daniel Burke and Scott Detrow"
+   ],
+   [
+    "The Four Wives and Five Deaths of Richard Milford",
+    "Nafissa Thompson-Spires"
+   ],
+   [
+    "The Names of the New World",
+    "Kawai Strong Washburn"
+   ],
+   [
+    "Partita",
+    "Barbara Kingsolver"
+   ],
+   [
+    "Go Gentle",
+    "Maria Semple"
+   ]
+  ],
+  "how": "site parser",
+  "note": ""
+ },
+ {
+  "list": "Los Angeles Times: Best Movies of 2026",
+  "topic": "Movies",
+  "outlet": "Los Angeles Times",
+  "url": "https://www.latimes.com/entertainment-arts/movies/list/movies-best-of-2026-where-to-find-them-backrooms-debut-you-can-see-everything-invite",
+  "items": [
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Josephine",
+    ""
+   ],
+   [
+    "I Love Boosters",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "The Blue Trail",
+    ""
+   ],
+   [
+    "Coyote vs. Acme",
+    ""
    ]
   ],
   "how": "site parser",
