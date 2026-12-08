@@ -1,0 +1,8 @@
+raw/
+__pycache__/
+*.pyc
+geocode.log
+geocode2.log
+page_src/
+*.json
+!sources_ei.json

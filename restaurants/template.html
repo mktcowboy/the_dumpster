@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>America's Best Restaurants, Consolidated</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1c1b19;--mut:#6b6860;--line:#e4e1da;--acc:#b4361b;--acc2:#7c3aed;--r:12px;--sh:0 1px 2px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.05)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:#0b5cad;text-decoration:none}a:hover{text-decoration:underline}
+header.hero{padding:28px 20px 18px;max-width:1280px;margin:0 auto}
+header.hero h1{margin:0 0 4px;font-size:clamp(24px,4vw,38px);letter-spacing:-.02em}
+header.hero p{margin:0;color:var(--mut);max-width:860px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}
+.stat{background:var(--card);border-radius:var(--r);padding:12px 14px;box-shadow:var(--sh)}
+.stat b{display:block;font-size:24px;letter-spacing:-.02em}.stat span{color:var(--mut);font-size:12.5px}
+.sticky{position:static;top:0;z-index:1000;background:rgba(246,245,242,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sticky .in{max-width:1280px;margin:0 auto;padding:8px 20px}
+nav.top{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px}
+nav.top a{padding:3px 10px;border-radius:99px;font-size:13px;color:var(--ink);background:#ebe8e1}
+nav.top a:hover{background:#ddd9cf;text-decoration:none}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;align-items:end}
+.filters label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-bottom:2px}
+.filters select,.filters input{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;font-size:14px}
+.filters .btns{display:flex;gap:6px;align-items:center}
+button{font:inherit;font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+button:hover{background:#f0eee8}button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.count{font-size:13px;color:var(--mut);white-space:nowrap}
+main{max-width:1280px;margin:0 auto;padding:16px 20px 60px}
+section{margin-top:26px}
+section>h2{margin:0 0 4px;font-size:22px;letter-spacing:-.01em}
+section>p.sub{margin:0 0 12px;color:var(--mut);font-size:14px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:14px}
+#mapwrap{position:relative}
+#map{height:min(70vh,680px);min-height:380px;border-radius:var(--r);box-shadow:var(--sh);z-index:1}
+.maptools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.legend{position:absolute;right:12px;bottom:12px;z-index:500;background:rgba(255,255,255,.94);padding:8px 10px;border-radius:10px;font-size:12px;box-shadow:var(--sh)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.legend .ap{border:1.5px dashed #555;background:transparent}
+.bub{border-radius:50%;background:rgba(180,54,27,.82);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.4);font-size:12px}
+.pop h3{margin:0 0 2px;font-size:16px}.pop .m{color:var(--mut);font-size:12.5px}
+.pop ul{margin:6px 0 4px;padding-left:16px}.pop li{margin:1px 0;font-size:12.5px}
+.pop .warn{background:#fff4d6;border-radius:6px;padding:3px 7px;font-size:12px;margin-top:5px}
+.pop .lnk{font-size:12px;margin-top:5px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:14px}
+.chartbox{position:relative;height:420px}.chartbox.short{height:340px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;background:#fff}
+th{position:sticky;top:0;background:#faf9f6;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+th.sorted{color:var(--ink)}th .ar{opacity:.7}
+td{padding:7px 10px;border-bottom:1px solid #f0eee8;vertical-align:top}
+tr:hover td{background:#fbfaf7}tr.click{cursor:pointer}
+.badge{display:inline-block;min-width:24px;text-align:center;padding:1px 8px;border-radius:99px;color:#fff;font-weight:700;font-size:12px}
+.chip{display:inline-block;padding:1px 7px;margin:1px 3px 1px 0;border-radius:99px;font-size:11.5px;background:#efece5;color:#3b3934;white-space:nowrap}
+.approx{color:#a15c00;font-size:12px}
+.pager{display:flex;gap:6px;align-items:center;justify-content:flex-end;margin-top:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.pager select{padding:5px;border-radius:6px;border:1px solid var(--line)}
+.gaps li{margin:5px 0}.gaps h3{margin:16px 0 4px;font-size:16px}
+footer{max-width:1280px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:12.5px}
+.nojs{padding:20px;background:#fff4d6}
+.fallback{padding:12px;background:#fff4d6;border-radius:8px;font-size:13px}
+@media (min-width:900px){.sticky{position:sticky}}
+@media (max-width:899px){html{scroll-padding-top:8px}}
+@media (max-width:640px){.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:8px 10px}.stat b{font-size:19px}.stat span{font-size:11px}main,header.hero,.sticky .in,footer{padding-left:12px;padding-right:12px}.filters{grid-template-columns:1fr 1fr}.chartbox{height:360px}th,td{padding:6px 7px}}
+</style>
+</head>
+<body>
+<noscript><div class="nojs">This page needs JavaScript to render the map, charts and tables.</div></noscript>
+<header class="hero">
+  <h1>America's Best Restaurants, Consolidated</h1>
+  <p>Best-of lists from Eater, The Infatuation, Michelin, The New York Times, Bon App&eacute;tit, Esquire, James Beard, World's/North America's 50 Best, and city magazines, merged by restaurant. A restaurant's <b>list count</b> is the number of distinct list families it appears on. Data as of <b id="asof"></b>.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="sticky"><div class="in">
+  <nav class="top"><a href="#map-sec">Map</a><a href="#charts">Charts</a><a href="#leader">Leaderboard</a><a href="#cities">Cities</a><a href="#explorer">Explorer</a><a href="#lists">Lists &amp; editions</a><a href="#gaps">Gaps &amp; caveats</a></nav>
+  <div class="filters">
+    <div><label for="f-city">City</label><select id="f-city"></select></div>
+    <div><label for="f-fam">List family</label><select id="f-fam"></select></div>
+    <div><label for="f-list">Specific list</label><select id="f-list"></select></div>
+    <div><label for="f-min">Min list count</label><select id="f-min"></select></div>
+    <div><label for="f-cu">Cuisine</label><select id="f-cu"></select></div>
+    <div><label for="f-q">Search</label><input id="f-q" type="search" placeholder="Name, city, list&hellip;"></div>
+    <div class="btns"><button id="f-reset">Reset</button><span class="count" id="f-count"></span></div>
+  </div>
+</div></div>
+<main>
+<section id="map-sec">
+  <h2>Map</h2>
+  <p class="sub">Zoomed out: one bubble per city, sized by consensus picks (restaurants on 2+ lists). Click a bubble to zoom in; zoomed in: clustered restaurant markers colored by list count. Dashed hollow markers are <b>approximate</b> (city-centre fallback, not geocoded).</p>
+  <div class="maptools"><button data-mode="auto" class="on">Auto</button><button data-mode="cities">Cities only</button><button data-mode="rests">Restaurants only</button><button id="m-us">Reset view</button><span class="count" id="m-note"></span></div>
+  <div id="mapwrap"><div id="map"></div>
+    <div class="legend" id="legend"></div></div>
+  <div class="fallback" id="map-fail" hidden>The map library could not be loaded (offline?). Tables below still work.</div>
+</section>
+<section id="charts">
+  <h2>Charts</h2>
+  <p class="sub">All charts follow the filters above. Click a bar to filter to that city.</p>
+  <div class="grid2">
+    <div class="card"><b>Consensus picks per city</b> <span class="count">(restaurants on 2+ lists)</span><div class="chartbox"><canvas id="c-cons"></canvas></div></div>
+    <div class="card"><b>List coverage by city</b> <span class="count">(entries by list family)</span><div class="chartbox"><canvas id="c-cov"></canvas></div></div>
+    <div class="card"><b>Cuisine mix</b> <span class="count" id="cu-note"></span><div class="chartbox short"><canvas id="c-cu"></canvas></div></div>
+    <div class="card"><b>How many lists is a restaurant on?</b><div class="chartbox short"><canvas id="c-dist"></canvas></div></div>
+  </div>
+  <div class="fallback" id="chart-fail" hidden style="margin-top:10px">The chart library could not be loaded (offline?).</div>
+</section>
+<section id="leader">
+  <h2>Most-listed leaderboard</h2>
+  <p class="sub">Restaurants appearing on the most list families, under the current filters. Click a row to see it on the map.</p>
+  <div class="card"><div class="tablewrap" id="t-leader"></div>
+  <div class="pager"><span>Show top</span><select id="lead-n"><option>25</option><option>50</option><option>100</option><option>250</option></select></div></div>
+</section>
+<section id="cities">
+  <h2>City breakdown</h2>
+  <p class="sub">Per-city counts under the current filters. Click a row to filter to that city.</p>
+  <div class="card"><div class="tablewrap" id="t-city"></div></div>
+</section>
+<section id="explorer">
+  <h2>Explorer</h2>
+  <p class="sub">Every restaurant in the database. Click a column to sort; click a row to see it on the map.</p>
+  <div class="card"><div class="tablewrap" id="t-exp"></div>
+  <div class="pager"><button id="exp-csv">Download filtered CSV</button><span>Rows per page</span><select id="exp-ps"><option>25</option><option selected>50</option><option>100</option><option>250</option></select>
+  <button id="exp-prev">&larr;</button><span id="exp-pg"></span><button id="exp-next">&rarr;</button></div></div>
+</section>
+<section id="lists">
+  <h2>Lists &amp; editions</h2>
+  <p class="sub">Every list included, with its edition and a source link. Entry counts follow the filters.</p>
+  <div class="card"><div class="tablewrap" id="t-lists"></div></div>
+</section>
+<section id="gaps">
+  <h2>Gaps &amp; caveats</h2>
+  <div class="card gaps" id="gaps-body"></div>
+</section>
+</main>
+<footer>Map &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Restaurant coordinates geocoded with <a href="https://nominatim.org/">Nominatim</a> (OpenStreetMap data, ODbL). List content belongs to the respective publishers; this page links to each source. Built <span id="built"></span>.</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script id="data" type="application/json">/*__DATA__*/null</script>
+<script>
+(function(){
+"use strict";
+var D=JSON.parse(document.getElementById('data').textContent);
+var R=D.rest, LS=D.lists, M=D.metros, F=D.fams, G=D.g;
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var KCOL={1:'#94a3b8',2:'#f59e0b',3:'#f97316',4:'#e11d48',5:'#7c3aed'};
+function kcol(k){return KCOL[Math.min(k,5)]}
+var FPAL=['#b4361b','#2563eb','#059669','#d97706','#7c3aed','#db2777','#0891b2','#65a30d','#9333ea','#475569','#ea580c','#0d9488','#be123c','#4f46e5'];
+var fcol=function(i){return FPAL[i%FPAL.length]};
+var fl=function(s){return s.replace(/\s*[–-]\s*Best Restaurants/,'')};
+
+// ---------- prep ----------
+R.forEach(function(r,i){
+  r.i=i; r.city=M[r.m].n; r.fs={}; r.lset={};
+  r.ls.forEach(function(e){r.fs[LS[e[0]].f]=1; r.lset[e[0]]=1});
+  r.fams=Object.keys(r.fs).map(Number);
+  r.t=(r.n+' '+r.c+' '+r.city+' '+r.s+' '+(r.cu||'')+' '+r.ls.map(function(e){return LS[e[0]].n+' '+e[1]}).join(' ')).toLowerCase();
+});
+$('asof').textContent=D.asof_h; $('built').textContent=D.asof;
+
+// ---------- filters ----------
+var S={city:-1,fam:-1,list:-1,min:1,cu:'',q:''};
+var cuCounts={};R.forEach(function(r){var c=r.cu||'(Unknown)';cuCounts[c]=(cuCounts[c]||0)+1});
+function fillSelects(){
+  var h='<option value="-1">All cities</option>';
+  M.forEach(function(m,i){var n=R.filter(function(r){return r.m===i}).length;if(n)h+='<option value="'+i+'">'+esc(mplace(m))+' ('+n+')</option>'});
+  $('f-city').innerHTML=h;
+  h='<option value="-1">All families</option>';F.forEach(function(f,i){h+='<option value="'+i+'">'+esc(f)+'</option>'});$('f-fam').innerHTML=h;
+  h='';for(var k=1;k<=6;k++)h+='<option value="'+k+'">'+(k===1?'Any (1+)':k+'+ lists')+'</option>';$('f-min').innerHTML=h;
+  var cs=Object.keys(cuCounts).filter(function(c){return cuCounts[c]>=3||c==='(Unknown)'}).sort(function(a,b){return cuCounts[b]-cuCounts[a]});
+  h='<option value="">All cuisines</option>';cs.forEach(function(c){h+='<option value="'+esc(c)+'">'+esc(c)+' ('+cuCounts[c]+')</option>'});$('f-cu').innerHTML=h;
+  fillLists();
+}
+function fillLists(){
+  var h='<option value="-1">All lists</option>';
+  LS.forEach(function(l,i){
+    if(S.fam>=0&&l.f!==S.fam)return; if(S.city>=0&&l.m!==S.city&&l.m!==-1)return;
+    h+='<option value="'+i+'">'+esc(l.n)+(l.ed?' ('+esc(l.ed)+')':'')+'</option>'});
+  $('f-list').innerHTML=h; $('f-list').value=String(S.list); if($('f-list').value!==String(S.list)){S.list=-1;$('f-list').value='-1'}
+}
+function pass(r){
+  if(S.city>=0&&r.m!==S.city)return false;
+  if(S.fam>=0&&!r.fs[S.fam])return false;
+  if(S.list>=0&&!r.lset[S.list])return false;
+  if(r.k<S.min)return false;
+  if(S.cu&&(r.cu||'(Unknown)')!==S.cu)return false;
+  if(S.q&&r.t.indexOf(S.q)<0)return false;
+  return true;
+}
+var FR=[];
+function readUI(){S.city=+$('f-city').value;S.fam=+$('f-fam').value;S.list=+$('f-list').value;S.min=+$('f-min').value;S.cu=$('f-cu').value;S.q=$('f-q').value.trim().toLowerCase()}
+var timer=null;
+function onChange(rebuildLists){readUI();if(rebuildLists)fillLists();readUI();renderAll()}
+$('f-city').onchange=function(){S.list=-1;onChange(true)};
+$('f-fam').onchange=function(){S.list=-1;onChange(true)};
+$('f-list').onchange=function(){onChange(false)};
+$('f-min').onchange=function(){onChange(false)};
+$('f-cu').onchange=function(){onChange(false)};
+$('f-q').oninput=function(){clearTimeout(timer);timer=setTimeout(function(){onChange(false)},180)};
+$('f-reset').onclick=function(){$('f-city').value='-1';$('f-fam').value='-1';S.list=-1;$('f-min').value='1';$('f-cu').value='';$('f-q').value='';onChange(true)};
+function setCity(i){$('f-city').value=String(i);S.list=-1;onChange(true)}
+
+// ---------- generic sortable/paginated table ----------
+function Table(el,cols,o){
+  o=o||{};var st={sort:o.sort||0,dir:o.dir||-1,page:0,ps:o.ps||0,rows:[]};
+  function cmp(a,b){var c=cols[st.sort],x=c.v(a),y=c.v(b);if(typeof x==='string'||typeof y==='string'){x=String(x==null?'':x).toLowerCase();y=String(y==null?'':y).toLowerCase();return x<y?-1:x>y?1:0}return (x||0)-(y||0)}
+  var api={
+    state:st,
+    set:function(rows){st.rows=rows;if(st.page*(st.ps||1)>=rows.length)st.page=0;api.draw()},
+    draw:function(){
+      var rows=st.rows.slice().sort(function(a,b){var c=cmp(a,b);return c?c*st.dir:(a.i-b.i)||0});
+      var total=rows.length;if(st.ps)rows=rows.slice(st.page*st.ps,(st.page+1)*st.ps);
+      var h='<table><thead><tr>';
+      cols.forEach(function(c,i){h+='<th data-i="'+i+'" class="'+(i===st.sort?'sorted':'')+'">'+c.t+(i===st.sort?' <span class="ar">'+(st.dir>0?'▲':'▼')+'</span>':'')+'</th>'});
+      h+='</tr></thead><tbody>';
+      rows.forEach(function(r,ri){h+='<tr'+(o.click?' class="click" data-r="'+ri+'"':'')+'>';cols.forEach(function(c){h+='<td>'+c.h(r)+'</td>'});h+='</tr>'});
+      if(!rows.length)h+='<tr><td colspan="'+cols.length+'" style="color:#6b6860;padding:18px">No rows match the current filters.</td></tr>';
+      h+='</tbody></table>';el.innerHTML=h;
+      el.querySelectorAll('th').forEach(function(th){th.onclick=function(){var i=+th.dataset.i;if(st.sort===i)st.dir=-st.dir;else{st.sort=i;st.dir=cols[i].num?-1:1}st.page=0;api.draw()}});
+      if(o.click)el.querySelectorAll('tr.click').forEach(function(tr){tr.onclick=function(ev){if(ev.target.tagName==='A')return;o.click(rows[+tr.dataset.r])}});
+      if(o.after)o.after(total,st);
+    }};
+  return api;
+}
+function placeOf(r){return /\bDC$/.test(r.c)?'Washington, DC':r.c+', '+r.s}
+function mplace(m){return /\bDC$/.test(m.n)?'Washington, DC':m.n+', '+m.st}
+function badge(k){return '<span class="badge" style="background:'+kcol(k)+'">'+k+'</span>'}
+function famChips(r){return r.fams.map(function(f){return '<span class="chip" style="border-left:3px solid '+fcol(f)+'">'+esc(fl(F[f]))+'</span>'}).join('')}
+function locCell(r){return r.ex?'Exact':'<span class="approx">Approx.</span>'}
+
+var tLeader=Table($('t-leader'),[
+  {t:'#',v:function(r){return r._rank},h:function(r){return r._rank},num:1},
+  {t:'Restaurant',v:function(r){return r.n},h:function(r){return '<b>'+esc(r.n)+'</b>'}},
+  {t:'City',v:function(r){return r.city},h:function(r){return esc(placeOf(r))}},
+  {t:'Cuisine',v:function(r){return r.cu},h:function(r){return esc(r.cu||'—')}},
+  {t:'Lists',v:function(r){return r.k},h:function(r){return badge(r.k)},num:1},
+  {t:'On these lists',v:function(r){return r.ls.length},h:famChips,num:1}
+],{sort:4,dir:-1,click:function(r){focusRest(r)}});
+var tCity=Table($('t-city'),[
+  {t:'City',v:function(c){return c.n},h:function(c){return '<b>'+esc(mplace(c))+'</b>'}},
+  {t:'Restaurants',v:function(c){return c.tot},h:function(c){return c.tot},num:1},
+  {t:'2+ lists',v:function(c){return c.c2},h:function(c){return c.c2},num:1},
+  {t:'3+ lists',v:function(c){return c.c3},h:function(c){return c.c3},num:1},
+  {t:'Lists covering city',v:function(c){return c.nl},h:function(c){return c.nl},num:1},
+  {t:'Top picks',v:function(c){return c.top.length?c.top[0].k:0},h:function(c){return c.top.map(function(r){return esc(r.n)+' <span class="badge" style="background:'+kcol(r.k)+';font-size:10.5px;min-width:0;padding:0 5px">'+r.k+'</span>'}).join('<br>')},num:1},
+  {t:'Exact location',v:function(c){return c.tot?c.ex/c.tot:0},h:function(c){return Math.round(100*c.ex/c.tot)+'%'},num:1}
+],{sort:2,dir:-1,click:function(c){setCity(c.i)}});
+var tExp=Table($('t-exp'),[
+  {t:'Restaurant',v:function(r){return r.n},h:function(r){return '<b>'+esc(r.n)+'</b>'}},
+  {t:'City',v:function(r){return r.city},h:function(r){return esc(r.city)}},
+  {t:'ST',v:function(r){return r.s},h:function(r){return esc(r.s)}},
+  {t:'Cuisine',v:function(r){return r.cu},h:function(r){return esc(r.cu||'—')+(r.cs==='o'?' <span class="approx" title="from OpenStreetMap">·osm</span>':'')}},
+  {t:'Lists',v:function(r){return r.k},h:function(r){return badge(r.k)},num:1},
+  {t:'Families',v:function(r){return r.fams.length},h:famChips,num:1},
+  {t:'Location',v:function(r){return r.ex},h:locCell,num:1}
+],{sort:4,dir:-1,ps:50,click:function(r){focusRest(r)},after:function(total,st){
+  var pages=Math.max(1,Math.ceil(total/st.ps));$('exp-pg').textContent='Page '+(st.page+1)+' of '+pages+' · '+total.toLocaleString()+' rows';
+  $('exp-prev').disabled=st.page<=0;$('exp-next').disabled=st.page>=pages-1}});
+$('exp-ps').onchange=function(){tExp.state.ps=+$('exp-ps').value;tExp.state.page=0;tExp.draw()};
+$('exp-prev').onclick=function(){tExp.state.page--;tExp.draw()};
+$('exp-next').onclick=function(){tExp.state.page++;tExp.draw()};
+$('lead-n').onchange=function(){renderLeader()};
+var tLists=Table($('t-lists'),[
+  {t:'List',v:function(l){return l.n},h:function(l){return '<b>'+esc(l.n)+'</b>'}},
+  {t:'Family',v:function(l){return F[l.f]},h:function(l){return '<span class="chip" style="border-left:3px solid '+fcol(l.f)+'">'+esc(F[l.f])+'</span>'}},
+  {t:'Scope',v:function(l){return l.m<0?'National / multi-city':M[l.m].n},h:function(l){return esc(l.m<0?'National / multi-city':M[l.m].n)}},
+  {t:'Edition',v:function(l){return l.ed},h:function(l){return esc(l.ed||'n/a')}},
+  {t:'Entries (filtered / all)',v:function(l){return l.fc},h:function(l){return l.fc+' / '+l.cnt},num:1},
+  {t:'Source',v:function(l){return l.u},h:function(l){return l.u?'<a href="'+esc(l.u)+'" target="_blank" rel="noopener">link</a>':'—'}},
+  {t:'Retrieved via',v:function(l){return l.via},h:function(l){return esc(l.via)}}
+],{sort:4,dir:-1});
+LS.forEach(function(l,i){l.i=i});
+
+// ---------- map ----------
+var map=null,cityLayer=null,cluster=null,mode='auto',markerOf={};
+var hasL=typeof L!=='undefined';
+function initMap(){
+  if(!hasL||!L.markerClusterGroup){$('map-fail').hidden=false;$('map').style.display='none';$('legend').style.display='none';return}
+  map=L.map('map',{minZoom:3,maxZoom:18}).fitBounds([[24.3,-125],[49.6,-66.5]]);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  cityLayer=L.layerGroup();
+  cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:42,showCoverageOnHover:false,spiderfyOnMaxZoom:true});
+  map.on('zoomend',syncLayers);
+  var lg='<b>List count</b><br>';[1,2,3,4,5].forEach(function(k){lg+='<i style="background:'+kcol(k)+'"></i>'+(k===5?'5+':k)+'&nbsp; '});
+  lg+='<br><i class="ap"></i>approximate (city-centre fallback)';$('legend').innerHTML=lg;
+  document.querySelectorAll('[data-mode]').forEach(function(b){b.onclick=function(){mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.toggle('on',x===b)});syncLayers()}});
+  $('m-us').onclick=function(){map.fitBounds([[24.3,-125],[49.6,-66.5]])};
+}
+function wantCities(){return mode==='cities'||(mode==='auto'&&map.getZoom()<7)}
+function syncLayers(){
+  if(!map)return;var c=wantCities();
+  if(c){if(map.hasLayer(cluster))map.removeLayer(cluster);if(!map.hasLayer(cityLayer))map.addLayer(cityLayer)}
+  else{if(map.hasLayer(cityLayer))map.removeLayer(cityLayer);if(!map.hasLayer(cluster))map.addLayer(cluster)}
+}
+function popup(r){
+  var h='<div class="pop"><h3>'+esc(r.n)+'</h3><div class="m">'+esc(r.c)+(r.c!==r.city?' (metro: '+esc(r.city)+')':'')+', '+esc(r.s)+(r.cu?' · '+esc(r.cu)+(r.cs==='o'?' (OSM)':''):'')+'</div>';
+  h+='<div style="margin-top:4px">'+badge(r.k)+' list'+(r.k>1?'s':'')+'</div><ul>';
+  r.ls.slice().sort(function(a,b){return LS[a[0]].f-LS[b[0]].f}).forEach(function(e){
+    var l=LS[e[0]];var d=e[1]||'';if(e[2]&&d.indexOf(e[2])<0)d=(d?d+' · ':'')+'#'+e[2];
+    h+='<li>'+(l.u?'<a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.n)+'</a>':esc(l.n))+(l.ed?' <span class="m">('+esc(l.ed)+')</span>':'')+(d?' — <b>'+esc(d)+'</b>':'')+'</li>'});
+  h+='</ul>';
+  if(!r.ex)h+='<div class="warn">⚠ Approximate location — not geocoded; shown at the '+esc(r.city)+' city centre.</div>';
+  else h+='<div class="m">'+(r.ad?esc(r.ad)+' · ':'')+'location from OpenStreetMap</div>';
+  h+='<div class="lnk">'+(r.ex&&r.osm?'<a href="https://www.openstreetmap.org/'+esc(r.osm)+'" target="_blank" rel="noopener">OSM</a> · ':'')+'<a href="https://www.google.com/maps/search/'+encodeURIComponent(r.n+' '+r.c+' '+r.s)+'" target="_blank" rel="noopener">Google Maps</a>'+(r.w?' · <a href="'+esc(r.w)+'" target="_blank" rel="noopener">Website</a>':'')+'</div></div>';
+  return h;
+}
+function renderMap(){
+  if(!map)return;
+  cluster.clearLayers();cityLayer.clearLayers();markerOf={};
+  var ms=[],per={};
+  FR.forEach(function(r){
+    var p=per[r.m]||(per[r.m]={tot:0,c2:0,c3:0});p.tot++;if(r.k>=2)p.c2++;if(r.k>=3)p.c3++;
+    if(r.la==null)return;
+    var k=Math.min(r.k,5);
+    var mk=L.circleMarker([r.la,r.lo],{radius:5+k*1.6,color:r.ex?'#fff':'#444',weight:r.ex?1.2:1.6,dashArray:r.ex?null:'3 3',fillColor:kcol(k),fillOpacity:r.ex?.9:.3});
+    mk.bindPopup(function(){return popup(r)},{maxWidth:340});
+    mk.bindTooltip(r.n+' · '+r.k,{direction:'top'});
+    markerOf[r.i]=mk;ms.push(mk);
+  });
+  cluster.addLayers(ms);
+  Object.keys(per).forEach(function(mi){
+    var m=M[mi],p=per[mi];if(m.lat==null)return;
+    var n=p.c2,sz=Math.round(22+7*Math.sqrt(n));
+    var ic=L.divIcon({className:'',html:'<div class="bub" style="width:'+sz+'px;height:'+sz+'px;opacity:'+(n?1:.55)+'">'+n+'</div>',iconSize:[sz,sz]});
+    var mk=L.marker([m.lat,m.lon],{icon:ic,zIndexOffset:n});
+    mk.bindTooltip('<b>'+esc(m.n)+'</b><br>'+n+' consensus picks (2+ lists)<br>'+p.c3+' on 3+ · '+p.tot+' restaurants',{direction:'top'});
+    mk.on('click',function(){zoomCity(+mi)});
+    cityLayer.addLayer(mk);
+  });
+  syncLayers();
+  var nA=FR.filter(function(r){return !r.ex&&r.la!=null}).length;
+  $('m-note').textContent=FR.length.toLocaleString()+' restaurants shown'+(nA?' · '+nA+' approximate':'');
+}
+function zoomCity(mi){
+  if(!map)return;
+  if(mode==='cities'){mode='auto';document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.toggle('on',x.dataset.mode==='auto')})}
+  if(M[mi].lat!=null)map.flyTo([M[mi].lat,M[mi].lon],M[mi].core?11:12,{duration:.8});
+}
+function focusRest(r){
+  if(!map||r.la==null){return}
+  document.getElementById('map-sec').scrollIntoView();
+  if(mode==='cities'){mode='auto';document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.toggle('on',x.dataset.mode==='auto')})}
+  map.setView([r.la,r.lo],15);syncLayers();
+  var mk=markerOf[r.i];if(!mk){return}
+  setTimeout(function(){cluster.zoomToShowLayer(mk,function(){mk.openPopup()})},350);
+}
+
+// ---------- charts ----------
+var hasC=typeof Chart!=='undefined',CH={};
+function mk(id,cfg){if(!hasC)return;if(CH[id]){CH[id].data=cfg.data;CH[id].options=cfg.options;CH[id].update('none')}else CH[id]=new Chart($(id),cfg)}
+function renderCharts(){
+  if(!hasC){$('chart-fail').hidden=false;return}
+  var cons={},cov={};
+  FR.forEach(function(r){if(r.k>=2)cons[r.m]=(cons[r.m]||0)+1;
+    r.ls.forEach(function(e){var f=LS[e[0]].f;(cov[r.m]||(cov[r.m]={}))[f]=((cov[r.m]||{})[f]||0)+1})});
+  var ck=Object.keys(cons).map(Number).sort(function(a,b){return cons[b]-cons[a]}).slice(0,20);
+  var click=function(ids){return function(e,els){if(els.length)setCity(ids[els[0].index])}};
+  mk('c-cons',{type:'bar',data:{labels:ck.map(function(i){return M[i].n}),datasets:[{label:'Restaurants on 2+ lists',data:ck.map(function(i){return cons[i]}),backgroundColor:'#b4361b'}]},
+    options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false}},onClick:click(ck),scales:{x:{beginAtZero:true,ticks:{precision:0}},y:{ticks:{autoSkip:false,font:{size:11}}}}}});
+  var tot=function(i){var s=0;for(var f in cov[i])s+=cov[i][f];return s};
+  var vk=Object.keys(cov).map(Number).sort(function(a,b){return tot(b)-tot(a)}).slice(0,18);
+  mk('c-cov',{type:'bar',data:{labels:vk.map(function(i){return M[i].n}),datasets:F.map(function(f,fi){return{label:fl(f),data:vk.map(function(i){return cov[i][fi]||0}),backgroundColor:fcol(fi)}})},
+    options:{indexAxis:'y',maintainAspectRatio:false,onClick:click(vk),plugins:{legend:{position:'bottom',labels:{boxWidth:10,font:{size:10}}}},scales:{x:{stacked:true,beginAtZero:true},y:{stacked:true,ticks:{autoSkip:false,font:{size:11}}}}}});
+  var cu={},known=0;FR.forEach(function(r){if(r.cu){cu[r.cu]=(cu[r.cu]||0)+1;known++}});
+  var ck2=Object.keys(cu).sort(function(a,b){return cu[b]-cu[a]}),top=ck2.slice(0,12),other=0;ck2.slice(12).forEach(function(c){other+=cu[c]});
+  var labs=top.slice(),vals=top.map(function(c){return cu[c]});if(other){labs.push('Other');vals.push(other)}
+  $('cu-note').textContent='('+known+' of '+FR.length+' have cuisine data)';
+  mk('c-cu',{type:'doughnut',data:{labels:labs,datasets:[{data:vals,backgroundColor:FPAL.concat(['#94a3b8'])}]},
+    options:{maintainAspectRatio:false,plugins:{legend:{position:'right',labels:{boxWidth:10,font:{size:11}}}},onClick:function(e,els){if(els.length&&labs[els[0].index]!=='Other'){var v=labs[els[0].index];$('f-cu').value=v;if($('f-cu').value===v)onChange(false)}}}});
+  var d=[0,0,0,0,0];FR.forEach(function(r){d[Math.min(r.k,5)-1]++});
+  mk('c-dist',{type:'bar',data:{labels:['1 list','2','3','4','5+'],datasets:[{label:'Restaurants',data:d,backgroundColor:[1,2,3,4,5].map(kcol)}]},
+    options:{maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}});
+}
+
+// ---------- tables / stats ----------
+function renderStats(){
+  var cities={},c2=0,c3=0,lists={};
+  FR.forEach(function(r){cities[r.m]=1;if(r.k>=2)c2++;if(r.k>=3)c3++;r.ls.forEach(function(e){lists[e[0]]=1})});
+  var ex=FR.filter(function(r){return r.ex}).length;
+  var s=[[Object.keys(cities).length,'cities / metros'],[Object.keys(lists).length,'lists'],[FR.length.toLocaleString(),'restaurants'],[c2.toLocaleString(),'on 2+ lists'],[c3.toLocaleString(),'on 3+ lists'],[ex.toLocaleString(),'exact map points'],[(FR.length-ex).toLocaleString(),'approximate (city centre)']];
+  $('stats').innerHTML=s.map(function(x){return '<div class="stat"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
+  $('f-count').textContent=FR.length.toLocaleString()+' of '+R.length.toLocaleString()+' restaurants';
+}
+function renderLeader(){
+  var n=+$('lead-n').value;
+  var rows=FR.slice().sort(function(a,b){return b.k-a.k||b.ls.length-a.ls.length||(a.n<b.n?-1:1)}).slice(0,n);
+  rows.forEach(function(r,i){r._rank=i+1});
+  tLeader.state.sort=0;tLeader.state.dir=1;tLeader.set(rows);
+}
+function renderCities(){
+  var per={};
+  FR.forEach(function(r){var p=per[r.m]||(per[r.m]={i:r.m,n:M[r.m].n,st:M[r.m].st,tot:0,c2:0,c3:0,ex:0,ls:{},pick:[]});
+    p.tot++;if(r.k>=2)p.c2++;if(r.k>=3)p.c3++;if(r.ex)p.ex++;r.ls.forEach(function(e){p.ls[e[0]]=1});p.pick.push(r)});
+  var rows=Object.keys(per).map(function(k){var p=per[k];p.nl=Object.keys(p.ls).length;p.top=p.pick.sort(function(a,b){return b.k-a.k||(a.n<b.n?-1:1)}).slice(0,3);return p});
+  rows.forEach(function(r){r.i0=r.i});
+  tCity.set(rows);
+}
+function renderLists(){
+  var cnt={};FR.forEach(function(r){r.ls.forEach(function(e){cnt[e[0]]=(cnt[e[0]]||0)+1})});
+  var rows=LS.map(function(l){l.fc=cnt[l.i]||0;return l}).filter(function(l){return l.fc>0});
+  tLists.set(rows);
+}
+function csvCell(s){s=String(s==null?'':s);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}
+$('exp-csv').onclick=function(){
+  var out=['restaurant,city,state,metro,cuisine,list_count,lists,latitude,longitude,location_precision'];
+  FR.forEach(function(r){out.push([r.n,r.c,r.s,r.city,r.cu,r.k,r.ls.map(function(e){var l=LS[e[0]];return l.n+(l.ed?' ('+l.ed+')':'')+(e[1]?': '+e[1]:'')}).join(' | '),r.la==null?'':r.la,r.lo==null?'':r.lo,r.ex?'exact (OSM)':'approximate (city centre)'].map(csvCell).join(','))});
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out.join('\n')],{type:'text/csv'}));a.download='us_best_restaurants_filtered.csv';a.click();
+};
+function renderAll(){
+  FR=R.filter(pass);
+  renderStats();renderMap();renderCharts();renderLeader();renderCities();tExp.set(FR);renderLists();
+}
+
+// ---------- gaps ----------
+function gaps(){
+  var h='<h3>Geocoding</h3><ul><li>'+G.exact.toLocaleString()+' of '+G.total.toLocaleString()+' restaurants were geocoded to a real coordinate with OpenStreetMap Nominatim (searched inside the restaurant\'s metro; a hit must be a food/venue object whose OSM name resembles the restaurant name). The other '+G.approx.toLocaleString()+' are placed at their city centre and flagged <b>approximate</b>; no coordinates were estimated beyond that fallback.'+(G.pending?' <b>'+G.pending+' were not attempted yet.</b>':'')+'</li><li>OSM coverage of newly opened restaurants lags, and some matches may be a previous tenant or a nearby location of a multi-location restaurant. Use the OSM / Google Maps links in each popup to double-check.</li><li>Cuisine comes from the source list where it gave one; otherwise from the OpenStreetMap cuisine tag ('+G.osm_cuisine+' restaurants). Many restaurants have no cuisine on record.</li></ul>'+
+  '<h3>List coverage</h3><ul>'+
+  '<li><b>NYT 2026 national list:</b> nytimes.com refuses automated fetches. Only 19 of 50 picks are included, each confirmed through press coverage. The complete 2025 edition is included.</li>'+
+  '<li><b>Michelin:</b> guide.michelin.com blocks fetches, so stars and Bib Gourmands come from Wikipedia tables that mirror the guide. New York, Chicago, Boston and Philadelphia show the 2025 selection; their 2026 stars are due Dec 14, 2026.</li>'+
+  '<li><b>Secondary source:</b> NYT city lists, NYT 100 Best (NYC), LA Times 101, SF Chronicle Top 100, Texas Monthly Best New and most city magazine lists came from <a href="https://thecriticlist.com" target="_blank" rel="noopener">The Critic List</a>, an aggregator linking back to each original. Spot-checked, not re-verified entry by entry.</li>'+
+  '<li><b>Older editions:</b> NYT 25 city guides are from 2023 (LA, SF, Philadelphia) or 2024 (Austin, Chicago, Miami, Nashville).</li>'+
+  '<li><b>Partial lists:</b> Washingtonian (71 of 100), Houston Chronicle (60 of 100), Boston Magazine (21 of 50). Atlanta Magazine has no edition year. Eater Charleston has only 17 entries; Eater Detroit was last updated July 2025.</li>'+
+  '<li><b>Not included:</b> Resy Hit Lists; Texas Monthly BBQ Top 50 (fetch refused); James Beard finalists and semifinalists (winners only); earlier Bon App&eacute;tit and Esquire editions; Infatuation citywide lists for Nashville, Charleston, Minneapolis and St. Louis (none found).</li>'+
+  '<li><b>Ranks:</b> Eater, Infatuation and NYT lists are unranked or alphabetical, so rank appears mostly for the two 50 Best lists. Aska is on North America\'s 50 Best but its rank was not captured.</li>'+
+  '<li><b>Deduplication</b> is by normalised name within a metro; a few edge cases may be wrongly split or merged. Each popup keeps the list-level source links.</li></ul>';
+  $('gaps-body').innerHTML=h;
+}
+fillSelects();initMap();gaps();renderAll();
+})();
+</script>
+</body>
+</html>
