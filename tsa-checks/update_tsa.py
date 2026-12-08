@@ -153,6 +153,212 @@ def pct(a, b):
     return None if (a is None or b is None or b == 0) else (a / b - 1) * 100
 
 
+# ----------------------------------------------------------------------------- holidays
+def nth_weekday(year, month, weekday, n):
+    d = pd.Timestamp(year, month, 1)
+    d += pd.Timedelta(days=(weekday - d.dayofweek) % 7)
+    return d + pd.Timedelta(days=7 * (n - 1))
+
+
+def last_weekday(year, month, weekday):
+    d = pd.Timestamp(year, month, 1) + pd.offsets.MonthEnd(0)
+    return d - pd.Timedelta(days=(d.dayofweek - weekday) % 7)
+
+
+def easter_sunday(year):
+    """Anonymous Gregorian algorithm."""
+    a = year % 19
+    b, c = divmod(year, 100)
+    d, e = divmod(b, 4)
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month = (h + l - 7 * m + 114) // 31
+    day = (h + l - 7 * m + 114) % 31 + 1
+    return pd.Timestamp(year, month, day)
+
+
+# key, name, anchor rule, window start offset, window end offset, window description
+HOLIDAYS = [
+    dict(key="ny", name="New Year's Day", rule=lambda y: pd.Timestamp(y, 1, 1), lo=-7, hi=7,
+         win="±7 days", season=None),
+    dict(key="mlk", name="MLK Day", rule=lambda y: nth_weekday(y, 1, 0, 3), lo=-7, hi=7,
+         win="±7 days (Mon)", season=None),
+    dict(key="pres", name="Presidents Day", rule=lambda y: nth_weekday(y, 2, 0, 3), lo=-7, hi=7,
+         win="±7 days (Mon)", season=None),
+    dict(key="easter", name="Easter", rule=easter_sunday, lo=-7, hi=7, win="±7 days (Sun)", season=None),
+    dict(key="mem", name="Memorial Day", rule=lambda y: last_weekday(y, 5, 0), lo=-7, hi=7,
+         win="±7 days (Mon)", season=None),
+    dict(key="jul4", name="July 4th", rule=lambda y: pd.Timestamp(y, 7, 4), lo=-7, hi=7,
+         win="Jun 27 – Jul 11", season=None),
+    dict(key="labor", name="Labor Day", rule=lambda y: nth_weekday(y, 9, 0, 1), lo=-7, hi=7,
+         win="±7 days (Mon)", season=None),
+    dict(key="col", name="Columbus / Indigenous Peoples' Day", rule=lambda y: nth_weekday(y, 10, 0, 2), lo=-7, hi=7,
+         win="±7 days (Mon)", season=None),
+    dict(key="tg", name="Thanksgiving", rule=lambda y: nth_weekday(y, 11, 3, 4), lo=-6, hi=4,
+         win="Fri before → Mon after (11 days)", season=None),
+    dict(key="xny", name="Christmas / New Year season", rule=lambda y: pd.Timestamp(y, 12, 25), lo=-7, hi=11,
+         win="Dec 18 → Jan 5 (19 days)", season="xny"),
+]
+HOL_BY_KEY = {h["key"]: h for h in HOLIDAYS}
+# Spike detection: a local maximum of the excess over the same-weekday baseline.
+SPIKE_MIN_PCT = 8.0
+BASE_RANGE = 42
+BASE_GAP = 4
+
+
+def holiday_anchor(key, year):
+    return HOL_BY_KEY[key]["rule"](year)
+
+
+def _baseline(s):
+    """Median of the same weekday within ±BASE_RANGE days, excluding the ±BASE_GAP days around the day."""
+    vals = s.values
+    n = len(vals)
+    out = np.full(n, np.nan)
+    ks = [k for k in list(range(-BASE_RANGE, -BASE_GAP)) + list(range(BASE_GAP + 1, BASE_RANGE + 1)) if k % 7 == 0]
+    for i in range(n):
+        w = [vals[i + k] for k in ks if 0 <= i + k < n and not np.isnan(vals[i + k])]
+        if len(w) >= 4:
+            out[i] = np.median(w)
+    return pd.Series(out, index=s.index)
+
+
+def _window_days(anchor, lo, hi):
+    return pd.date_range(anchor + pd.Timedelta(days=lo), anchor + pd.Timedelta(days=hi))
+
+
+def build_holidays(s):
+    last = s.dropna().index.max()
+    first = s.dropna().index.min()
+    years = list(range(FIRST_YEAR, last.year + 1))
+    base = _baseline(s)
+    excess = (s / base - 1) * 100
+
+    defs, data = [], {}
+    all_windows = []  # (key, year, start, end) for coverage checks
+    for h in HOLIDAYS:
+        defs.append(dict(key=h["key"], name=h["name"], lo=h["lo"], hi=h["hi"], win=h["win"]))
+        data[h["key"]] = {}
+        # seasons that start in December of FIRST_YEAR-1 are skipped (no prior data anyway)
+        for y in years:
+            a = h["rule"](y)
+            days = _window_days(a, h["lo"], h["hi"])
+            if days[-1] < first:
+                continue
+            all_windows.append((h["key"], y, days[0], days[-1]))
+            vals, dates, exc = [], [], []
+            for d in days:
+                v = s.get(d)
+                ok = v is not None and not pd.isna(v) and d <= last
+                vals.append(clean(v) if ok else None)
+                dates.append(d.strftime("%Y-%m-%d"))
+                e = excess.get(d)
+                exc.append(clean(e, 1) if ok and e is not None and not pd.isna(e) else None)
+            have = [i for i, v in enumerate(vals) if v is not None]
+            status = "none" if not have else ("complete" if len(have) == len(days) else "partial")
+            rec = dict(year=y, anchor=a.strftime("%Y-%m-%d"), anchor_dow=a.strftime("%a"),
+                       win_start=days[0].strftime("%Y-%m-%d"), win_end=days[-1].strftime("%Y-%m-%d"),
+                       offsets=list(range(h["lo"], h["hi"] + 1)), values=vals, dates=dates, excess=exc,
+                       status=status, n_have=len(have), n_days=len(days))
+            if status != "none":
+                sub = pd.Series({days[i]: vals[i] for i in have}, dtype=float)
+                pk = sub.idxmax()
+                rec.update(total=clean(sub.sum()), avg=clean(sub.mean()), peak=clean(sub.max()),
+                           peak_date=pk.strftime("%Y-%m-%d"), peak_dow=pk.strftime("%a"),
+                           peak_off=int((pk - a).days), peak_vs_avg=clean((sub.max() / sub.mean() - 1) * 100, 1),
+                           trough=clean(sub.min()), trough_date=sub.idxmin().strftime("%Y-%m-%d"),
+                           first_have=days[have[0]].strftime("%Y-%m-%d"), last_have=days[have[-1]].strftime("%Y-%m-%d"))
+                # holiday-day value
+                v0 = s.get(a)
+                rec["day0"] = clean(v0) if v0 is not None and not pd.isna(v0) else None
+            data[h["key"]][str(y)] = rec
+
+    # comparisons: like-for-like on the offsets available in the current year; full-window otherwise
+    for h in HOLIDAYS:
+        dd = data[h["key"]]
+        for y in years:
+            rec = dd.get(str(y))
+            if not rec or rec["status"] == "none":
+                continue
+            offs = [o for o, v in zip(rec["offsets"], rec["values"]) if v is not None]
+            cur_by_off = dict(zip(rec["offsets"], rec["values"]))
+            cur_sum = sum(cur_by_off[o] for o in offs)
+
+            def cmp_year(py):
+                p = dd.get(str(py))
+                if not p or p["status"] == "none":
+                    return None, None, 0
+                pb = dict(zip(p["offsets"], p["values"]))
+                # compare on the offsets both windows have (a partial window at the start of the data, e.g. NY 2019)
+                use = [o for o in offs if pb.get(o) is not None]
+                if not use:
+                    return None, None, 0
+                ps = sum(pb[o] for o in use)
+                cs = sum(cur_by_off[o] for o in use)
+                return ps, pct(cs, ps), len(use)
+            ps, py_pct, n_m = cmp_year(y - 1)
+            _, p19, n19 = cmp_year(2019) if y != 2019 else (None, None, 0)
+            rec["prev_total_matched"] = clean(ps)
+            rec["yoy"] = clean(py_pct, 1)
+            rec["vs2019"] = clean(p19, 1)
+            rec["yoy_days"] = n_m
+            rec["vs2019_days"] = n19
+            rec["n_offs"] = len(offs)
+
+    # records: top 15 single days overall, and per-holiday record window totals (complete windows)
+    top = s.dropna().sort_values(ascending=False).head(15)
+    records = []
+    for d, v in top.items():
+        tag = None
+        for key, y, st, en in all_windows:
+            if st <= d <= en:
+                a = holiday_anchor(key, y)
+                tag = f"{HOL_BY_KEY[key]['name']} {y} ({(d - a).days:+d}d)"
+                break
+        records.append(dict(date=d.strftime("%Y-%m-%d"), dow=d.strftime("%a"), v=clean(v), tag=tag))
+    hol_records = {}
+    for h in HOLIDAYS:
+        best = None
+        for y in years:
+            rec = data[h["key"]].get(str(y))
+            if rec and rec["status"] == "complete" and (best is None or rec["total"] > best["total"]):
+                best = dict(year=y, total=rec["total"])
+        hol_records[h["key"]] = best
+
+    # data-driven spike check
+    spikes = []
+    idx = s.dropna().index
+    for y in years:
+        rr = excess[str(y)].dropna()
+        cands = []
+        for d in rr.index:
+            w = excess[d - pd.Timedelta(days=2): d + pd.Timedelta(days=2)].dropna()
+            if len(w) and rr[d] >= SPIKE_MIN_PCT and rr[d] == w.max():
+                cands.append(d)
+        cands = sorted(cands, key=lambda d: -excess[d])[:12]
+        for d in sorted(cands):
+            cov = []
+            nearest = None
+            for key, hy, st, en in all_windows:
+                if st <= d <= en:
+                    cov.append(HOL_BY_KEY[key]["name"])
+                a = holiday_anchor(key, hy)
+                off = (d - a).days
+                if nearest is None or abs(off) < abs(nearest[1]):
+                    nearest = (key, off)
+            # de-duplicate overlapping holiday names (NY + Christmas season)
+            cov = list(dict.fromkeys(cov))
+            spikes.append(dict(year=y, date=d.strftime("%Y-%m-%d"), dow=d.strftime("%a"), v=clean(s[d]),
+                               excess=clean(excess[d], 1), covered=bool(cov), holidays=cov,
+                               nearest=f"{HOL_BY_KEY[nearest[0]]['name']} {nearest[1]:+d}d" if nearest else None))
+    return dict(defs=defs, data=data, years=years, records=records, hol_records=hol_records, spikes=spikes,
+                spike_min=SPIKE_MIN_PCT, data_last=last.strftime("%Y-%m-%d"))
+
+
 def build_payload(s, df):
     last = s.dropna().index.max()
     ly = last.year
@@ -220,6 +426,7 @@ def build_payload(s, df):
             vs19_7=clean(pct(window_mean(s, last, 7), window_mean(s, end19, 7)), 1),
         ),
         scorecard=rows, ytd_by_year=ytd_by_year, replica=rep,
+        holidays=build_holidays(s),
         updated=now.strftime("%Y-%m-%d %H:%M:%S"), updated_iso=now.isoformat(),
         updated_label=now.strftime("%a %b %-d, %Y %-I:%M %p %Z"),
         today=now.strftime("%Y-%m-%d"),
@@ -295,6 +502,9 @@ tr.hl td{background:#1c2b3b}
 .foot{color:var(--mut);font-size:11.5px;margin-top:10px;line-height:1.55}
 a{color:#7cc4ff}
 .nowrap{white-space:nowrap}
+.hsec{border-top:2px solid #2c3e55;margin-top:26px;padding-top:14px}
+.hm td b{font-weight:600} .hm td{min-width:0} .hm th,.hm td{padding:4px 5px;font-size:12px} .pt{color:#fbbf24;font-size:11px} .hm td.empty{color:#3b4a5e}
+
 </style>
 __PLOTLY__
 </head>
@@ -362,6 +572,47 @@ __PLOTLY__
   <h2>Chart from the post — “91 Day MA” block (last 10 days)</h2>
   <p class="note">Replicates the post exactly: 91-day MA = average of 92 daily cells (d-91…d), prior-year column = same calendar date 365 days earlier. Ties to the post: 12/7/2026 → 2,422,608 vs 2,456,148 = −1.37%.</p>
   <div class="tw" style="max-height:none"><table id="rep"></table></div>
+</div>
+
+<div class="hsec" id="holidays">
+<div class="panel htitle">
+  <h2 style="font-size:18px">🎄 Holidays — travel around the major holidays, year by year</h2>
+  <p class="note">Each holiday is located by rule (e.g. Thanksgiving = 4th Thursday of November, Easter by the Gregorian computus). Days are aligned on the holiday: <b>day 0 = the holiday</b>, negative = days before, positive = days after. Windows are holiday-specific (see the “Window” column in the heatmap). “Excess” = % above/below the same-weekday baseline (median of that weekday within ±6 weeks, excluding the ±4 days around the day), which removes the weekly pattern and the season.</p>
+</div>
+
+<div class="panel">
+  <h2>Holiday × year heatmap — window totals</h2>
+  <p class="note">Cell = total checkpoint passengers in the holiday window. Colour = % vs the same window in 2019 (blue = above 2019, red = below). ★ = record window total for that holiday. ◐ = window only partly in the data (days so far / window days). ✕ = not yet in the data.</p>
+  <div class="tw" style="max-height:none"><table class="hm" id="hmTbl"></table></div>
+</div>
+
+<div class="panel">
+  <div class="ctl"><h2 style="margin:0 10px 0 0">Per-holiday detail</h2><span class="note" style="margin:0">Holiday:</span><select id="holSel"></select>
+    <span class="seg" id="segHol"><button data-m="values" class="on">Passengers</button><button data-m="excess">Excess vs baseline %</button></span></div>
+  <p class="note" id="holNote"></p>
+  <div id="chH" style="height:440px"></div>
+  <div class="tw" style="max-height:none"><table id="holTbl"></table></div>
+  <div class="foot" id="holFoot"></div>
+</div>
+
+<div class="row2">
+  <div class="panel">
+    <h2>Biggest single days on record</h2>
+    <p class="note">Top 15 days in the whole series, tagged with the holiday window they fall in (offset from the holiday).</p>
+    <div class="tw" style="max-height:none"><table id="recTbl"></table></div>
+  </div>
+  <div class="panel">
+    <h2>Data-driven spike check</h2>
+    <p class="note" id="spkNote"></p>
+    <div class="ctl"><span class="seg" id="segSpk"><button data-m="un" class="on">Not tied to a holiday</button><button data-m="all">All top spikes</button></span></div>
+    <div class="tw" style="max-height:520px"><table id="spkTbl"></table></div>
+  </div>
+</div>
+
+<div class="panel">
+  <h2>Holiday caveats</h2>
+  <div class="foot" id="holCav"></div>
+</div>
 </div>
 
 <div class="foot">
@@ -541,6 +792,123 @@ drawCD();
   let h='<tr><th>Date</th><th>Daily</th><th>DTD (vs 364d)</th><th>91D MA</th><th>91D MA prior yr</th><th>Change</th><th>% Change</th></tr>';
   D.replica.forEach((r,ri)=>{ h+=`<tr${ri===D.replica.length-1?' class="hl"':''}><td>${r.date}</td><td>${fmt(r.v)}</td><td>${paren(r.dtd)}</td><td>${fmt(r.ma)}</td><td>${fmt(r.pyma)}</td><td>${paren(r.chg)}</td><td class="${cls(r.pct)}">${r.pct==null?'–':r.pct.toFixed(2)+'%'}</td></tr>`;});
   $('rep').innerHTML=h;
+})();
+
+// ---------- Holidays
+(function(){
+  const H = D.holidays; if(!H) return;
+  const yrs = H.years, latestYear = +D.last.slice(0,4);
+  const dname = k => (H.defs.find(d=>d.key===k)||{}).name || k;
+  const fd = (iso, withYear=true) => { const d=new Date(iso+'T12:00:00'); return d.toLocaleDateString('en-US', withYear?{weekday:'short',month:'short',day:'numeric',year:'numeric'}:{weekday:'short',month:'short',day:'numeric'}); };
+  const pc1 = n => n==null ? '–' : (n<0?'−':'+') + Math.abs(n).toFixed(1) + '%';
+  const off = o => o===0 ? '0' : (o>0?'+':'−') + Math.abs(o);
+  const M = n => n==null ? '–' : (n/1e6).toFixed(2)+'M';
+
+  // ---- heatmap
+  function heatColor(p){ // p = % vs 2019
+    if(p==null) return '';
+    const t = Math.max(-1, Math.min(1, p/15));
+    return t>=0 ? `rgba(56,189,248,${(0.08+0.55*t).toFixed(2)})` : `rgba(248,113,113,${(0.08+0.55*-t).toFixed(2)})`;
+  }
+  let h = '<tr><th>Holiday</th><th>Window</th>' + yrs.map(y=>`<th>${y}</th>`).join('') + '</tr>';
+  H.defs.forEach(df=>{
+    const rec = H.hol_records[df.key];
+    h += `<tr><td>${df.name}</td><td style="color:var(--mut)">${df.win}</td>`;
+    yrs.forEach(y=>{
+      const r = H.data[df.key][String(y)];
+      if(!r || r.status==='none'){ h += '<td class="empty" title="not yet in the data">✕</td>'; return; }
+      const star = rec && rec.year===y && r.status==='complete' ? ' ★' : '';
+      const part = r.status==='partial' ? ` <span class="pt">◐${r.n_have}/${r.n_days}</span>` : '';
+      const tip = `${df.name} ${y}: holiday ${fd(r.anchor)}; window total ${fmt(r.total)}; peak ${fd(r.peak_date)} ${fmt(r.peak)}`;
+      const pm = '';
+      h += `<td style="background:${heatColor(r.vs2019)}" title="${tip}"><b>${M(r.total)}</b>${star}${part}<br><span class="${cls(r.vs2019)}" style="font-size:11px">${r.vs2019==null?(y===2019?'baseline':'–'):pc1(r.vs2019)+' vs 2019'}</span>${pm}</td>`;
+    });
+    h += '</tr>';
+  });
+  $('hmTbl').innerHTML = h;
+
+  // ---- selector + chart + detail table
+  const sel = $('holSel');
+  H.defs.forEach(df=>sel.add(new Option(df.name, df.key)));
+  sel.value = 'tg';
+  let mode = 'values';
+  $('segHol').onclick = e=>{ if(e.target.dataset.m){ mode=e.target.dataset.m; [...$('segHol').children].forEach(b=>b.classList.toggle('on',b.dataset.m===mode)); drawHol(); } };
+  sel.onchange = drawHol;
+
+  function drawHol(){
+    const key = sel.value, df = H.defs.find(d=>d.key===key), dd = H.data[key];
+    const traces = [];
+    yrs.forEach(y=>{
+      const r = dd[String(y)]; if(!r || r.status==='none') return;
+      const xs=[], ys=[], cd=[];
+      r.offsets.forEach((o,i)=>{ const v = mode==='values' ? r.values[i] : r.excess[i]; if(v==null) return; xs.push(o); ys.push(v); cd.push(fd(r.dates[i])); });
+      const isLatest = y===latestYear;
+      traces.push({x:xs, y:ys, customdata:cd, name:String(y)+(r.status==='partial'?` (partial ${r.n_have}/${r.n_days}d)`:''), mode:'lines+markers',
+        line:{color:YC[y], width:isLatest?3.2:(y<=2021?1.4:2), dash:y===2019?'dot':'solid'}, marker:{size:isLatest?6:4}, opacity:y<=2021?.75:1,
+        hovertemplate:'%{customdata}: %{y:,.0f}'+(mode==='excess'?'%':'')+'<extra>'+y+'</extra>'});
+    });
+    // shade the window and mark day 0
+    const shapes = [
+      {type:'rect', xref:'x', yref:'paper', x0:df.lo-0.5, x1:df.hi+0.5, y0:0, y1:1, fillcolor:'rgba(255,255,255,0.025)', line:{width:0}, layer:'below'},
+      {type:'line', xref:'x', yref:'paper', x0:0, x1:0, y0:0, y1:1, line:{color:'#f8fafc', width:1.2, dash:'dash'}}];
+    const layout = baseLayout({margin:{l:78,r:16,t:40,b:48}, shapes,
+      legend:{orientation:'h', y:1.1, x:0, font:{size:11}},
+      xaxis:{gridcolor:C.grid, dtick:1, title:{text:'Days from holiday (0 = '+df.name+')', font:{size:11}}, zeroline:false,
+             tickvals: Array.from({length: df.hi-df.lo+1}, (_,i)=>df.lo+i).filter(v=> v%1===0), ticktext: Array.from({length: df.hi-df.lo+1}, (_,i)=>off(df.lo+i))},
+      yaxis:{gridcolor:C.grid, tickformat: mode==='values'?',.0f':'+.0f', ticksuffix: mode==='excess'?'%':'', zeroline: mode==='excess', zerolinecolor:'#5b6b80',
+             title:{text: mode==='values'?'Passengers / day':'Excess vs same-weekday baseline', font:{size:11}}}, hovermode:'x unified'});
+    Plotly.react('chH', traces, layout, cfg);
+
+    // note
+    $('holNote').innerHTML = `<b>${df.name}</b> — window ${df.win} (shaded), day 0 dashed. Hover for the calendar date of each point. 2020–2021 lines are COVID-distorted.`;
+
+    // detail table
+    const rec = H.hol_records[key];
+    let t = '<tr><th>Year</th><th>Holiday date</th><th>Window</th><th>Days</th><th>Window total</th><th>YoY</th><th>vs 2019</th><th>Peak day</th><th>Peak count</th><th>Peak vs window avg</th><th>Holiday-day count</th></tr>';
+    yrs.slice().reverse().forEach(y=>{
+      const r = dd[String(y)];
+      if(!r || r.status==='none'){ t += `<tr><td>${y}</td><td colspan="10" style="text-align:left;color:var(--mut)">not yet in the data${r&&r.win_start?' (window starts '+fd(r.win_start,false)+')':''}</td></tr>`; return; }
+      const star = rec && rec.year===y && r.status==='complete' ? ' <span title="record window total for this holiday">★</span>' : '';
+      const part = r.status==='partial' ? ` <span class="pt" title="only ${r.n_have} of ${r.n_days} days so far (${fd(r.first_have,false)} – ${fd(r.last_have,false)}); comparisons use the same days in earlier years">◐ partial ${r.n_have}/${r.n_days}</span>` : '';
+      const isRecDay = H.records.some(x=>x.date===r.peak_date);
+      t += `<tr${y===latestYear?' class="hl"':''}><td>${y}</td><td>${fd(r.anchor)}</td><td>${df.win}</td><td>${r.status==='partial'?part.trim():r.n_have+'/'+r.n_days}</td>`+
+        `<td><b>${fmt(r.total)}</b>${star}</td><td class="${cls(r.yoy)}">${pc1(r.yoy)}${(r.yoy!=null && r.yoy_days<r.n_offs)?` <span class="pt">(${r.yoy_days}/${r.n_offs}d)</span>`:''}</td><td class="${cls(r.vs2019)}">${y===2019?'–':pc1(r.vs2019)}${(r.vs2019!=null && r.vs2019_days<r.n_offs)?` <span class="pt">(${r.vs2019_days}/${r.n_offs}d)</span>`:''}</td>`+
+        `<td>${fd(r.peak_date,false)} (${off(r.peak_off)}d)</td><td>${fmt(r.peak)}${isRecDay?' <span title="among the 15 biggest days on record">◆</span>':''}</td>`+
+        `<td>${pc1(r.peak_vs_avg)}</td><td>${fmt(r.day0)}</td></tr>`;
+    });
+    $('holTbl').innerHTML = t;
+    $('holFoot').innerHTML = '★ = record window total for this holiday (complete windows only). ◆ = peak day is among the 15 biggest days on record. YoY / vs 2019 compare window totals on the same day-offsets; for a partial window only the days available so far are used, matched to the same offsets in the earlier year. “Peak vs window avg” = peak day ÷ average day of the window − 1 (how concentrated the rush is). “Holiday-day count” = passengers on day 0 itself.';
+  }
+  drawHol();
+
+  // ---- records
+  let rt = '<tr><th>#</th><th>Date</th><th>Passengers</th><th>Holiday window</th></tr>';
+  H.records.forEach((r,i)=>{ rt += `<tr${i===0?' class="hl"':''}><td>${i+1}</td><td>${fd(r.date)}</td><td><b>${fmt(r.v)}</b></td><td style="text-align:left">${r.tag||'<span style="color:var(--mut)">no holiday window (summer Sunday / ordinary peak)</span>'}</td></tr>`; });
+  $('recTbl').innerHTML = rt;
+
+  // ---- spike check
+  let sm = 'un';
+  $('segSpk').onclick = e=>{ if(e.target.dataset.m){ sm=e.target.dataset.m; [...$('segSpk').children].forEach(b=>b.classList.toggle('on',b.dataset.m===sm)); drawSpk(); } };
+  function drawSpk(){
+    const rows = H.spikes.filter(r=> sm==='all' || !r.covered);
+    let t = '<tr><th>Date</th><th>Passengers</th><th>Excess vs baseline</th><th style="text-align:left">Holiday window</th></tr>';
+    let yr=null;
+    rows.forEach(r=>{
+      t += `<tr><td>${fd(r.date)}</td><td>${fmt(r.v)}</td><td class="pos">+${r.excess.toFixed(1)}%</td><td style="text-align:left">${r.covered?r.holidays.join('; '):'<span class="neg">not tied to a holiday</span> <span style="color:var(--mut)">(nearest: '+r.nearest+')</span>'}</td></tr>`;
+    });
+    $('spkTbl').innerHTML = t + (rows.length?'':'<tr><td colspan="4">none</td></tr>');
+  }
+  const nun = H.spikes.filter(r=>!r.covered).length;
+  $('spkNote').innerHTML = `Top local peaks each year (up to 12 per year) in “excess vs same-weekday baseline”, keeping those ≥ +${H.spike_min}%. A spike counts as covered if it falls inside a holiday window. ${H.spikes.length} spikes found, <b>${nun} not tied to a holiday</b>.`;
+  drawSpk();
+
+  // ---- caveats
+  $('holCav').innerHTML = `<ul style="margin:4px 0 4px 18px;padding:0">
+   <li><b>Weekday shifts:</b> July 4 and Christmas/New Year fall on different weekdays each year, so day 0 moves relative to weekends. Compare the window totals and the shape by weekday, not single offsets. The “Excess” view removes the weekday pattern.</li>
+   <li><b>2020–2021 distortion:</b> COVID collapsed volumes (and 2021 rebounds off a tiny base), so YoY percentages for 2021 and vs-2020 are not meaningful; use “vs 2019”.</li>
+   <li><b>Current-year windows:</b> a window that is still in progress is marked ◐ with days so far / window days; its YoY uses only those days, matched to the same offsets a year earlier. Windows not yet reached show ✕.</li>
+   <li><b>Thanksgiving window</b> = Friday before through the Monday after (11 days) and contains both the outbound peak (Tue/Wed before) and the return peak (Sunday after). <b>Christmas / New Year season</b> = Dec 18 → Jan 5 as one combined season (anchored on Dec 25), which overlaps the separate New Year’s Day window.</li>
+   <li><b>Baseline:</b> excess uses a median of the same weekday within ±6 weeks; near the edges of the data the baseline uses fewer weeks. Spike detection is heuristic.</li></ul>`;
 })();
 </script>
 </body>

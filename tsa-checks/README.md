@@ -63,3 +63,14 @@ The post's "91 Day MA" is actually the average of **92** daily values (the day i
 - Moving holidays (Thanksgiving, Easter, Memorial Day, Labor Day, July 4) can fall in different weeks even with the 364-day alignment.
 - 2021 YoY readings are distorted by the 2020 base.
 - TSA publishes on weekdays with about a one-day lag.
+
+## Holidays section
+
+The dashboard has a **Holidays** section that compares travel around the major holidays, year by year (2019 onward):
+
+- Holidays are located by rule each year: New Year's Day, MLK Day, Presidents Day, Easter (Gregorian computus), Memorial Day, July 4, Labor Day, Columbus / Indigenous Peoples' Day, Thanksgiving, and a combined **Christmas / New Year season** (Dec 18 → Jan 5, anchored on Dec 25).
+- Days are aligned on the holiday (day 0 = the holiday). Windows: ±7 days for most holidays; Thanksgiving = Friday before → Monday after (11 days); Christmas / New Year season = Dec 18 → Jan 5 (19 days).
+- A holiday × year heatmap of window totals, coloured by % vs the same window in 2019 (★ = record window for that holiday, ◐ = partial window, ✕ = not yet in the data).
+- A per-holiday overlay chart (dropdown to pick the holiday; toggle between passengers and "excess vs same-weekday baseline"), plus a detail table: window total, YoY, vs 2019, peak day/date/count, peak vs window average, holiday-day count.
+- Biggest single days on record, and a data-driven spike check: top local peaks in excess over a same-weekday baseline (median of that weekday within ±6 weeks, excluding ±4 days), flagged if they fall outside every holiday window.
+- Caveats are shown inline: weekday shifts for July 4 / Christmas, 2020–2021 COVID distortion, and partially complete current-year windows.
