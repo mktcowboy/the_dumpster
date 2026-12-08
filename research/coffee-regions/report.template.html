@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive atlas of the world's coffee-growing regions: {{n:countries}} countries, {{n:regions}} regions, with altitude, varieties, processing, harvest season and typical cup.">
+<title>Coffee regions of the world</title>
+<style>
+:root{--paper:#f7f3ec;--paper2:#efe8dc;--card:#fffdf8;--ink:#231a17;--ink2:#4a3f3a;--muted:#6c625c;--rule:#ddd3c4;--accent:#7a3b1d;--accent2:#a5803a;
+--sp-a:#b4532a;--sp-r:#2b6f77;--sp-l:#7b4a9c;--grid:#e6ddcf;--m-bg:#dfe7e6;--land:#f3eee3;--m-line:#5b4a46;--belt:#b4532a14;--alt1:#d9b35a;--alt3:#7a3b12;--tipbg:#231a17;--m-a:#ff7a2f;--m-r:#14c9c2;--m-ar:#ffd23f;--m-l:#c98cff;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#161211;--paper2:#1e1816;--card:#1f1918;--ink:#f1ebe6;--ink2:#d4cac6;--muted:#a99e9a;--rule:#3a3233;--accent:#e0a070;--accent2:#d0a65a;
+--sp-a:#e0794a;--sp-r:#4fb0ba;--sp-l:#b88ad8;--grid:#2c2526;--m-bg:#121b1d;--land:#241e1c;--m-line:#cdbfb8;--belt:#e0794a14;--alt1:#d9b35a;--alt3:#c27a3a;--tipbg:#f1ebe6;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#161211;--paper2:#1e1816;--card:#1f1918;--ink:#f1ebe6;--ink2:#d4cac6;--muted:#a99e9a;--rule:#3a3233;--accent:#e0a070;--accent2:#d0a65a;
+--sp-a:#e0794a;--sp-r:#4fb0ba;--sp-l:#b88ad8;--grid:#2c2526;--m-bg:#121b1d;--land:#241e1c;--m-line:#cdbfb8;--belt:#e0794a14;--alt1:#d9b35a;--alt3:#c27a3a;--tipbg:#f1ebe6;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}
+.narrow{max-width:760px}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);font-family:var(--sans)}
+.top .wrap{display:flex;align-items:center;gap:22px;min-height:56px;overflow-x:auto;scrollbar-width:none}
+.top .wrap::-webkit-scrollbar{display:none}
+.brand{font-weight:700;letter-spacing:.14em;font-size:11px;text-transform:uppercase;text-decoration:none;color:var(--ink);white-space:nowrap}
+.top nav{display:flex;gap:18px;font-size:13px;white-space:nowrap}
+.top nav a{color:var(--ink2);text-decoration:none}.top nav a:hover{color:var(--accent)}
+.theme{margin-left:auto;font:12px var(--sans);background:none;border:1px solid var(--rule);color:var(--ink2);border-radius:20px;padding:5px 12px;cursor:pointer;white-space:nowrap}
+.hero{position:relative;min-height:clamp(380px,56vh,560px);display:flex;align-items:flex-end;color:#fff;background:#24130c}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 500px at 85% 20%,#8a4a2455,#0000 70%),radial-gradient(900px 400px at 10% 100%,#2b6f7733,#0000 70%),linear-gradient(180deg,#2a170e,#150a05)}
+.hero .wrap{position:relative;padding-bottom:52px;width:100%}
+.kicker{font:600 11px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#e7c79b}
+h1{font-weight:400;font-size:clamp(44px,7vw,92px);line-height:1;letter-spacing:-.03em;margin:16px 0 18px}
+h1 em{color:#e7c79b}
+.deck{max-width:660px;font-size:19px;line-height:1.6;color:#f2e9e2;margin:0}
+.hero .meta{margin-top:26px;font:12px var(--sans);color:#d8cbc4;letter-spacing:.04em}
+section{padding:68px 0;border-top:1px solid var(--rule)}
+section.alt{background:var(--paper2)}
+.sec-no{font:italic 22px var(--serif);color:var(--accent2)}
+h2{font-weight:400;font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.02em;margin:6px 0 20px}
+h3{font-weight:400;font-size:25px;line-height:1.25;margin:34px 0 10px}
+h4{font:600 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px}
+p{margin:0 0 16px}
+.lead{font-size:21px;line-height:1.6;color:var(--ink2)}
+.cite{font:600 10.5px var(--sans);vertical-align:super;line-height:0;text-decoration:none;margin-left:1px;color:var(--accent)}
+.muted{color:var(--muted)}.small{font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 10px}
+.tile{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 16px}
+.tile .n{font-size:38px;line-height:1.05;letter-spacing:-.02em}
+.tile .n small{font-size:16px;color:var(--muted)}
+.tile .l{font:13px/1.45 var(--sans);color:var(--ink2);margin-top:8px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.grid2>*{min-width:0}
+.chart-card{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:22px 22px 14px;margin:30px 0}
+.chart-card .title{font-size:21px;margin:0 0 4px}
+.chart-card .sub{font:13px/1.5 var(--sans);color:var(--muted);margin:0 0 12px}
+svg.chart{width:100%;height:auto;display:block;font-family:var(--sans);overflow:visible}
+.chart .grid{stroke:var(--grid);stroke-width:1}
+.chart .tick{fill:var(--muted);font-size:11px}
+.chart .tick.strong{fill:var(--ink2);font-weight:600;font-size:12.5px}
+.chart .val{fill:var(--ink);font-size:12px;font-weight:600}
+.chart .bar-a{fill:var(--sp-a)}.chart .bar-r{fill:var(--sp-r)}.chart .bar-u{fill:var(--muted);fill-opacity:.55}
+.chart .hit{fill:transparent}
+.chart .prow{cursor:pointer}.chart .prow:hover .hit,.chart .prow:focus .hit{fill:var(--accent);fill-opacity:.08}
+.chart .prow:focus{outline:none}
+#tip{position:fixed;pointer-events:none;z-index:50;max-width:280px;background:var(--tipbg);color:var(--paper);font:12.5px/1.45 var(--sans);padding:8px 10px;border-radius:6px;opacity:0;transition:opacity .12s}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font:12.5px var(--sans);color:var(--ink2);margin:6px 0 4px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.table-wrap{overflow:auto;max-height:640px;margin:18px 0;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
+table.data{border-collapse:collapse;width:100%;font:14px/1.4 var(--sans)}
+table.data th,table.data td{padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+table.data thead th{position:sticky;top:0;background:var(--card);text-align:left;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:.03em;z-index:1;box-shadow:0 1px 0 var(--rule)}
+table.data tbody th{font-weight:600;text-align:left;min-width:190px}
+table.data td{min-width:110px}
+/* map */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+.chip{font:600 12.5px var(--sans);padding:7px 13px;border-radius:20px;border:1px solid var(--rule);background:var(--card);color:var(--ink2);cursor:pointer}
+.chip.mini{padding:4px 9px;font-size:11.5px}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.chip:focus-visible,.btn:focus-visible,.maplink:focus-visible,.map-zoom button:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.map-shell{margin-top:20px}
+.map-tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.map-tools .chips{margin:0}
+.map-search{flex:1 1 300px;display:flex;justify-content:flex-end;gap:8px}
+.map-search input,.map-search select,.reg-q{font:14px var(--sans);padding:8px 12px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink)}
+.map-search input{width:min(300px,100%)}
+.map-body{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px;margin-top:12px}
+.map-frame{position:relative;height:min(78vh,760px);min-height:460px;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:var(--m-bg)}
+#map-gl{position:absolute;inset:0;background:#08161d}
+.map-frame .maplibregl-canvas{outline:none}
+.mlabels{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.ml{position:absolute;left:0;top:0;white-space:nowrap;font:600 12px/17px var(--sans);color:#fff;text-shadow:0 0 3px #000,0 0 3px #000,0 1px 5px #000a;will-change:transform}
+.ml-cty{font-weight:800;letter-spacing:.12em;font-size:11.5px;color:#fff4dc;opacity:.95}
+.ml-pt{font-weight:700}
+.ml-trop{font-style:italic;font-weight:500;color:#ffd98a;font-size:11px}
+.ml.sel{color:#fff;font-size:13px;z-index:3}
+.map-frame .maplibregl-ctrl-attrib{font:11px/1.35 var(--sans);background:#fffd;max-width:calc(100% - 150px)}
+.map-frame .maplibregl-ctrl-attrib a{color:#1e4a6b}
+.map-frame .maplibregl-ctrl-top-right{top:6px}
+.mz-reset{font:700 17px/1 var(--sans);color:#333}
+.map-note{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:6;background:#3b1d12e6;color:#fff;font:13px var(--sans);padding:8px 14px;border-radius:8px}
+.k-a{background:var(--m-a)}.k-r{background:var(--m-r)}.k-l{background:var(--m-l)}
+.k-ar{background:repeating-linear-gradient(45deg,var(--m-a) 0 3px,var(--m-r) 3px 6px)}
+.k-dot{border-radius:50%;background:var(--m-a);border:2px solid #fff;box-shadow:0 0 0 1px #0008}
+.k-belt{background:#ffcf6a55;border:1px dashed #ffd98a}
+.map-legend{position:absolute;left:10px;top:10px;z-index:5;background:color-mix(in srgb,var(--card) 90%,transparent);border:1px solid var(--rule);border-radius:10px;padding:8px 10px;font:12px/1.3 var(--sans);color:var(--ink2);display:flex;flex-direction:column;gap:4px;max-width:250px}
+.map-legend summary{font-weight:700;cursor:pointer;color:var(--ink)}
+.map-legend:not([open]){gap:0}
+.map-legend label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.map-legend input{margin:0;accent-color:var(--accent)}
+.lg{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.k-alt{background:linear-gradient(90deg,#ffe078,#ff9628,#c83c19)}
+.mp-key{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:5px;font-size:13.5px}
+.mp-key li{display:flex;gap:8px;align-items:center}
+.map-panel{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:18px;font:14px/1.55 var(--sans);overflow:auto;max-height:min(78vh,760px)}
+.map-panel h3{font:400 26px/1.15 var(--serif);margin:6px 0 4px}
+.mp-country{color:var(--muted);margin:0 0 12px}
+.mp-rank{display:inline-block;font:700 10.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#fff;padding:3px 8px;border-radius:4px;background:var(--accent)}
+.mp-rank.sp-A{background:#d9560f}.mp-rank.sp-R{background:#0e8f8a}.mp-rank.sp-L{background:#8d4fc9}.mp-rank.sp-AR{background:linear-gradient(90deg,#d9560f 50%,#0e8f8a 50%)}
+:root[data-theme="dark"] .mp-rank{color:#111}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mp-rank{color:#111}}
+.mp-geo{font-size:11.5px;color:var(--muted);margin-left:6px}
+.mp-facts{margin:0 0 12px;display:grid;gap:8px}
+.mp-facts div{border-bottom:1px dotted var(--rule);padding-bottom:6px}
+.mp-facts dt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mp-facts dd{margin:2px 0 0;color:var(--ink);font-weight:600}
+.inh{font:600 9.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);border-radius:8px;padding:1px 6px;margin-left:4px;vertical-align:1px}
+.mp-note{background:color-mix(in srgb,var(--accent2) 14%,transparent);border-radius:8px;padding:10px 12px;color:var(--ink)}
+.mp-src{font-size:12px;color:var(--muted)}
+.mp-src a{color:var(--accent)}
+.chk{font-weight:600}.chk.ok{color:var(--sp-r)}
+.mp-sibs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.mp-actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{font:600 12.5px var(--sans);padding:8px 12px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.linkish{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer}
+.map-stats{display:flex;flex-wrap:wrap;gap:8px 22px;font:13px var(--sans);color:var(--ink2);margin-top:12px}
+.maplink{font:600 10.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin-left:8px;padding:2px 7px;border-radius:10px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;vertical-align:middle}
+.reg-tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px}
+.reg-count{font:13px var(--sans);color:var(--muted)}
+.gloss{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.gloss div{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px;font:14px/1.55 var(--sans)}
+.gloss b{display:block;font:400 19px var(--serif);color:var(--accent);margin-bottom:4px}
+ol.refs{font:13.5px/1.55 var(--sans);color:var(--ink2);padding-left:30px}
+ol.refs li{margin:0 0 8px;padding-left:4px}
+.note{font:14px/1.6 var(--sans);color:var(--ink2);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;margin:20px 0}
+.note b{color:var(--ink)}
+footer{padding:40px 0 60px;font:13px var(--sans);color:var(--muted);border-top:1px solid var(--rule)}
+@media (max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}.grid2,.gloss{grid-template-columns:1fr}.map-body{grid-template-columns:1fr}.map-panel{max-height:none}.map-frame{height:62vh}.map-legend{font-size:11px;max-width:200px}.wrap{padding-left:18px;padding-right:18px}}
+@media print{.top,.theme,#tip{display:none}.hero{min-height:auto;color:var(--ink)}section{break-inside:avoid-page;padding:28px 0}}
+@media (min-width:901px){.map-body{grid-template-columns:minmax(0,1fr) 380px}}
+.map-panel h4{font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:16px 0 8px;border-top:1px solid var(--rule);padding-top:12px}
+.mp-facts dd{font-weight:400}.mp-facts dd b{font-weight:700}
+.u{color:var(--muted);font-weight:400}
+.np{color:var(--muted);font-style:italic;font-weight:400}
+a.dsrc{font:600 9.5px var(--sans);letter-spacing:.03em;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-radius:8px;padding:0 5px;margin-left:3px;text-decoration:none;white-space:nowrap;vertical-align:1px}
+a.dsrc:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.split{display:flex;width:100%;height:7px;border-radius:4px;overflow:hidden;margin:3px 0 5px;background:var(--rule)}
+.split.sm{display:inline-flex;width:46px;height:6px;margin:0 6px 0 0;vertical-align:1px}
+.split .sa{background:var(--m-a)}.split .sr{background:var(--m-r)}
+ol.dest{margin:4px 0 2px;padding-left:20px;font-size:13px}ol.dest li{margin:1px 0}
+.mp-notes,.mp-prod{margin:0 0 10px;padding-left:18px;font-size:13.5px}.mp-notes li,.mp-prod li{margin:0 0 5px}
+.mp-prod a{color:var(--accent);font-weight:600}
+.rk-keys{margin:0 0 8px;gap:4px}
+.rk{display:grid;gap:2px;margin-bottom:6px}
+.rk-row{display:grid;grid-template-columns:18px minmax(0,1.5fr) minmax(40px,1fr) auto;gap:6px;align-items:center;width:100%;text-align:left;font:13px/1.25 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px dotted var(--rule);padding:5px 2px;cursor:pointer}
+.rk-row.static{cursor:default}
+.rk-row:not(.static):hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.rk-n{font-size:11px;color:var(--muted);text-align:right;align-self:start;padding-top:1px}
+.rk-name{font-weight:600;overflow:hidden}.rk-name small{display:block;font-weight:400;font-size:10.5px;color:var(--muted);white-space:normal}
+.rk-bar{height:9px;background:color-mix(in srgb,var(--rule) 60%,transparent);border-radius:5px;overflow:hidden}.rk-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:5px}
+.rk-v{font-variant-numeric:tabular-nums;font-size:12px;font-weight:700;white-space:nowrap}
+table.data td.num{text-align:right;font-variant-numeric:tabular-nums;min-width:70px;white-space:nowrap}
+table.data td.na{color:var(--muted)}
+table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
+#cty-table thead th button{all:unset;cursor:pointer}
+#cty-table thead th[aria-sort="descending"] button::after{content:" ▼";font-size:9px}
+#cty-table thead th[aria-sort="ascending"] button::after{content:" ▲";font-size:9px}
+#cty-table thead th.num{text-align:right}
+#cty-table tbody th{min-width:150px}
+.muted{color:var(--muted)}
+{{css:maplibre}}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Coffee · Regions of the world</a>
+  <nav aria-label="Sections"><a href="#glance">At a glance</a><a href="#map">Map</a><a href="#producers">Producers</a><a href="#countries">Countries</a><a href="#regions">All regions</a><a href="#terms">Terms</a><a href="#sources">Sources</a></nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Light / dark</button>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <div class="kicker">An interactive atlas · production data USDA, July 2026</div>
+  <h1>Coffee,<br><em>the whole belt</em></h1>
+  <p class="deck">Every significant coffee-producing country and its main growing regions: {{n:regions}} regions in {{n:countries}} countries, with altitude, varieties, processing, harvest season and the typical cup. Built as an interactive map in the style of the Burgundy wine map, now on satellite imagery: pan, zoom to the farm, click a region.</p>
+  <div class="meta">{{n:regions}} regions · {{n:poly}} drawn as administrative outlines, {{n:pts}} as points · {{n:src}} sources · Esri satellite imagery, Mapterhorn terrain</div>
+</div></div>
+
+<main>
+<section id="glance"><div class="wrap">
+  <div class="sec-no">I.</div>
+  <h2>At a glance</h2>
+  <p class="lead narrow">About {{t:world}} million 60-kg bags of green coffee are forecast for 2026/27, nearly all of it grown between the two tropics. Brazil alone is {{t:brazilpct}} per cent of that, and three countries (Brazil, Vietnam, Colombia) are about {{t:top3}} per cent.<a class="cite" href="#r-usda">{{rn:usda}}</a></p>
+  <div class="tiles">{{tiles}}</div>
+  <div class="grid2" style="margin-top:40px">
+    <div>
+      <h3 style="margin-top:0">Two species, two geographies</h3>
+      <p>Arabica (<i>Coffea arabica</i>) is about {{t:arabpct}} per cent of 2026/27 output and grows highest and coolest, typically 600 to 2,200 m. Robusta (<i>C. canephora</i>) is the rest, from the lowlands of Vietnam, Brazil's Espírito Santo, Indonesia, Uganda and West Africa. Liberica and excelsa are marginal.<a class="cite" href="#r-usda">{{rn:usda}}</a></p>
+      <p>Altitude does the sorting. Near the Equator (Colombia, Kenya, Ethiopia) coffee is grown above 1,500 m. Toward the edge of the belt (Brazil, Hawaii, Yemen) the same cup quality comes at lower altitudes. The map's altitude layer (switch it on under Layers) shows where terrain between 600 and 2,200 m exists. It is a terrain filter only, not a map of actual coffee farms.</p>
+    </div>
+    <div class="note"><b>How to read the map.</b> Colour is species: orange for arabica, teal for robusta, orange and teal stripes where a region grows both, purple for liberica. A filled outline is the administrative unit that holds the region (department, province, zone, mesoregion), so it is usually bigger than the real growing area. A dot means no public boundary was used and the position is approximate.</div>
+  </div>
+</div></section>
+
+<section id="map" class="alt"><div class="wrap">
+  <div class="sec-no">II.</div>
+  <h2>The regions, mapped</h2>
+  <p class="lead narrow">From the whole coffee belt down to a single department or province. Drag to pan, scroll or pinch to zoom all the way down to hillsides and farms, click a region or a country for its details, and jump with the buttons. Hold Ctrl and drag (or turn on 3D terrain) to tilt the view. Labels appear as you zoom in.<a class="cite" href="#geo">geo</a></p>
+  <div class="map-shell">
+    <div class="map-tools">
+      <div class="chips" id="map-regions" role="group" aria-label="Jump to area"></div>
+      <div class="map-search"><label for="country-select" class="sr">Country</label><select id="country-select"><option value="">Country…</option></select><label for="region-search" class="sr">Find a region</label><input id="region-search" list="region-list" type="search" placeholder="Find a region, e.g. Yirgacheffe" autocomplete="off"><datalist id="region-list"></datalist></div>
+    </div>
+    <div class="map-body">
+      <div class="map-frame">
+        <div id="map-gl" role="application" aria-label="Interactive satellite map of coffee growing regions"></div>
+        <div class="mlabels" id="mlabels" aria-hidden="true"></div>
+        <div class="map-note" id="map-note" hidden></div>
+        <details class="map-legend" id="map-layers"><summary>Layers</summary>
+          <label><input type="checkbox" checked data-layer="regions"><i class="lg k-a"></i><i class="lg k-r" style="margin-left:-3px"></i>Coffee regions</label>
+          <label><input type="checkbox" checked data-layer="belt"><i class="lg k-belt"></i>Coffee belt (the tropics)</label>
+          <label><input type="checkbox" checked data-layer="countries">Producing-country borders</label>
+          <label><input type="checkbox" checked data-layer="labels">Labels</label>
+          <label><input type="checkbox" data-layer="ref">Place names and roads (Esri)</label>
+          <label><input type="checkbox" data-layer="alt"><i class="lg k-alt"></i>Altitude 600–2,200 m</label>
+          <label><input type="checkbox" data-layer="terrain">3D terrain</label>
+          <label><input type="checkbox" data-layer="globe">Globe</label>
+        </details>
+      </div>
+      <aside class="map-panel" id="map-panel" aria-live="polite"></aside>
+    </div>
+    <div class="map-stats">Satellite imagery: Esri World Imagery (zoom to about 1 m per pixel where Esri has high-resolution coverage; some rural areas are coarser). Altitude layer: 600–1,000 m yellow, 1,000–1,600 m orange, 1,600–2,200 m red, from open elevation data; it is a terrain filter, not a farm map. Dashed lines are the Tropics of Cancer and Capricorn.</div>
+  </div>
+</div></section>
+
+<section id="producers"><div class="wrap">
+  <div class="sec-no">III.</div>
+  <h2>Who grows it</h2>
+  <p class="lead narrow">USDA lists 25 producers separately. Click a bar to open that country on the map.<a class="cite" href="#r-usda">{{rn:usda}}</a></p>
+  <div class="chart-card">
+    <h4 class="title" style="font:400 21px var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)">Coffee production by country, million 60-kg bags</h4>
+    <p class="sub">Green coffee, each country on its own marketing year. 2026/27 is a forecast. Bars split into arabica and robusta where USDA itemises both.</p>
+    <div class="chips" id="prod-mode"></div>
+    <div class="legend"><span><i class="sw" style="background:var(--sp-a)"></i>Arabica</span><span><i class="sw" style="background:var(--sp-r)"></i>Robusta</span><span><i class="sw" style="background:var(--muted);opacity:.55"></i>Split not itemised</span></div>
+    <div id="prod-chart"></div>
+  </div>
+  <p class="small muted">USDA does not list several mapped countries separately (Rwanda, Burundi, Yemen, the Caribbean, DR Congo and others): see their FAOSTAT 2024 tonnages in the country panel and the countries table below. FAOSTAT also lists Central African Republic and Guinea at implausibly large figures that USDA does not confirm; they are included with a low-confidence flag.<a class="cite" href="#r-fao">{{rn:fao}}</a></p>
+</div></section>
+
+<section id="countries"><div class="wrap">
+  <div class="sec-no">IV.</div>
+  <h2>Countries by volume and area</h2>
+  <p class="lead narrow">Every mapped country with its output, harvested area in hectares and acres, yield, arabica share, exports and largest buyer. Click a column heading to sort; click Map to open the country panel, which ranks its regions.</p>
+  <div class="table-wrap" style="max-height:720px"><table class="data" id="cty-table"><thead><tr>
+    <th class="num">#</th><th data-sort="k"><button type="button">Country</button></th>
+    <th class="num" data-sort="bags"><button type="button">Output 2026/27<br>M 60-kg bags</button></th>
+    <th class="num" data-sort="t"><button type="button">Output 2024<br>tonnes</button></th>
+    <th class="num" data-sort="ha"><button type="button">Harvested 2024<br>hectares</button></th>
+    <th class="num" data-sort="ac"><button type="button">Harvested 2024<br>acres</button></th>
+    <th class="num" data-sort="lb"><button type="button">Yield 2024<br>lb per acre</button></th>
+    <th class="num" data-sort="arab"><button type="button">Arabica share<br>2026/27</button></th>
+    <th class="num" data-sort="exp"><button type="button">Exports 2026/27<br>M bags</button></th>
+    <th>Largest buyer<br>(share of exports)</th><th class="num" data-sort="regs"><button type="button">Regions<br>mapped</button></th>
+  </tr></thead><tbody></tbody></table></div>
+  <p class="small muted" id="cty-count"></p>
+  <p class="small muted">Bags, arabica share and exports: USDA PSD, 2026/27 forecast (blank where USDA does not list the country). Tonnes, area and yield: FAOSTAT 2024; a superscript marks figures that are not official: E = FAO estimate, I = imputed, X = from an international body. Acres = hectares × 2.47105. Largest buyer: UN Comtrade HS 0901, latest year available (2023 or 2024), by weight, or by value where weights are not reported, or as reported by importing countries where the exporter did not report. Rows without USDA output sort by FAOSTAT tonnes converted to bags.</p>
+</div></section>
+
+<section id="regions" class="alt"><div class="wrap">
+  <div class="sec-no">V.</div>
+  <h2>All regions, in a table</h2>
+  <p class="lead narrow">Every region on the map, filterable. Where a region shows "(country)" the altitude is the country-wide range, because a regional range was not confirmed.</p>
+  <div class="reg-tools"><div class="chips" id="reg-species" style="margin:0"></div><input class="reg-q" id="reg-q" type="search" placeholder="Search regions, flavours, varieties" aria-label="Search regions"><span class="reg-count" id="reg-count"></span></div>
+  <div class="chips" id="reg-cont" style="margin-top:10px"></div>
+  <div class="table-wrap"><table class="data" id="reg-table"><thead><tr><th>Region</th><th>Country</th><th>Species</th><th>Altitude</th><th>Harvest</th><th>Typical cup</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section id="terms"><div class="wrap">
+  <div class="sec-no">VI.</div>
+  <h2>Terms on the map</h2>
+  <div class="gloss">
+    <div><b>Washed</b>Fruit pulp removed before drying (usually after fermentation in water). Clean, bright cups. The standard in Colombia, Kenya, Central America.</div>
+    <div><b>Natural</b>Whole cherries dried, then hulled. Fruitier, heavier body. Standard in Brazil, Yemen and much of Ethiopia and Harrar.</div>
+    <div><b>Honey / pulped natural</b>Skin removed, some or all mucilage left on during drying. Sweet and rounder. Invented in Brazil (pulped natural); named colours in Costa Rica.</div>
+    <div><b>Wet-hulled (giling basah)</b>Parchment hulled while the bean is still damp, then dried. Earthy, heavy, low-acid Sumatra and Sulawesi profiles.</div>
+    <div><b>Monsooned</b>Dry coffee exposed to monsoon winds in warehouses (India, Malabar coast), giving a pale, mellow bean.</div>
+    <div><b>Mitaca / fly crop</b>A second, smaller harvest in places with two flowering periods: Colombia, Kenya, parts of Brazil's equatorial belt.</div>
+    <div><b>Heirloom</b>Ethiopian landraces: thousands of local types that are not formal varieties.</div>
+    <div><b>Typica and Bourbon</b>The two historic arabica lineages. Most other arabica varieties (Caturra, Catuaí, SL28, Geisha) descend from them or selections of them.<a class="cite" href="#r-wcr">{{rn:wcr}}</a></div>
+    <div><b>Catimor, Castillo, Ruiru 11, Batian</b>Rust-resistant bred varieties that cross arabica with Hybrid of Timor. They are replacing older types on many farms.<a class="cite" href="#r-wcr">{{rn:wcr}}</a></div>
+  </div>
+</div></section>
+
+<section id="sources" class="alt"><div class="wrap">
+  <div class="sec-no">VII.</div>
+  <h2>Sources, method and limits</h2>
+  <h4>References</h4>
+  <ol class="refs">{{refs}}</ol>
+  <h4 id="deep-refs">Country and region detail (figures in the panels and the countries table)</h4>
+  <ol class="refs">{{deeprefs}}</ol>
+  <div class="note">{{deepcov}}</div>
+  <h4 id="geo">Geometry and terrain</h4>
+  <ol class="refs" style="list-style:none;padding-left:0">{{geocredits}}</ol>
+  <h4>How it was built</h4>
+  <p class="small">Outlines are the closest administrative units, drawn from Natural Earth admin-1 (departments, provinces, states), geoBoundaries (Ethiopian zones, Kenyan counties, Costa Rican cantons, Indian and Indonesian districts and others) and IBGE (Brazilian mesoregions). A point is used where no matching unit exists. Outlines are simplified for the web (about 400 m) and are administrative boundaries, so at hillside zoom they will not follow real farm edges. The base map is satellite imagery from Esri World Imagery; the altitude layer and 3D terrain come from Mapterhorn elevation tiles (Copernicus GLO-30 and other open elevation data); the map engine is MapLibre GL JS (BSD-3-Clause), embedded in this file. The page is one file but loads imagery and terrain tiles from the internet, so it needs a connection to show the satellite view.</p>
+  <h4>Limits</h4>
+  <div class="note">{{gaps}}</div>
+</div></section>
+</main>
+<footer><div class="wrap">Built {{built}}. Layout and interaction follow the Burgundy wine map in this repository. Figures are as published by the sources above; altitudes and cup notes are typical values, not specifications for every lot.</div></footer>
+
+<script type="application/json" id="world-data">{{data:world}}</script>
+<script type="application/json" id="meta-data">{{data:meta}}</script>
+<script>
+{{js:maplibre}}
+</script>
+<script>
+{{js:app}}
+</script>
+</body>
+</html>

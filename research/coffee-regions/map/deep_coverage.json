@@ -1,0 +1,22 @@
+{
+ "country.psd": 39,
+ "country.fao": 52,
+ "country.dest": 51,
+ "country.farms": 10,
+ "country.small": 14,
+ "country.area": 13,
+ "country.ports": 4,
+ "country.body": 17,
+ "country.notes": 15,
+ "country.breakdown": 4,
+ "country.dest_top": 50,
+ "region.state": 25,
+ "region.producers": 24,
+ "region.producer_names": 37,
+ "region.t": 40,
+ "region.share": 44,
+ "region.ha": 49,
+ "region.farms": 22,
+ "region.farms_detail": 15,
+ "region.any": 86
+}

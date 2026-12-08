@@ -1,0 +1,11 @@
+deeprefs = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{t}</a></li>' for t, u in deep['src'].values())
+cv = json.loads((ROOT / 'map' / 'deep_coverage.json').read_text())
+deepcov = (f'<p><b>Coverage of the detailed figures.</b> Countries ({len(D.COUNTRIES)}): USDA output, exports and arabica/robusta split for {cv.get("country.psd",0)}; FAOSTAT tonnes, harvested area and yield for {cv.get("country.fao",0)}; '
+           f'top export destinations for {cv.get("country.dest_top",0)}; farm or farmer counts for {cv.get("country.farms",0)}; smallholder share for {cv.get("country.small",0)}; a national-body area figure for {cv.get("country.area",0)}; '
+           f'main ports for {cv.get("country.ports",0)}; national coffee body for {cv.get("country.body",0)}; an official sub-national breakdown for {cv.get("country.breakdown",0)} (Ethiopia, Indonesia, Peru, Costa Rica).</p>'
+           f'<p>Regions ({len(D.REGIONS)}): production tonnes for {cv.get("region.t",0)} (Brazil 15, Colombia 14, India 8, Vietnam 3); share of national output for {cv.get("region.share",0)}; planted area for {cv.get("region.ha",0)}; '
+           f'farm counts for {cv.get("region.farms",0) + cv.get("region.farms_detail",0)}; regional-state or province context only for {cv.get("region.state",0)} (Ethiopia, Indonesia); '
+           f'{cv.get("region.producer_names",0)} named producers in {cv.get("region.producers",0)} regions. The other {len(D.REGIONS) - cv.get("region.any",0)} regions have no published region-level figure in the sources used, and their panels say so.</p>'
+           '<p><b>Not available for this build:</b> Mexico state volumes (the SIAP open-data server returned errors); USDA 2026 Coffee Annual reports for Vietnam, Uganda, China, Ecuador and several smaller origins (Vietnam uses the 2025 report); zone-level volumes for Ethiopia (ECTA publishes regional-state shares only); '
+           'county volumes for Kenya, department volumes for Honduras and Guatemala, and province volumes for Gia Lai, Kon Tum and the northern Vietnamese provinces. '
+           'Brazil farm counts are from the 2017 agricultural census; Colombia producer counts are 2023, areas and output 2024. Colombia EVA labels output as parchment or green ("pergamino o seco de trilla"); its total matches FAOSTAT green coffee, so shares are the safer comparison.</p>')
