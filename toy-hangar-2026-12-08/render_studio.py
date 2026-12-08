@@ -140,6 +140,10 @@ def paint(role, base, accent, trim, pattern, origin, top, name):
         c = mix(c,t,band(span,top-.36,top-.30))
     if role == "body" and name == "Hangar Grey":
         c = mix(c,rgb("#49525a"),op("MULTIPLY",band(z,1.115,1.132),.45))
+    if role == "body" and name == "X-59 Quiet Jet":
+        nose = op("ADD",x,op("MULTIPLY",z,.48))
+        c = mix(c,a,op("GREATER_THAN",nose,3.54))
+        c = mix(c,t,band(nose,3.39,3.50))
     connect(c,nodes.get("Principled BSDF").inputs["Base Color"])
     return mat
 

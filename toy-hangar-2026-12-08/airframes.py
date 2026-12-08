@@ -132,6 +132,10 @@ def build(toy, kind):
             "jumbo": (2.70, .31, .70, .85), "conc": (2.53,.29,.62,.84), "bizjet": (2.49,.31,.66,.84),
             "guppy": (2.83,.24,.13,.43), "shuttle": (2.28,.31,.66,.87), "highwing": (1.62,.29,.51,.86),
         }[kind])
+    if kind == "shuttle":
+        toy.panel(profile,2.62,.889,.20,.14,"Forward orbiter windshield","glass",.016)
+    if kind == "x59":
+        toy.panel(profile,.60,.77,.30,.15,"Pilot side window","glass",.016)
     if kind in {"bizjet", "jumbo", "conc", "highwing"}:
         count, start, step, ratio = {
             "bizjet": (7,1.84,.39,.59), "jumbo": (13,2.26,.34,.32), "conc": (12,1.85,.33,.63),
@@ -151,7 +155,7 @@ def build(toy, kind):
             "jumbo": [(-.58,1.29,.72,1.01,.26),(-1.09,2.03,.76,.98,.24)],
             "conc": [(-1.56,.71,.77,1.45,.24),(-1.55,1.15,.77,1.42,.22)],
             "bizjet": [(-1.35,.69,1.60,1.30,.28)],
-            "guppy": [(-.20,1.00,1.03,.89,.25),(-.30,1.78,1.10,.78,.22)],
+            "guppy": [(0.01,1.00,.92,1.27,.25),(-.14,1.78,1.00,1.11,.22)],
         }[kind]
         for x,y,z,length,r in engines:
             for side in (-1, 1):
