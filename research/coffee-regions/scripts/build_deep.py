@@ -111,6 +111,23 @@ def co_region(name):
     if 'farms' in o: o['farms_src'] = 'upra'; o['farms_year'] = '2023'
     return o
 
+# ---------------------------------------------------------------- FAOSTAT history 1961-2024 (production t, area ha)
+faoh = json.load(open(DD / 'fao_coffee_hist.json'))
+def hist_c(name):
+    f = faoh.get(FAO_NAME.get(name, name))
+    if not f or 'p' not in f: return None
+    ys = sorted(int(y) for y in f['p'])
+    return {'y0': ys[0], 'p': [f['p'].get(str(y)) for y in range(ys[0], ys[-1] + 1)], 'a': [f.get('a', {}).get(str(y)) for y in range(ys[0], ys[-1] + 1)]}
+WORLD_HIST = hist_c('World')
+
+# ---------------------------------------------------------------- Mexico SIAP 2024 (cherry)
+siap = json.load(open(DD / 'siap_cafe_2024.json'))
+def mx_region(state):
+    v = siap['states'].get(state)
+    if not v: return None
+    return {'t': round(v['t_cherry']), 'tu': 'cherry', 'ha': round(v['ha']), 'ha_harv': round(v['ha_harv']), 'year': '2024', 'src': 'siap',
+            'share': round(100 * v['t_cherry'] / siap['national']['t_cherry'], 1), 'share_base': f"of Mexico's {siap['national']['t_cherry']:,.0f} t of cherry (SIAP 2024)"}
+
 # ---------------------------------------------------------------- assemble
 regions_by_c = defaultdict(list)
 for r in D.REGIONS: regions_by_c[r['country']].append(r)
@@ -119,13 +136,14 @@ eth_share = dict(K.COUNTRY['Ethiopia']['breakdown']['rows'])
 idn_t = dict(K.COUNTRY['Indonesia']['breakdown']['rows'])
 out_c, out_r = {}, {}
 for name in D.COUNTRIES:
-    c = {'psd': psd_c(name), 'fao': fao_c(name), 'dest': dest_c(name)}
+    c = {'psd': psd_c(name), 'fao': fao_c(name), 'dest': dest_c(name), 'hist': hist_c(name)}
     c.update(K.COUNTRY.get(name, {})); out_c[name] = c
 for name, rs in regions_by_c.items():
     for r in rs:
         key = name + '|' + r['name']; o = None
         if name == 'Brazil': o = br_region(BR_CODES[r['name']])
         elif name == 'Colombia': o = co_region(r['name'])
+        elif name == 'Mexico': o = mx_region(r['name'])
         elif (name, r['name']) in K.REGION: o = dict(K.REGION[(name, r['name'])])
         elif name == 'Ethiopia':
             st = K.ETH_STATE[r['name']]
@@ -133,25 +151,24 @@ for name, rs in regions_by_c.items():
         elif name == 'Indonesia' and r['name'] in K.IDN_PROV:
             p = K.IDN_PROV[r['name']]
             o = {'state': [p, idn_t[p], 'bps', 't'], 'note': f'Region-level output is not published. {p} province produced {idn_t[p]:,} t in 2023 (BPS); this region is one part of it.'}
-        if (name, r['name']) in K.PRODUCERS:
-            o = o or {}; o['producers'] = K.PRODUCERS[(name, r['name'])]
         if o: out_r[key] = o
-missing = [k for k in K.REGION if k[0] + '|' + k[1] not in out_r] + [k for k in K.PRODUCERS if k[0] + '|' + k[1] not in out_r]
+missing = [k for k in K.REGION if k[0] + '|' + k[1] not in out_r]
 assert not missing, missing
 IN_TOT = 360500
 for k, o in out_r.items():
     if k.startswith('India|') and o.get('t'): o['share'] = round(100 * o['t'] / IN_TOT, 1); o['share_base'] = 'of India\'s 360,500 t (Coffee Board 2023-24)'
     if k.startswith('Vietnam|') and o.get('t'):
         f = out_c['Vietnam']['fao']; o['share'] = round(100 * o['t'] / f['t'], 1); o['share_base'] = f"of FAOSTAT's national {f['t']:,} t ({f['y']}); different source and year, indicative only"
+    if k.startswith('Honduras|') and o.get('share'): o['share_base'] = 'of Honduras\'s 7,159,804 quintales (IHCAFE 2022-23); tonnes = quintales × 46 kg'
     if k.startswith('Brazil|'): o['share_base'] = 'of Brazil\'s 3,382,422 t (IBGE PAM 2024)'
     if k.startswith('Colombia|'): o['share_base'] = f'of the EVA 2024 department total ({round(CO_TOT):,} t)'
-deep = {'countries': out_c, 'regions': out_r, 'world': WORLD, 'src': {k: list(v) for k, v in K.DSRC.items()}, 'ha_ac': HA_AC,
+deep = {'countries': out_c, 'regions': out_r, 'world': WORLD, 'world_hist': WORLD_HIST, 'src': {k: list(v) for k, v in K.DSRC.items()}, 'ha_ac': HA_AC,
         'notes': {'eva_unit': 'EVA labels coffee output "pergamino o seco de trilla"; the 2024 department total (about 833,000 t) matches FAOSTAT green coffee (839,847 t), so figures are shown as reported and shares are the safer comparison.'}}
 p = ROOT / 'map' / 'deep.json'
 p.write_text(json.dumps(deep, ensure_ascii=False, separators=(',', ':')))
 cov = defaultdict(int)
 for n, c in out_c.items():
-    for f in ('psd', 'fao', 'dest', 'farms', 'small', 'area', 'ports', 'body', 'notes', 'breakdown'):
+    for f in ('psd', 'fao', 'dest', 'hist', 'farms', 'small', 'area', 'ports', 'body', 'notes', 'breakdown'):
         if c.get(f): cov['country.' + f] += 1
     if c.get('dest') and c['dest'].get('top'): cov['country.dest_top'] += 1
 for k, o in out_r.items():

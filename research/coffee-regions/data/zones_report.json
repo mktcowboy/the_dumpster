@@ -1,0 +1,3242 @@
+[
+[
+"Ethiopia",
+"Yirgacheffe (Gedeo)",
+[
+1750,
+2200
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1347,
+"km2_zone": 673
+},
+true
+],
+[
+"Ethiopia",
+"Sidama",
+[
+1500,
+2200
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6925,
+"km2_zone": 3913
+},
+true
+],
+[
+"Ethiopia",
+"Guji",
+[
+1800,
+2300
+],
+"region",
+{
+"z": 9,
+"km2_admin": 18780,
+"km2_zone": 3525
+},
+true
+],
+[
+"Ethiopia",
+"Harrar",
+[
+1500,
+2100
+],
+"region",
+{
+"z": 8,
+"km2_admin": 42728,
+"km2_zone": 16490
+},
+true
+],
+[
+"Ethiopia",
+"Jimma & Limu",
+[
+1400,
+2100
+],
+"region",
+{
+"z": 8,
+"km2_admin": 54390,
+"km2_zone": 28533
+},
+true
+],
+[
+"Ethiopia",
+"Kaffa (Keffa)",
+[
+1400,
+2100
+],
+"region",
+{
+"z": 10,
+"km2_admin": 9341,
+"km2_zone": 5735
+},
+true
+],
+[
+"Ethiopia",
+"Bench Maji & Sheka (Tepi)",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 21572,
+"km2_zone": 7543
+},
+true
+],
+[
+"Ethiopia",
+"Nekemte & Wellega",
+[
+1500,
+2400
+],
+"region",
+{
+"z": 8,
+"km2_admin": 36439,
+"km2_zone": 23049
+},
+true
+],
+[
+"Ethiopia",
+"Illubabor (Yayu)",
+[
+1400,
+2300
+],
+"country",
+{
+"z": 9,
+"km2_admin": 15634,
+"km2_zone": 13275
+},
+true
+],
+[
+"Kenya",
+"Nyeri",
+[
+1500,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3356,
+"km2_zone": 1238
+},
+true
+],
+[
+"Kenya",
+"Kirinyaga",
+[
+1400,
+1900
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1487,
+"km2_zone": 426
+},
+true
+],
+[
+"Kenya",
+"Murang'a",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2558,
+"km2_zone": 1526
+},
+true
+],
+[
+"Kenya",
+"Kiambu (Thika, Ruiru)",
+[
+1400,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2591,
+"km2_zone": 1147
+},
+true
+],
+[
+"Kenya",
+"Embu",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2846,
+"km2_zone": 438
+},
+true
+],
+[
+"Kenya",
+"Meru & Tharaka",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 9635,
+"km2_zone": 1878
+},
+true
+],
+[
+"Kenya",
+"Kisii & Nyamira",
+[
+1500,
+1900
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2205,
+"km2_zone": 1399
+},
+true
+],
+[
+"Kenya",
+"Mount Elgon (Bungoma, Trans Nzoia)",
+[
+1500,
+2100
+],
+"region",
+{
+"z": 10,
+"km2_admin": 8557,
+"km2_zone": 4756
+},
+true
+],
+[
+"Kenya",
+"Machakos & Taita Hills",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 8,
+"km2_admin": 23533,
+"km2_zone": 3219
+},
+true
+],
+[
+"Tanzania",
+"Kilimanjaro",
+[
+1100,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 13275,
+"km2_zone": 2500
+},
+true
+],
+[
+"Tanzania",
+"Arusha (Mount Meru)",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 37209,
+"km2_zone": 18281
+},
+true
+],
+[
+"Tanzania",
+"Mbeya & Songwe (Mbozi)",
+[
+1400,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 60006,
+"km2_zone": 17703
+},
+true
+],
+[
+"Tanzania",
+"Ruvuma (Mbinga)",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 8,
+"km2_admin": 63097,
+"km2_zone": 3708
+},
+true
+],
+[
+"Tanzania",
+"Kagera (Bukoba)",
+[
+1100,
+1500
+],
+"region",
+{
+"z": 9,
+"km2_admin": 26615,
+"km2_zone": 23435
+},
+true
+],
+[
+"Uganda",
+"Mount Elgon (Bugisu)",
+[
+1300,
+2300
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3369,
+"km2_zone": 1334
+},
+true
+],
+[
+"Uganda",
+"Rwenzori",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6325,
+"km2_zone": 2353
+},
+true
+],
+[
+"Uganda",
+"Kigezi (Kisoro, Kabale)",
+[
+1500,
+2300
+],
+"region",
+{
+"z": 10,
+"km2_admin": 5746,
+"km2_zone": 3531
+},
+true
+],
+[
+"Uganda",
+"West Nile",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 8130,
+"km2_zone": 1286
+},
+true
+],
+[
+"Uganda",
+"Lake Victoria crescent (Greater Masaka)",
+[
+1000,
+1300
+],
+"region",
+{
+"z": 8,
+"km2_admin": 29028,
+"km2_zone": 28500
+},
+true
+],
+[
+"Uganda",
+"Western robusta (Hoima, Bundibugyo)",
+[
+1000,
+1300
+],
+"region",
+{
+"z": 9,
+"km2_admin": 9255,
+"km2_zone": 3080
+},
+true
+],
+[
+"Rwanda",
+"Western (Lake Kivu)",
+[
+1500,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6100,
+"km2_zone": 2417
+},
+true
+],
+[
+"Rwanda",
+"Southern (Huye, Nyamagabe)",
+[
+1700,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 5858,
+"km2_zone": 2025
+},
+true
+],
+[
+"Rwanda",
+"Northern (Gakenke, Rulindo)",
+[
+1500,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3261,
+"km2_zone": 2038
+},
+true
+],
+[
+"Rwanda",
+"Eastern (Kayonza, Rwamagana)",
+[
+1400,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 9525,
+"km2_zone": 5467
+},
+true
+],
+[
+"Burundi",
+"Kayanza & Ngozi",
+[
+1700,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2577,
+"km2_zone": 821
+},
+true
+],
+[
+"Burundi",
+"Kirundo & Muyinga",
+[
+1500,
+2000
+],
+"country",
+{
+"z": 10,
+"km2_admin": 3651,
+"km2_zone": 1501
+},
+true
+],
+[
+"Burundi",
+"Kibira (Cibitoke, Bubanza)",
+[
+1500,
+2000
+],
+"country",
+{
+"z": 10,
+"km2_admin": 2772,
+"km2_zone": 610
+},
+true
+],
+[
+"Burundi",
+"Central plateau (Gitega, Karuzi, Mwaro)",
+[
+1500,
+2000
+],
+"country",
+{
+"z": 10,
+"km2_admin": 4812,
+"km2_zone": 4215
+},
+true
+],
+[
+"DR Congo",
+"North Kivu",
+[
+1400,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 60066,
+"km2_zone": 12467
+},
+true
+],
+[
+"DR Congo",
+"South Kivu",
+[
+1400,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 63872,
+"km2_zone": 14038
+},
+true
+],
+[
+"Cameroon",
+"Western highlands (Ouest, Nord-Ouest)",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 31354,
+"km2_zone": 9462
+},
+true
+],
+[
+"Madagascar",
+"East coast robusta",
+[
+0,
+800
+],
+"region",
+{
+"z": 7,
+"km2_admin": 134396,
+"km2_zone": 98991
+},
+true
+],
+[
+"Madagascar",
+"Central highlands arabica",
+[
+0,
+1500
+],
+"country",
+{
+"z": 8,
+"km2_admin": 45711,
+"km2_zone": 34891
+},
+true
+],
+[
+"Angola",
+"Amboim (Cuanza Sul)",
+[
+700,
+1200
+],
+"region",
+{
+"z": 8,
+"km2_admin": 55598,
+"km2_zone": 17433
+},
+true
+],
+[
+"Malawi",
+"Misuku Hills (Chitipa)",
+[
+1500,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 13127,
+"km2_zone": 1215
+},
+true
+],
+[
+"Malawi",
+"Northern region (Mzuzu)",
+[
+1000,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 28415,
+"km2_zone": 16021
+},
+true
+],
+[
+"Zambia",
+"Northern highlands (Kasama, Isoka)",
+[
+1200,
+1700
+],
+"country",
+{
+"z": 8,
+"km2_admin": 165894,
+"km2_zone": 100027
+},
+true
+],
+[
+"Zimbabwe",
+"Eastern Highlands (Chipinge, Chimanimani)",
+[
+1000,
+1800
+],
+"country",
+{
+"z": 8,
+"km2_admin": 34961,
+"km2_zone": 19030
+},
+true
+],
+[
+"Yemen",
+"Haraz (Al Mahwit)",
+[
+1000,
+2500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 2291,
+"km2_zone": 1446
+},
+true
+],
+[
+"Yemen",
+"Bani Matar (Sana'a)",
+[
+1000,
+2500
+],
+"country",
+{
+"z": 9,
+"km2_admin": 11720,
+"km2_zone": 9673
+},
+true
+],
+[
+"Yemen",
+"Raymah",
+[
+1000,
+2500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1878,
+"km2_zone": 1418
+},
+true
+],
+[
+"Yemen",
+"Ibb",
+[
+1000,
+2500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 5360,
+"km2_zone": 4083
+},
+true
+],
+[
+"Yemen",
+"Taiz (Mocha hinterland)",
+[
+1000,
+2500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 10458,
+"km2_zone": 4109
+},
+true
+],
+[
+"Yemen",
+"Hajjah",
+[
+1000,
+2500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 8954,
+"km2_zone": 2526
+},
+true
+],
+[
+"Saudi Arabia",
+"Jazan highlands (Fifa, Khawlan)",
+[
+1000,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 15049,
+"km2_zone": 1659
+},
+true
+],
+[
+"India",
+"Chikmagalur (Baba Budangiri)",
+[
+1000,
+1500
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6953,
+"km2_zone": 1297
+},
+true
+],
+[
+"India",
+"Kodagu (Coorg)",
+[
+700,
+1500
+],
+"region",
+{
+"z": 10,
+"km2_admin": 4155,
+"km2_zone": 3657
+},
+true
+],
+[
+"India",
+"Hassan",
+[
+900,
+1100
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6824,
+"km2_zone": 3491
+},
+true
+],
+[
+"India",
+"Wayanad",
+[
+700,
+1200
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2039,
+"km2_zone": 1919
+},
+true
+],
+[
+"India",
+"Nilgiris",
+[
+1000,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2479,
+"km2_zone": 650
+},
+true
+],
+[
+"India",
+"Shevaroys (Yercaud)",
+[
+1200,
+1500
+],
+"region",
+{
+"z": 10,
+"km2_admin": 5264,
+"km2_zone": 78
+},
+true
+],
+[
+"India",
+"Pulneys (Kodaikanal)",
+[
+1000,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 8980,
+"km2_zone": 895
+},
+true
+],
+[
+"India",
+"Araku (Andhra Pradesh)",
+[
+900,
+1100
+],
+"region",
+{
+"z": 9,
+"km2_admin": 11419,
+"km2_zone": 2243
+},
+true
+],
+[
+"India",
+"Koraput (Odisha)",
+[
+700,
+1800
+],
+"country",
+{
+"z": 10,
+"km2_admin": 8504,
+"km2_zone": 4794
+},
+true
+],
+[
+"Indonesia",
+"Gayo (Aceh)",
+[
+1200,
+1700
+],
+"region",
+{
+"z": 9,
+"km2_admin": 12170,
+"km2_zone": 4286
+},
+true
+],
+[
+"Indonesia",
+"Mandailing",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 9,
+"km2_admin": 10752,
+"km2_zone": 1960
+},
+true
+],
+[
+"Indonesia",
+"Lintong (Humbang Hasundutan)",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2548,
+"km2_zone": 1295
+},
+true
+],
+[
+"Indonesia",
+"Sidikalang (Dairi)",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2006,
+"km2_zone": 660
+},
+true
+],
+[
+"Indonesia",
+"Lake Toba (Samosir, Tapanuli)",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 9,
+"km2_admin": 15038,
+"km2_zone": 5246
+},
+true
+],
+[
+"Indonesia",
+"Karo",
+[
+1000,
+1400
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2191,
+"km2_zone": 830
+},
+true
+],
+[
+"Indonesia",
+"Kerinci (Jambi)",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3425,
+"km2_zone": 1854
+},
+true
+],
+[
+"Indonesia",
+"Lampung",
+[
+400,
+900
+],
+"region",
+{
+"z": 9,
+"km2_admin": 11476,
+"km2_zone": 2614
+},
+true
+],
+[
+"Indonesia",
+"South Sumatra (Semendo, Pagar Alam)",
+[
+600,
+1200
+],
+"region",
+{
+"z": 9,
+"km2_admin": 18320,
+"km2_zone": 4026
+},
+true
+],
+[
+"Indonesia",
+"Bengkulu",
+[
+500,
+1200
+],
+"region",
+{
+"z": 9,
+"km2_admin": 10928,
+"km2_zone": 3831
+},
+true
+],
+[
+"Indonesia",
+"Ijen-Raung (East Java)",
+[
+900,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 8520,
+"km2_zone": 776
+},
+true
+],
+[
+"Indonesia",
+"Preanger (West Java)",
+[
+1000,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 13968,
+"km2_zone": 3266
+},
+true
+],
+[
+"Indonesia",
+"Central Java (Temanggung)",
+[
+900,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1879,
+"km2_zone": 530
+},
+true
+],
+[
+"Indonesia",
+"Kintamani (Bali)",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 527,
+"km2_zone": 311
+},
+true
+],
+[
+"Indonesia",
+"Bajawa (Flores)",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1724,
+"km2_zone": 141
+},
+true
+],
+[
+"Indonesia",
+"Manggarai (Flores)",
+[
+900,
+1900
+],
+"country",
+{
+"z": 9,
+"km2_admin": 6923,
+"km2_zone": 1008
+},
+true
+],
+[
+"Indonesia",
+"Toraja (Sulawesi)",
+[
+1100,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3283,
+"km2_zone": 1137
+},
+true
+],
+[
+"Indonesia",
+"Enrekang (Kalosi)",
+[
+900,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1837,
+"km2_zone": 512
+},
+true
+],
+[
+"Indonesia",
+"Wamena (Baliem Valley, Papua)",
+[
+1400,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 17053,
+"km2_zone": 2669
+},
+true
+],
+[
+"Vietnam",
+"Dak Lak (Buon Ma Thuot)",
+[
+400,
+800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 13136,
+"km2_zone": 7148
+},
+true
+],
+[
+"Vietnam",
+"Lam Dong (Da Lat, Bao Loc)",
+[
+800,
+1600
+],
+"region",
+{
+"z": 9,
+"km2_admin": 10001,
+"km2_zone": 6132
+},
+true
+],
+[
+"Vietnam",
+"Gia Lai",
+[
+500,
+800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 16125,
+"km2_zone": 5022
+},
+true
+],
+[
+"Vietnam",
+"Dak Nong",
+[
+600,
+800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6490,
+"km2_zone": 2601
+},
+true
+],
+[
+"Vietnam",
+"Kon Tum",
+[
+400,
+1600
+],
+"country",
+{
+"z": 9,
+"km2_admin": 11020,
+"km2_zone": 9350
+},
+true
+],
+[
+"Vietnam",
+"Son La",
+[
+400,
+1600
+],
+"country",
+{
+"z": 9,
+"km2_admin": 14692,
+"km2_zone": 12288
+},
+true
+],
+[
+"Vietnam",
+"Dien Bien",
+[
+400,
+1600
+],
+"country",
+{
+"z": 9,
+"km2_admin": 11824,
+"km2_zone": 11453
+},
+true
+],
+[
+"Vietnam",
+"Quang Tri (Khe Sanh)",
+[
+400,
+1600
+],
+"country",
+{
+"z": 10,
+"km2_admin": 5023,
+"km2_zone": 1577
+},
+true
+],
+[
+"Laos",
+"Bolaven Plateau",
+[
+1000,
+1350
+],
+"region",
+{
+"z": 9,
+"km2_admin": 42588,
+"km2_zone": 5309
+},
+true
+],
+[
+"Laos",
+"Northern arabica",
+[
+1000,
+1350
+],
+"country",
+{
+"z": 8,
+"km2_admin": 49725,
+"km2_zone": 17107
+},
+true
+],
+[
+"Thailand",
+"North (Chiang Rai, Chiang Mai)",
+[
+900,
+1600
+],
+"region",
+{
+"z": 8,
+"km2_admin": 59669,
+"km2_zone": 16477
+},
+true
+],
+[
+"Myanmar",
+"Shan State (Ywangan, Pindaya)",
+[
+1000,
+1400
+],
+"country",
+{
+"z": 8,
+"km2_admin": 155372,
+"km2_zone": 56872
+},
+true
+],
+[
+"Myanmar",
+"Pyin Oo Lwin (Mandalay)",
+[
+1000,
+1300
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2950,
+"km2_zone": 629
+},
+true
+],
+[
+"Philippines",
+"Benguet & Cordillera",
+[
+1000,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 10263,
+"km2_zone": 3967
+},
+true
+],
+[
+"Philippines",
+"Sultan Kudarat & Mindanao",
+[
+500,
+1000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 13456,
+"km2_zone": 5335
+},
+true
+],
+[
+"Malaysia",
+"Johor & Sarawak (Liberica)",
+[
+0,
+300
+],
+"set",
+{
+"z": 9,
+"km2_admin": 19322,
+"km2_zone": 18620
+},
+true
+],
+[
+"Malaysia",
+"Tenom (Sabah)",
+[
+100,
+800
+],
+"set",
+{
+"z": 10,
+"km2_admin": 3333,
+"km2_zone": 2796
+},
+true
+],
+[
+"Timor-Leste",
+"Ermera",
+[
+800,
+1800
+],
+"country",
+{
+"z": 10,
+"km2_admin": 803,
+"km2_zone": 422
+},
+true
+],
+[
+"Timor-Leste",
+"Ainaro (Maubisse)",
+[
+800,
+1800
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1150,
+"km2_zone": 303
+},
+true
+],
+[
+"Timor-Leste",
+"Aileu",
+[
+800,
+1800
+],
+"country",
+{
+"z": 10,
+"km2_admin": 663,
+"km2_zone": 514
+},
+true
+],
+[
+"China",
+"Yunnan (Pu'er, Baoshan, Lincang, Dehong)",
+[
+800,
+1600
+],
+"region",
+{
+"z": 7,
+"km2_admin": 387243,
+"km2_zone": 136148
+},
+true
+],
+[
+"China",
+"Hainan (Xinglong)",
+[
+0,
+400
+],
+"set",
+{
+"z": 10,
+"km2_admin": 1815,
+"km2_zone": 1603
+},
+true
+],
+[
+"Nepal",
+"Mid-hills (Gulmi, Arghakhanchi, Lalitpur)",
+[
+800,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3851,
+"km2_zone": 2581
+},
+true
+],
+[
+"Sri Lanka",
+"Central highlands (Kandy, Matale)",
+[
+900,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 4067,
+"km2_zone": 488
+},
+true
+],
+[
+"Taiwan",
+"Alishan & Gukeng",
+[
+200,
+1400
+],
+"set",
+{
+"z": 10,
+"km2_admin": 3265,
+"km2_zone": 874
+},
+true
+],
+[
+"Papua New Guinea",
+"Western Highlands (Wahgi Valley)",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 8823,
+"km2_zone": 2950
+},
+true
+],
+[
+"Papua New Guinea",
+"Eastern Highlands (Goroka, Kainantu)",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 11359,
+"km2_zone": 4339
+},
+true
+],
+[
+"Papua New Guinea",
+"Chimbu (Simbu)",
+[
+1300,
+1800
+],
+"country",
+{
+"z": 10,
+"km2_admin": 6265,
+"km2_zone": 1797
+},
+true
+],
+[
+"Papua New Guinea",
+"Enga & Southern Highlands",
+[
+1300,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 38302,
+"km2_zone": 8513
+},
+true
+],
+[
+"Papua New Guinea",
+"Morobe (Wau, Menyamya)",
+[
+1300,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 34570,
+"km2_zone": 6417
+},
+true
+],
+[
+"United States",
+"Kona (Hawaii Island)",
+[
+240,
+760
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1794,
+"km2_zone": 429
+},
+true
+],
+[
+"United States",
+"Ka'u (Hawaii Island)",
+[
+450,
+750
+],
+"set",
+{
+"z": 10,
+"km2_admin": 1269,
+"km2_zone": 245
+},
+true
+],
+[
+"United States",
+"Puna & Hamakua (Hawaii Island)",
+[
+100,
+600
+],
+"set",
+{
+"z": 10,
+"km2_admin": 2131,
+"km2_zone": 868
+},
+true
+],
+[
+"United States",
+"Maui",
+[
+50,
+1100
+],
+"set",
+{
+"z": 10,
+"km2_admin": 926,
+"km2_zone": 708
+},
+true
+],
+[
+"United States",
+"Kauai",
+[
+0,
+250
+],
+"set",
+{
+"z": 10,
+"km2_admin": 140,
+"km2_zone": 118
+},
+true
+],
+[
+"Australia",
+"Atherton Tablelands (Queensland)",
+[
+600,
+1000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 4435,
+"km2_zone": 2630
+},
+true
+],
+[
+"Jamaica",
+"Blue Mountain",
+[
+910,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2631,
+"km2_zone": 232
+},
+true
+],
+[
+"Jamaica",
+"High Mountain / Prime",
+[
+460,
+910
+],
+"region",
+{
+"z": 10,
+"km2_admin": 6407,
+"km2_zone": 2520
+},
+true
+],
+[
+"Haiti",
+"Artibonite & Nord",
+[
+500,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 7042,
+"km2_zone": 1968
+},
+true
+],
+[
+"Haiti",
+"Sud-Est (Jacmel, Seguin)",
+[
+500,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 2039,
+"km2_zone": 717
+},
+true
+],
+[
+"Haiti",
+"Grand'Anse (Massif de la Hotte)",
+[
+500,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1892,
+"km2_zone": 567
+},
+true
+],
+[
+"Cuba",
+"Sierra Maestra (Turquino)",
+[
+400,
+1100
+],
+"region",
+{
+"z": 8,
+"km2_admin": 20970,
+"km2_zone": 4088
+},
+true
+],
+[
+"Cuba",
+"Escambray",
+[
+400,
+1100
+],
+"country",
+{
+"z": 9,
+"km2_admin": 19279,
+"km2_zone": 736
+},
+true
+],
+[
+"Dominican Republic",
+"Barahona",
+[
+600,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 5033,
+"km2_zone": 1345
+},
+true
+],
+[
+"Dominican Republic",
+"Cibao (Jarabacoa, Constanza)",
+[
+600,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 6088,
+"km2_zone": 2241
+},
+true
+],
+[
+"Dominican Republic",
+"Ocoa & Bani",
+[
+600,
+1500
+],
+"country",
+{
+"z": 10,
+"km2_admin": 4231,
+"km2_zone": 1732
+},
+true
+],
+[
+"Puerto Rico",
+"Cordillera Central",
+[
+500,
+1000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2861,
+"km2_zone": 1056
+},
+true
+],
+[
+"Mexico",
+"Chiapas",
+[
+900,
+1700
+],
+"region",
+{
+"z": 8,
+"km2_admin": 73805,
+"km2_zone": 19239
+},
+true
+],
+[
+"Mexico",
+"Oaxaca",
+[
+900,
+1700
+],
+"region",
+{
+"z": 8,
+"km2_admin": 92679,
+"km2_zone": 24186
+},
+true
+],
+[
+"Mexico",
+"Veracruz",
+[
+700,
+1400
+],
+"region",
+{
+"z": 8,
+"km2_admin": 71363,
+"km2_zone": 4661
+},
+true
+],
+[
+"Mexico",
+"Puebla",
+[
+600,
+1400
+],
+"region",
+{
+"z": 8,
+"km2_admin": 34777,
+"km2_zone": 8748
+},
+true
+],
+[
+"Mexico",
+"Guerrero",
+[
+600,
+1800
+],
+"country",
+{
+"z": 8,
+"km2_admin": 65054,
+"km2_zone": 36574
+},
+true
+],
+[
+"Mexico",
+"Hidalgo",
+[
+600,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 21414,
+"km2_zone": 6101
+},
+true
+],
+[
+"Mexico",
+"Nayarit",
+[
+600,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 27299,
+"km2_zone": 13132
+},
+true
+],
+[
+"Guatemala",
+"Antigua",
+[
+1500,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 687,
+"km2_zone": 126
+},
+true
+],
+[
+"Guatemala",
+"Atitlán",
+[
+1500,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1136,
+"km2_zone": 224
+},
+true
+],
+[
+"Guatemala",
+"Acatenango Valley",
+[
+1300,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1743,
+"km2_zone": 718
+},
+true
+],
+[
+"Guatemala",
+"Fraijanes Plateau",
+[
+1400,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2221,
+"km2_zone": 926
+},
+true
+],
+[
+"Guatemala",
+"Cobán (Rainforest)",
+[
+1300,
+1500
+],
+"region",
+{
+"z": 9,
+"km2_admin": 9970,
+"km2_zone": 755
+},
+true
+],
+[
+"Guatemala",
+"Huehuetenango",
+[
+1500,
+2000
+],
+"region",
+{
+"z": 10,
+"km2_admin": 7335,
+"km2_zone": 1843
+},
+true
+],
+[
+"Guatemala",
+"Nuevo Oriente",
+[
+1300,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 8455,
+"km2_zone": 1349
+},
+true
+],
+[
+"Guatemala",
+"San Marcos",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3648,
+"km2_zone": 290
+},
+true
+],
+[
+"Honduras",
+"Copán",
+[
+1000,
+1650
+],
+"region",
+{
+"z": 10,
+"km2_admin": 4992,
+"km2_zone": 2069
+},
+true
+],
+[
+"Honduras",
+"Opalaca",
+[
+1100,
+1650
+],
+"region",
+{
+"z": 10,
+"km2_admin": 7478,
+"km2_zone": 2775
+},
+true
+],
+[
+"Honduras",
+"Montecillos (Marcala)",
+[
+1200,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2618,
+"km2_zone": 979
+},
+true
+],
+[
+"Honduras",
+"Comayagua",
+[
+1000,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 5133,
+"km2_zone": 1671
+},
+true
+],
+[
+"Honduras",
+"El Paraíso",
+[
+1000,
+1500
+],
+"region",
+{
+"z": 9,
+"km2_admin": 7671,
+"km2_zone": 1937
+},
+true
+],
+[
+"Honduras",
+"Agalta",
+[
+1000,
+1500
+],
+"region",
+{
+"z": 9,
+"km2_admin": 24034,
+"km2_zone": 3583
+},
+true
+],
+[
+"El Salvador",
+"Apaneca-Ilamatepec",
+[
+500,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 4608,
+"km2_zone": 2865
+},
+true
+],
+[
+"El Salvador",
+"El Bálsamo-Quezaltepec",
+[
+500,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 2596,
+"km2_zone": 1239
+},
+true
+],
+[
+"El Salvador",
+"Alotepec-Metapán",
+[
+500,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1869,
+"km2_zone": 896
+},
+true
+],
+[
+"El Salvador",
+"Cacahuatique",
+[
+500,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1311,
+"km2_zone": 703
+},
+true
+],
+[
+"El Salvador",
+"Tecapa-Chinameca",
+[
+500,
+1900
+],
+"country",
+{
+"z": 10,
+"km2_admin": 4181,
+"km2_zone": 620
+},
+true
+],
+[
+"Nicaragua",
+"Jinotega",
+[
+700,
+1700
+],
+"country",
+{
+"z": 9,
+"km2_admin": 9511,
+"km2_zone": 2928
+},
+true
+],
+[
+"Nicaragua",
+"Matagalpa",
+[
+700,
+1700
+],
+"country",
+{
+"z": 9,
+"km2_admin": 8659,
+"km2_zone": 1571
+},
+true
+],
+[
+"Nicaragua",
+"Nueva Segovia",
+[
+700,
+1700
+],
+"country",
+{
+"z": 10,
+"km2_admin": 3341,
+"km2_zone": 1932
+},
+true
+],
+[
+"Nicaragua",
+"Madriz",
+[
+700,
+1700
+],
+"country",
+{
+"z": 10,
+"km2_admin": 1613,
+"km2_zone": 1110
+},
+true
+],
+[
+"Nicaragua",
+"Estelí",
+[
+700,
+1700
+],
+"country",
+{
+"z": 10,
+"km2_admin": 2373,
+"km2_zone": 1697
+},
+true
+],
+[
+"Nicaragua",
+"Pacific highlands (Carazo, Managua)",
+[
+700,
+1700
+],
+"country",
+{
+"z": 10,
+"km2_admin": 5491,
+"km2_zone": 91
+},
+true
+],
+[
+"Costa Rica",
+"Tarrazú (Los Santos)",
+[
+1200,
+1900
+],
+"region",
+{
+"z": 10,
+"km2_admin": 821,
+"km2_zone": 327
+},
+true
+],
+[
+"Costa Rica",
+"Central Valley",
+[
+800,
+1600
+],
+"region",
+{
+"z": 10,
+"km2_admin": 2465,
+"km2_zone": 1207
+},
+true
+],
+[
+"Costa Rica",
+"Tres Ríos",
+[
+1200,
+1650
+],
+"region",
+{
+"z": 10,
+"km2_admin": 590,
+"km2_zone": 232
+},
+true
+],
+[
+"Costa Rica",
+"West Valley",
+[
+800,
+1400
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1911,
+"km2_zone": 982
+},
+true
+],
+[
+"Costa Rica",
+"Orosi",
+[
+1000,
+1400
+],
+"region",
+{
+"z": 10,
+"km2_admin": 963,
+"km2_zone": 227
+},
+true
+],
+[
+"Costa Rica",
+"Turrialba",
+[
+600,
+1300
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1849,
+"km2_zone": 985
+},
+true
+],
+[
+"Costa Rica",
+"Brunca",
+[
+800,
+1700
+],
+"region",
+{
+"z": 10,
+"km2_admin": 5887,
+"km2_zone": 1928
+},
+true
+],
+[
+"Costa Rica",
+"Guanacaste",
+[
+600,
+1350
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3764,
+"km2_zone": 658
+},
+true
+],
+[
+"Panama",
+"Chiriquí highlands (Boquete, Volcán)",
+[
+1200,
+1900
+],
+"region",
+{
+"z": 9,
+"km2_admin": 6737,
+"km2_zone": 560
+},
+true
+],
+[
+"Panama",
+"Veraguas (Santa Fé)",
+[
+1000,
+1900
+],
+"country",
+{
+"z": 9,
+"km2_admin": 11177,
+"km2_zone": 472
+},
+true
+],
+[
+"Colombia",
+"Huila",
+[
+1300,
+2100
+],
+"region",
+{
+"z": 9,
+"km2_admin": 19164,
+"km2_zone": 6146
+},
+true
+],
+[
+"Colombia",
+"Nariño",
+[
+1500,
+2300
+],
+"region",
+{
+"z": 9,
+"km2_admin": 31142,
+"km2_zone": 4225
+},
+true
+],
+[
+"Colombia",
+"Cauca",
+[
+1500,
+2100
+],
+"region",
+{
+"z": 9,
+"km2_admin": 30914,
+"km2_zone": 6530
+},
+true
+],
+[
+"Colombia",
+"Tolima",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 24173,
+"km2_zone": 4478
+},
+true
+],
+[
+"Colombia",
+"Antioquia",
+[
+1300,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 63771,
+"km2_zone": 10633
+},
+true
+],
+[
+"Colombia",
+"Caldas",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 7414,
+"km2_zone": 1637
+},
+true
+],
+[
+"Colombia",
+"Risaralda",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 3559,
+"km2_zone": 1210
+},
+true
+],
+[
+"Colombia",
+"Quindío",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 10,
+"km2_admin": 1898,
+"km2_zone": 743
+},
+true
+],
+[
+"Colombia",
+"Valle del Cauca",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 21017,
+"km2_zone": 6119
+},
+true
+],
+[
+"Colombia",
+"Santander",
+[
+1200,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 30971,
+"km2_zone": 5017
+},
+true
+],
+[
+"Colombia",
+"Norte de Santander",
+[
+1000,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 22009,
+"km2_zone": 5814
+},
+true
+],
+[
+"Colombia",
+"Cundinamarca & Boyacá",
+[
+1200,
+2300
+],
+"country",
+{
+"z": 8,
+"km2_admin": 45849,
+"km2_zone": 11205
+},
+true
+],
+[
+"Colombia",
+"Sierra Nevada (Magdalena, Cesar, La Guajira)",
+[
+1200,
+2300
+],
+"country",
+{
+"z": 8,
+"km2_admin": 66079,
+"km2_zone": 4587
+},
+true
+],
+[
+"Colombia",
+"Putumayo & Caquetá",
+[
+1200,
+2300
+],
+"country",
+{
+"z": 7,
+"km2_admin": 116235,
+"km2_zone": 5986
+},
+true
+],
+[
+"Brazil",
+"Sul de Minas",
+[
+800,
+1400
+],
+"region",
+{
+"z": 8,
+"km2_admin": 49824,
+"km2_zone": 41105
+},
+true
+],
+[
+"Brazil",
+"Cerrado Mineiro",
+[
+800,
+1300
+],
+"region",
+{
+"z": 8,
+"km2_admin": 91020,
+"km2_zone": 41593
+},
+true
+],
+[
+"Brazil",
+"Matas de Minas",
+[
+550,
+1200
+],
+"region",
+{
+"z": 9,
+"km2_admin": 35888,
+"km2_zone": 22970
+},
+true
+],
+[
+"Brazil",
+"Campo das Vertentes",
+[
+0,
+1500
+],
+"country",
+{
+"z": 9,
+"km2_admin": 12644,
+"km2_zone": 12642
+},
+true
+],
+[
+"Brazil",
+"Chapada de Minas (Jequitinhonha)",
+[
+0,
+1500
+],
+"country",
+{
+"z": 8,
+"km2_admin": 50431,
+"km2_zone": 50370
+},
+true
+],
+[
+"Brazil",
+"Alta Mogiana (Ribeirão Preto)",
+[
+900,
+1100
+],
+"region",
+{
+"z": 9,
+"km2_admin": 27675,
+"km2_zone": 1541
+},
+true
+],
+[
+"Brazil",
+"Média Mogiana & Campinas",
+[
+0,
+1500
+],
+"country",
+{
+"z": 9,
+"km2_admin": 14303,
+"km2_zone": 14303
+},
+true
+],
+[
+"Brazil",
+"Garça & Marília (Alta Paulista)",
+[
+0,
+1500
+],
+"country",
+{
+"z": 9,
+"km2_admin": 7205,
+"km2_zone": 7205
+},
+true
+],
+[
+"Brazil",
+"Norte Pioneiro (Paraná)",
+[
+0,
+1500
+],
+"country",
+{
+"z": 8,
+"km2_admin": 40467,
+"km2_zone": 40467
+},
+true
+],
+[
+"Brazil",
+"Montanhas do Espírito Santo",
+[
+500,
+1400
+],
+"region",
+{
+"z": 7,
+"km2_admin": 19612,
+"km2_zone": 9967
+},
+true
+],
+[
+"Brazil",
+"Conilon Capixaba (Espírito Santo)",
+[
+0,
+600
+],
+"region",
+{
+"z": 9,
+"km2_admin": 26702,
+"km2_zone": 26014
+},
+true
+],
+[
+"Brazil",
+"Planalto da Bahia",
+[
+800,
+1200
+],
+"region",
+{
+"z": 8,
+"km2_admin": 129085,
+"km2_zone": 35596
+},
+true
+],
+[
+"Brazil",
+"Cerrado Baiano (Oeste)",
+[
+700,
+null
+],
+"region",
+{
+"z": 8,
+"km2_admin": 118204,
+"km2_zone": 70998
+},
+true
+],
+[
+"Peru",
+"Cajamarca (San Ignacio, Jaén)",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 34376,
+"km2_zone": 9350
+},
+true
+],
+[
+"Peru",
+"Amazonas",
+[
+1200,
+1900
+],
+"region",
+{
+"z": 8,
+"km2_admin": 41001,
+"km2_zone": 7497
+},
+true
+],
+[
+"Peru",
+"San Martín",
+[
+1000,
+1800
+],
+"region",
+{
+"z": 8,
+"km2_admin": 53043,
+"km2_zone": 15070
+},
+true
+],
+[
+"Peru",
+"Junín (Chanchamayo, Satipo)",
+[
+1000,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 44381,
+"km2_zone": 10210
+},
+true
+],
+[
+"Peru",
+"Villa Rica (Pasco)",
+[
+1300,
+1800
+],
+"region",
+{
+"z": 9,
+"km2_admin": 23971,
+"km2_zone": 2275
+},
+true
+],
+[
+"Peru",
+"Cusco (La Convención)",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 8,
+"km2_admin": 74669,
+"km2_zone": 9576
+},
+true
+],
+[
+"Peru",
+"Puno (Sandia, Carabaya)",
+[
+1200,
+2100
+],
+"region",
+{
+"z": 8,
+"km2_admin": 72198,
+"km2_zone": 4577
+},
+true
+],
+[
+"Peru",
+"Piura (Huancabamba)",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 36461,
+"km2_zone": 3000
+},
+true
+],
+[
+"Ecuador",
+"Loja & Zamora Chinchipe",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 9,
+"km2_admin": 21878,
+"km2_zone": 8427
+},
+true
+],
+[
+"Ecuador",
+"Manabí (Jipijapa)",
+[
+500,
+2000
+],
+"country",
+{
+"z": 9,
+"km2_admin": 19390,
+"km2_zone": 524
+},
+true
+],
+[
+"Ecuador",
+"Pichincha & Imbabura",
+[
+500,
+2000
+],
+"country",
+{
+"z": 9,
+"km2_admin": 14067,
+"km2_zone": 3838
+},
+true
+],
+[
+"Ecuador",
+"Galápagos (San Cristóbal)",
+[
+150,
+600
+],
+"set",
+{
+"z": 10,
+"km2_admin": 438,
+"km2_zone": 157
+},
+true
+],
+[
+"Venezuela",
+"Andes (Mérida, Táchira, Trujillo)",
+[
+800,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 30576,
+"km2_zone": 9119
+},
+true
+],
+[
+"Venezuela",
+"Lara & Portuguesa",
+[
+800,
+1800
+],
+"country",
+{
+"z": 9,
+"km2_admin": 36797,
+"km2_zone": 7116
+},
+true
+],
+[
+"Venezuela",
+"Coastal range (Aragua, Carabobo, Miranda)",
+[
+800,
+1800
+],
+"country",
+{
+"z": 8,
+"km2_admin": 27240,
+"km2_zone": 5222
+},
+true
+],
+[
+"Bolivia",
+"Yungas (Caranavi, La Paz)",
+[
+1200,
+2000
+],
+"region",
+{
+"z": 7,
+"km2_admin": 134316,
+"km2_zone": 17052
+},
+true
+],
+[
+"Bolivia",
+"Santa Cruz (Samaipata)",
+[
+1200,
+2000
+],
+"country",
+{
+"z": 7,
+"km2_admin": 364239,
+"km2_zone": 10373
+},
+true
+],
+[
+"Bolivia",
+"Cochabamba",
+[
+1200,
+2000
+],
+"country",
+{
+"z": 8,
+"km2_admin": 56464,
+"km2_zone": 8997
+},
+true
+]
+]

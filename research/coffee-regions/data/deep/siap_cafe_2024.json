@@ -1,0 +1,95 @@
+{
+ "year": 2024,
+ "unit": "t cherry (café cereza)",
+ "national": {
+  "ha": 701335.3,
+  "ha_harv": 659699.4,
+  "t_cherry": 1056317.46
+ },
+ "states": {
+  "Colima": {
+   "ha": 3003.5,
+   "ha_harv": 3003.5,
+   "t_cherry": 3635.26,
+   "yield": 1.21
+  },
+  "Chiapas": {
+   "ha": 243954.77,
+   "ha_harv": 240605.77,
+   "t_cherry": 392942.43,
+   "yield": 1.63
+  },
+  "Guerrero": {
+   "ha": 45568.97,
+   "ha_harv": 40000.12,
+   "t_cherry": 34991.48,
+   "yield": 0.87
+  },
+  "Hidalgo": {
+   "ha": 22252.28,
+   "ha_harv": 22220.78,
+   "t_cherry": 25774.1,
+   "yield": 1.16
+  },
+  "Jalisco": {
+   "ha": 4183.5,
+   "ha_harv": 2283.5,
+   "t_cherry": 3592.39,
+   "yield": 1.57
+  },
+  "México": {
+   "ha": 531.46,
+   "ha_harv": 531.46,
+   "t_cherry": 502.61,
+   "yield": 0.95
+  },
+  "Morelos": {
+   "ha": 24.8,
+   "ha_harv": 24.25,
+   "t_cherry": 35.81,
+   "yield": 1.48
+  },
+  "Nayarit": {
+   "ha": 16124.47,
+   "ha_harv": 13334.97,
+   "t_cherry": 12029.82,
+   "yield": 0.9
+  },
+  "Oaxaca": {
+   "ha": 132267.9,
+   "ha_harv": 117472.05,
+   "t_cherry": 90257.11,
+   "yield": 0.77
+  },
+  "Puebla": {
+   "ha": 71531.35,
+   "ha_harv": 66408.6,
+   "t_cherry": 225663.84,
+   "yield": 3.4
+  },
+  "Querétaro": {
+   "ha": 199.0,
+   "ha_harv": 199.0,
+   "t_cherry": 117.41,
+   "yield": 0.59
+  },
+  "San Luis Potosí": {
+   "ha": 16148.2,
+   "ha_harv": 16142.6,
+   "t_cherry": 9884.9,
+   "yield": 0.61
+  },
+  "Tabasco": {
+   "ha": 357.5,
+   "ha_harv": 357.5,
+   "t_cherry": 429.93,
+   "yield": 1.2
+  },
+  "Veracruz": {
+   "ha": 145187.6,
+   "ha_harv": 137115.3,
+   "t_cherry": 256460.37,
+   "yield": 1.87
+  }
+ }
+}

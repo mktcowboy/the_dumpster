@@ -1,0 +1,9 @@
+data/gb/
+data/ne_10m_*.geojson
+data/dem/
+data/raw/
+data/deep/*.zip
+data/deep/*.csv
+data/deep/gain/
+data/deep/*.pdf
+data/deep/web/

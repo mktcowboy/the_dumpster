@@ -6,6 +6,10 @@ Geometry specs
   G('ETH_ADM2', ['Gedio'])       geoBoundaries unit(s)
   I(3110, 3111)                  IBGE mesorregiao codes (Brazil)
   P(lon, lat)                    point (no usable public boundary)
+  A()                            the whole country
+  X(N('Hawaii'), (lon0, lat0, lon1, lat1), ...)   a unit clipped to boxes (for areas with no admin boundary of their own)
+Growing zones: every outline is clipped to the region's altitude band (alt, or zalt when alt is unknown or not a range;
+the country range when neither is set) using elevation tiles; see zones.py. noclip=True keeps the plain admin outline.
 Region fields: alt (typical growing altitude), flavor, var / proc / harvest (override country value), note.
 A region without `alt` shows the country-wide range and is labelled so in the panel.
 `chk` on a country = 'v' if region figures were checked against the named sources in this build, else 'c' (compiled).
@@ -61,6 +65,8 @@ def N(*names): return ('ne', list(names))
 def G(layer, names): return ('gb', layer, list(names))
 def I(*codes): return ('ibge', list(codes))
 def P(lon, lat): return ('pt', lon, lat)
+def A(): return ('a',)                                     # the whole country (Natural Earth admin-0)
+def X(base, *boxes): return ('x', base, list(boxes))       # base spec clipped to one or more (lon0, lat0, lon1, lat1) boxes
 
 COUNTRIES = {}
 REGIONS = []
@@ -79,7 +85,7 @@ R('Ethiopia','Sidama',G('ETH_ADM2',['Sidama']),'1,500–2,200 m','Citrus and ber
 R('Ethiopia','Guji',G('ETH_ADM2',['Guji']),'1,800–2,300 m','Peach, apricot, jasmine; clean washed lots, fruit-forward naturals',note='Hambela, Uraga, Shakiso and Odo Shakiso districts; mostly smallholders near the southern forests.')
 R('Ethiopia','Harrar',G('ETH_ADM2',['East Harerge','West Harerge']),'1,500–2,100 m','Dry-processed: blueberry, winey, spice; known as Longberry, Shortberry and Mocha grades',proc='Natural (dry-processed), the traditional method',harvest='Oct–Feb',note='East and West Hararghe zones. Among the oldest coffee-growing areas in Ethiopia.')
 R('Ethiopia','Jimma & Limu',G('ETH_ADM2',['Jimma']),'1,400–2,100 m','Jimma: heavier body, earthy and spicy. Limu (washed): balanced, sweet spice, mild citrus',note='Jimma zone, including Limu Kosa. Jimma is the largest volume origin by zone.')
-R('Ethiopia','Kaffa (Keffa)',P(36.24,7.27),'1,400–2,100 m','Forest coffee: sweet, fruity, spicy; native arabica in the Bonga montane forest',note='Shown by a point (Bonga). Kaffa is the historical home of wild arabica and the origin of the word coffee in popular accounts.')
+R('Ethiopia','Kaffa (Keffa)',X(A(),(35.75,6.95,36.7,7.75)),'1,400–2,100 m','Forest coffee: sweet, fruity, spicy; native arabica in the Bonga montane forest',note='The Kaffa zone has no usable published boundary, so the outline is an area around Bonga clipped to the altitude band. Kaffa is the historical home of wild arabica and the origin of the word coffee in popular accounts.')
 R('Ethiopia','Bench Maji & Sheka (Tepi)',G('ETH_ADM2',['Bench Maji','Sheka']),'1,200–2,000 m','Rich, fruity and spicy-floral with medium body',harvest='Dec–Jan',note='Includes Tepi and the Sheka forest (a UNESCO biosphere reserve).')
 R('Ethiopia','Nekemte & Wellega',G('ETH_ADM2',['East Wellega','West Wellega','Kelem Wellega']),'1,500–2,400 m','Winey, fruity, spice; mostly sold as Lekempti / Nekemte',note='Western Oromia, Wellega zones.')
 R('Ethiopia','Illubabor (Yayu)',G('ETH_ADM2',['Ilubabor']),None,'Wild forest coffee: sweet, floral, winey',note='Includes the Yayu coffee forest biosphere reserve. No widely cited altitude range found.')
@@ -177,10 +183,10 @@ R('Zimbabwe','Eastern Highlands (Chipinge, Chimanimani)',N('Manicaland'),None,'M
 
 C('Central African Republic','CAF','R','Robusta','Natural','Oct–Mar','',
   'FAOSTAT lists a large figure that other sources do not; treat as low-confidence. Forest-zone robusta.',['fao'],cont='Africa')
-R('Central African Republic','Forest zone (Lobaye, Mambéré-Kadéï)',P(17.0,3.9),None,'Robusta, no cup data',sp='R',note='Location shown by a point only. Production data are unreliable.')
+R('Central African Republic','Forest zone (Lobaye, Mambéré-Kadéï)',N('Lobaye','Mambéré-Kadéï'),None,'Robusta, no cup data',sp='R',note='Production data are unreliable.')
 C('Guinea','GIN','R','Robusta','Natural','Oct–Mar','',
   'FAOSTAT lists a large figure that USDA does not; treat as low-confidence. Forest-region robusta.',['fao'],cont='Africa')
-R('Guinea','Forest Guinea',P(-9.0,8.5),None,'Robusta, no cup data',sp='R',note='Location shown by a point only. Production data are unreliable.')
+R('Guinea','Forest Guinea',N('Nzérékoré','Macenta','Guéckédou','Yomou','Lola','Beyla'),None,'Robusta, no cup data',sp='R',note='Production data are unreliable.')
 
 # ======================================================================= ARABIA
 C('Yemen','YEM','A','Local landraces: Udaini, Dawairi, Tufahi (older Typica-related types, "Yemenia")',
@@ -193,7 +199,7 @@ R('Yemen','Ibb',N('Ibb'),None,'Sweet, fruity, mild')
 R('Yemen','Taiz (Mocha hinterland)',N('Ta`izz'),None,'Sweet, earthy; Mocha was the export port')
 R('Yemen','Hajjah',N('Hajjah'),None,'Spice and dried fruit')
 C('Saudi Arabia','SAU','A','Khawlani (local arabica landrace)','Natural','Oct–Jan','1,000–2,000 m','Small-scale terraced coffee in the Jazan highlands; very small output, not tracked by USDA.',['hoff'],cont='Arabia')
-R('Saudi Arabia','Jazan highlands (Fifa, Khawlan)',P(43.08,17.25),'1,000–2,000 m','Spiced, dried fruit; Khawlani coffee',note='Shown by a point; a handful of mountain districts.')
+R('Saudi Arabia','Jazan highlands (Fifa, Khawlan)',N('Jizan'),'1,000–2,000 m','Spiced, dried fruit; Khawlani coffee',note='A handful of mountain districts of Jazan province; the outline is the province clipped to the altitude band.')
 
 # ======================================================================= ASIA
 C('India','IND','AR','Arabica: Kent, S.795, Chandragiri, Cauvery (Catimor), Sln.9; robusta: S.274, CxR',
@@ -259,17 +265,17 @@ R('Thailand','South (Chumphon, Ranong)',N('Chumphon','Ranong','Surat Thani'),Non
 
 C('Myanmar','MMR','A','Catimor, Typica, Caturra','Washed and natural','Dec–Mar','1,000–1,400 m','Small but growing specialty arabica in the Shan hills.',['wiki'],cont='Asia')
 R('Myanmar','Shan State (Ywangan, Pindaya)',N('Shan'),None,'Mild, fruity, sweet')
-R('Myanmar','Pyin Oo Lwin (Mandalay)',P(96.46,22.03),'1,000–1,300 m','Mild, sweet',note='Shown by a point.')
+R('Myanmar','Pyin Oo Lwin (Mandalay)',X(N('Mandalay'),(96.15,21.8,96.8,22.3)),'1,000–1,300 m','Mild, sweet')
 
 C('Philippines','PHL','AR','Arabica (Typica, Bourbon, Catimor); robusta; Liberica (Barako) and Excelsa','Natural and washed','Nov–Mar','500–1,800 m',
   'All four species are grown: arabica in the Cordillera, robusta in Mindanao, Barako (liberica) in Batangas and Cavite.',['usda','fao'],cont='Asia')
-R('Philippines','Benguet & Cordillera',P(120.6,16.5),'1,000–1,800 m','Arabica: sweet, mild, nutty (Benguet, Sagada, Kalinga)',sp='A')
-R('Philippines','Sultan Kudarat & Mindanao',P(124.4,6.5),'500–1,000 m','Robusta, the main volume',sp='R')
-R('Philippines','Batangas & Cavite (Barako)',P(120.95,14.05),None,'Barako (liberica): bold, woody, fruity',sp='L',note='Lipa, Amadeo and Alfonso; Barako is the best-known Philippine liberica.')
+R('Philippines','Benguet & Cordillera',N('Benguet','Mountain Province','Ifugao','Kalinga'),'1,000–1,800 m','Arabica: sweet, mild, nutty (Benguet, Sagada, Kalinga)',sp='A')
+R('Philippines','Sultan Kudarat & Mindanao',N('Sultan Kudarat','Bukidnon'),'500–1,000 m','Robusta, the main volume',sp='R')
+R('Philippines','Batangas & Cavite (Barako)',N('Batangas','Cavite'),None,'Barako (liberica): bold, woody, fruity',sp='L',note='Lipa, Amadeo and Alfonso; Barako is the best-known Philippine liberica.')
 
 C('Malaysia','MYS','L','Liberica (Johor, Sarawak), robusta, Excelsa','Natural','Jun–Oct','50–1,000 m','USDA lists Malaysia as a producer and large soluble exporter; local growing areas are small.',['usda'],cont='Asia')
-R('Malaysia','Johor & Sarawak (Liberica)',P(103.0,1.9),None,'Liberica: smoky, woody, floral',sp='L',note='Shown by a point.')
-R('Malaysia','Tenom (Sabah)',P(115.95,5.12),None,'Robusta and Liberica',sp='R',note='Shown by a point.')
+R('Malaysia','Johor & Sarawak (Liberica)',N('Johor'),None,'Liberica: smoky, woody, floral',sp='L',note='The outline is Johor (Batu Pahat and the west-coast lowlands); Sarawak\'s liberica smallholdings are not drawn.',zalt='0–300 m')
+R('Malaysia','Tenom (Sabah)',X(N('Sabah'),(115.75,4.8,116.2,5.4)),None,'Robusta and Liberica',sp='R',zalt='100–800 m')
 
 C('Timor-Leste','TLS','A','Hybrid of Timor (HdT, a natural arabica × robusta cross) and Catimor derivatives','Washed and semi-washed','May–Sep','800–1,800 m',
   'Coffee is the main export crop. Home of the Hybrid of Timor, a natural arabica–robusta cross used in many breeding programs.',['wcr','wiki'],cont='Asia',ne='East Timor')
@@ -280,16 +286,16 @@ R('Timor-Leste','Aileu',G('TLS_ADM1',['Aileu']),None,'Sweet, mild')
 C('China','CHN','A','Catimor (the large majority), Typica, Bourbon','Washed, natural and honey','Nov–Mar','800–1,600 m',
   'Production is almost entirely in Yunnan. Hainan has a small robusta area.',['usda','fao'],cont='Asia')
 R('China','Yunnan (Pu\'er, Baoshan, Lincang, Dehong)',N('Yunnan'),'800–1,600 m','Catimor: sweet, mild, nutty; an increasing specialty segment',note='Provincial shape shown; coffee is concentrated in Pu\'er, Baoshan, Lincang and Dehong.')
-R('China','Hainan (Xinglong)',P(110.2,18.75),None,'Robusta, historic overseas-Chinese plantations',sp='R',note='Shown by a point.')
+R('China','Hainan (Xinglong)',X(N('Hainan'),(109.95,18.55,110.4,18.95)),None,'Robusta, historic overseas-Chinese plantations',sp='R',zalt='0–400 m')
 
 C('Nepal','NPL','A','Typica, Bourbon, Catimor','Washed and natural','Nov–Feb','800–1,600 m','A small, new specialty arabica sector in the mid-hills.',['wiki'],cont='Asia')
 R('Nepal','Mid-hills (Gulmi, Arghakhanchi, Lalitpur)',G('NPL_ADM2',['Gulmi','Arghakhanchi','Palpa']),'800–1,600 m','Clean, sweet, mild')
 
 C('Sri Lanka','LKA','A','Typica, Catimor','Washed','Nov–Feb','900–1,500 m','Coffee was the island\'s main crop before leaf rust in the 1870s; now a small producer.',['wiki'],cont='Asia')
-R('Sri Lanka','Central highlands (Kandy, Matale)',P(80.65,7.35),None,'Small volumes',note='Shown by a point.')
+R('Sri Lanka','Central highlands (Kandy, Matale)',N('Mahanuvara','Mātale'),None,'Small volumes')
 
 C('Taiwan','TWN','A','Typica, Catimor','Washed','Nov–Mar','500–1,400 m','Small specialty producer in the central and southern mountains.',['wiki'],cont='Asia')
-R('Taiwan','Alishan & Gukeng',P(120.6,23.45),None,'Mild, sweet; small volumes',note='Shown by a point.')
+R('Taiwan','Alishan & Gukeng',N('Chiayi','Yunlin'),None,'Mild, sweet; small volumes',zalt='200–1,400 m')
 
 C('Papua New Guinea','PNG','AR','Typica (Arusha), Blue Mountain, Bourbon, Mundo Novo','Wet-processed (washed); smallholder gardens','May–Sep','1,300–1,800 m',
   'Highlands arabica from smallholder "gardens" (the large majority of volume), plus a few estates.',['usda','fao'],cont='Asia')
@@ -302,19 +308,19 @@ R('Papua New Guinea','Morobe (Wau, Menyamya)',N('Morobe'),None,'Mild; smallholde
 # ======================================================================= PACIFIC
 C('United States','USA','A','Kona Typica (dominant), Geisha, Caturra, Catuaí','Washed, natural and honey','Aug–Jan','150–900 m',
   'Hawaii is the only major US coffee origin; California has a handful of small farms. Output is small but high priced.',['usda','hdoa'],cont='Pacific',ne='United States of America')
-R('United States','Kona (Hawaii Island)',P(-155.9,19.55),'240–760 m','Smooth, sweet, medium body, low acidity, nutty and brown sugar',note='The Kona Coffee Belt on Hualalai and Mauna Loa slopes. Under Hawaii law a "Kona blend" needs at least 10% Kona coffee.')
-R('United States','Ka\'u (Hawaii Island)',P(-155.7,19.15),None,'Sweet, fruity, balanced',note='Shown by a point.')
-R('United States','Puna & Hamakua (Hawaii Island)',P(-155.2,19.6),None,'Mild, low acidity',note='Shown by a point.')
-R('United States','Maui',P(-156.65,20.8),None,'Mild; small farms',note='Shown by a point.')
-R('United States','Kauai',P(-159.5,21.95),None,'Mild; includes a large estate at Kalaheo',note='Shown by a point.')
-R('Australia','Atherton Tablelands (Queensland)',P(145.4,-17.3),'600–1,000 m','Mild, clean; small volumes',note='Shown by a point; a few farms also in northern New South Wales.')
+R('United States','Kona (Hawaii Island)',X(N('Hawaii'),(-156.1,19.15,-155.75,19.9)),'240–760 m','Smooth, sweet, medium body, low acidity, nutty and brown sugar',note='The Kona Coffee Belt on Hualalai and Mauna Loa slopes. Under Hawaii law a "Kona blend" needs at least 10% Kona coffee.')
+R('United States','Ka\'u (Hawaii Island)',X(N('Hawaii'),(-155.8,18.95,-155.35,19.3)),None,'Sweet, fruity, balanced',zalt='450–750 m')
+R('United States','Puna & Hamakua (Hawaii Island)',X(N('Hawaii'),(-155.6,19.85,-155.1,20.15),(-155.15,19.35,-154.8,19.7)),None,'Mild, low acidity',zalt='100–600 m')
+R('United States','Maui',X(N('Hawaii'),(-156.75,20.75,-156.25,21.05)),None,'Mild; small farms',zalt='50–1,100 m')
+R('United States','Kauai',X(N('Hawaii'),(-159.62,21.86,-159.45,21.96)),None,'Mild; includes a large estate at Kalaheo',zalt='0–250 m')
+R('Australia','Atherton Tablelands (Queensland)',X(N('Queensland'),(145.25,-17.65,145.75,-16.9)),'600–1,000 m','Mild, clean; small volumes',note='A few farms also in northern New South Wales (not drawn).')
 COUNTRIES['Australia'] = dict(name='Australia',iso='AUS',sp='A',var='Typica, Catuai, Bourbon',proc='Washed and natural',harvest='Mar–Jul',alt='600–1,000 m',blurb='Very small, mostly mechanized arabica in tropical Queensland and northern New South Wales.',src=['wiki'],chk='c',ne='Australia',cont='Pacific')
 
 # ======================================================================= CARIBBEAN
 C('Jamaica','JAM','A','Typica (Blue Mountain lineage)','Washed, packed in wooden barrels (Blue Mountain)','Aug–Mar','460–1,700 m',
   'Jamaica Blue Mountain is a legally defined origin; Jamaica High Mountain and Supreme are grown below it. Output is small and priced at a premium.',['usda','cib'],'v',cont='Caribbean')
 R('Jamaica','Blue Mountain',N('Saint Andrew','Saint Thomas','Portland','Saint Mary'),'910–1,700 m','Mild, sweet, very clean, low bitterness, bright but gentle acidity',note='Parish shapes are shown; the legal Blue Mountain zone is only the upper slopes within them (about 3,000–5,500 ft).')
-R('Jamaica','High Mountain / Prime',P(-77.5,18.05),'460–910 m','Mild, balanced',note='Coffee grown outside the legal Blue Mountain zone: High Mountain 1,500–3,000 ft; below that is Supreme or Low Mountain. Shown by a point.')
+R('Jamaica','High Mountain / Prime',X(A(),(-77.9,17.95,-76.6,18.4)),'460–910 m','Mild, balanced',note='Coffee grown outside the legal Blue Mountain zone: High Mountain 1,500–3,000 ft; below that is Supreme or Low Mountain. Shown by a point.')
 C('Haiti','HTI','A','Typica','Natural and washed','Oct–Mar','500–1,500 m','Smallholder coffee in the mountain interior, mostly sold as commodity.',['fao'],cont='Caribbean')
 R('Haiti','Artibonite & Nord',N("L'Artibonite",'Nord'),None,'Mild, earthy; Marmelade area')
 R('Haiti','Sud-Est (Jacmel, Seguin)',N('Sud-Est'),None,'Mild, sweet')
@@ -327,7 +333,7 @@ R('Dominican Republic','Barahona',N('Barahona','Bahoruco','Independencia'),None,
 R('Dominican Republic','Cibao (Jarabacoa, Constanza)',N('La Vega','Santiago','Monseñor Nouel'),None,'Mild, balanced')
 R('Dominican Republic','Ocoa & Bani',N('San José de Ocoa','Peravia','Azua'),None,'Mild, sweet')
 C('Puerto Rico','PRI','A','Typica, Bourbon, Caturra','Washed','Aug–Dec','500–1,000 m','Cordillera Central coffee (Yauco, Adjuntas, Jayuya, Maricao); small output.',['wiki'],cont='Caribbean')
-R('Puerto Rico','Cordillera Central',P(-66.7,18.19),'500–1,000 m','Mild, clean',note='Shown by a point.')
+R('Puerto Rico','Cordillera Central',X(N('Puerto Rico'),(-67.1,18.05,-66.2,18.32)),'500–1,000 m','Mild, clean')
 
 # ======================================================================= CENTRAL AMERICA & MEXICO
 C('Mexico','MEX','AR','Typica, Bourbon, Mundo Novo, Caturra, Garnica, Costa Rica 95, Marsellesa; robusta in Chiapas, Veracruz',
@@ -454,7 +460,7 @@ R('Ecuador','Loja & Zamora Chinchipe',N('Loja','Zamora Chinchipe'),'1,200–2,00
 R('Ecuador','Manabí (Jipijapa)',N('Manabi'),None,'Mixed arabica and robusta, mild',sp='AR')
 R('Ecuador','Pichincha & Imbabura',N('Pichincha','Imbabura'),None,'Sweet, mild; Nanegal, Intag',sp='A')
 R('Ecuador','Amazon (Orellana, Sucumbíos)',N('Orellana','Sucumbios'),None,'Robusta, earthy',sp='R')
-R('Ecuador','Galápagos (San Cristóbal)',P(-89.45,-0.85),None,'Mild, sweet; small volumes',sp='A',note='Shown by a point.')
+R('Ecuador','Galápagos (San Cristóbal)',X(N('Galápagos'),(-89.65,-0.98,-89.3,-0.75)),None,'Mild, sweet; small volumes',sp='A',zalt='150–600 m')
 
 C('Venezuela','VEN','A','Typica, Bourbon, Caturra, Catuaí, Catimor','Washed','Oct–Mar','800–1,800 m','Once a leading exporter; production has fallen and mostly serves the domestic market.',['usda','fao'],cont='South America')
 R('Venezuela','Andes (Mérida, Táchira, Trujillo)',N('Mérida','Táchira','Trujillo'),None,'Mild, balanced')

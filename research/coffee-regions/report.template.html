@@ -182,13 +182,23 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
 #cty-table tbody th{min-width:150px}
 .muted{color:var(--muted)}
 {{css:maplibre}}
+.kd{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.5px solid #16110c;margin:0 6px 0 0;vertical-align:0}
+.k-adm{border:1.5px dashed var(--ink2);background:transparent!important}
+.ml-prod{font-size:11px;font-weight:600;opacity:.95;background:rgba(14,10,6,.55);padding:0 4px;border-radius:3px}
+svg.hist{width:100%;height:auto;display:block;margin:2px 0 0}
+svg.hist .ha{fill:var(--accent);fill-opacity:.14}svg.hist .hl{fill:none;stroke:var(--accent);stroke-width:1.6}svg.hist .hp{fill:var(--accent)}
+svg.hist .grid{stroke:var(--grid);stroke-width:1}svg.hist .tick{fill:var(--muted);font-size:9.5px}
+.mp-prod .ext{font-size:11.5px;font-weight:500;margin-left:2px;white-space:nowrap}
+.mp-prod .linkish{font-weight:600;text-align:left;display:inline}
+.mp-prod{list-style:none;padding-left:0}
+#prod-table th .kd{margin-right:7px}
 </style>
 </head>
 <body>
 <div id="tip" role="tooltip"></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top">Coffee · Regions of the world</a>
-  <nav aria-label="Sections"><a href="#glance">At a glance</a><a href="#map">Map</a><a href="#producers">Producers</a><a href="#countries">Countries</a><a href="#regions">All regions</a><a href="#terms">Terms</a><a href="#sources">Sources</a></nav>
+  <nav aria-label="Sections"><a href="#glance">At a glance</a><a href="#map">Map</a><a href="#producers">Producers</a><a href="#countries">Countries</a><a href="#regions">All regions</a><a href="#producer-list">Producer list</a><a href="#terms">Terms</a><a href="#sources">Sources</a></nav>
   <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Light / dark</button>
 </div></header>
 
@@ -196,7 +206,7 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
   <div class="kicker">An interactive atlas · production data USDA, July 2026</div>
   <h1>Coffee,<br><em>the whole belt</em></h1>
   <p class="deck">Every significant coffee-producing country and its main growing regions: {{n:regions}} regions in {{n:countries}} countries, with altitude, varieties, processing, harvest season and the typical cup. Built as an interactive map in the style of the Burgundy wine map, now on satellite imagery: pan, zoom to the farm, click a region.</p>
-  <div class="meta">{{n:regions}} regions · {{n:poly}} drawn as administrative outlines, {{n:pts}} as points · {{n:src}} sources · Esri satellite imagery, Mapterhorn terrain</div>
+  <div class="meta">{{n:regions}} regions · {{n:zones}} drawn as altitude-clipped growing zones · {{n:prod}} named producers · {{n:src}} sources · Esri satellite imagery, Mapterhorn terrain</div>
 </div></div>
 
 <main>
@@ -211,7 +221,7 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
       <p>Arabica (<i>Coffea arabica</i>) is about {{t:arabpct}} per cent of 2026/27 output and grows highest and coolest, typically 600 to 2,200 m. Robusta (<i>C. canephora</i>) is the rest, from the lowlands of Vietnam, Brazil's Espírito Santo, Indonesia, Uganda and West Africa. Liberica and excelsa are marginal.<a class="cite" href="#r-usda">{{rn:usda}}</a></p>
       <p>Altitude does the sorting. Near the Equator (Colombia, Kenya, Ethiopia) coffee is grown above 1,500 m. Toward the edge of the belt (Brazil, Hawaii, Yemen) the same cup quality comes at lower altitudes. The map's altitude layer (switch it on under Layers) shows where terrain between 600 and 2,200 m exists. It is a terrain filter only, not a map of actual coffee farms.</p>
     </div>
-    <div class="note"><b>How to read the map.</b> Colour is species: orange for arabica, teal for robusta, orange and teal stripes where a region grows both, purple for liberica. A filled outline is the administrative unit that holds the region (department, province, zone, mesoregion), so it is usually bigger than the real growing area. A dot means no public boundary was used and the position is approximate.</div>
+    <div class="note"><b>How to read the map.</b> Colour is species: orange for arabica, teal for robusta, orange and teal stripes where a region grows both, purple for liberica. A filled shape is the region's <i>growing zone</i>: the part of its administrative units (department, province, zone, mesoregion) that lies within the region's typical coffee altitude, cut out of elevation data. The dashed line around a selected region is the administrative unit itself. Small dots are named producers: co-operatives, estates, mills and exporters, each linked to its website.</div>
   </div>
 </div></section>
 
@@ -232,6 +242,8 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
         <details class="map-legend" id="map-layers"><summary>Layers</summary>
           <label><input type="checkbox" checked data-layer="regions"><i class="lg k-a"></i><i class="lg k-r" style="margin-left:-3px"></i>Coffee regions</label>
           <label><input type="checkbox" checked data-layer="belt"><i class="lg k-belt"></i>Coffee belt (the tropics)</label>
+          <label><input type="checkbox" checked data-layer="prod"><i class="kd" style="background:#fff"></i>Producers</label>
+          <label><input type="checkbox" data-layer="admin"><i class="lg k-adm"></i>All administrative units (dashed)</label>
           <label><input type="checkbox" checked data-layer="countries">Producing-country borders</label>
           <label><input type="checkbox" checked data-layer="labels">Labels</label>
           <label><input type="checkbox" data-layer="ref">Place names and roads (Esri)</label>
@@ -242,7 +254,7 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
       </div>
       <aside class="map-panel" id="map-panel" aria-live="polite"></aside>
     </div>
-    <div class="map-stats">Satellite imagery: Esri World Imagery (zoom to about 1 m per pixel where Esri has high-resolution coverage; some rural areas are coarser). Altitude layer: 600–1,000 m yellow, 1,000–1,600 m orange, 1,600–2,200 m red, from open elevation data; it is a terrain filter, not a farm map. Dashed lines are the Tropics of Cancer and Capricorn.</div>
+    <div class="map-stats">Satellite imagery: Esri World Imagery (zoom to about 1 m per pixel where Esri has high-resolution coverage; some rural areas are coarser). Altitude layer: 600–1,000 m yellow, 1,000–1,600 m orange, 1,600–2,200 m red, from open elevation data; it is a terrain filter, not a farm map. Coloured shapes are growing zones (administrative units clipped to the region's altitude band); thin dashed white lines are the administrative units. Producer dots mark the town of each co-operative, estate or mill (OpenStreetMap geocoding) unless placed by hand. Long dashed lines are the Tropics of Cancer and Capricorn.</div>
   </div>
 </div></section>
 
@@ -288,8 +300,17 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
   <div class="table-wrap"><table class="data" id="reg-table"><thead><tr><th>Region</th><th>Country</th><th>Species</th><th>Altitude</th><th>Harvest</th><th>Typical cup</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
-<section id="terms"><div class="wrap">
+<section id="producer-list"><div class="wrap">
   <div class="sec-no">VI.</div>
+  <h2>Producers on the map</h2>
+  <p class="lead narrow">{{n:prod}} named co-operatives, estates, mills, exporters and growers' bodies in {{n:prodc}} countries, each placed on the map and linked to its own website. They are examples that make the regions concrete, not a ranking. Click Map to fly to one.</p>
+  <div class="reg-tools"><div class="chips" id="prod-kinds" style="margin:0"></div><input class="reg-q" id="prod-q" type="search" placeholder="Search producers, places, regions" aria-label="Search producers"><span class="reg-count" id="prod-count"></span></div>
+  <div class="table-wrap" style="max-height:640px"><table class="data" id="prod-table"><thead><tr><th>Producer</th><th>Kind</th><th>Region</th><th>Country</th><th>Place</th><th>Website</th></tr></thead><tbody></tbody></table></div>
+  <p class="small muted">Every link was requested by the build on {{prodchecked}}: a producer is shown only if its page loaded and named it, or the site answered but refused automated requests (labelled). {{prodropped}} candidates whose sites did not resolve or did not load were left out. Points are geocoded to the named town with OpenStreetMap Nominatim, so they mark the town, not the farm gate, unless the panel says the point was placed by hand.</p>
+</div></section>
+
+<section id="terms" class="alt"><div class="wrap">
+  <div class="sec-no">VII.</div>
   <h2>Terms on the map</h2>
   <div class="gloss">
     <div><b>Washed</b>Fruit pulp removed before drying (usually after fermentation in water). Clean, bright cups. The standard in Colombia, Kenya, Central America.</div>
@@ -304,8 +325,8 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
   </div>
 </div></section>
 
-<section id="sources" class="alt"><div class="wrap">
-  <div class="sec-no">VII.</div>
+<section id="sources"><div class="wrap">
+  <div class="sec-no">VIII.</div>
   <h2>Sources, method and limits</h2>
   <h4>References</h4>
   <ol class="refs">{{refs}}</ol>
@@ -315,7 +336,8 @@ table.data sup{font-size:9px;color:var(--muted);margin-left:2px}
   <h4 id="geo">Geometry and terrain</h4>
   <ol class="refs" style="list-style:none;padding-left:0">{{geocredits}}</ol>
   <h4>How it was built</h4>
-  <p class="small">Outlines are the closest administrative units, drawn from Natural Earth admin-1 (departments, provinces, states), geoBoundaries (Ethiopian zones, Kenyan counties, Costa Rican cantons, Indian and Indonesian districts and others) and IBGE (Brazilian mesoregions). A point is used where no matching unit exists. Outlines are simplified for the web (about 400 m) and are administrative boundaries, so at hillside zoom they will not follow real farm edges. The base map is satellite imagery from Esri World Imagery; the altitude layer and 3D terrain come from Mapterhorn elevation tiles (Copernicus GLO-30 and other open elevation data); the map engine is MapLibre GL JS (BSD-3-Clause), embedded in this file. The page is one file but loads imagery and terrain tiles from the internet, so it needs a connection to show the satellite view.</p>
+  <p class="small"><b>Growing zones.</b> Coffee is tied to altitude, so each region is drawn as the land inside its administrative units that lies within its typical growing altitude (the region's own range where known; otherwise the country range for arabica regions). Elevation comes from Mapterhorn terrain tiles (Copernicus GLO-30 and other open data) at about 75–600 m per pixel depending on region size; the mask is smoothed (about 250 m), patches under about 1.5 km² are dropped, and the result is intersected with the administrative outline and simplified for the web. Robusta and liberica regions without their own range are not clipped. Twenty-two regions that were points in earlier versions (Hawaii, Jamaica's High Mountain, Atherton, Puerto Rico, Jazan and others) are now drawn by clipping the island or province to a box and the altitude band. The result is a terrain filter, not a survey of farms: it includes forest, towns and pasture at the right altitude and misses coffee grown outside the typical band.</p>
+  <p class="small">Administrative units come from Natural Earth admin-1 (departments, provinces, states), geoBoundaries (Ethiopian zones, Kenyan counties, Costa Rican cantons, Indian and Indonesian districts and others) and IBGE (Brazilian mesoregions). A point is used where no matching unit exists. Outlines are simplified for the web (about 400 m) and are administrative boundaries, so at hillside zoom they will not follow real farm edges. The base map is satellite imagery from Esri World Imagery; the altitude layer and 3D terrain come from Mapterhorn elevation tiles (Copernicus GLO-30 and other open elevation data); the map engine is MapLibre GL JS (BSD-3-Clause), embedded in this file. The page is one file but loads imagery and terrain tiles from the internet, so it needs a connection to show the satellite view.</p>
   <h4>Limits</h4>
   <div class="note">{{gaps}}</div>
 </div></section>

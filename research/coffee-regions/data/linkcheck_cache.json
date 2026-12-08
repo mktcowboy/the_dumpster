@@ -1,0 +1,886 @@
+{
+"https://www.sidamacoffeeunion.com|Sidama Coffee Farmers Cooperative Union": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.metadcoffee.com|METAD Agricultural Development": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.oromiacoffeeunion.org|Oromia Coffee Farmers Cooperative Union (OCFCU)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.dayebensacoffee.com|Daye Bensa": {
+"status": 200,
+"final": "https://www.dayebensacoffee.com/",
+"result": "ok"
+},
+"https://kncu.co.tz|Kilimanjaro Native Co-operative Union (KNCU)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://testicoffee.com|Testi Coffee": {
+"status": 200,
+"final": "https://testicoffee.com/",
+"result": "ok"
+},
+"https://kpcu.co.ke|Kenya Planters Co-operative Union (New KPCU)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.geshavillage.com|Gesha Village Coffee Estate": {
+"status": 200,
+"final": "https://www.geshavillage.com/",
+"result": "ok"
+},
+"https://othayafarmers.co.ke|Othaya Farmers Co-operative Society": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.gumutindocoffee.com|Gumutindo Coffee Cooperative": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://kcu1990.co.tz|Kagera Co-operative Union (KCU 1990)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.moplaco.com|Moplaco": {
+"status": 200,
+"final": "https://www.moplaco.com/",
+"result": "ok"
+},
+"https://bugisucooperativeunion.com|Bugisu Cooperative Union": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.coffeeboard.go.tz|Tanzania Coffee Board": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.kerchanshecoffee.com|Kerchanshe": {
+"status": 200,
+"final": "https://www.kerchanshecoffee.com/",
+"result": "ok"
+},
+"https://acpcu.coop|Ankole Coffee Producers Cooperative Union (ACPCU)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://burkacoffee.com|Burka Coffee Estates": {
+"status": 200,
+"final": "https://burkacoffee.com/",
+"result": "ok"
+},
+"https://nucafe.org|National Union of Coffee Agribusinesses and Farm Enterprises (NUCAFE)": {
+"status": 200,
+"final": "https://nucafe.org/",
+"result": "ok"
+},
+"https://www.goodafrican.com|Good African Coffee": {
+"status": 200,
+"final": "https://indyfueltank.com/",
+"result": "noname",
+"via": "curl"
+},
+"https://bufcafe.com|Buf Café": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://gibbsfarm.com|Gibb's Farm": {
+"status": 200,
+"final": "https://www.gibbsfarm.com/",
+"result": "ok"
+},
+"https://rwandatrading.com|Rwanda Trading Company": {
+"status": 200,
+"final": "https://rwandatrading.com/",
+"result": "ok"
+},
+"https://coopac.org|COOPAC": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://murahotrading.com|Muraho Trading Company": {
+"status": 200,
+"final": "https://murahotrading.com/",
+"result": "ok"
+},
+"https://greenco.bi|Greenco": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://virungacoffee.com|Virunga Coffee Company": {
+"status": 404,
+"final": "https://virungacoffee.com/",
+"result": "fail"
+},
+"https://huyemountaincoffee.com|Huye Mountain Coffee": {
+"status": 503,
+"final": "https://huyemountaincoffee.com/",
+"result": "fail"
+},
+"https://www.kawacom.com|Kawacom": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://www.longmilescoffee.com|Long Miles Coffee Project": {
+"status": 200,
+"final": "https://www.longmilescoffee.com/cgi-sys/suspendedpage.cgi",
+"result": "ok"
+},
+"https://www.qimacoffee.com|Qima Coffee": {
+"status": 200,
+"final": "https://www.qimacoffee.com/",
+"result": "ok"
+},
+"https://sopacdi.org|SOPACDI": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://mzuzucoffee.com|Mzuzu Coffee Planters Cooperative Union": {
+"status": 403,
+"final": "https://www.hugedomains.com/domain_profile.cfm?d=mzuzucoffee.com",
+"result": "blocked"
+},
+"https://ratnagiriestate.com|Ratnagiri Estate": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://badraestates.com|Badra Estates": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://portofmokha.com|Port of Mokha": {
+"status": 200,
+"final": "https://portofmokha.com/",
+"result": "ok"
+},
+"https://www.coffeeboard.gov.in|Central Coffee Research Institute": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://kerehaklu.com|Kerehaklu Estate": {
+"status": 200,
+"final": "https://www.kerehaklu.com/",
+"result": "ok"
+},
+"https://www.arakucoffee.in|Araku Coffee (Naandi Foundation)": {
+"status": 200,
+"final": "https://www.arakucoffee.in/",
+"result": "ok"
+},
+"https://kopigayo.com|Koperasi Kopi Gayo": {
+"status": 200,
+"final": "https://kopigayo.com/",
+"result": "ok"
+},
+"https://www.tatacoffee.com|Tata Coffee (Tata Consumer Products)": {
+"status": 200,
+"final": "https://www.tatacoffee.com/",
+"result": "ok"
+},
+"https://www.kyagalanyi.com|Kyagalanyi Coffee": {
+"status": 200,
+"final": "https://www.volcafe.com/network/uganda/",
+"result": "ok"
+},
+"https://khocoffee.com|K'Ho Coffee": {
+"status": 200,
+"final": "https://www.khocoffee.com/",
+"result": "ok"
+},
+"https://sinoukcoffee.com|Sinouk Coffee": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.fairviewcoffee.co.ke|Fairview Coffee Estate": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://daoheuanggroup.com|Dao Heuang Group (Dao Coffee)": {
+"status": 200,
+"final": "https://daoheuanggroup.com/",
+"result": "ok"
+},
+"https://www.uccao.cm|UCCAO": {
+"status": 200,
+"final": "https://www.uccao.cm/",
+"result": "ok"
+},
+"https://www.sasini.co.ke|Sasini PLC": {
+"status": 200,
+"final": "https://sasini.co.ke/",
+"result": "ok"
+},
+"https://ccttimor.org|Cooperativa Café Timor (CCT)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.akhaama.com|Akha Ama Coffee": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://www.doichaangcoffee.co.th|Doi Chaang Coffee": {
+"status": 200,
+"final": "https://doichaangcoffee.co.th/",
+"result": "ok"
+},
+"https://www.yirgacheffeunion.com|Yirgacheffe Coffee Farmers Cooperative Union (YCFCU)": {
+"status": 200,
+"final": "https://yirgacheffeunion.com/",
+"result": "ok"
+},
+"https://www.greenwellfarms.com|Greenwell Farms": {
+"status": 200,
+"final": "https://www.greenwellfarms.com/",
+"result": "ok"
+},
+"https://www.cic.org.pg|Coffee Industry Corporation": {
+"status": 200,
+"final": "https://www.cic.org.pg/",
+"result": "ok"
+},
+"https://phucsinh.com|Phúc Sinh": {
+"status": 200,
+"final": "https://phucsinh.com/",
+"result": "ok"
+},
+"https://huladaddy.com|Hula Daddy Kona Coffee": {
+"status": 200,
+"final": "https://huladaddy.com/",
+"result": "ok"
+},
+"https://www.doitung.com|Doi Tung Development Project": {
+"status": 200,
+"final": "https://www.doitung.com/",
+"result": "ok"
+},
+"https://mountainthunder.com|Mountain Thunder Coffee Plantation": {
+"status": 200,
+"final": "https://mountainthunder.com/",
+"result": "ok"
+},
+"https://trungnguyenlegend.com|Trung Nguyên Legend": {
+"status": 200,
+"final": "https://trungnguyenlegend.com/",
+"result": "ok"
+},
+"https://kaucoffeemill.com|Kaʻū Coffee Mill": {
+"status": 200,
+"final": "https://kaucoffeemill.com/",
+"result": "ok"
+},
+"https://www.ptpn12.com|PTPN I Regional 5 (Ijen estates)": {
+"status": 200,
+"final": "https://ptpn1reg5.com/",
+"result": "ok"
+},
+"https://mauigrowncoffee.com|MauiGrown Coffee": {
+"status": 200,
+"final": "https://mauigrowncoffee.com/",
+"result": "ok"
+},
+"https://www.kongocoffee.com|Kongo Coffee": {
+"status": 200,
+"final": "https://kongocoffee.com/",
+"result": "ok"
+},
+"https://mavisbankcoffeefactory.com|Mavis Bank Coffee Factory": {
+"status": 200,
+"final": "https://mavisbankcoffee.com/",
+"result": "ok",
+"via": "curl"
+},
+"https://cliftonmountcoffee.com|Clifton Mount Estate": {
+"status": 200,
+"final": "https://cliftonmountcoffee.com/",
+"result": "ok"
+},
+"https://oldtaverncoffee.com|Old Tavern Coffee Estate": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://kauaicoffee.com|Kauai Coffee Company": {
+"status": 200,
+"final": "https://kauaicoffee.com/",
+"result": "ok"
+},
+"https://wallenfordcoffee.com|Wallenford Coffee Company": {
+"status": 403,
+"final": "https://plantationblue.com/",
+"result": "blocked",
+"via": "curl"
+},
+"https://cafehaciendasanpedro.com|Hacienda San Pedro": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://cafemontealto.com|Café Monte Alto": {
+"status": 200,
+"final": "https://ramirezcoffee.com/",
+"result": "ok",
+"via": "curl"
+},
+"https://jaquescoffee.com.au|Jaques Coffee": {
+"status": 200,
+"final": "https://jaquescoffee.com.au/",
+"result": "ok"
+},
+"https://konacoffeefarmers.org|Kona Coffee Farmers Association": {
+"status": 200,
+"final": "https://konacoffeefarmers.org/",
+"result": "ok"
+},
+"https://fincairlanda.com|Finca Irlanda": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://induban.com|Industrias Banilejas (Induban)": {
+"status": 403,
+"final": "https://induban.com/",
+"result": "blocked"
+},
+"https://ismam.com.mx|ISMAM (Indígenas de la Sierra Madre de Motozintla)": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://fincahamburgo.com|Finca Hamburgo": {
+"status": 200,
+"final": "https://fincahamburgo.com/",
+"result": "ok"
+},
+"https://triunfoverde.com.mx|Triunfo Verde": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://www.paralanaturaleza.org|Hacienda Buena Vista (Para la Naturaleza)": {
+"status": 200,
+"final": "https://www.paralanaturaleza.org/",
+"result": "ok"
+},
+"https://asobagri.com|ASOBAGRI": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://uciri.org|UCIRI": {
+"status": 200,
+"final": "https://uciri.org/",
+"result": "ok"
+},
+"https://skybury.com.au|Skybury": {
+"status": 200,
+"final": "https://skybury.com.au/",
+"result": "ok"
+},
+"https://fincafiladelfia.com|Finca Filadelfia": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.tosepan.com|Tosepan Titataniske": {
+"status": 403,
+"final": "https://id-situsslot.com/thailand/",
+"result": "blocked"
+},
+"https://www.comsa.hn|COMSA (Café Orgánico Marcala)": {
+"status": 200,
+"final": "https://www.comsa.hn/",
+"result": "ok"
+},
+"https://www.beneficiosanvicente.com|Beneficio San Vicente": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://amecafe.org.mx|AMECAFE": {
+"status": 200,
+"final": "https://amecafe.org.mx/",
+"result": "ok"
+},
+"https://capucas.hn|Capucas": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://cepco.org.mx|CEPCO": {
+"status": 404,
+"final": "https://cepco.org.mx/",
+"result": "fail"
+},
+"https://www.antiguacoffee.org|Asociación de Productores de Café Antigua (APCA)": {
+"status": 200,
+"final": "https://www.antiguacoffee.org/",
+"result": "ok"
+},
+"https://jhill.com|J. Hill y Cía": {
+"status": 200,
+"final": "https://www.jhill.com/",
+"result": "ok"
+},
+"https://ihcafe.hn|IHCAFE": {
+"status": 200,
+"final": "https://ihcafe.hn/",
+"result": "ok"
+},
+"https://aidabatlle.com|Aida Batlle (Finca Kilimanjaro)": {
+"status": 200,
+"final": "https://aidabatlle.com/",
+"result": "ok"
+},
+"https://elcarmenestate.com|El Carmen Estate": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectTimeout"
+},
+"https://soppexcca.org|SOPPEXCCA": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://www.fincasmierisch.com|Fincas Mierisch": {
+"status": 200,
+"final": "https://www.fincasmierisch.com/",
+"result": "ok"
+},
+"https://selvanegra.com|Selva Negra": {
+"status": 200,
+"final": "https://www.selvanegra.com/",
+"result": "ok"
+},
+"https://fincaelinjerto.com|Finca El Injerto": {
+"status": 200,
+"final": "https://fincaelinjerto.com/",
+"result": "ok"
+},
+"https://cecocafen.com|CECOCAFEN": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://coopetarrazu.com|CoopeTarrazú": {
+"status": 403,
+"final": "https://coopetarrazu.com/",
+"result": "blocked",
+"via": "curl"
+},
+"https://prodecoop.com|PRODECOOP": {
+"status": 200,
+"final": "https://prodecoop.com/",
+"result": "ok"
+},
+"https://www.coopedota.com|CoopeDota": {
+"status": 200,
+"final": "https://www.coopedota.com/",
+"result": "ok"
+},
+"https://fecceg.com|FECCEG": {
+"status": 200,
+"final": "https://fecceg.com/",
+"result": "ok"
+},
+"https://www.laminita.com|Hacienda La Minita": {
+"status": 200,
+"final": "https://www.laminita.com/",
+"result": "ok"
+},
+"https://dokaestate.com|Doka Estate": {
+"status": 200,
+"final": "https://www.haciendadoka.com/",
+"result": "ok"
+},
+"https://coopronaranjo.com|Coopronaranjo": {
+"status": 403,
+"final": "https://www.hugedomains.com/domain_profile.cfm?d=coopronaranjo.com",
+"result": "blocked"
+},
+"https://www.cafebritt.com|Café Britt": {
+"status": 200,
+"final": "https://www.cafebritt.com/",
+"result": "ok"
+},
+"https://aquiares.com|Aquiares Estate": {
+"status": 200,
+"final": "https://www.aquiares.com/",
+"result": "ok"
+},
+"https://coopeagri.co.cr|Coopeagri": {
+"status": 200,
+"final": "https://coopeagri.co.cr/",
+"result": "ok"
+},
+"https://www.catie.ac.cr|CATIE": {
+"status": 200,
+"final": "https://www.catie.ac.cr/",
+"result": "ok"
+},
+"https://haciendaesmeralda.com|Hacienda La Esmeralda": {
+"status": 200,
+"final": "https://haciendaesmeralda.com/",
+"result": "ok"
+},
+"https://lamastusfamilyestates.com|Lamastus Family Estates (Elida)": {
+"status": 200,
+"final": "https://lamastusfamilyestates.com/",
+"result": "ok"
+},
+"https://fincahartmann.com|Finca Hartmann": {
+"status": 200,
+"final": "https://fincahartmann.com/",
+"result": "ok"
+},
+"https://www.ninetypluscoffee.com|Ninety Plus Gesha Estates": {
+"status": 200,
+"final": "https://www.ninetypluscoffee.com/",
+"result": "ok"
+},
+"https://jansoncoffee.com|Janson Coffee": {
+"status": 200,
+"final": "https://jansoncoffee.com/",
+"result": "ok"
+},
+"https://caferuiz.com|Café Ruiz": {
+"status": 403,
+"final": "https://www.hugedomains.com/domain_profile.cfm?d=caferuiz.com",
+"result": "blocked"
+},
+"https://kotowacoffee.com|Kotowa Coffee": {
+"status": 200,
+"final": "https://kotowacoffee.com/",
+"result": "ok"
+},
+"https://cadefihuila.co|Cadefihuila": {
+"status": 200,
+"final": "https://cadefihuila.co/",
+"result": "ok"
+},
+"https://www.coocentral.com|Coocentral": {
+"status": 200,
+"final": "https://www.coocentral.com/",
+"result": "ok"
+},
+"https://huila.federaciondecafeteros.org|Comité de Cafeteros del Huila": {
+"status": 200,
+"final": "https://huila.federaciondecafeteros.org/",
+"result": "ok"
+},
+"https://fincaelparaiso.co|Finca El Paraíso": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://caficauca.com|Caficauca": {
+"status": 200,
+"final": "https://caficauca.com/",
+"result": "ok"
+},
+"https://cafegranjalaesperanza.com|Café Granja La Esperanza": {
+"status": 200,
+"final": "https://cafegranjalaesperanza.com/",
+"result": "ok"
+},
+"https://simexcodl.com.vn|Simexco Đắk Lắk": {
+"status": 200,
+"final": "https://simexcodl.com.vn/en/home/",
+"result": "ok"
+},
+"https://delosandescooperativa.com|Cooperativa de Caficultores de Andes": {
+"status": 200,
+"final": "https://delosandescooperativa.com/",
+"result": "ok"
+},
+"https://www.inmaculadacoffeefarms.com|Inmaculada Coffee Farms": {
+"status": 200,
+"final": "https://www.inmaculadacoffeefarms.com/",
+"result": "ok"
+},
+"https://pergamino.co|Pergamino Café": {
+"status": 200,
+"final": "https://pergamino.co/",
+"result": "ok"
+},
+"https://www.cooperativamanizales.com|Cooperativa de Caficultores de Manizales": {
+"status": 200,
+"final": "https://www.cooperativamanizales.com/",
+"result": "ok"
+},
+"https://www.haciendavenecia.com|Hacienda Venecia": {
+"status": 200,
+"final": "https://haciendavenecia.com/",
+"result": "ok"
+},
+"https://cafesanalberto.com|Hacienda San Alberto": {
+"status": 200,
+"final": "https://cafesanalbertoint.com/",
+"result": "ok"
+},
+"https://haciendacoloma.com|Hacienda Coloma": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.anacafe.org|Anacafé": {
+"status": 200,
+"final": "https://www.anacafe.org/",
+"result": "ok"
+},
+"https://anei.org.co|ANEI (Asociación de Productores Indígenas y Campesinos)": {
+"status": 200,
+"final": "https://anei.org.co/",
+"result": "ok"
+},
+"https://federaciondecafeteros.org|Federación Nacional de Cafeteros (FNC)": {
+"status": 200,
+"final": "https://federaciondecafeteros.org/",
+"result": "ok"
+},
+"https://redecolsierra.org|Red Ecolsierra": {
+"status": 200,
+"final": "https://redecolsierra.org/en/borrador-automatico/",
+"result": "ok"
+},
+"https://www.cenicafe.org|Cenicafé": {
+"status": 200,
+"final": "https://www.cenicafe.org/",
+"result": "ok"
+},
+"https://www.minasul.com.br|Minasul": {
+"status": 403,
+"final": "https://www.minasul.com.br/",
+"result": "blocked"
+},
+"https://fazendasertao.com|Fazenda Sertão": {
+"status": 200,
+"final": "https://fazendasertao.com/",
+"result": "ok"
+},
+"https://www.cooxupe.com.br|Cooxupé": {
+"status": 200,
+"final": "https://www.cooxupe.com.br/",
+"result": "ok"
+},
+"https://carmocoffees.com|Carmo Coffees": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://cocarive.com.br|Cocarive": {
+"status": 503,
+"final": "https://cocarive.com.br/",
+"result": "fail"
+},
+"https://expocacer.com.br|Expocacer": {
+"status": 200,
+"final": "https://expocacer.com.br/",
+"result": "ok"
+},
+"https://daterracoffee.com.br|Daterra": {
+"status": 200,
+"final": "https://daterracoffee.com.br/",
+"result": "ok"
+},
+"https://www.cerradomineiro.org|Federação dos Cafeicultores do Cerrado": {
+"status": 200,
+"final": "https://www.cerradomineiro.org/",
+"result": "ok"
+},
+"https://www.fazendaambientalfortaleza.com|Fazenda Ambiental Fortaleza": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://cocapec.com.br|Cocapec": {
+"status": 200,
+"final": "https://www.cocapec.com.br/",
+"result": "ok"
+},
+"https://garcafe.com.br|Garcafé": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://www.coocafe.com.br|Coocafé": {
+"status": 200,
+"final": "https://coocafe.com.br/",
+"result": "ok"
+},
+"https://fazendacalifornia.com.br|Fazenda Califórnia": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://www.cooabriel.coop.br|Cooabriel": {
+"status": 200,
+"final": "https://www.cooabriel.coop.br/en",
+"result": "ok"
+},
+"https://fazendaprimavera.com|Fazenda Primavera": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://fazendaprogresso.com.br|Fazenda Progresso": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "SSLError"
+},
+"https://www.cenfrocafe.com.pe|CENFROCAFE": {
+"status": 200,
+"final": "https://www.cenfrocafe.com.pe/",
+"result": "ok"
+},
+"https://solycafe.com|Sol & Café": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://coopnorandino.com.pe|Norandino": {
+"status": 500,
+"final": "https://coopnorandino.com.pe/",
+"result": "fail"
+},
+"https://cocla.com|COCLA": {
+"status": 403,
+"final": "https://www.hugedomains.com/domain_profile.cfm?d=cocla.com",
+"result": "blocked"
+},
+"https://www.cecafe.com.br|Cecafé": {
+"status": 200,
+"final": "https://www.cecafe.com.br/",
+"result": "ok"
+},
+"https://www.pangoa.org.pe|Cooperativa Agraria Cafetalera Pangoa": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://oroverde.com.pe|Oro Verde": {
+"status": 200,
+"final": "https://oroverde.com.pe/",
+"result": "ok"
+},
+"https://cecovasa.com.pe|CECOVASA": {
+"status": 200,
+"final": "https://cecovasa.com.pe/",
+"result": "ok"
+},
+"https://haciendalapapaya.com|Hacienda La Papaya": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://fincasoledad.com|Finca Soledad": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectionError"
+},
+"https://fapecafes.org.ec|FAPECAFES": {
+"status": 200,
+"final": "https://fapecafes.org.ec/",
+"result": "ok"
+},
+"https://agricafe.com|Agricafe": {
+"status": 200,
+"final": "https://agricafe.com/",
+"result": "ok"
+},
+"https://galapagoscoffee.com|Hacienda El Cafetal": {
+"status": 200,
+"final": "https://galapagoscoffee.com/",
+"result": "noname"
+},
+"https://takesi.com|Finca Takesi": {
+"status": 200,
+"final": "https://takesi.com/",
+"result": "ok"
+},
+"https://www.tanganda.co.zw|Tanganda Tea Company": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectTimeout"
+},
+"https://www.monpicoffee.com|Monpi Coffee Exports": {
+"status": null,
+"final": null,
+"result": "fail",
+"err": "ConnectTimeout"
+}
+}

@@ -71,6 +71,14 @@
     (byCountry[r.country] = byCountry[r.country] || []).push(r);
     var ct = M.countries[r.country].cont; (byCont[ct] = byCont[ct] || []).push(r);
   });
+  // administrative units behind each growing zone (dashed), and named producers (points)
+  var admFC = { type: 'FeatureCollection', features: R.filter(function (r) { return r.ga; }).map(function (r) { return { type: 'Feature', properties: { i: r.i, cty: r.country, sp: r.sp }, geometry: { type: 'MultiPolygon', coordinates: decode(r.ga) } }; }) };
+  var PRD = (M.prod && M.prod.list) || [], byRegP = {}, byCtyP = {};
+  var KIND = { coop: 'Co-operative', estate: 'Estate / farm', station: 'Mill / washing station', exporter: 'Exporter', assoc: 'Association / institute' };
+  var KCOL = { coop: '#6ef08f', estate: '#ffffff', station: '#6fcfff', exporter: '#ff9fd9', assoc: '#c8c2b8' };
+  PRD.forEach(function (p, i) { p.i = i; if (p.region) (byRegP[p.country + '|' + p.region] = byRegP[p.country + '|' + p.region] || []).push(p); (byCtyP[p.country] = byCtyP[p.country] || []).push(p); });
+  var prodFC = { type: 'FeatureCollection', features: PRD.map(function (p) { return { type: 'Feature', properties: { i: p.i, k: p.kind }, geometry: { type: 'Point', coordinates: p.ll } }; }) };
+  var kColor = ['match', ['get', 'k'], 'coop', KCOL.coop, 'estate', KCOL.estate, 'station', KCOL.station, 'exporter', KCOL.exporter, KCOL.assoc];
   var cbox = {};
   Object.keys(byCountry).forEach(function (k) { cbox[k] = union(byCountry[k].map(function (r) { return r.box; })); });
   var ctFC = { type: 'FeatureCollection', features: CT.map(function (c) { return { type: 'Feature', properties: { name: c.name }, geometry: { type: 'MultiPolygon', coordinates: decode(c.g) } }; }) };
@@ -90,7 +98,8 @@
       dem: { type: 'raster-dem', tiles: ['https://tiles.mapterhorn.com/{z}/{x}/{y}.webp'], encoding: 'terrarium', tileSize: 512, maxzoom: 12, attribution: 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>' },
       belt: { type: 'geojson', data: beltFC }, trop: { type: 'geojson', data: tropFC },
       countries: { type: 'geojson', data: ctFC },
-      regions: { type: 'geojson', data: regFC, promoteId: 'i' }, points: { type: 'geojson', data: ptFC, promoteId: 'i' }
+      regions: { type: 'geojson', data: regFC, promoteId: 'i' }, points: { type: 'geojson', data: ptFC, promoteId: 'i' },
+      admin: { type: 'geojson', data: admFC }, prod: { type: 'geojson', data: prodFC, promoteId: 'i' }
     },
     sky: { 'sky-color': '#5d8fc4', 'sky-horizon-blend': 0.6, 'horizon-color': '#cfe0ee', 'horizon-fog-blend': 0.7, 'fog-color': '#dfe6ea', 'fog-ground-blend': 0.25, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 1, 7, 0] },
     layers: [
@@ -105,6 +114,7 @@
       { id: 'cty-hit', type: 'fill', source: 'countries', paint: { 'fill-color': '#000', 'fill-opacity': 0.003 } },
       { id: 'cty-line', type: 'line', source: 'countries', paint: { 'line-color': '#ffffff', 'line-opacity': ['interpolate', ['linear'], ['zoom'], 1, 0.5, 8, 0.7], 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.6, 8, 1.4] } },
       { id: 'cty-sel', type: 'line', source: 'countries', filter: ['==', ['get', 'name'], ''], paint: { 'line-color': '#ffffff', 'line-width': 2.4, 'line-blur': 0.4 } },
+      { id: 'adm-fill', type: 'fill', source: 'admin', maxzoom: 6, paint: { 'fill-color': spColor, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 0, 0.5, 3.5, 0.38, 5.5, 0] } },
       { id: 'reg-fill', type: 'fill', source: 'regions', filter: ['!=', ['get', 'sp'], 'AR'], paint: { 'fill-color': spColor, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 3, ['case', hov, 0.62, 0.42], 7, ['case', hov, 0.5, 0.3], 10, ['case', hov, 0.34, 0.18], 12, ['case', hov, 0.2, 0.08], 14, ['case', hov, 0.12, 0.03]] } },
       { id: 'reg-fill-ar', type: 'fill', source: 'regions', filter: ['==', ['get', 'sp'], 'AR'], paint: { 'fill-pattern': 'stripe', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 3, ['case', hov, 0.85, 0.62], 7, ['case', hov, 0.7, 0.45], 10, ['case', hov, 0.5, 0.28], 12, ['case', hov, 0.3, 0.12], 14, ['case', hov, 0.16, 0.05]] } },
       { id: 'reg-casing', type: 'line', source: 'regions', paint: { 'line-color': '#000', 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 2, 10, 4, 14, 5], 'line-blur': 0.6 } },
@@ -116,11 +126,17 @@
       { id: 'pt-halo', type: 'circle', source: 'points', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 10, 10, 16, 15, 26], 'circle-color': '#ffffff', 'circle-opacity': ['case', hov, 0.5, 0.25], 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 1.4, 'circle-stroke-opacity': 0.85 } },
       { id: 'pt-dot', type: 'circle', source: 'points', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 5, 10, 8, 15, 12], 'circle-color': spColor, 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2 } },
       { id: 'pt-incty', type: 'circle', source: 'points', filter: ['==', ['get', 'cty'], ''], paint: { 'circle-radius': 14, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 1.6 } },
-      { id: 'pt-sel', type: 'circle', source: 'points', filter: NONE, paint: { 'circle-radius': 20, 'circle-color': 'rgba(255,255,255,0.12)', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 3 } }
+      { id: 'pt-sel', type: 'circle', source: 'points', filter: NONE, paint: { 'circle-radius': 20, 'circle-color': 'rgba(255,255,255,0.12)', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 3 } },
+      { id: 'adm-all', type: 'line', source: 'admin', layout: { visibility: 'none' }, paint: { 'line-color': '#ffffff', 'line-opacity': 0.5, 'line-width': 1, 'line-dasharray': [3, 3] } },
+      { id: 'adm-line', type: 'line', source: 'admin', filter: NONE, paint: { 'line-color': '#ffffff', 'line-opacity': 0.85, 'line-width': 1.3, 'line-dasharray': [3, 2.5] } },
+      { id: 'prod-halo', type: 'circle', source: 'prod', minzoom: 3.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, 4.5, 9, 7, 14, 10], 'circle-color': '#000', 'circle-opacity': ['case', hov, 0.55, 0.35], 'circle-blur': 0.4 } },
+      { id: 'prod-dot', type: 'circle', source: 'prod', minzoom: 3.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, ['case', hov, 4.5, 3], 9, ['case', hov, 6.5, 5], 14, ['case', hov, 9, 7]], 'circle-color': kColor, 'circle-stroke-color': '#16110c', 'circle-stroke-width': 1.6 } },
+      { id: 'prod-sel', type: 'circle', source: 'prod', filter: NONE, paint: { 'circle-radius': 13, 'circle-color': 'rgba(255,255,255,0.15)', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2.5 } }
     ]
   };
   var GROUPS = {
-    regions: ['reg-fill', 'reg-fill-ar', 'reg-casing', 'reg-line', 'reg-incty', 'reg-sel-fill', 'reg-sel-casing', 'reg-sel-line', 'pt-halo', 'pt-dot', 'pt-incty', 'pt-sel'],
+    regions: ['reg-fill', 'reg-fill-ar', 'reg-casing', 'reg-line', 'reg-incty', 'reg-sel-fill', 'reg-sel-casing', 'reg-sel-line', 'pt-halo', 'pt-dot', 'pt-incty', 'pt-sel', 'adm-line', 'adm-fill'],
+    prod: ['prod-halo', 'prod-dot', 'prod-sel'], admin: ['adm-all'],
     belt: ['belt-fill', 'belt-line', 'equator'], countries: ['cty-line', 'cty-sel'], alt: ['alt'], ref: ['ref']
   };
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -163,8 +179,9 @@
     if (r.g) addLabel(short(r.name), r.c, 'ml-reg', rank(r.country) - r.i * 0.001, 'reg');
     else addLabel(short(r.name), r.p, 'ml-pt', rank(r.country) + 500 - r.i * 0.001, 'reg', 17);
   });
+  PRD.forEach(function (p) { addLabel(p.name, p.ll, 'ml-prod', -1e4 - p.i, 'prod', 9); });
   addLabel('Tropic of Cancer · 23.4°N', [-128, TROP], 'ml-trop', 9e9, 'trop'); addLabel('Tropic of Capricorn · 23.4°S', [-128, -TROP], 'ml-trop', 9e9, 'trop');
-  var showLabels = true, selLabel = null;
+  var showLabels = true, showProd = true, selLabel = null;
   var lpending = false;
   function layoutLabels() {
     if (!ready || !showLabels) return;
@@ -176,6 +193,7 @@
       if (l.kind === 'reg' && z < 2.4 && l !== selLabel) show = false;
       if (l.kind === 'cty' && z > 5.4) show = false;
       if (l.kind === 'trop' && z > 5) show = false;
+      if (l.kind === 'prod' && ((z < 9 && l !== selLabel) || !showProd)) show = false;
       if (globe && z < 4) show = false;
       if (show) { p = map.project(l.ll); if (p.x < -30 || p.y < -10 || p.x > w + 30 || p.y > h + 10) show = false; }
       if (show) {
@@ -200,21 +218,27 @@
     if (f) map.setFeatureState({ source: f.source, id: f.id }, { hover: true });
   }
   function tipFor(r) { return r.name + ' · ' + r.country + ' · ' + SP[r.sp] + (r.alt ? ' · ' + r.alt : '') + (r.g ? '' : ' (point)'); }
-  var HITL = ['pt-dot', 'pt-halo', 'reg-fill', 'reg-fill-ar'];
-  function hit(pt) { var fs = map.queryRenderedFeatures(pt, { layers: HITL }); return fs.length ? fs[0] : null; }
+  var HITL = ['prod-dot', 'pt-dot', 'pt-halo', 'reg-fill', 'reg-fill-ar'];
+  function hit(pt) {
+    var fs = map.queryRenderedFeatures([[pt.x - 3, pt.y - 3], [pt.x + 3, pt.y + 3]], { layers: HITL.filter(function (id) { return map.getLayer(id) && map.getLayoutProperty(id, 'visibility') !== 'none'; }) });
+    var pr = fs.filter(function (f) { return f.source === 'prod'; })[0];
+    return pr || (fs.length ? fs[0] : null);
+  }
+  function tipForP(p) { return p.name + ' · ' + KIND[p.kind] + ' · ' + p.place; }
   var downAt = null;
   map.on('mousemove', function (e) {
     var f = hit(e.point);
     map.getCanvas().style.cursor = f || map.queryRenderedFeatures(e.point, { layers: ['cty-hit'] }).filter(function (x) { return byCountry[x.properties.name]; }).length ? 'pointer' : '';
     if (f) {
       if (!hovered || hovered.id !== f.id || hovered.source !== f.source) setHover(f);
-      tipEl.textContent = tipFor(R[f.properties.i]); tipEl.style.opacity = 1;
+      tipEl.textContent = f.source === 'prod' ? tipForP(PRD[f.properties.i]) : tipFor(R[f.properties.i]); tipEl.style.opacity = 1;
       tipEl.style.left = Math.min(innerWidth - 270, e.originalEvent.clientX + 14) + 'px'; tipEl.style.top = (e.originalEvent.clientY + 16) + 'px';
     } else { setHover(null); hideTip(); }
   });
   map.on('mouseout', function () { setHover(null); hideTip(); });
   map.on('click', function (e) {
     var f = hit(e.point);
+    if (f && f.source === 'prod') return selectProducer(PRD[f.properties.i], false);
     if (f) return selectRegion(R[f.properties.i], false);
     var c = map.queryRenderedFeatures(e.point, { layers: ['cty-hit'] }).filter(function (x) { return byCountry[x.properties.name]; })[0];
     if (c) selectCountry(c.properties.name, true);
@@ -258,7 +282,7 @@
     cb.addEventListener('change', function () {
       var k = cb.getAttribute('data-layer');
       if (!ready) return;
-      if (GROUPS[k]) setGroup(k, cb.checked);
+      if (GROUPS[k]) { setGroup(k, cb.checked); if (k === 'prod') { showProd = cb.checked; schedule(); } }
       else if (k === 'labels') { showLabels = cb.checked; labelHost.style.display = cb.checked ? '' : 'none'; if (cb.checked) layoutLabels(); }
       else if (k === 'terrain') setTerrain(cb.checked);
       else if (k === 'globe') {
@@ -270,7 +294,7 @@
   });
 
   // selection and panel
-  var panel = $('#map-panel'), sel = null, selC = null;
+  var panel = $('#map-panel'), sel = null, selC = null, selP = null;
   function applySel() {
     if (!ready) return;
     var r = sel, cn = selC;
@@ -280,12 +304,15 @@
     map.setFilter('pt-sel', r && !r.g ? ['==', ['get', 'i'], r.i] : NONE);
     map.setFilter('reg-incty', ['==', ['get', 'cty'], cn || '']);
     map.setFilter('pt-incty', ['==', ['get', 'cty'], cn || '']);
-    map.setFilter('cty-sel', ['==', ['get', 'name'], (!r && cn) || '']);
+    map.setFilter('cty-sel', ['==', ['get', 'name'], (!r && !selP && cn) || '']);
+    map.setFilter('adm-line', r ? ['==', ['get', 'i'], r.i] : cn ? ['==', ['get', 'cty'], cn] : NONE);
+    map.setFilter('prod-sel', selP ? ['==', ['get', 'i'], selP.i] : NONE);
     selLabel = null;
-    if (r) labels.forEach(function (l) { if (l.kind === 'reg' && l.el.textContent === short(r.name) && l.ll[0] === (r.g ? r.c : r.p)[0] && l.ll[1] === (r.g ? r.c : r.p)[1]) selLabel = l; });
+    if (selP) labels.forEach(function (l) { if (l.kind === 'prod' && l.el.textContent === selP.name) selLabel = l; });
+    if (r && !selP) labels.forEach(function (l) { if (l.kind === 'reg' && l.el.textContent === short(r.name) && l.ll[0] === (r.g ? r.c : r.p)[0] && l.ll[1] === (r.g ? r.c : r.p)[1]) selLabel = l; });
     schedule();
   }
-  function clearSel() { sel = null; selC = null; applySel(); }
+  function clearSel() { sel = null; selC = null; selP = null; applySel(); }
 
   function usdaLine(c) {
     var u = M.usda[c], f = M.fao[c], out = [];
@@ -306,6 +333,8 @@
     $$('[data-country]', panel).forEach(function (b) { b.addEventListener('click', function () { selectCountry(b.getAttribute('data-country'), true); }); });
     $$('[data-fly]', panel).forEach(function (b) { b.addEventListener('click', function () { flyToRegion(R[+b.getAttribute('data-fly')]); }); });
     $$('[data-home]', panel).forEach(function (b) { b.addEventListener('click', function () { home(); }); });
+    $$('[data-prod]', panel).forEach(function (b) { b.addEventListener('click', function () { selectProducer(PRD[+b.getAttribute('data-prod')], true); }); });
+    $$('[data-pfly]', panel).forEach(function (b) { b.addEventListener('click', function () { var p = PRD[+b.getAttribute('data-pfly')]; map.flyTo({ center: p.ll, zoom: 12.5, duration: dur(2200), pitch: terrainOn ? 55 : 0, essential: true }); }); });
   }
   function checkLine(c) {
     return M.countries[c].chk === 'v'
@@ -354,13 +383,33 @@
     rows.push(['National coffee body', d.body ? (d.body[1] ? '<a href="' + esc(d.body[1]) + '" target="_blank" rel="noopener">' + esc(d.body[0]) + '</a>' : esc(d.body[0])) + (d.body[2] && d.body[2] !== 'ok' ? ' <span class="inh">' + esc(d.body[2] === 'blocked' ? 'site blocks automated checks' : d.body[2]) + '</span>' : '') : np('Not compiled for this country')]);
     return dl(rows);
   }
-  function prodList(ps) {
-    return '<ul class="mp-prod">' + ps.map(function (p) { return '<li><a href="' + esc(p[2]) + '" target="_blank" rel="noopener">' + esc(p[0]) + '</a> <span class="u">' + esc(p[1]) + (p[3] === 'blocked' ? ' · site blocks automated checks' : '') + '</span></li>'; }).join('') + '</ul>';
+  function kdot(k) { return '<i class="kd" style="background:' + KCOL[k] + '"></i>'; }
+  function prodList(ps, showRegion) {
+    return '<ul class="mp-prod">' + ps.map(function (p) {
+      return '<li>' + kdot(p.kind) + '<button type="button" class="linkish" data-prod="' + p.i + '">' + esc(p.name) + '</button> <span class="u">' + KIND[p.kind] + ' · ' + esc(p.desc) + (showRegion && p.region ? ' · ' + esc(short(p.region)) : '') + '</span> <a class="ext" href="' + esc(p.url) + '" target="_blank" rel="noopener" aria-label="Website of ' + esc(p.name) + '">site ↗</a></li>';
+    }).join('') + '</ul>';
+  }
+  function histChart(h, name) {
+    if (!h || !h.p) return '';
+    var ys = h.p.map(function (v, i) { return [h.y0 + i, v]; }).filter(function (x) { return x[1] !== null && x[1] !== undefined; });
+    if (ys.length < 5) return '';
+    var Wd = 300, Ht = 86, l = 4, r = 4, t = 10, b = 16, max = Math.max.apply(null, ys.map(function (x) { return x[1]; })) || 1;
+    var y0 = ys[0][0], y1 = ys[ys.length - 1][0];
+    function X(y) { return l + (Wd - l - r) * (y - y0) / Math.max(1, y1 - y0); } function Y(v) { return t + (Ht - t - b) * (1 - v / max); }
+    var line = ys.map(function (x, i) { return (i ? 'L' : 'M') + X(x[0]).toFixed(1) + ' ' + Y(x[1]).toFixed(1); }).join(' ');
+    var area = line + ' L' + X(y1).toFixed(1) + ' ' + Y(0) + ' L' + X(y0).toFixed(1) + ' ' + Y(0) + ' Z';
+    var pk = ys.reduce(function (a, x) { return x[1] > a[1] ? x : a; }), last = ys[ys.length - 1], first = ys[0];
+    var dec = Math.round(y0 / 10) * 10, ticks = '';
+    for (var y = Math.ceil(y0 / 20) * 20; y <= y1; y += 20) ticks += '<text x="' + X(y).toFixed(1) + '" y="' + (Ht - 3) + '" class="tick" text-anchor="middle">' + y + '</text><line x1="' + X(y).toFixed(1) + '" x2="' + X(y).toFixed(1) + '" y1="' + t + '" y2="' + (Ht - b) + '" class="grid"/>';
+    var chg = first[1] ? (100 * (last[1] - first[1]) / first[1]) : null;
+    return '<h4>Production since ' + y0 + '</h4><svg class="hist" viewBox="0 0 ' + Wd + ' ' + Ht + '" role="img" aria-label="' + esc(name) + ' green coffee production ' + y0 + ' to ' + y1 + '">' + ticks +
+      '<path d="' + area + '" class="ha"/><path d="' + line + '" class="hl"/><circle cx="' + X(pk[0]).toFixed(1) + '" cy="' + Y(pk[1]).toFixed(1) + '" r="2.6" class="hp"/></svg>' +
+      '<p class="mp-src" style="margin-top:2px">' + fmt(first[1]) + ' t in ' + first[0] + ' → <b>' + fmt(last[1]) + ' t in ' + last[0] + '</b>' + (chg !== null && first[1] > 0 ? ' (' + (chg >= 0 ? '+' : '') + fmt(chg) + '%)' : '') + '; peak ' + fmt(pk[1]) + ' t in ' + pk[0] + '. Green coffee, FAOSTAT (includes FAO estimates)' + ds('faoh') + '</p>';
   }
   function deepNotes(name) {
     var d = ctry(name), s = '';
     if (d.notes) s += '<ul class="mp-notes">' + d.notes.map(function (n) { return '<li>' + esc(n[0]) + ds(n[1]) + '</li>'; }).join('') + '</ul>';
-    if (d.producers) s += '<h4>Notable producers</h4>' + prodList(d.producers);
+    if (byCtyP[name]) s += '<h4>Producers on the map (' + byCtyP[name].length + ')</h4>' + prodList(byCtyP[name], true) + '<p class="mp-src">Examples with a working public website, not a ranking. Links checked ' + esc(M.prod.meta.checked_txt) + '.</p>';
     return s;
   }
   var RK = { t: ['Output', 't'], share: ['Share', '%'], ha: ['Planted area', 'ha'], ac: ['Acres', 'ac'], farms: ['Farms', ''] };
@@ -386,6 +435,8 @@
       '<p class="mp-src">Sources:' + Object.keys(srcs).map(ds).join(',') + (name === 'Colombia' ? '<br>' + esc(DP.notes.eva_unit) : '') +
       (name === 'Brazil' ? '<br>Farms = establishments with 50+ coffee trees, arabica plus conilon (Censo 2017); a farm growing both is counted twice.' : '') +
       (name === 'Vietnam' ? '<br>Provincial figures come from different provincial sources and years.' : '') +
+      (name === 'Mexico' ? '<br>Output is coffee cherry (café cereza), as SIAP publishes it; green coffee is roughly a fifth to a sixth of that weight.' : '') +
+      (name === 'Honduras' ? '<br>Tonnes converted from IHCAFE quintales of 46 kg. Region totals are the departments drawn for each region.' : '') +
       (rows.length < byCountry[name].length ? '<br>' + (byCountry[name].length - rows.length) + ' mapped region(s) have no published figure and are left out.' : '') + '</p>';
   }
   function breakdownBlock(name) {
@@ -401,10 +452,12 @@
       rows.push(['Volume and area', np('No region-level production or area figure is published in the sources used for this build')]);
     } else {
       var src = d.src ? ds(d.src) : '';
-      rows.push(['Production', d.t ? '<b>' + fmt(d.t) + ' t</b> (' + fmt(d.t / 0.06) + ' bags), ' + d.year + src + (d.split && d.split[0] && d.split[1] ? '<br><span class="u">arabica ' + fmt(d.split[0]) + ' t · robusta ' + fmt(d.split[1]) + ' t</span>' : '') : (d.state ? '<span class="u">' + esc(d.note) + '</span>' + ds(d.state[2]) : np())]);
+      var cher = d.tu === 'cherry';
+      rows.push(['Production', d.t ? '<b>' + fmt(d.t) + ' t' + (cher ? ' of coffee cherry' : '') + '</b>' + (cher ? '' : d.qq ? ' (' + fmt(d.qq) + ' quintales of 46 kg)' : ' (' + fmt(d.t / 0.06) + ' bags)') + ', ' + d.year + src + (d.split && d.split[0] && d.split[1] ? '<br><span class="u">arabica ' + fmt(d.split[0]) + ' t · robusta ' + fmt(d.split[1]) + ' t</span>' : '') : (d.state ? '<span class="u">' + esc(d.note) + '</span>' + ds(d.state[2]) : np())]);
       if (d.share) rows.push(['Share of country', '<b>' + fmt(d.share, 1) + '%</b> ' + esc(d.share_base || 'of national production') + (d.t ? '' : ', ' + d.year + src)]);
       if (d.ha) rows.push(['Planted area', haAc(d.ha) + ', ' + d.year + (d.comb ? ' <span class="inh">combined figure, see note</span>' : '') + src + (d.ha_harv && d.ha_harv !== d.ha ? '<br><span class="u">harvested ' + haAc(d.ha_harv) + '</span>' : '') + (d.ha_bear ? '<br><span class="u">bearing ' + haAc(d.ha_bear) + '</span>' : '')]);
-      if (d.t && d.ha_harv) rows.push(['Yield', fmt(d.t * 1000 / d.ha_harv) + ' kg/ha harvested = ' + fmt(d.t * 1000 / d.ha_harv / HA_AC) + ' kg (' + fmt(d.t * 1000 / d.ha_harv / HA_AC * 2.20462) + ' lb) per acre']);
+      if (d.t && d.ha_harv && cher) rows.push(['Yield', fmt(d.t * 1000 / d.ha_harv) + ' kg of cherry per harvested ha = ' + fmt(d.t * 1000 / d.ha_harv / HA_AC) + ' kg per acre']);
+      else if (d.t && d.ha_harv) rows.push(['Yield', fmt(d.t * 1000 / d.ha_harv) + ' kg/ha harvested = ' + fmt(d.t * 1000 / d.ha_harv / HA_AC) + ' kg (' + fmt(d.t * 1000 / d.ha_harv / HA_AC * 2.20462) + ' lb) per acre']);
       else if (d.t && d.ha_bear) rows.push(['Yield', fmt(d.t * 1000 / d.ha_bear) + ' kg/ha bearing = ' + fmt(d.t * 1000 / d.ha_bear / HA_AC) + ' kg (' + fmt(d.t * 1000 / d.ha_bear / HA_AC * 2.20462) + ' lb) per acre']);
       if (d.farms) rows.push(['Farms', '<b>' + fmt(d.farms) + '</b> ' + (r.country === 'Colombia' ? 'registered producers' : 'holdings') + (d.farms_year ? ', ' + d.farms_year : ', ' + d.year) + ds(d.farms_src || d.src) + (d.farms_note ? '<br><span class="u">' + esc(d.farms_note) + '</span>' : '')]);
       else if (d.farms_detail) { var fd = d.farms_detail; rows.push(['Farms', '<b>' + fmt(fd.arab) + '</b> arabica and <b>' + fmt(fd.rob) + '</b> conilon farms (50+ trees), ' + fd.year + ds(fd.src) + '<br><span class="u">family farms: ' + fmt(fd.fam_arab) + ' arabica, ' + fmt(fd.fam_rob) + ' conilon</span>']); }
@@ -413,16 +466,19 @@
     }
     var s = dl(rows);
     if (d && d.note && !d.state) s += '<p class="mp-src">' + esc(d.note) + '</p>';
-    s += '<h4>Notable producers</h4>' + (d && d.producers ? prodList(d.producers) + '<p class="mp-src">Named as examples, not a ranking. Links checked 7 Dec 2026.</p>' : '<p class="mp-src">' + np('None listed: no producer with a verifiable public page was added for this region yet') + '</p>');
+    var ps = byRegP[r.country + '|' + r.name];
+    s += '<h4>Producers' + (ps ? ' (' + ps.length + ')' : '') + '</h4>' + (ps ? prodList(ps) + '<p class="mp-src">Examples with a working public website, not a ranking. Click a name to see it on the map. Links checked ' + esc(M.prod.meta.checked_txt) + '.</p>' : '<p class="mp-src">' + np('None listed: no producer with a working public website was found for this region') + '</p>');
     return s;
   }
   function selectRegion(r, zoom) {
-    sel = r; selC = r.country; applySel();
+    sel = r; selC = r.country; selP = null; applySel();
     var c = M.countries[r.country], inh = r.inh || [];
     function f(k, v) { return v + (inh.indexOf(k) >= 0 ? ' <span class="inh">country-wide</span>' : ''); }
-    panel.innerHTML = '<span class="mp-rank sp-' + r.sp + '">' + SP[r.sp] + '</span> <span class="mp-geo">' + (r.g ? 'Region outline' : 'Point location') + '</span>' +
+    var z = r.zone, zrow = z && z.ok ? 'Land between ' + fmt(z.lo) + (z.hi ? '–' + fmt(z.hi) : '+') + ' m inside the unit(s): <b>' + fmt(z.km2) + ' km²</b> <span class="u">(' + fmt(z.km2 * 247.105) + ' acres)</span> of ' + fmt(z.km2_admin) + ' km² (' + fmt(100 * z.km2 / Math.max(1, z.km2_admin)) + '%)' +
+        ' <span class="inh">' + (z.by === 'region' ? 'derived' : z.by === 'set' ? 'derived, band set for the map' : 'derived from country range') + '</span><br><span class="u">Filled shape = terrain in this altitude band; dashed line = the administrative unit(s). Not a farm map.</span>' : 'Administrative outline' + (r.g ? '' : ' (point)') + ' <span class="u">(no altitude band to clip by)</span>';
+    panel.innerHTML = '<span class="mp-rank sp-' + r.sp + '">' + SP[r.sp] + '</span> <span class="mp-geo">' + (z && z.ok ? 'Growing zone' : r.g ? 'Region outline' : 'Point location') + '</span>' +
       '<h3>' + esc(r.name) + '</h3><p class="mp-country"><button type="button" class="linkish" data-country="' + esc(r.country) + '">' + esc(r.country) + '</button> · ' + CONT[c.cont] + '</p>' +
-      dl([['Altitude', f('alt', esc(r.alt || c.alt || 'not stated'))], ['Varieties', f('var', esc(r.var))], ['Processing', f('proc', esc(r.proc))], ['Harvest', f('harvest', esc(r.harvest))], ['Typical cup', esc(r.flavor || '')]]) +
+      dl([['Altitude', f('alt', esc(r.alt || c.alt || 'not stated'))], ['Mapped area', zrow], ['Varieties', f('var', esc(r.var))], ['Processing', f('proc', esc(r.proc))], ['Harvest', f('harvest', esc(r.harvest))], ['Typical cup', esc(r.flavor || '')]]) +
       (r.note ? '<p class="mp-note">' + esc(r.note) + '</p>' : '') +
       '<h4>Volume, area and farms</h4>' + deepRegion(r) +
       '<h4>More in ' + esc(r.country) + '</h4>' + regionList(r.country, r) +
@@ -432,12 +488,27 @@
     if (zoom !== false) flyToRegion(r);
   }
   var rkKey = {};
+  function selectProducer(p, zoom) {
+    var r = p.region ? byCountry[p.country].filter(function (x) { return x.name === p.region; })[0] : null;
+    sel = r || null; selC = p.country; selP = p; applySel();
+    var others = (p.region ? byRegP[p.country + '|' + p.region] : byCtyP[p.country]).filter(function (x) { return x !== p; });
+    panel.innerHTML = '<span class="mp-rank r-region">' + kdot(p.kind) + KIND[p.kind] + '</span> <span class="mp-geo">Producer</span>' +
+      '<h3>' + esc(p.name) + '</h3><p class="mp-country">' + (r ? '<button type="button" class="linkish" data-pick="' + r.i + '">' + esc(r.name) + '</button> · ' : '') + '<button type="button" class="linkish" data-country="' + esc(p.country) + '">' + esc(p.country) + '</button></p>' +
+      '<p>' + esc(p.desc) + '.</p>' +
+      dl([['Website', '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) + ' ↗</a>' + (p.check === 'blocked' ? ' <span class="inh">site blocks automated checks</span>' : '')],
+          ['Location', esc(p.place) + '<br><span class="u">' + (p.geo === 'set' ? 'Placed by hand near the farm or mill' : 'Point marks the town (OpenStreetMap geocoding), not the farm gate') + ' · ' + p.ll[1].toFixed(3) + ', ' + p.ll[0].toFixed(3) + '</span>'],
+          ['Region', r ? esc(r.name) + (r.alt ? ' · ' + esc(r.alt) : '') + (p.fit === 'given-outside' ? '<br><span class="u">The town lies just outside the drawn zone; the producer sources from this region.</span>' : '') : '<span class="u">Not inside a mapped region</span>']]) +
+      (others.length ? '<h4>Also in ' + esc(r ? short(r.name) : p.country) + '</h4>' + prodList(others) : '') +
+      '<div class="mp-actions"><button type="button" class="btn" data-pfly="' + p.i + '">Zoom in on the imagery</button>' + (r ? '<button type="button" class="btn ghost" data-pick="' + r.i + '">Region details</button>' : '') + '<button type="button" class="btn ghost" data-home="1">Back to overview</button></div>';
+    bindPanel();
+    if (zoom !== false) map.flyTo({ center: p.ll, zoom: Math.max(map.getZoom(), 10.5), duration: dur(2000), pitch: terrainOn ? 55 : 0, essential: true });
+  }
   function selectCountry(name, zoom) {
-    sel = null; selC = name; applySel();
+    sel = null; selC = name; selP = null; applySel();
     var c = M.countries[name], n = byCountry[name].length, pts = byCountry[name].filter(function (x) { return !x.g; }).length;
     panel.innerHTML = '<span class="mp-rank sp-' + c.sp + '">' + SP[c.sp] + '</span> <span class="mp-geo">' + n + ' region' + (n > 1 ? 's' : '') + (pts ? ' (' + pts + ' as points)' : '') + '</span>' +
       '<h3>' + esc(name) + '</h3><p class="mp-country">' + CONT[c.cont] + '</p>' +
-      '<h4>Key figures</h4>' + deepCountry(name) +
+      '<h4>Key figures</h4>' + deepCountry(name) + histChart(ctry(name).hist, name) +
       '<div id="rk-host">' + rankBlock(name, rkKey[name] || 't') + '</div>' + breakdownBlock(name) +
       '<h4>Background</h4><p>' + esc(c.blurb) + '</p>' + deepNotes(name) +
       dl([['Altitude', esc(c.alt || '')], ['Varieties', esc(c.var)], ['Processing', esc(c.proc)], ['Harvest', esc(c.harvest)]]) +
@@ -459,8 +530,8 @@
     var np = R.filter(function (r) { return !r.g; }).length;
     panel.innerHTML = '<span class="mp-rank r-region">Overview</span><h3>The coffee belt</h3>' +
       '<p>Coffee is grown in a band around the Equator, mostly between the Tropic of Cancer and the Tropic of Capricorn. Click a region, a country or a point to see its altitude, varieties, processing, harvest and typical cup, then zoom in on the satellite imagery down to individual hillsides.</p>' +
-      '<h4>Key</h4><ul class="mp-key"><li><i class="lg k-a"></i>Arabica</li><li><i class="lg k-r"></i>Robusta</li><li><i class="lg k-ar"></i>Arabica and robusta</li><li><i class="lg k-l"></i>Liberica / excelsa</li><li><i class="lg k-dot"></i>Point: no public boundary used</li><li><i class="lg k-alt"></i>Altitude band, 600–2,200 m (layer)</li></ul>' +
-      '<p class="mp-src">' + R.length + ' regions in ' + Object.keys(byCountry).length + ' countries: ' + (R.length - np) + ' drawn as administrative outlines, ' + np + ' as points. Outlines are the closest administrative units, so they are usually larger than the actual growing area.</p>';
+      '<h4>Key</h4><ul class="mp-key"><li><i class="lg k-a"></i>Arabica</li><li><i class="lg k-r"></i>Robusta</li><li><i class="lg k-ar"></i>Arabica and robusta</li><li><i class="lg k-l"></i>Liberica / excelsa</li><li><i class="lg k-adm"></i>Administrative unit behind a growing zone</li><li><i class="lg k-alt"></i>Altitude band, 600–2,200 m (layer)</li></ul><h4>Producers</h4><ul class="mp-key">' + Object.keys(KIND).map(function (k) { return '<li>' + kdot(k) + KIND[k] + '</li>'; }).join('') + '</ul>' +
+      '<p class="mp-src">' + R.length + ' regions in ' + Object.keys(byCountry).length + ' countries. ' + R.filter(function (r) { return r.zone && r.zone.ok; }).length + ' are drawn as growing zones: the land inside the region\'s administrative units that lies within its typical coffee altitude, taken from elevation data. ' + PRD.length + ' named producers are pinned; zoom in to see their names.</p>';
     bindPanel();
   }
   // region jump chips
@@ -477,8 +548,11 @@
   var dlist = $('#region-list');
   R.forEach(function (r) { dlist.appendChild(H('option', { value: r.name + ' — ' + r.country })); });
   Object.keys(byCountry).forEach(function (k) { dlist.appendChild(H('option', { value: k })); });
+  PRD.forEach(function (p) { dlist.appendChild(H('option', { value: p.name + ' · producer, ' + p.country })); });
   $('#region-search').addEventListener('change', function (e) {
     var v = e.target.value.trim().toLowerCase(); if (!v) return;
+    var pp = PRD.filter(function (p) { return (p.name + ' · producer, ' + p.country).toLowerCase() === v; })[0];
+    if (pp) { unchip(); return selectProducer(pp, true); }
     var hit = R.filter(function (r) { return (r.name + ' — ' + r.country).toLowerCase() === v; })[0] ||
       R.filter(function (r) { return r.name.toLowerCase().indexOf(v) >= 0; })[0];
     if (hit) { unchip(); return selectRegion(hit, true); }
@@ -486,7 +560,7 @@
     if (c) { unchip(); selectCountry(c, true); }
   });
   home();
-  window.__atlas = { selectCountry: selectCountry, selectRegion: selectRegion, R: R };
+  window.__atlas = { selectCountry: selectCountry, selectRegion: selectRegion, selectProducer: selectProducer, R: R, P: PRD };
 
   /* ================================================================== PRODUCER CHART */
   (function producers() {
@@ -599,6 +673,32 @@
       unchip(); selectCountry(b.getAttribute('data-c'), true); $('#map').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
     });
     draw();
+  })();
+
+  /* ================================================================== PRODUCER DIRECTORY */
+  (function directory() {
+    var tb = $('#prod-table tbody'); if (!tb) return;
+    var fk = 'all', q = '';
+    var order = PRD.slice().sort(function (a, b) { return a.country < b.country ? -1 : a.country > b.country ? 1 : (a.region || '') < (b.region || '') ? -1 : (a.region || '') > (b.region || '') ? 1 : a.name < b.name ? -1 : 1; });
+    tb.innerHTML = order.map(function (p) {
+      return '<tr data-p="' + p.i + '"><th>' + kdot(p.kind) + esc(p.name) + '<button type="button" class="maplink" data-pm="' + p.i + '" aria-label="Show ' + esc(p.name) + ' on the map">Map</button></th><td>' + KIND[p.kind] + '</td><td>' + esc(p.region ? short(p.region) : '—') + '</td><td>' + esc(p.country) + '</td><td>' + esc(p.place) + '</td><td><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) + '</a></td></tr>';
+    }).join('');
+    function filter() {
+      var n = 0;
+      $$('tr', tb).forEach(function (tr) {
+        var p = PRD[+tr.getAttribute('data-p')];
+        var ok = (fk === 'all' || p.kind === fk) && (!q || (p.name + ' ' + p.country + ' ' + (p.region || '') + ' ' + p.place + ' ' + p.desc).toLowerCase().indexOf(q) >= 0);
+        tr.hidden = !ok; if (ok) n++;
+      });
+      $('#prod-count').textContent = n + ' of ' + PRD.length + ' producers in ' + Object.keys(byCtyP).length + ' countries';
+    }
+    chips($('#prod-kinds'), [{ value: 'all', label: 'All kinds' }].concat(Object.keys(KIND).map(function (k) { return { value: k, label: KIND[k] }; })), 'all', function (v) { fk = v; filter(); });
+    $('#prod-q').addEventListener('input', function (e) { q = e.target.value.trim().toLowerCase(); filter(); });
+    tb.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-pm]'); if (!b) return;
+      unchip(); selectProducer(PRD[+b.getAttribute('data-pm')], true); $('#map').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    });
+    filter();
   })();
 
   /* ================================================================== THEME */

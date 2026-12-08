@@ -6,7 +6,7 @@ James Beard, World's / North America's 50 Best, city magazines). Built Dec 7, 20
 ## Outputs
 | File | What |
 |---|---|
-| `us_best_restaurants.html` | Self-contained interactive page (Leaflet map, charts, sortable tables, filters). Open by double-click; needs internet for map tiles + Leaflet/Chart.js CDNs. |
+| `us_best_restaurants.html` | Self-contained presentation-style report: cover, executive summary, 7 chapters (top picks, map, city rankings, city profiles, critic overlap, cuisine, explorer) and a method/sources appendix. Use ← → to move between chapters. Open by double-click; needs internet for fonts, map tiles (Esri light gray) and the Leaflet CDN. |
 | `us_best_restaurants.csv` | One row per (restaurant, list) entry. `list_count` = number of distinct list families the restaurant is on. |
 | `geocode_cache.jsonl` | Nominatim results (resumable cache). `status: ok` = validated hit; `miss` = fell back to city centre in the HTML. Entries keyed `PLACE|<metro>` are city-centre points. |
 
@@ -18,7 +18,7 @@ James Beard, World's / North America's 50 Best, city magazines). Built Dec 7, 20
 5. `build.py` – de-duplicate (name normalisation + alias/exclusion lists) → `us_best_restaurants.csv`
 6. `geocode.py` – Nominatim geocoder, 1 req/s, identifying User-Agent, resumable. Hits are validated: inside the metro radius, OSM category is a food/venue object, and the OSM name must resemble the restaurant name. Otherwise → approximate city-centre fallback.
 7. `build_html.py` + `template.html` → `us_best_restaurants.html` (data inlined as JSON)
-8. `test_html.py` – headless Chrome smoke test (no JS errors)
+8. `test_html.py` – headless Chrome smoke test (no JS errors, every chapter renders; screenshots to `$TMPDIR/restaurants_shots`)
 
 Raw page dumps (`raw/`, ~170 MB) are not committed; re-run the fetch scripts to regenerate.
 

@@ -29,3 +29,11 @@ See section VI in the page and `scripts/coffee_data.py` (SOURCES, SRC_GEO).
 14. USDA GAIN reports were fetched by public file name; the GAIN search API (needs a token) was not used.
 15. Producers are examples, each linked to a page that loaded when checked 7 Dec 2026; sites that refuse automated requests are labelled.
 16. Mexico SIAP data could not be downloaded (server errors), so Mexican states have no volumes.
+
+## v4 decisions (8 Dec 2026: "pull in all the data, map all the regions better, tie it to producers")
+17. Growing zones replace admin outlines as the drawn shape. They are a terrain filter (unit × altitude band), not farmland: forest and towns at the right altitude are included. The admin unit stays visible as a dashed line, and the panel shows both areas.
+18. Regions without their own altitude use the country range (marked "derived from country range"); robusta/liberica regions without their own range are not clipped because country ranges describe arabica. Nine areas use a band set for the map (zalt), named in the limits section.
+19. Producer candidates were written from general knowledge and kept only if the build could load their site and find their name on it. Guessed or dead domains (56) were dropped, not fixed by hand; see data/producers_report.json for a list to research.
+20. Producer points are the geocoded town (Nominatim) unless placed by hand with ll=; a few Nominatim hits are district centroids (Rwanda districts). The panel says which.
+21. Mexico figures are coffee cherry; they are not converted to green. Honduras uses 2022-23 because that is the only year with all main departments; its source repeats one value for Ocotepeque and Santa Bárbara (flagged).
+22. world.json grew from 0.7 to 1.4 MB (zones are more detailed); big zones are simplified harder (tolerance = extent/300).

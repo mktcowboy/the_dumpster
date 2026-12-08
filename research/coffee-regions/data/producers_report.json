@@ -1,0 +1,954 @@
+[
+ {
+  "country": "Ethiopia",
+  "name": "Sidama Coffee Farmers Cooperative Union",
+  "kind": "coop",
+  "url": "https://www.sidamacoffeeunion.com",
+  "desc": "Union of Sidama primary co-operatives",
+  "geo": "town",
+  "region": "Sidama",
+  "fit": "given",
+  "ll": [
+   38.4786,
+   7.0481
+  ],
+  "place": "Hawassa, Sidama",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Ethiopia",
+  "name": "METAD Agricultural Development",
+  "kind": "estate",
+  "url": "https://www.metadcoffee.com",
+  "desc": "Hambela estate and washing stations, Guji",
+  "geo": "town",
+  "region": "Guji",
+  "fit": "given",
+  "ll": [
+   38.4932,
+   5.9234
+  ],
+  "place": "Hambela Wamena, Guji",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Ethiopia",
+  "name": "Oromia Coffee Farmers Cooperative Union (OCFCU)",
+  "kind": "coop",
+  "url": "https://www.oromiacoffeeunion.org",
+  "desc": "Union of Oromia co-operatives (Jimma, Limu, Guji, Wellega and others); head office Addis Ababa",
+  "geo": "town",
+  "region": "Jimma & Limu",
+  "fit": "given",
+  "ll": [
+   36.5896,
+   7.8566
+  ],
+  "place": "Agaro, Jimma",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Kenya",
+  "name": "Fairview Coffee Estate",
+  "kind": "estate",
+  "url": "https://www.fairviewcoffee.co.ke",
+  "desc": "Estate near Kiambu town",
+  "geo": "town",
+  "region": "Kiambu (Thika, Ruiru)",
+  "fit": "zone",
+  "ll": [
+   36.8431,
+   -1.0364
+  ],
+  "place": "Kiambu",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Kenya",
+  "name": "Othaya Farmers Co-operative Society",
+  "kind": "coop",
+  "url": "https://othayafarmers.co.ke",
+  "desc": "Co-operative of smallholders and factories (wet mills) in Othaya",
+  "geo": "town",
+  "region": "Nyeri",
+  "fit": "given",
+  "ll": [
+   36.8299,
+   -0.5199
+  ],
+  "place": "Othaya, Nyeri",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Kenya",
+  "name": "Kenya Planters Co-operative Union (New KPCU)",
+  "kind": "station",
+  "url": "https://kpcu.co.ke",
+  "desc": "Farmer-owned miller and marketer for co-operatives across Kenya",
+  "geo": "set",
+  "region": "Kiambu (Thika, Ruiru)",
+  "fit": "given",
+  "ll": [
+   36.85,
+   -1.26
+  ],
+  "place": "Nairobi",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Tanzania",
+  "name": "Kilimanjaro Native Co-operative Union (KNCU)",
+  "kind": "coop",
+  "url": "https://kncu.co.tz",
+  "desc": "Africa's oldest coffee co-operative union (1933), Moshi",
+  "geo": "town",
+  "region": "Kilimanjaro",
+  "fit": "unit",
+  "ll": [
+   37.3435,
+   -3.3486
+  ],
+  "place": "Moshi, Kilimanjaro",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Tanzania",
+  "name": "Kagera Co-operative Union (KCU 1990)",
+  "kind": "coop",
+  "url": "https://kcu1990.co.tz",
+  "desc": "Robusta and arabica co-operative union, Bukoba",
+  "geo": "town",
+  "region": "Kagera (Bukoba)",
+  "fit": "zone",
+  "ll": [
+   31.8126,
+   -1.3312
+  ],
+  "place": "Bukoba, Kagera",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Tanzania",
+  "name": "Tanzania Coffee Board",
+  "kind": "assoc",
+  "url": "https://www.coffeeboard.go.tz",
+  "desc": "Regulator; runs the Moshi coffee auction",
+  "geo": "town",
+  "region": "Kilimanjaro",
+  "fit": "unit",
+  "ll": [
+   37.3435,
+   -3.3486
+  ],
+  "place": "Moshi, Kilimanjaro",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Uganda",
+  "name": "Gumutindo Coffee Cooperative",
+  "kind": "coop",
+  "url": "https://www.gumutindocoffee.com",
+  "desc": "Fairtrade co-operative of Mount Elgon smallholders",
+  "geo": "town",
+  "region": "Mount Elgon (Bugisu)",
+  "fit": "given",
+  "ll": [
+   34.2022,
+   0.9766
+  ],
+  "place": "Mbale",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Uganda",
+  "name": "Bugisu Cooperative Union",
+  "kind": "coop",
+  "url": "https://bugisucooperativeunion.com",
+  "desc": "Union of Bugisu arabica primary societies (since 1954)",
+  "geo": "town",
+  "region": "Mount Elgon (Bugisu)",
+  "fit": "given",
+  "ll": [
+   34.2022,
+   0.9766
+  ],
+  "place": "Mbale",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Uganda",
+  "name": "Kawacom",
+  "kind": "exporter",
+  "url": "https://www.kawacom.com",
+  "desc": "Exporter with a washing station at Sipi Falls",
+  "geo": "town",
+  "region": "Mount Elgon (Bugisu)",
+  "fit": "given",
+  "ll": [
+   34.3663,
+   1.3464
+  ],
+  "place": "Sipi, Kapchorwa",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Uganda",
+  "name": "Ankole Coffee Producers Cooperative Union (ACPCU)",
+  "kind": "coop",
+  "url": "https://acpcu.coop",
+  "desc": "Robusta co-operative union in western Uganda",
+  "geo": "town",
+  "region": "Western robusta (Hoima, Bundibugyo)",
+  "fit": "given-outside",
+  "ll": [
+   30.1687,
+   -0.4818
+  ],
+  "place": "Bushenyi",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Uganda",
+  "name": "Good African Coffee",
+  "kind": "exporter",
+  "url": "https://www.goodafrican.com",
+  "desc": "Ugandan-owned roaster buying from Rwenzori farmer groups",
+  "geo": "town",
+  "region": "Rwenzori",
+  "fit": "given",
+  "ll": [
+   30.0048,
+   0.131
+  ],
+  "place": "Kasese",
+  "check": "noname",
+  "why": "link noname (HTTP 200)"
+ },
+ {
+  "country": "Rwanda",
+  "name": "Huye Mountain Coffee",
+  "kind": "station",
+  "url": "https://huyemountaincoffee.com",
+  "desc": "Washing stations on Huye mountain",
+  "geo": "town",
+  "region": "Southern (Huye, Nyamagabe)",
+  "fit": "zone",
+  "ll": [
+   29.7402,
+   -2.6053
+  ],
+  "place": "Huye",
+  "check": "fail",
+  "why": "link fail (HTTP 503)"
+ },
+ {
+  "country": "Rwanda",
+  "name": "Buf Café",
+  "kind": "station",
+  "url": "https://bufcafe.com",
+  "desc": "Family-run washing stations in the south",
+  "geo": "town",
+  "region": "Southern (Huye, Nyamagabe)",
+  "fit": "unit",
+  "ll": [
+   29.4811,
+   -2.3993
+  ],
+  "place": "Nyamagabe",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Rwanda",
+  "name": "COOPAC",
+  "kind": "coop",
+  "url": "https://coopac.org",
+  "desc": "Co-operative on the shores of Lake Kivu",
+  "geo": "town",
+  "region": "Western (Lake Kivu)",
+  "fit": "zone",
+  "ll": [
+   29.3336,
+   -1.6417
+  ],
+  "place": "Rubavu",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Burundi",
+  "name": "Greenco",
+  "kind": "exporter",
+  "url": "https://greenco.bi",
+  "desc": "Exporter operating washing stations in the north",
+  "geo": "town",
+  "region": "Kayanza & Ngozi",
+  "fit": "unit",
+  "ll": [
+   29.8995,
+   -2.8777
+  ],
+  "place": "Ngozi",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "DR Congo",
+  "name": "SOPACDI",
+  "kind": "coop",
+  "url": "https://sopacdi.org",
+  "desc": "Co-operative on the shores of Lake Kivu",
+  "geo": "town",
+  "region": "North Kivu",
+  "fit": "zone",
+  "ll": [
+   29.0243,
+   -1.7078
+  ],
+  "place": "Minova, South Kivu",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "DR Congo",
+  "name": "Virunga Coffee Company",
+  "kind": "exporter",
+  "url": "https://virungacoffee.com",
+  "desc": "Exporter working with farmers around Virunga National Park",
+  "geo": "town",
+  "region": "North Kivu",
+  "fit": "zone",
+  "ll": [
+   29.292,
+   0.125
+  ],
+  "place": "Butembo, North Kivu",
+  "check": "fail",
+  "why": "link fail (HTTP 404)"
+ },
+ {
+  "country": "Zimbabwe",
+  "name": "Tanganda Tea Company",
+  "kind": "estate",
+  "url": "https://www.tanganda.co.zw",
+  "desc": "Tea and coffee estates in Chipinge",
+  "geo": "town",
+  "region": "Eastern Highlands (Chipinge, Chimanimani)",
+  "fit": "unit",
+  "ll": [
+   32.3787,
+   -20.6178
+  ],
+  "place": "Chipinge",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectTimeout)"
+ },
+ {
+  "country": "India",
+  "name": "Ratnagiri Estate",
+  "kind": "estate",
+  "url": "https://ratnagiriestate.com",
+  "desc": "Specialty estate in the Baba Budangiri hills",
+  "geo": "set",
+  "region": "Chikmagalur (Baba Budangiri)",
+  "fit": "given",
+  "ll": [
+   75.79,
+   13.42
+  ],
+  "place": "Chikkamagaluru, Karnataka",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "India",
+  "name": "Badra Estates",
+  "kind": "estate",
+  "url": "https://badraestates.com",
+  "desc": "Family estates near Balehonnur",
+  "geo": "town",
+  "region": "Chikmagalur (Baba Budangiri)",
+  "fit": "given",
+  "ll": [
+   75.4617,
+   13.3479
+  ],
+  "place": "Balehonnur, Chikkamagaluru",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "India",
+  "name": "Central Coffee Research Institute",
+  "kind": "assoc",
+  "url": "https://www.coffeeboard.gov.in",
+  "desc": "Coffee Board research station (founded 1925)",
+  "geo": "town",
+  "region": "Chikmagalur (Baba Budangiri)",
+  "fit": "given",
+  "ll": [
+   75.4617,
+   13.3479
+  ],
+  "place": "Balehonnur, Chikkamagaluru",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Laos",
+  "name": "Sinouk Coffee",
+  "kind": "estate",
+  "url": "https://sinoukcoffee.com",
+  "desc": "Estate and resort on the Bolaven Plateau",
+  "geo": "town",
+  "region": "Bolaven Plateau",
+  "fit": "given",
+  "ll": [
+   106.4456,
+   15.0745
+  ],
+  "place": "Paksong, Champasak",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Thailand",
+  "name": "Akha Ama Coffee",
+  "kind": "coop",
+  "url": "https://www.akhaama.com",
+  "desc": "Akha community coffee from Maejantai village",
+  "geo": "set",
+  "region": "North (Chiang Rai, Chiang Mai)",
+  "fit": "given",
+  "ll": [
+   99.53,
+   19.36
+  ],
+  "place": "Mae Chan Tai, Chiang Rai",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Timor-Leste",
+  "name": "Cooperativa Café Timor (CCT)",
+  "kind": "coop",
+  "url": "https://ccttimor.org",
+  "desc": "Largest Timorese coffee co-operative",
+  "geo": "town",
+  "region": "Ermera",
+  "fit": "given",
+  "ll": [
+   125.383,
+   -8.8171
+  ],
+  "place": "Ermera",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Papua New Guinea",
+  "name": "Monpi Coffee Exports",
+  "kind": "exporter",
+  "url": "https://www.monpicoffee.com",
+  "desc": "Exporter, Goroka",
+  "geo": "town",
+  "region": "Eastern Highlands (Goroka, Kainantu)",
+  "fit": "given",
+  "ll": [
+   145.3933,
+   -6.073
+  ],
+  "place": "Goroka, Eastern Highlands",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectTimeout)"
+ },
+ {
+  "country": "Jamaica",
+  "name": "Old Tavern Coffee Estate",
+  "kind": "estate",
+  "url": "https://oldtaverncoffee.com",
+  "desc": "Estate high in the Blue Mountains",
+  "geo": "set",
+  "region": "Blue Mountain",
+  "fit": "given",
+  "ll": [
+   -76.66,
+   18.07
+  ],
+  "place": "Blue Mountains, Saint Andrew",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Puerto Rico",
+  "name": "Hacienda San Pedro",
+  "kind": "estate",
+  "url": "https://cafehaciendasanpedro.com",
+  "desc": "Family estate in the Cordillera Central",
+  "geo": "town",
+  "region": "Cordillera Central",
+  "fit": "given",
+  "ll": [
+   -66.5895,
+   18.2251
+  ],
+  "place": "Jayuya",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Mexico",
+  "name": "Finca Irlanda",
+  "kind": "estate",
+  "url": "https://fincairlanda.com",
+  "desc": "Biodynamic estate in the Soconusco since 1928",
+  "geo": "set",
+  "region": "Chiapas",
+  "fit": "given",
+  "ll": [
+   -92.33,
+   15.17
+  ],
+  "place": "Tapachula, Chiapas",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Mexico",
+  "name": "ISMAM (Indígenas de la Sierra Madre de Motozintla)",
+  "kind": "coop",
+  "url": "https://ismam.com.mx",
+  "desc": "Organic co-operative of the Sierra Madre",
+  "geo": "town",
+  "region": "Chiapas",
+  "fit": "given",
+  "ll": [
+   -92.3488,
+   15.3051
+  ],
+  "place": "Motozintla, Chiapas",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Mexico",
+  "name": "Triunfo Verde",
+  "kind": "coop",
+  "url": "https://triunfoverde.com.mx",
+  "desc": "Co-operative near the El Triunfo biosphere reserve",
+  "geo": "set",
+  "region": "Chiapas",
+  "fit": "given",
+  "ll": [
+   -92.8,
+   15.66
+  ],
+  "place": "El Triunfo, Chiapas",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Mexico",
+  "name": "CEPCO",
+  "kind": "coop",
+  "url": "https://cepco.org.mx",
+  "desc": "State network of coffee co-operatives",
+  "geo": "town",
+  "region": "Oaxaca",
+  "fit": "given",
+  "ll": [
+   -96.7254,
+   17.0605
+  ],
+  "place": "Oaxaca, Oaxaca",
+  "check": "fail",
+  "why": "link fail (HTTP 404)"
+ },
+ {
+  "country": "Guatemala",
+  "name": "ASOBAGRI",
+  "kind": "coop",
+  "url": "https://asobagri.com",
+  "desc": "Co-operative of Maya smallholders in Barillas",
+  "geo": "town",
+  "region": "Huehuetenango",
+  "fit": "given",
+  "ll": [
+   -91.3155,
+   15.8044
+  ],
+  "place": "Santa Cruz Barillas, Huehuetenango",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Guatemala",
+  "name": "Finca Filadelfia",
+  "kind": "estate",
+  "url": "https://fincafiladelfia.com",
+  "desc": "Estate and coffee tour above Antigua",
+  "geo": "set",
+  "region": "Antigua",
+  "fit": "given",
+  "ll": [
+   -90.73,
+   14.58
+  ],
+  "place": "Antigua Guatemala, Sacatepéquez",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Honduras",
+  "name": "Beneficio San Vicente",
+  "kind": "station",
+  "url": "https://www.beneficiosanvicente.com",
+  "desc": "Family mill and exporter near Lake Yojoa",
+  "geo": "set",
+  "region": "Comayagua",
+  "fit": "near",
+  "ll": [
+   -87.97,
+   14.97
+  ],
+  "place": "Peña Blanca, Cortés",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Honduras",
+  "name": "Capucas",
+  "kind": "coop",
+  "url": "https://capucas.hn",
+  "desc": "Co-operative of the Celaque highlands",
+  "geo": "town",
+  "region": "Copán",
+  "fit": "given",
+  "ll": [
+   -88.8625,
+   14.6113
+  ],
+  "place": "San Pedro de Copán, Copán",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "El Salvador",
+  "name": "El Carmen Estate",
+  "kind": "estate",
+  "url": "https://elcarmenestate.com",
+  "desc": "Estate, mill and lodge in Ataco",
+  "geo": "town",
+  "region": "Apaneca-Ilamatepec",
+  "fit": "given",
+  "ll": [
+   -89.8509,
+   13.8704
+  ],
+  "place": "Concepción de Ataco, Ahuachapán",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectTimeout)"
+ },
+ {
+  "country": "Nicaragua",
+  "name": "SOPPEXCCA",
+  "kind": "coop",
+  "url": "https://soppexcca.org",
+  "desc": "Union of co-operatives, Jinotega",
+  "geo": "town",
+  "region": "Jinotega",
+  "fit": "given",
+  "ll": [
+   -85.5,
+   13.8
+  ],
+  "place": "Jinotega",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Nicaragua",
+  "name": "CECOCAFEN",
+  "kind": "coop",
+  "url": "https://cecocafen.com",
+  "desc": "Union of co-operatives of the north",
+  "geo": "town",
+  "region": "Matagalpa",
+  "fit": "given",
+  "ll": [
+   -85.7,
+   12.9
+  ],
+  "place": "Matagalpa",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Colombia",
+  "name": "Finca El Paraíso",
+  "kind": "estate",
+  "url": "https://fincaelparaiso.co",
+  "desc": "Estate known for experimental processing",
+  "geo": "town",
+  "region": "Cauca",
+  "fit": "given",
+  "ll": [
+   -76.5326,
+   2.6404
+  ],
+  "place": "Piendamó, Cauca",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Colombia",
+  "name": "Hacienda Coloma",
+  "kind": "estate",
+  "url": "https://haciendacoloma.com",
+  "desc": "Historic estate (1880s) and tour",
+  "geo": "set",
+  "region": "Cundinamarca & Boyacá",
+  "fit": "given",
+  "ll": [
+   -74.38,
+   4.36
+  ],
+  "place": "Fusagasugá, Cundinamarca",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Cocarive",
+  "kind": "coop",
+  "url": "https://cocarive.com.br",
+  "desc": "Co-operative of the Mantiqueira de Minas",
+  "geo": "town",
+  "region": "Sul de Minas",
+  "fit": "given",
+  "ll": [
+   -45.1324,
+   -22.1217
+  ],
+  "place": "Carmo de Minas, Minas Gerais",
+  "check": "fail",
+  "why": "link fail (HTTP 503)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Carmo Coffees",
+  "kind": "exporter",
+  "url": "https://carmocoffees.com",
+  "desc": "Specialty exporter of Mantiqueira coffee",
+  "geo": "set",
+  "region": "Sul de Minas",
+  "fit": "given",
+  "ll": [
+   -45.13,
+   -22.12
+  ],
+  "place": "Carmo de Minas, Minas Gerais",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Fazenda Ambiental Fortaleza",
+  "kind": "estate",
+  "url": "https://www.fazendaambientalfortaleza.com",
+  "desc": "Organic family estate in the Mogiana",
+  "geo": "town",
+  "region": "Média Mogiana & Campinas",
+  "fit": "given",
+  "ll": [
+   -47.0024,
+   -21.4647
+  ],
+  "place": "Mococa, São Paulo",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Garcafé",
+  "kind": "exporter",
+  "url": "https://garcafe.com.br",
+  "desc": "Coffee merchant of the Alta Paulista",
+  "geo": "town",
+  "region": "Garça & Marília (Alta Paulista)",
+  "fit": "given",
+  "ll": [
+   -49.6548,
+   -22.2126
+  ],
+  "place": "Garça, São Paulo",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Fazenda Califórnia",
+  "kind": "estate",
+  "url": "https://fazendacalifornia.com.br",
+  "desc": "Estate of the Norte Pioneiro",
+  "geo": "town",
+  "region": "Norte Pioneiro (Paraná)",
+  "fit": "given",
+  "ll": [
+   -49.974,
+   -23.159
+  ],
+  "place": "Jacarezinho, Paraná",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Fazenda Progresso",
+  "kind": "estate",
+  "url": "https://fazendaprogresso.com.br",
+  "desc": "Irrigated estate of western Bahia",
+  "geo": "town",
+  "region": "Cerrado Baiano (Oeste)",
+  "fit": "given",
+  "ll": [
+   -46.0475,
+   -12.1988
+  ],
+  "place": "Luís Eduardo Magalhães, Bahia",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Brazil",
+  "name": "Fazenda Primavera",
+  "kind": "estate",
+  "url": "https://fazendaprimavera.com",
+  "desc": "Estate of the Chapada de Minas",
+  "geo": "town",
+  "region": "Chapada de Minas (Jequitinhonha)",
+  "fit": "given",
+  "ll": [
+   -42.2728,
+   -17.7253
+  ],
+  "place": "Angelândia, Minas Gerais",
+  "check": "fail",
+  "why": "link fail (HTTP None, SSLError)"
+ },
+ {
+  "country": "Peru",
+  "name": "Sol & Café",
+  "kind": "coop",
+  "url": "https://solycafe.com",
+  "desc": "Co-operative, Jaén",
+  "geo": "set",
+  "region": "Cajamarca (San Ignacio, Jaén)",
+  "fit": "given",
+  "ll": [
+   -78.81,
+   -5.71
+  ],
+  "place": "Jaén, Cajamarca",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Peru",
+  "name": "Norandino",
+  "kind": "coop",
+  "url": "https://coopnorandino.com.pe",
+  "desc": "Co-operative of northern Peru (Piura, Cajamarca, Amazonas)",
+  "geo": "set",
+  "region": "Piura (Huancabamba)",
+  "fit": "given",
+  "ll": [
+   -79.47,
+   -5.23
+  ],
+  "place": "Piura",
+  "check": "fail",
+  "why": "link fail (HTTP 500)"
+ },
+ {
+  "country": "Peru",
+  "name": "Cooperativa Agraria Cafetalera Pangoa",
+  "kind": "coop",
+  "url": "https://www.pangoa.org.pe",
+  "desc": "Co-operative of the Satipo valleys",
+  "geo": "town",
+  "region": "Junín (Chanchamayo, Satipo)",
+  "fit": "given",
+  "ll": [
+   -74.4886,
+   -11.4284
+  ],
+  "place": "San Martín de Pangoa, Junín",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Ecuador",
+  "name": "Hacienda La Papaya",
+  "kind": "estate",
+  "url": "https://haciendalapapaya.com",
+  "desc": "Estate in the southern Andes",
+  "geo": "set",
+  "region": "Loja & Zamora Chinchipe",
+  "fit": "given",
+  "ll": [
+   -79.3,
+   -3.65
+  ],
+  "place": "Saraguro, Loja",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Ecuador",
+  "name": "Finca Soledad",
+  "kind": "estate",
+  "url": "https://fincasoledad.com",
+  "desc": "Family farm in the Intag valley",
+  "geo": "set",
+  "region": "Pichincha & Imbabura",
+  "fit": "given",
+  "ll": [
+   -78.5,
+   0.35
+  ],
+  "place": "Intag, Imbabura",
+  "check": "fail",
+  "why": "link fail (HTTP None, ConnectionError)"
+ },
+ {
+  "country": "Ecuador",
+  "name": "Hacienda El Cafetal",
+  "kind": "estate",
+  "url": "https://galapagoscoffee.com",
+  "desc": "The main coffee estate on San Cristóbal",
+  "geo": "set",
+  "region": "Galápagos (San Cristóbal)",
+  "fit": "given",
+  "ll": [
+   -89.48,
+   -0.88
+  ],
+  "place": "San Cristóbal, Galápagos",
+  "check": "noname",
+  "why": "link noname (HTTP 200)"
+ }
+]
