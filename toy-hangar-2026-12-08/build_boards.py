@@ -1,4 +1,4 @@
-"""Rebuild the six static studio boards from the shared collection lineup."""
+"""Rebuild the static studio boards from the shared collection lineup."""
 
 import argparse
 import json
@@ -12,11 +12,11 @@ PROJECT = Path(__file__).resolve().with_name("project")
 NAV_TITLES = ["F-16", "F-15", "Fast movers", "Research", "Icons", "Private"]
 
 
-def markup(file, title, description, items, *, height):
+def markup(file, title, description, items, *, height, image_dir="renders"):
     cards = []
     for i, item in enumerate(items):
         name = escape(item[0])
-        image = f"renders/{slug(item[0])}.webp"
+        image = f"{image_dir}/{slug(item[0])}.webp"
         loading = "eager" if i < 3 else "lazy"
         cards.append(f'''    <figure class="card">
       <a href="{image}" aria-label="View {name} full size">
@@ -29,6 +29,9 @@ def markup(file, title, description, items, *, height):
     for label, (key, *_) in zip(NAV_TITLES, boards):
         current = ' aria-current="page"' if key == file else ""
         nav.append(f'      <a href="{key}.dc.html"{current}>{label}</a>')
+    if file in {"Main", "Racer"}:
+        current = ' aria-current="page"' if file == "Racer" else ""
+        nav.append(f'      <a href="Racer.dc.html"{current}>F-16 Pocket Racer</a>')
     nav.append('      <a href="prototype.html">Prototype</a>')
     return f'''<!doctype html>
 <html lang="en">
@@ -79,6 +82,16 @@ def main():
             "x":i%3*1360, "y":i//3*1800, "w":1280, "h":h, "title":title, "expand":"fill",
         }
         canvas["order"].append(path)
+    racer_title = "F-16 Pocket Racer"
+    racer_height = canvas["boards"]["Main.dc.html"]["h"]
+    out["Racer.dc.html"] = markup(
+        "Racer",racer_title,"A shorter F-16 with an oversized bubble canopy, rounded wings, and a wide wheel stance.",
+        boards[0][4],height=racer_height,image_dir="racer-renders",
+    )
+    canvas["boards"]["Racer.dc.html"] = {
+        "x":4080,"y":0,"w":1280,"h":racer_height,"title":racer_title,"expand":"fill",
+    }
+    canvas["order"].append("Racer.dc.html")
     out["canvas.json"] = json.dumps(canvas,indent=2) + "\n"
     for path, content in out.items():
         file = PROJECT/path

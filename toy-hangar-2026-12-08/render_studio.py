@@ -207,7 +207,7 @@ def cross_section(profile,x):
         return 2*left*right/(left+right) if left*right>0 else 0
 
     return [(2*t**3-3*t*t+1)*l[k] + (t**3-2*t*t+t)*h*slope(k,i)
-            + (-2*t**3+3*t*t)*r[k] + (t**3-t*t)*h*slope(k,i+1) for k in (1,2,3)]
+            + (-2*t**3+3*t*t)*r[k] + (t**3-t*t)*h*slope(k,i+1) for k in range(1,len(l))]
 
 
 class Toy:
@@ -273,6 +273,24 @@ class Toy:
             span, out = y*sign,(y+rake)*sign
             points = [(front,span,z),(tipfront,out,tip),(tipback,out,tip),(back,span,z)]
             prism("Tail fin",points,(0,.18,0),self.mat("fin",tip),.070)
+
+    def foil(self,name,stations,role):
+        steps = 7
+        spans = [a[0]+(b[0]-a[0])*i/steps for a,b in zip(stations,stations[1:]) for i in range(steps)]
+        spans.append(stations[-1][0])
+        angles = [(math.cos(j*math.tau/40),math.sin(j*math.tau/40)) for j in range(40)]
+        for side in (-1,1):
+            rows = []
+            for y in spans:
+                rear,front,z,depth = cross_section(stations,y)
+                rows.append([((rear+front)/2+c*(front-rear)/2,y*side,z+s*depth*(.44+.09*c))
+                             for c,s in angles])
+            rings(name,rows,self.mat(role,spans[-1]))
+
+    def racer_fin(self):
+        points = [(-.98,0,1.77),(-1.85,0,2.77),(-2.01,0,2.93),(-2.29,0,2.93),
+                  (-2.46,0,2.79),(-2.63,0,1.60)]
+        prism("Rounded swept fin",points,(0,.24,0),self.mat("fin",2.93),.105)
 
     def strut(self,start,end,r,role,name="Support"):
         delta = Vector(end)-Vector(start)
@@ -407,19 +425,19 @@ class Toy:
         self.skin_patch(profile,triangles,[(i,i+1,i+2) for i in range(0,len(triangles),3)],
                         "Shark mouth tooth print","trim",.034)
 
-    def gear(self,x,y,nose,r,rear_roller=False):
+    def gear(self,x,y,nose,r,rear_roller=False,*,width=.25,front_radius=None,hub_role="chrome"):
         # All parts built so far belong to the sprung body, including paint coordinates.
         for obj in bpy.context.collection.objects:
             obj.location.z -= BODY_DROP
         self.strut((x,-y-.065,r),(x,y+.065,r),.076,"axle","Main axle")
         for s in (-1,1):
             self.strut((x,s*y*.88,r),(x+.10,s*y*.78,1.10-BODY_DROP),.14,"axle","Molded gear leg")
-            self.wheel(x,y*s,r,.25)
-        nr = .29 if not rear_roller else .205
+            self.wheel(x,y*s,r,width,hub_role)
+        nr = front_radius if front_radius is not None else (.205 if rear_roller else .29)
         self.strut((nose,0,nr),(nose-.12,0,1.25-BODY_DROP),.12,"axle","Centered roller fork")
-        self.wheel(nose,0,nr,.26 if not rear_roller else .18)
+        self.wheel(nose,0,nr,.26 if not rear_roller else .18,hub_role)
 
-    def wheel(self,x,y,r,width):
+    def wheel(self,x,y,r,width,hub_role):
         origin=(x,y,r)
         w=width/2
         self.lathe("Rounded rubber tire",origin,
@@ -430,7 +448,7 @@ class Toy:
         for s in (-1,1):
             self.lathe("Inset wheel hub",origin,[(p*s,r*k) for p,k in [
                 (w-.028,.60),(w+.019,.65),(w+.030,.60),(w-.002,.52),(w-.02,.35),(w+.027,.21),(w+.025,.02)]],
-                       "y","chrome")
+                       "y",hub_role)
             self.lathe("Axle cap",origin,[(p*s,r*k) for p,k in [(w+.025,.22),(w+.043,.20),
                         (w+.052,.13),(w+.053,.015)]],"y","black")
 
@@ -518,16 +536,21 @@ def render_frame(scene,path):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--only",action="append",default=[],help="Variant slug or airframe key (repeatable)")
-    parser.add_argument("--out",type=Path,default=ROOT/"project"/"renders")
+    parser.add_argument("--out",type=Path)
     parser.add_argument("--samples",type=int,default=18)
     parser.add_argument("--width",type=int,default=960)
     parser.add_argument("--height",type=int,default=720)
     parser.add_argument("--skip-existing",action="store_true")
     parser.add_argument("--prototype",action="store_true",help="Save the Hangar Grey scene and two extra views")
+    parser.add_argument("--racer",action="store_true",help="Render the alternate Pocket Racer body in the twelve F-16 colorways")
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
-    matches=[v for v in variants() if not args.only or slug(v[0]) in args.only or v[-1] in args.only]
+    matches=[v for v in variants("Main" if args.racer else None)
+             if not args.only or slug(v[0]) in args.only or v[-1] in args.only]
     if not matches:
         parser.error("No variants match --only")
+    if args.racer and args.prototype:
+        parser.error("--prototype is for the original Pocket Viper scene")
+    args.out = (args.out or ROOT/"project"/("racer-renders" if args.racer else "renders")).resolve()
     args.out.mkdir(parents=True,exist_ok=True)
     for variant in matches:
         name=slug(variant[0])
@@ -536,10 +559,11 @@ def main():
         if args.skip_existing and path.is_file() and not prototype:
             continue
         bpy.ops.wm.read_factory_settings(use_empty=True)
-        build(Toy(variant),variant[-1])
+        airframe = "f16-racer" if args.racer else variant[-1]
+        build(Toy(variant),airframe)
         scene, floor=studio(max(args.samples,32) if prototype else args.samples,
                             args.width,args.height,"front")
-        print(f"Rendering {variant[0]} ({variant[-1]})",flush=True)
+        print(f"Rendering {variant[0]} ({airframe})",flush=True)
         if prototype:
             bpy.context.preferences.filepaths.save_version=0
             scene.render.filepath="//hangar-grey.webp"

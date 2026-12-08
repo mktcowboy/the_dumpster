@@ -29,7 +29,9 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def variants():
-    for _, _, _, kind, items in boards:
+def variants(board=None):
+    for key, _, _, kind, items in boards:
+        if board is not None and key != board:
+            continue
         for name, base, accent, trim, pattern, *override in items:
             yield name, base, accent, trim, pattern, kind or override[0]

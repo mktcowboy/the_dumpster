@@ -1,6 +1,6 @@
 # Toy Hangar Collection
 
-63 collectible toy aircraft concepts on six boards, rendered in a consistent studio setup. [Open the collection](project/Main.dc.html) or [review the first prototype](project/prototype.html).
+63 collectible toy aircraft concepts on six boards, rendered in a consistent studio setup, plus 12 colorways of an [alternate F-16 Pocket Racer](project/Racer.dc.html). [Open the collection](project/Main.dc.html) or [review the original Pocket Viper prototype](project/prototype.html).
 
 ![Hangar Grey Pocket Viper collectible aircraft prototype, front three-quarter studio render](project/renders/hangar-grey.webp)
 
@@ -11,6 +11,7 @@ The [Playforever collection](https://playforever.us/pages/shop-the-full-collecti
 | File | Count | Subject |
 | --- | --- | --- |
 | `project/Main.dc.html` | 12 | F-16 liveries |
+| `project/Racer.dc.html` | 12 | Same F-16 colors on a shorter, rounder body with a wider wheel stance |
 | `project/F15.dc.html` | 12 | F-15 liveries |
 | `project/Fighters.dc.html` | 12 | F-14, F-117, B-2, SR-71 |
 | `project/Research.dc.html` | 9 | NASA-inspired research fleet |
@@ -20,7 +21,7 @@ The [Playforever collection](https://playforever.us/pages/shop-the-full-collecti
 | `project/renders/pocket-viper-studio.blend` | 1 | Editable Hangar Grey appearance model and studio |
 | `project/renders/pocket-viper-appearance-150mm.stl` | 1 | Watertight appearance print with fixed wheels, in millimeters |
 | `catalog.py` / `airframes.py` | | Paint schemes and 16 reusable toy airframes |
-| `render_studio.py` / `build_boards.py` / `export_buck.py` | | Regenerate artwork, the six boards and `canvas.json`, and the appearance STL |
+| `render_studio.py` / `build_boards.py` / `export_buck.py` | | Regenerate artwork, the boards and `canvas.json`, and the appearance STL |
 
 ## Rebuild
 
@@ -28,12 +29,13 @@ From this directory, using Blender 4.5 LTS and Python 3:
 
 ```sh
 blender -b --python-exit-code 1 --python render_studio.py -- --prototype
+blender -b --python-exit-code 1 --python render_studio.py -- --racer
 blender -b project/renders/pocket-viper-studio.blend --python-exit-code 1 --python export_buck.py
 python3 build_boards.py
 python3 -m unittest test_collection
 ```
 
-The first command writes the 960 × 720 WebP images and prototype scene. For a smaller job, use `--only hangar-grey` (one variant) or `--only f16` (the airframe), with `--out` for a separate output directory. `--skip-existing` resumes a batch whose outputs are already complete for some variants. The boards work without the original design-canvas runtime. To regenerate the original flat concept SVGs in a separate folder, run `python3 gen-2026-12-08.py /tmp/toy-illustrations`.
+The original renders and prototype scene are in `project/renders/`; `--racer` writes the alternate 960 × 720 renders separately to `project/racer-renders/`. The STL is for the original Pocket Viper. For a smaller render job, use `--only hangar-grey` (one variant) or `--only f16` (the airframe), with `--out` for a separate output directory. `--skip-existing` resumes a batch whose outputs are already complete for some variants. The boards work without the original design-canvas runtime. To regenerate the original flat concept SVGs in a separate folder, run `python3 gen-2026-12-08.py /tmp/toy-illustrations`.
 
 ## From render to first sample
 

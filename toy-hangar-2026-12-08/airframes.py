@@ -113,7 +113,35 @@ CANOPIES = {
 }
 
 
+def build_racer(toy):
+    """A shorter, wide-track interpretation of the Pocket Viper."""
+    toy.origin.scale.x = .86
+    toy.loft("Rounded racer body", [
+        (-2.70,.29,.97,1.66), (-2.52,.52,.86,1.83), (-1.75,.76,.82,1.99),
+        (-.80,.88,.79,2.13), (.20,.84,.83,2.19), (1.14,.65,.96,2.11),
+        (1.83,.47,1.06,1.93), (2.24,.32,1.17,1.74), (2.49,.18,1.29,1.59),
+        (2.57,.026,1.40,1.49),
+    ], "body")
+    toy.foil("Rounded cropped delta wing", [
+        (.32,-1.78,1.04,1.34,.32),(.72,-1.72,.80,1.40,.26),
+        (1.22,-1.67,.07,1.44,.22),(1.72,-1.58,-.54,1.49,.18),
+        (1.99,-1.49,-1.02,1.53,.14),(2.07,-1.32,-1.21,1.54,.06),
+    ], "wing")
+    toy.foil("Rounded tailplane", [
+        (.23,-2.61,-1.79,1.22,.19),(.70,-2.72,-1.99,1.23,.17),
+        (1.25,-2.76,-2.43,1.24,.14),(1.38,-2.69,-2.61,1.24,.06),
+    ], "tail")
+    toy.canopy((-.35,1.70,.48,1.95,2.68))
+    toy.racer_fin()
+    toy.intake(.67,0,1.04,2.03,.60)
+    toy.nozzle(-2.66,0,1.34,.38)
+    toy.gear(-.83,1.03,1.17,.48,width=.39,front_radius=.32,hub_role="trim")
+
+
 def build(toy, kind):
+    if kind == "f16-racer":
+        build_racer(toy)
+        return
     profile = HULLS[kind]
     toy.loft("Painted fuselage", profile, "body", faceted=kind == "f117")
     toy.wing("Main wing", WINGS[kind], .20 if kind != "b2" else .25, "wing",

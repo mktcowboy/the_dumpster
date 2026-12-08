@@ -68,7 +68,7 @@ class CollectionTest(unittest.TestCase):
                                  [f"renders/{slug(it[0])}.webp" for it in items])
                 self.check_page(page)
         data=json.loads((PROJECT/"canvas.json").read_text(encoding="utf-8"))
-        self.assertEqual(data["order"],[f"{b[0]}.dc.html" for b in boards])
+        self.assertEqual(data["order"],[f"{b[0]}.dc.html" for b in boards]+["Racer.dc.html"])
         self.assertEqual(data["order"],list(data["boards"]))
 
     def test_render_set(self):
@@ -80,6 +80,26 @@ class CollectionTest(unittest.TestCase):
             with self.subTest(render=name):
                 data=(renders/f"{name}.webp").read_bytes()
                 self.assertEqual(webp_dimensions(data),(960,720))
+                hashes.add(hashlib.sha256(data).digest())
+        self.assertEqual(len(hashes),len(names))
+
+    def test_racer_alternate(self):
+        names = [slug(v[0]) for v in variants("Main")]
+        self.assertEqual(len(names),12)
+        racer = Page(PROJECT/"Racer.dc.html")
+        self.assertEqual([a["src"] for a in racer.images],
+                         [f"racer-renders/{name}.webp" for name in names])
+        self.check_page(racer)
+        self.assertIn("Main.dc.html",racer.links)
+        self.assertIn("Racer.dc.html",Page(PROJECT/"Main.dc.html").links)
+        renders = PROJECT/"racer-renders"
+        self.assertEqual({p.stem for p in renders.glob("*.webp")},set(names))
+        hashes = set()
+        for name in names:
+            with self.subTest(render=name):
+                data = (renders/f"{name}.webp").read_bytes()
+                self.assertEqual(webp_dimensions(data),(960,720))
+                self.assertNotEqual(data,(PROJECT/"renders"/f"{name}.webp").read_bytes())
                 hashes.add(hashlib.sha256(data).digest())
         self.assertEqual(len(hashes),len(names))
 
