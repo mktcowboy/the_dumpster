@@ -7,12 +7,34 @@ from html import escape
 from pathlib import Path
 
 from catalog import boards, slug
+from f16_studies import STUDIES
 
 PROJECT = Path(__file__).resolve().with_name("project")
 NAV_TITLES = ["F-16", "F-15", "Fast movers", "Research", "Icons", "Private"]
 
 
-def markup(file, title, description, items, *, height, image_dir="renders"):
+def study_card(study):
+    key,name = slug(study.name),escape(study.name)
+    figures = []
+    for label,suffix in (("Three-quarter",""),("Side profile","-side")):
+        image = f"thunderbirds/{key}{suffix}.webp"
+        figures.append(f'''        <figure class="card">
+          <a href="{image}" aria-label="View {name}: {label} full size">
+            <img src="{image}" width="960" height="720" loading="lazy" decoding="async"
+                 alt="{name} Thunderbirds F-16 toy, {label.lower()}">
+          </a>
+          <figcaption>{label}</figcaption>
+        </figure>''')
+    return f'''    <section aria-labelledby="study-{key}">
+      <h2 id="study-{key}">{name}</h2>
+      <p class="subtitle">{escape(study.description)}</p>
+      <div class="study-views">
+{chr(10).join(figures)}
+      </div>
+    </section>'''
+
+
+def markup(file, title, description, items, *, height, image_dir="renders", studies=()):
     cards = []
     for i, item in enumerate(items):
         name = escape(item[0])
@@ -25,13 +47,19 @@ def markup(file, title, description, items, *, height, image_dir="renders"):
       </a>
       <figcaption>{name}</figcaption>
     </figure>''')
+    cards_class, count, unit = "cards", len(items), "studio renders"
+    if studies:
+        cards_class, count, unit = "studies", len(studies), "body styles"
+        cards = [study_card(study) for study in studies]
     nav = []
     for label, (key, *_) in zip(NAV_TITLES, boards):
         current = ' aria-current="page"' if key == file else ""
         nav.append(f'      <a href="{key}.dc.html"{current}>{label}</a>')
-    if file in {"Main", "Racer"}:
+    if file in {"Main", "Racer", "Thunderbirds"}:
         current = ' aria-current="page"' if file == "Racer" else ""
         nav.append(f'      <a href="Racer.dc.html"{current}>F-16 Pocket Racer</a>')
+        current = ' aria-current="page"' if file == "Thunderbirds" else ""
+        nav.append(f'      <a href="Thunderbirds.dc.html"{current}>F-16 Thunderbirds</a>')
     nav.append('      <a href="prototype.html">Prototype</a>')
     return f'''<!doctype html>
 <html lang="en">
@@ -45,14 +73,14 @@ def markup(file, title, description, items, *, height, image_dir="renders"):
 <x-dc>
 <main class="board">
   <header class="masthead">
-    <p class="eyebrow">Toy Hangar · {len(items)} studio renders</p>
+    <p class="eyebrow">Toy Hangar · {count} {unit}</p>
     <h1>{escape(title)}</h1>
     <p class="subtitle">{escape(description)}</p>
     <nav class="board-nav" aria-label="Collection boards">
 {chr(10).join(nav)}
     </nav>
   </header>
-  <div class="cards">
+  <div class="{cards_class}">
 {chr(10).join(cards)}
   </div>
   <footer class="board-footer">3D product concepts, not photographs of manufactured toys.</footer>
@@ -92,6 +120,15 @@ def main():
         "x":4080,"y":0,"w":1280,"h":racer_height,"title":racer_title,"expand":"fill",
     }
     canvas["order"].append("Racer.dc.html")
+    study_title, study_height = "F-16 Thunderbirds", 3300
+    out["Thunderbirds.dc.html"] = markup(
+        "Thunderbirds",study_title,"Five toy body shapes in the same Thunderbirds flight-demo livery.",
+        (),height=study_height,studies=STUDIES,
+    )
+    canvas["boards"]["Thunderbirds.dc.html"] = {
+        "x":4080,"y":1800,"w":1280,"h":study_height,"title":study_title,"expand":"fill",
+    }
+    canvas["order"].append("Thunderbirds.dc.html")
     out["canvas.json"] = json.dumps(canvas,indent=2) + "\n"
     for path, content in out.items():
         file = PROJECT/path

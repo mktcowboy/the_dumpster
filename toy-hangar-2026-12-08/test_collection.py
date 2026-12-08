@@ -9,6 +9,7 @@ from pathlib import Path
 
 from airframes import HULLS, WINGS
 from catalog import boards, slug, variants
+from f16_studies import STUDIES
 
 ROOT = Path(__file__).resolve().parent
 PROJECT = ROOT / "project"
@@ -68,7 +69,7 @@ class CollectionTest(unittest.TestCase):
                                  [f"renders/{slug(it[0])}.webp" for it in items])
                 self.check_page(page)
         data=json.loads((PROJECT/"canvas.json").read_text(encoding="utf-8"))
-        self.assertEqual(data["order"],[f"{b[0]}.dc.html" for b in boards]+["Racer.dc.html"])
+        self.assertEqual(data["order"],[f"{b[0]}.dc.html" for b in boards]+["Racer.dc.html","Thunderbirds.dc.html"])
         self.assertEqual(data["order"],list(data["boards"]))
 
     def test_render_set(self):
@@ -109,6 +110,27 @@ class CollectionTest(unittest.TestCase):
         self.assertIn("renders/pocket-viper-studio.blend",page.links)
         self.assertIn("renders/pocket-viper-appearance-150mm.stl",page.links)
         self.check_page(page)
+
+    def test_thunderbirds_shape_studies(self):
+        names=[slug(s.name) for s in STUDIES]
+        self.assertEqual(len(set(names)),5)
+        aspect_ratios={(s.hull[-1][0]-s.hull[0][0]) /
+                       (max(p[1] for p in s.wing) if s.faceted else s.wing[-1][0])
+                       for s in STUDIES}
+        self.assertEqual(len(aspect_ratios),5)
+        expected=[f"thunderbirds/{key}{suffix}.webp" for key in names for suffix in ("","-side")]
+        board=Page(PROJECT/"Thunderbirds.dc.html")
+        self.assertEqual([a["src"] for a in board.images],expected)
+        self.check_page(board)
+        self.assertIn("Thunderbirds.dc.html",Page(PROJECT/"Main.dc.html").links)
+        actual=list((PROJECT/"thunderbirds").glob("*.webp"))
+        self.assertEqual({p.relative_to(PROJECT).as_posix() for p in actual},set(expected))
+        hashes=set()
+        for path in actual:
+            data=path.read_bytes()
+            self.assertEqual(webp_dimensions(data),(960,720),path)
+            hashes.add(hashlib.sha256(data).digest())
+        self.assertEqual(len(hashes),10)
 
     def test_appearance_buck_dimensions(self):
         data = (PROJECT/"renders/pocket-viper-appearance-150mm.stl").read_bytes()

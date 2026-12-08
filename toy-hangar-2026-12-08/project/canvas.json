@@ -65,6 +65,14 @@
       "h": 1717,
       "title": "F-16 Pocket Racer",
       "expand": "fill"
+    },
+    "Thunderbirds.dc.html": {
+      "x": 4080,
+      "y": 1800,
+      "w": 1280,
+      "h": 3300,
+      "title": "F-16 Thunderbirds",
+      "expand": "fill"
     }
   },
   "order": [
@@ -74,7 +82,8 @@
     "Research.dc.html",
     "Icons.dc.html",
     "Private.dc.html",
-    "Racer.dc.html"
+    "Racer.dc.html",
+    "Thunderbirds.dc.html"
   ],
   "notes": {},
   "designSystems": []
