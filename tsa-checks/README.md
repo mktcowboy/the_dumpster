@@ -70,7 +70,7 @@ The dashboard has a **Holidays** section that compares travel around the major h
 
 - Holidays are located by rule each year: New Year's Day, MLK Day, Presidents Day, Easter (Gregorian computus), Memorial Day, July 4, Labor Day, Columbus / Indigenous Peoples' Day, Thanksgiving, and a combined **Christmas / New Year season** (Dec 18 → Jan 5, anchored on Dec 25).
 - Days are aligned on the holiday (day 0 = the holiday). Windows: ±7 days for most holidays; Thanksgiving = Friday before → Monday after (11 days); Christmas / New Year season = Dec 18 → Jan 5 (19 days).
-- A holiday × year heatmap of window totals, coloured by % vs the same window in 2019 (★ = record window for that holiday, ◐ = partial window, ✕ = not yet in the data).
-- A per-holiday overlay chart (dropdown to pick the holiday; toggle between passengers and "excess vs same-weekday baseline"), plus a detail table: window total, YoY, vs 2019, peak day/date/count, peak vs window average, holiday-day count.
-- Biggest single days on record, and a data-driven spike check: top local peaks in excess over a same-weekday baseline (median of that weekday within ±6 weeks, excluding ±4 days), flagged if they fall outside every holiday window.
+- A holiday × year heatmap of window totals, coloured by YoY % of the window total vs the prior year’s holiday window (★ = record window for that holiday, ◐ = partial window, ✕ = not yet in the data).
+- A per-holiday overlay chart (dropdown to pick the holiday; toggle between passengers and YoY %, where each holiday-aligned day offset is compared with the same offset of the prior year’s holiday), plus a detail table led by YoY columns: window total YoY, peak-day YoY, holiday-day YoY (vs 2019 kept at the right for reference).
+- Biggest single days on record, and a top-days check: each year’s top 15 days by raw passenger count, with rank in year, passengers, YoY % vs the same weekday a year earlier (364-day lag), and the holiday window it falls in (or “no holiday”).
 - Caveats are shown inline: weekday shifts for July 4 / Christmas, 2020–2021 COVID distortion, and partially complete current-year windows.
