@@ -1,6 +1,6 @@
 [![Yes No GIF](https://media1.tenor.com/m/GQBgOkfrMZ8AAAAC/yes-no.gif)](https://tenor.com/view/yes-no-gif-23142380)
 
-*Last updated: December 7, 2026*
+*Last updated: December 8, 2026*
 
 # Project index
 
@@ -37,13 +37,14 @@
 | [Tanakh atlas](research/religion/tanakh-atlas/) | Single-file interactive atlas of the Tanakh and the later Jewish library, with the full JPS 1917 text, themes, people, places, and essays |
 | [Arby's deal deep dive](biz-other/arbys-deal-deep-dive/arby-s-deal-deep-dive.html) | Sourced account of the Arby's acquisition and turnaround, including Roark's 2011 purchase |
 | [Onyx Coffee Lab](biz-other/onyx-coffee-deep-dive/onyx-coffee-deep-dive.html) | Visual deep dive on Onyx Coffee Lab, the Northwest Arkansas roaster ranked the world's best coffee shop in 2026: founders, timeline, cafés, business model, price transparency, and what's next |
-| [Coffee regions atlas](research/coffee-regions/coffee-regions.html) | Single-file interactive atlas of 229 coffee-growing regions in 53 countries, on satellite imagery, with altitude, varieties, processing, harvest season, and USDA production figures |
+| [Coffee regions atlas](research/coffee-regions/coffee-regions.html) | Single-file interactive atlas of 229 coffee-growing regions in 53 countries, on satellite imagery. 216 are drawn as altitude-clipped growing zones, with 110 named producers, altitude, varieties, processing, harvest season, and USDA production figures |
 | [James Beard award graphs](James-Beard/) | Unofficial Obsidian-style graphs of public James Beard Foundation award results: restaurants and chefs, 1991–2025, and books, broadcast, and journalism, 1991–2024 |
-| [US best restaurants](restaurants/us_best_restaurants.html) | Map, charts, and sortable tables of 2,737 restaurants from 126 best-of lists across 103 US cities and metros. Eater, The Infatuation, Michelin, the NYT, Bon Appétit, Esquire, James Beard, 50 Best, and city magazines. Data as of December 7, 2026 |
+| [US best restaurants](restaurants/us_best_restaurants.html) | Chaptered report on where US critics agree: 2,737 restaurants from 126 best-of lists across 103 US cities and metros, with a cover map, consensus picks, city rankings, critic overlap, cuisine, and a searchable explorer. Eater, The Infatuation, Michelin, the NYT, Bon Appétit, Esquire, James Beard, 50 Best, and city magazines. Data as of December 8, 2026 |
 | [Biochar water filtration](research/biochar/) | Staging pack for carbon-based water filtration: an evidence review of biochar and activated carbon, PPP notes, a papers audit, and a cite-first bibliography |
 | [Gas-solvent food ingredients](research/food-ingredients/gas-solvent-food-ingredients.html) | Exhaustive list of food ingredients made with gas solvents such as supercritical CO₂, propane, butane, dimethyl ether, HFC-134a, and nitrous oxide, with regulatory status, residue data, literature, and charts |
 | [Wine Spectator Top 100](research/wine-spectator-top-100/wine-spectator-top-100.html) | Unofficial cellar book of every Wine Spectator Top 100, 1988–2026: 39 lists and 3,900 wines, with scores, release prices, origins, drinking windows, inferred grape or style, and links to each review. List pulled November 26, 2026. Current US retail medians from Google Shopping refresh weekly for the latest list and the Wines of the Year |
 | [Best of 2024–2026](annual_best_of_list_of_lists/) | Combined directory of published best-of lists across 2026 (210 lists, 4,547 ranked titles), 2025 (202 lists, 3,533 titles), and 2024 (199 lists, 3,553 titles) on separate year tabs, each with checked links and a Master list tab merging variant titles by outlet count. Long form: [2026](annual_best_of_list_of_lists/best-of-2026/MASTER.md), [2025](annual_best_of_list_of_lists/best-of-2025/MASTER.md), [2024](annual_best_of_list_of_lists/best-of-2024/MASTER.md) |
+| [TSA checkpoint throughput](tsa-checks/tsa_dashboard.html) | Auto-updating dashboard of daily TSA checkpoint passenger counts from 2019 onward, with moving averages, weekday-aligned year-over-year change, and a year-by-year scorecard. Source: tsa.gov. Data through December 7, 2026 |
 
 ## Reading
 
@@ -61,6 +62,7 @@
 | [CubCrafters tracker](boy-toy-pricer/airplane-pricer/output/cubcrafters.html) | Dedicated CubCrafters for-sale tracker across Carbon Cub SS, FX/EX, XCub, Sport Cub, Top Cub, and NXCub, organized tailwheel-first with OLS market pricing and gear/avionics chips |
 | [Watch for-sale tracker](boy-toy-pricer/watch-pricer/output/report.html) | Patek Philippe Nautilus 5711 and blue or green Aquanaut listings in one HTML report |
 | [Porsche 911 tracker](boy-toy-pricer/911-pricer/report_v2.html) | 6,335 Porsche 911 listings from AutoTempest, one tab per generation from the early 911 to the 992, with Bring a Trailer sold comps and chip filters for trim, body, gearbox, and options |
+| [Toy hangar](toy-hangar-2026-12-08/project/Main.dc.html) | 63 toy aircraft concepts on 6 boards, drawn as flat SVG side views: F-16 and F-15 liveries, other fast movers, a research fleet, icons, and private aircraft |
 
 ## Misc
 
@@ -74,5 +76,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 29 projects and 44 report pages, with 101 additional ticker detail pages accessible through the earnings-straddle screen. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 31 projects and 51 report pages, with 101 additional ticker detail pages accessible through the earnings-straddle screen. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.

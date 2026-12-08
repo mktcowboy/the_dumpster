@@ -557,7 +557,7 @@ def render_html(payload, cdn=False):
 
 
 # ----------------------------------------------------------------------------- optional git push
-DEFAULT_REPO = "/workspace/the_dumpster_tsa/repo"   # clone of github.com/mktcowboy/the_dumpster
+DEFAULT_REPO = "/workspace/the_dumpster_tsa/repo"   # local clone of this repository
 REPO_SUBDIR = "tsa-checks"
 COMMIT_NAME = "Repository Contributor"
 COMMIT_EMAIL = "contributor@example.invalid"

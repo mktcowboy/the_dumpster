@@ -129,7 +129,7 @@
     </div>
     <p class="site-url" id="site-url" hidden><a id="site-url-link"></a><button type="button" id="copy-url">copy</button></p>
     <p class="lede">if I throw a dog a bone, I don't want to know if it tastes good or not</p>
-    <p class="updated">last updated <time id="updated" datetime="2026-12-07">December 7, 2026</time></p>
+    <p class="updated">last updated <time id="updated" datetime="2026-12-08">December 8, 2026</time></p>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -227,7 +227,7 @@ const PAGES = [
     x: [["Restaurant & Chef", "James-Beard/restaurant-chef/"],
         ["Book / media", "James-Beard/book-media/"]] },
   { g: "research", t: "US best restaurants", thumb: "us-best-restaurants", href: "restaurants/us_best_restaurants.html",
-    d: "Map, charts, and sortable tables of 2,737 restaurants from 126 best-of lists across 103 US cities and metros. Eater, The Infatuation, Michelin, the NYT, Bon Appétit, Esquire, James Beard, 50 Best, and city magazines. Data as of December 7, 2026." },
+    d: "Chaptered report on where US critics agree: 2,737 restaurants from 126 best-of lists across 103 US cities and metros, with a cover map, consensus picks, city rankings, critic overlap, cuisine, and a searchable explorer. Eater, The Infatuation, Michelin, the NYT, Bon Appétit, Esquire, James Beard, 50 Best, and city magazines. Data as of December 8, 2026." },
   { g: "research", t: "Biochar water filtration", thumb: "biochar", href: "research/biochar/biochar-activated-carbon-water-report.html",
     d: "Evidence review of biochar and activated carbon for water treatment, with PPP notes and a papers audit.",
     x: [["PPP notes", "research/biochar/water-infrastructure-ppp-notes.html"],
@@ -241,9 +241,11 @@ const PAGES = [
   { g: "research", t: "Wine Spectator Top 100", thumb: "wine-spectator", href: "research/wine-spectator-top-100/wine-spectator-top-100.html",
     d: "Unofficial cellar book of every Wine Spectator Top 100, 1988–2026: 39 lists and 3,900 wines, with scores, release prices, origins, drinking windows, inferred grape or style, and links to each review. List pulled November 26, 2026. Current US retail medians from Google Shopping refresh weekly for the latest list and the Wines of the Year." },
   { g: "research", t: "Coffee regions atlas", thumb: "coffee-regions", href: "research/coffee-regions/coffee-regions.html",
-    d: "Single-file interactive atlas of 229 coffee-growing regions in 53 countries, on satellite imagery, with altitude, varieties, processing, harvest season, and USDA production figures." },
+    d: "Single-file interactive atlas of 229 coffee-growing regions in 53 countries, on satellite imagery. 216 are drawn as altitude-clipped growing zones, with 110 named producers, altitude, varieties, processing, harvest season, and USDA production figures." },
   { g: "research", t: "Best of 2024–2026", thumb: "best-of", href: "annual_best_of_list_of_lists/",
     d: "Combined directory of published best-of lists across 2026 (210 lists, 4,547 ranked titles), 2025 (202 lists, 3,533 titles), and 2024 (199 lists, 3,553 titles) on separate year tabs, each with checked links and a Master list tab merging variant titles by outlet count." },
+  { g: "research", t: "TSA checkpoint throughput", thumb: "tsa-checks", href: "tsa-checks/tsa_dashboard.html",
+    d: "Auto-updating dashboard of daily TSA checkpoint passenger counts from 2019 onward, with moving averages, weekday-aligned year-over-year change, and a year-by-year scorecard. Source: tsa.gov. Data through December 7, 2026." },
 
   // Boy toys
   { g: "toys", t: "Car search tracker", thumb: "cars", href: "boy-toy-pricer/Car-pricer.html",
@@ -257,6 +259,13 @@ const PAGES = [
   { g: "toys", t: "Porsche 911 tracker", thumb: "porsche-911-v2", href: "boy-toy-pricer/911-pricer/report_v2.html",
     d: "6,335 Porsche 911 listings by generation, from the early 911 to the 992, with Bring a Trailer sold comps and filters for trim, body, gearbox, and options.",
     note: "Saved listings work here; live refresh needs the local server." },
+  { g: "toys", t: "Toy hangar", thumb: "toy-hangar", href: "toy-hangar-2026-12-08/project/Main.dc.html",
+    d: "63 toy aircraft concepts on 6 boards, drawn as flat SVG side views: F-16 and F-15 liveries, other fast movers, a research fleet, icons, and private aircraft.",
+    x: [["F-15 Big Bird", "toy-hangar-2026-12-08/project/F15.dc.html"],
+        ["More Fast Movers", "toy-hangar-2026-12-08/project/Fighters.dc.html"],
+        ["Research Fleet", "toy-hangar-2026-12-08/project/Research.dc.html"],
+        ["The Icons", "toy-hangar-2026-12-08/project/Icons.dc.html"],
+        ["Private Ramp", "toy-hangar-2026-12-08/project/Private.dc.html"]] },
 ];
 
 const $ = s => document.querySelector(s);
