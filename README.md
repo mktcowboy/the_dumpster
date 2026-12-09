@@ -1,6 +1,6 @@
 [![Yes No GIF](https://media1.tenor.com/m/GQBgOkfrMZ8AAAAC/yes-no.gif)](https://tenor.com/view/yes-no-gif-23142380)
 
-*Last updated: December 8, 2026*
+*Last updated: December 9, 2026*
 
 # Project index
 
@@ -20,6 +20,7 @@
 | [SPDR sector ETFs](markets/size-style/sectors.html) | Companion chart of the 11 Select Sector SPDRs, daily and dividend-adjusted, with period returns. Yahoo Finance, refreshed weekdays after market close |
 | [Drawdown check](markets/drawdown-check/drawdown.html) | Current and max drawdown from all-time highs, plus live 30-day ATM and 25-delta implied volatility and official vol-index history, with a local HTML chart and a Yahoo Finance proxy Worker |
 | [Futures curves](markets/futures-curves/futures-curves.html) | Term structure for 41 futures markets in eight groups, with forward curves, front-month history, and annualized roll yield. Yahoo Finance, refreshed weekdays after market close |
+| [After-tax take-home by state](markets/after-tax-takehome/) | Interactive US map and deep dive on 2026 after-tax take-home for a W-2 earner in all 50 states and DC: federal income tax, FICA, state and local income tax, payroll programs, property tax, and sales tax |
 
 ## Real estate
 
@@ -75,5 +76,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 30 projects and 50 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 31 projects and 51 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.
