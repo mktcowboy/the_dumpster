@@ -1,0 +1,52 @@
+abbr,state,wage_income_tax,brackets_single (taxable income from:rate),brackets_mfj,std_deduction_single,std_deduction_mfj,exemption_single,exemption_mfj,personal_credit_single,personal_credit_mfj,property_tax_effective_rate_pct,sales_tax_combined_pct,local_income_tax_state_avg_pct,largest_city,largest_city_local_rate_pct,payroll_programs_employee,note
+AL,Alabama,true,0:2% | 500:4% | 3000:5%,0:2% | 1000:4% | 6000:5%,3000,8500,1500,3000,,,0.37,9.46,0.07,Birmingham,1,,Lets you deduct federal income tax paid from state taxable income (modeled).
+AK,Alaska,false,,,,,,,,,0.94,1.82,0,,,UI 0.5% to $51700,No income or state sales tax; local sales taxes average 1.82%. Employees pay 0.5% unemployment insurance.
+AZ,Arizona,true,0:2.5%,0:2.5%,8350,16700,,,,,0.48,8.52,0,,,,
+AR,Arkansas,true,0:2% | 4600:3.9%,0:2% | 4600:3.9%,2470,4940,,,29,58,0.56,9.46,0,,,,
+CA,California,true,0:1% | 11079:2% | 26264:4% | 41452:6% | 57542:8% | 72724:9.3% | 371479:10.3% | 445771:11.3% | 742953:12.3% | 1000000:13.3%,0:1% | 22158:2% | 52528:4% | 82904:6% | 115084:8% | 145448:9.3% | 742958:10.3% | 891542:11.3% | 1000000:12.3% | 1485906:13.3%,5540,11080,,,153,306,0.7,8.99,0,,,SDI 1.3%,SDI is 1.3% of all wages with no cap. The 13.3% top rate includes the 1% mental health surcharge over $1M.
+CO,Colorado,true,0:4.4%,0:4.4%,16100,32200,,,,,0.5,7.89,0,Denver,0,FAMLI 0.44% to $184500,FAMLI premium 0.88% split with the employer. Denver's occupational privilege tax is in Largest city mode.
+CT,Connecticut,true,0:2% | 10000:4.5% | 50000:5.5% | 100000:6% | 200000:6.5% | 250000:6.9% | 500000:6.99%,0:2% | 20000:4.5% | 100000:5.5% | 200000:6% | 400000:6.5% | 500000:6.9% | 1000000:6.99%,,,15000,24000,,,1.54,6.35,0,,,PFML 0.5% to $184500,Personal exemption phases out by $45k (single). Tax-benefit recapture at higher incomes is approximated.
+DE,Delaware,true,0:0% | 2000:2.2% | 5000:3.9% | 10000:4.8% | 20000:5.2% | 25000:5.55% | 60000:6.6%,0:0% | 2000:2.2% | 5000:3.9% | 10000:4.8% | 20000:5.2% | 25000:5.55% | 60000:6.6%,3250,6500,,,110,220,0.54,0,0,Wilmington,1.25,PFML 0.4% to $184500,No sales tax. Wilmington's 1.25% wage tax is in Largest city mode.
+DC,District of Columbia,true,0:4% | 10000:6% | 40000:6.5% | 60000:8.5% | 250000:9.25% | 500000:9.75% | 1000000:10.75%,0:4% | 10000:6% | 40000:6.5% | 60000:8.5% | 250000:9.25% | 500000:9.75% | 1000000:10.75%,16100,32200,,,,,0.6,6,0,,,,Taxes like a state; top rate 10.75% over $1M.
+FL,Florida,false,,,,,,,,,0.78,6.98,0,,,,No income tax.
+GA,Georgia,true,0:5.19%,0:5.19%,12000,24000,,,,,0.79,7.49,0,,,,
+HI,Hawaii,true,0:1.4% | 9600:3.2% | 14400:5.5% | 19200:6.4% | 24000:6.8% | 36000:7.2% | 48000:7.6% | 125000:7.9% | 175000:8.25% | 225000:9% | 275000:10% | 325000:11%,0:1.4% | 19200:3.2% | 28800:5.5% | 38400:6.4% | 48000:6.8% | 72000:7.2% | 96000:7.6% | 250000:7.9% | 350000:8.25% | 450000:9% | 550000:10% | 650000:11%,4400,8800,1144,2288,,,0.29,4.5,0,,,TDI 0.5% to $78000,Lowest property tax rate in the country. Hawaii TDI is capped at $7.50 a week.
+ID,Idaho,true,0:0% | 4811:5.3%,0:0% | 9622:5.3%,16100,32200,,,,,0.5,6.03,0,,,,
+IL,Illinois,true,0:4.95%,0:4.95%,,,2925,5850,,,1.88,8.96,0,,,,Highest effective property tax rate (tied with NJ) and a flat 4.95% income tax.
+IN,Indiana,true,0:2.95%,0:2.95%,,,1000,2000,,,0.76,7,0.35,Indianapolis,2.02,,
+IA,Iowa,true,0:3.8%,0:3.8%,16100,32200,,,40,80,1.33,6.94,0.08,,,,
+KS,Kansas,true,0:5.2% | 23000:5.58%,0:5.2% | 46000:5.58%,3605,8240,9160,18320,,,1.21,8.69,0,,,,
+KY,Kentucky,true,0:3.5%,0:3.5%,3360,6720,,,,,0.74,6,0.93,Louisville,2.2,,
+LA,Louisiana,true,0:3%,0:3%,12875,25750,,,,,0.55,10.11,0,,,,Highest combined sales tax rate (10.11%); flat 3% income tax since 2025.
+ME,Maine,true,0:5.8% | 27399:6.75% | 64849:7.15%,0:5.8% | 54849:6.75% | 129749:7.15%,8350,16700,5300,10600,,,0.98,5.5,0,,,PFML 0.5% to $184500,
+MD,Maryland,true,0:2% | 1000:3% | 2000:4% | 3000:4.75% | 100000:5% | 125000:5.25% | 150000:5.5% | 250000:5.75% | 500000:6.25% | 1000000:6.5%,0:2% | 1000:3% | 2000:4% | 3000:4.75% | 150000:5% | 175000:5.25% | 225000:5.5% | 300000:5.75% | 600000:6.25% | 1200000:6.5%,3350,6700,3200,6400,,,0.92,6,2.4,Baltimore City,3.2,,County income taxes average 2.4% of AGI; Baltimore City is 3.2%. New 6.25% and 6.5% brackets since 2025.
+MA,Massachusetts,true,0:5% | 1083150:9%,0:5% | 1083150:9%,,,4400,8800,,,1,6.25,0,,,PFML 0.46% to $184500,"4% surtax on income over $1,083,150 (9% top rate). PFML 0.46%."
+MI,Michigan,true,0:4.25%,0:4.25%,,,5900,11800,,,1.19,6,0.16,Detroit,2.4,,
+MN,Minnesota,true,0:5.35% | 33310:6.8% | 109430:7.85% | 203150:9.85%,0:5.35% | 48700:6.8% | 193480:7.85% | 337930:9.85%,15300,30600,,,,,1,8.14,0,,,PFML 0.44% to $184500,"Paid leave premiums started January 2026 (0.88%, employee up to half)."
+MS,Mississippi,true,0:0% | 10000:4%,0:0% | 10000:4%,2300,4600,6000,12000,,,0.58,7.06,0,,,,Rate falls to 4% in 2026 and is scheduled down to 3% by 2030.
+MO,Missouri,true,0:0% | 1348:2% | 2696:2.5% | 4044:3% | 5392:3.5% | 6740:4% | 8088:4.5% | 9436:4.7%,0:0% | 1348:2% | 2696:2.5% | 4044:3% | 5392:3.5% | 6740:4% | 8088:4.5% | 9436:4.7%,16100,32200,,,,,0.89,8.44,0.18,Kansas City,1,,Allows a partial federal tax deduction at lower incomes (not modeled).
+MT,Montana,true,0:4.7% | 47500:5.65%,0:4.7% | 95000:5.65%,16100,32200,,,,,0.61,0,0,,,,No sales tax. Top rate cut to 5.65% in 2026.
+NE,Nebraska,true,0:2.46% | 4130:3.51% | 24760:4.55%,0:2.46% | 8250:3.51% | 49530:4.55%,8850,17700,,,176,352,1.44,6.98,0,,,,
+NV,Nevada,false,,,,,,,,,0.5,8.24,0,,,,No income tax.
+NH,New Hampshire,false,,,,,,,,,1.5,0,0,,,,No wage income tax; the interest and dividends tax was repealed starting 2025. High property tax.
+NJ,New Jersey,true,0:1.4% | 20000:1.75% | 35000:3.5% | 40000:5.53% | 75000:6.37% | 500000:8.97% | 1000000:10.75%,0:1.4% | 20000:1.75% | 50000:2.45% | 70000:3.5% | 80000:5.53% | 150000:6.37% | 500000:8.97% | 1000000:10.75%,,,1000,2000,,,1.88,6.6,0,,,TDI+FLI 0.42% to $171100; UI/WF 0.425% to $44800,"Ties IL for the highest property tax rate. Employees also pay TDI, FLI and unemployment contributions."
+NM,New Mexico,true,0:1.5% | 5500:3.2% | 16500:4.3% | 33500:4.7% | 66500:4.9% | 210000:5.9%,0:1.5% | 8000:3.2% | 25000:4.3% | 50000:4.7% | 100000:4.9% | 315000:5.9%,16100,32200,,,,,0.63,7.67,0,,,,
+NY,New York,true,0:3.9% | 8500:4.4% | 11700:5.15% | 13900:5.4% | 80650:5.9% | 215400:6.85% | 1077550:9.65% | 5000000:10.3% | 25000000:10.9%,0:3.9% | 17150:4.4% | 23600:5.15% | 27900:5.4% | 161550:5.9% | 323200:6.85% | 2155350:9.65% | 5000000:10.3% | 25000000:10.9%,8000,16050,,,,,1.3,8.54,1.6,New York City,0,,"Benefit recapture above $107,650 AGI is modeled. New York City residents add 3.078%–3.876% (Largest city mode)."
+NC,North Carolina,true,0:3.99%,0:3.99%,12750,25500,,,,,0.66,7,0,,,,"Flat rate reaches 3.99% in 2026, the final scheduled step."
+ND,North Dakota,true,0:0% | 48475:1.95% | 244825:2.5%,0:0% | 80975:1.95% | 298075:2.5%,16100,32200,,,,,0.92,7.09,0,,,,
+OH,Ohio,true,0:0% | 26050:2.75%,0:0% | 26050:2.75%,,,2400,4800,,,1.36,7.29,1.2,Columbus,2.5,,"Flat 2.75% above $26,050 from 2026. Most cities levy 1%–2.5% municipal income tax."
+OK,Oklahoma,true,0:0% | 3750:2.5% | 4900:3.5% | 7200:4.5%,0:0% | 7500:2.5% | 9800:3.5% | 14400:4.5%,6350,12700,1000,2000,,,0.79,9.06,0,,,,Brackets collapsed to three with a 4.5% top rate in 2026.
+OR,Oregon,true,0:4.75% | 4550:6.75% | 11400:8.75% | 125000:9.9%,0:4.75% | 9100:6.75% | 22800:8.75% | 250000:9.9%,2910,5820,,,256,512,0.81,0,0.18,Portland,0,Paid Leave 0.6% to $184500; Transit 0.1%,No sales tax. Deducts federal tax up to a cap; statewide 0.1% transit tax; Portland-area taxes on high earners.
+PA,Pennsylvania,true,0:3.07%,0:3.07%,,,,,,,1.26,6.34,0.99,Philadelphia,3.74,UC 0.07%,Flat 3.07% with no deduction. Most localities levy a 1% earned income tax; Philadelphia is 3.74%.
+RI,Rhode Island,true,0:3.75% | 82050:4.75% | 186450:5.99%,0:3.75% | 82050:4.75% | 186450:5.99%,11200,22400,5250,10500,,,1.12,7,0,,,TDI 1.1% to $100000,"TDI is 1.1% of the first $100,000 of wages."
+SC,South Carolina,true,0:0% | 3640:3% | 18230:6%,0:0% | 3640:3% | 18230:6%,8350,16700,,,,,0.49,7.49,0,,,,"Top rate cut to 6% through June 2026, then scheduled back to 6.2%."
+SD,South Dakota,false,,,,,,,,,1,6.11,0,,,,No income tax.
+TN,Tennessee,false,,,,,,,,,0.52,9.61,0,,,,No wage income tax; the Hall tax on interest and dividends ended in 2021. Highest combined sales tax after LA.
+TX,Texas,false,,,,,,,,,1.4,8.2,0,,,,"No income tax, but the seventh-highest property tax rate."
+UT,Utah,true,0:4.5%,0:4.5%,,,,,,,0.48,7.42,0,,,,Taxpayer credit phases out quickly with income.
+VT,Vermont,true,0:3.35% | 49400:6.6% | 119700:7.6% | 249700:8.75%,0:3.35% | 82500:6.6% | 199450:7.6% | 304000:8.75%,7650,15300,5300,10600,,,1.51,6.39,0,,,,
+VA,Virginia,true,0:2% | 3000:3% | 5000:5% | 17000:5.75%,0:2% | 3000:3% | 5000:5% | 17000:5.75%,8750,17500,930,1860,,,0.78,5.77,0,,,,
+WA,Washington,false,,,,,,,,,0.75,9.51,0,,,PFML 0.807% to $184500; WA Cares 0.58%,"No wage income tax, but 7% capital gains tax (9% over $1M) on gains above $278,000, plus PFML and WA Cares payroll premiums."
+WV,West Virginia,true,0:2.22% | 10000:2.96% | 25000:3.33% | 40000:4.44% | 60000:4.82%,0:2.22% | 10000:2.96% | 25000:3.33% | 40000:4.44% | 60000:4.82%,,,2000,4000,,,0.51,6.59,0,,,,
+WI,Wisconsin,true,0:3.5% | 15110:4.4% | 51950:5.3% | 332720:7.65%,0:3.5% | 20150:4.4% | 69260:5.3% | 443630:7.65%,13960,25840,700,1400,,,1.32,5.72,0,,,,The standard deduction phases out with income.
+WY,Wyoming,false,,,,,,,,,0.53,5.56,0,,,,No income tax and low property and sales taxes.

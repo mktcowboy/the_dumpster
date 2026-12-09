@@ -1,0 +1,2676 @@
+{
+  "title": "After-tax take-home by state, 2026",
+  "data_year": {
+    "federal": 2026,
+    "state_income_tax": 2026,
+    "sales_tax": 2026,
+    "payroll_programs": 2026,
+    "property_tax": "ACS 2024 (Tax Foundation 2026 edition)",
+    "local_income_tax_state_avg": 2023
+  },
+  "page": "https://cursor.com/canvas/store-0e32c3b6-ee27-4164-a689-accc8de802c3/980f2eab-d0d1-437f-8ba0-8b54321ca512",
+  "federal": {
+    "brackets_single": [
+      {
+        "from": 0,
+        "rate_pct": 10
+      },
+      {
+        "from": 12400,
+        "rate_pct": 12
+      },
+      {
+        "from": 50400,
+        "rate_pct": 22
+      },
+      {
+        "from": 105700,
+        "rate_pct": 24
+      },
+      {
+        "from": 201775,
+        "rate_pct": 32
+      },
+      {
+        "from": 256225,
+        "rate_pct": 35
+      },
+      {
+        "from": 640600,
+        "rate_pct": 37
+      }
+    ],
+    "brackets_mfj": [
+      {
+        "from": 0,
+        "rate_pct": 10
+      },
+      {
+        "from": 24800,
+        "rate_pct": 12
+      },
+      {
+        "from": 100800,
+        "rate_pct": 22
+      },
+      {
+        "from": 211400,
+        "rate_pct": 24
+      },
+      {
+        "from": 403550,
+        "rate_pct": 32
+      },
+      {
+        "from": 512450,
+        "rate_pct": 35
+      },
+      {
+        "from": 768700,
+        "rate_pct": 37
+      }
+    ],
+    "standard_deduction": {
+      "single": 16100,
+      "mfj": 32200
+    },
+    "social_security_employee_pct": 6.2,
+    "social_security_wage_base": 184500,
+    "medicare_employee_pct": 1.45,
+    "additional_medicare_pct": 0.9,
+    "additional_medicare_threshold": {
+      "single": 200000,
+      "mfj": 250000
+    }
+  },
+  "no_wage_income_tax_states": [
+    "AK",
+    "FL",
+    "NV",
+    "NH",
+    "SD",
+    "TN",
+    "TX",
+    "WA",
+    "WY"
+  ],
+  "defaults": {
+    "gross_wage_income": 100000,
+    "filing_status": "single",
+    "housing": "own",
+    "home_value": 350000,
+    "taxable_spending_share_pct": 35,
+    "local_income_tax": "state average"
+  },
+  "special_rules_modeled": {
+    "AL": "Federal income tax deductible from state taxable income; standard deduction phases down with AGI (floor $2,500 single / $5,000 MFJ).",
+    "CT": "Personal exemption phase-out and 2%/benefit recapture approximated.",
+    "IL": "Personal exemption disallowed above $250k single / $500k MFJ.",
+    "MD": "Personal exemption reduced at higher incomes.",
+    "NY": "Benefit recapture above $107,650 approximated; NYC resident tax in largest-city mode (3.078%-3.876%).",
+    "OH": "Exemption tiers by income; none above $500k MAGI.",
+    "OR": "Federal tax subtraction up to $8,500, phased out; Portland-area taxes in largest-city mode.",
+    "UT": "Taxpayer credit = 6% of federal standard deduction, phased out above threshold.",
+    "WI": "Sliding-scale standard deduction (2026 thresholds estimated from 2025).",
+    "NJ": "Employee TDI+FLI and UI/workforce contributions included as payroll programs."
+  },
+  "sources": [
+    {
+      "id": "TF-INC",
+      "title": "State Individual Income Tax Rates and Brackets, 2026",
+      "publisher": "Tax Foundation",
+      "date": "Feb 17, 2026",
+      "url": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+      "used_for": "State brackets, standard deductions, personal exemptions and credits (as of Jan 1 / Feb 11, 2026); local income tax state-average effective rates (2023 IRS/Census/BEA data in footnote a)"
+    },
+    {
+      "id": "TF-SALES",
+      "title": "State and Local Sales Tax Rates, 2026",
+      "publisher": "Tax Foundation",
+      "date": "Jan 20, 2026",
+      "url": "https://taxfoundation.org/data/all/state/sales-tax-rates/",
+      "used_for": "Combined state + population-weighted average local sales tax rate"
+    },
+    {
+      "id": "TF-PROP",
+      "title": "Property Taxes by State and County",
+      "publisher": "Tax Foundation (US Census Bureau ACS 2024, B25082/B25090)",
+      "date": "2026 edition",
+      "url": "https://taxfoundation.org/data/all/state/property-taxes-by-state-county/",
+      "used_for": "Effective property tax rate on owner-occupied housing, 2024"
+    },
+    {
+      "id": "TF-LOCAL",
+      "title": "Local Income Taxes: A Primer",
+      "publisher": "Tax Foundation",
+      "date": "Feb 23, 2023",
+      "url": "https://taxfoundation.org/research/all/state/local-income-taxes-2023/",
+      "used_for": "Local income tax rates in each state's largest taxing jurisdiction"
+    },
+    {
+      "id": "IRS",
+      "title": "IRS releases tax inflation adjustments for tax year 2026",
+      "publisher": "IRS (Rev. Proc. 2025-32)",
+      "date": "Oct 2025",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "used_for": "Federal 2026 brackets and standard deduction ($16,100 single / $32,200 joint)"
+    },
+    {
+      "id": "SSA",
+      "title": "Contribution and benefit base",
+      "publisher": "Social Security Administration",
+      "url": "https://www.ssa.gov/oact/cola/cbb.html",
+      "used_for": "Social Security wage base $184,500 (2026); 6.2% employee rate; Medicare 1.45% + 0.9% additional"
+    },
+    {
+      "id": "PFML",
+      "title": "State of the States: paid family and medical leave, Q1 2026",
+      "publisher": "Sun Life / FullscopeRMS",
+      "date": "Q1 2026",
+      "url": "https://www.fullscoperms.com/content/dam/sunlife/regional/usa/documents/state-of-the-states-pfml-q1-2026.final.pdf",
+      "used_for": "2026 employee contribution rates and wage caps for state disability/PFML programs"
+    },
+    {
+      "id": "WA-PFML",
+      "title": "Estimate your Paid Leave payments",
+      "publisher": "Washington Employment Security Department",
+      "url": "https://paidleave.wa.gov/estimate-your-paid-leave-payments/",
+      "used_for": "WA PFML 1.13% premium, employee share 71.43%, SS cap"
+    },
+    {
+      "id": "NY-PFL",
+      "title": "Paid Family Leave cost",
+      "publisher": "New York State",
+      "url": "https://paidfamilyleave.ny.gov/cost",
+      "used_for": "NY PFL 0.432%, max $411.91 (2026)"
+    },
+    {
+      "id": "CA-SDI",
+      "title": "Payroll tax rates and withholding",
+      "publisher": "California EDD",
+      "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "used_for": "CA SDI 1.3%, no wage cap (2026)"
+    }
+  ],
+  "states": [
+    {
+      "abbr": "AL",
+      "name": "Alabama",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 500,
+          "rate_pct": 4
+        },
+        {
+          "from": 3000,
+          "rate_pct": 5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 1000,
+          "rate_pct": 4
+        },
+        {
+          "from": 6000,
+          "rate_pct": 5
+        }
+      ],
+      "standard_deduction": {
+        "single": 3000,
+        "mfj": 8500
+      },
+      "personal_exemption": {
+        "single": 1500,
+        "mfj": 3000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.37,
+      "sales_tax_combined_rate_pct": 9.46,
+      "local_income_tax_state_avg_pct_of_agi": 0.07,
+      "local_income_tax_largest_city": {
+        "city": "Birmingham",
+        "rate_pct": 1,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": "Lets you deduct federal income tax paid from state taxable income (modeled)."
+    },
+    {
+      "abbr": "AK",
+      "name": "Alaska",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.94,
+      "sales_tax_combined_rate_pct": 1.82,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "UI",
+          "employee_rate_pct": 0.5,
+          "wage_cap": 51700
+        }
+      ],
+      "note": "No income or state sales tax; local sales taxes average 1.82%. Employees pay 0.5% unemployment insurance."
+    },
+    {
+      "abbr": "AZ",
+      "name": "Arizona",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2.5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2.5
+        }
+      ],
+      "standard_deduction": {
+        "single": 8350,
+        "mfj": 16700
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.48,
+      "sales_tax_combined_rate_pct": 8.52,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "AR",
+      "name": "Arkansas",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 4600,
+          "rate_pct": 3.9
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 4600,
+          "rate_pct": 3.9
+        }
+      ],
+      "standard_deduction": {
+        "single": 2470,
+        "mfj": 4940
+      },
+      "personal_exemption": null,
+      "personal_credit": {
+        "single": 29,
+        "mfj": 58,
+        "only_if_income_at_most": null
+      },
+      "property_tax_effective_rate_pct": 0.56,
+      "sales_tax_combined_rate_pct": 9.46,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "CA",
+      "name": "California",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 1
+        },
+        {
+          "from": 11079,
+          "rate_pct": 2
+        },
+        {
+          "from": 26264,
+          "rate_pct": 4
+        },
+        {
+          "from": 41452,
+          "rate_pct": 6
+        },
+        {
+          "from": 57542,
+          "rate_pct": 8
+        },
+        {
+          "from": 72724,
+          "rate_pct": 9.3
+        },
+        {
+          "from": 371479,
+          "rate_pct": 10.3
+        },
+        {
+          "from": 445771,
+          "rate_pct": 11.3
+        },
+        {
+          "from": 742953,
+          "rate_pct": 12.3
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 13.3
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 1
+        },
+        {
+          "from": 22158,
+          "rate_pct": 2
+        },
+        {
+          "from": 52528,
+          "rate_pct": 4
+        },
+        {
+          "from": 82904,
+          "rate_pct": 6
+        },
+        {
+          "from": 115084,
+          "rate_pct": 8
+        },
+        {
+          "from": 145448,
+          "rate_pct": 9.3
+        },
+        {
+          "from": 742958,
+          "rate_pct": 10.3
+        },
+        {
+          "from": 891542,
+          "rate_pct": 11.3
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 12.3
+        },
+        {
+          "from": 1485906,
+          "rate_pct": 13.3
+        }
+      ],
+      "standard_deduction": {
+        "single": 5540,
+        "mfj": 11080
+      },
+      "personal_exemption": null,
+      "personal_credit": {
+        "single": 153,
+        "mfj": 306,
+        "only_if_income_at_most": null
+      },
+      "property_tax_effective_rate_pct": 0.7,
+      "sales_tax_combined_rate_pct": 8.99,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "SDI",
+          "employee_rate_pct": 1.3,
+          "wage_cap": null
+        }
+      ],
+      "note": "SDI is 1.3% of all wages with no cap. The 13.3% top rate includes the 1% mental health surcharge over $1M."
+    },
+    {
+      "abbr": "CO",
+      "name": "Colorado",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4.4
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4.4
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.5,
+      "sales_tax_combined_rate_pct": 7.89,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": {
+        "city": "Denver",
+        "rate_pct": 0,
+        "flat_annual": 69
+      },
+      "employee_payroll_programs": [
+        {
+          "program": "FAMLI",
+          "employee_rate_pct": 0.44,
+          "wage_cap": 184500
+        }
+      ],
+      "note": "FAMLI premium 0.88% split with the employer. Denver's occupational privilege tax is in Largest city mode."
+    },
+    {
+      "abbr": "CT",
+      "name": "Connecticut",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 10000,
+          "rate_pct": 4.5
+        },
+        {
+          "from": 50000,
+          "rate_pct": 5.5
+        },
+        {
+          "from": 100000,
+          "rate_pct": 6
+        },
+        {
+          "from": 200000,
+          "rate_pct": 6.5
+        },
+        {
+          "from": 250000,
+          "rate_pct": 6.9
+        },
+        {
+          "from": 500000,
+          "rate_pct": 6.99
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 20000,
+          "rate_pct": 4.5
+        },
+        {
+          "from": 100000,
+          "rate_pct": 5.5
+        },
+        {
+          "from": 200000,
+          "rate_pct": 6
+        },
+        {
+          "from": 400000,
+          "rate_pct": 6.5
+        },
+        {
+          "from": 500000,
+          "rate_pct": 6.9
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 6.99
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 15000,
+        "mfj": 24000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.54,
+      "sales_tax_combined_rate_pct": 6.35,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "PFML",
+          "employee_rate_pct": 0.5,
+          "wage_cap": 184500
+        }
+      ],
+      "note": "Personal exemption phases out by $45k (single). Tax-benefit recapture at higher incomes is approximated."
+    },
+    {
+      "abbr": "DE",
+      "name": "Delaware",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 2000,
+          "rate_pct": 2.2
+        },
+        {
+          "from": 5000,
+          "rate_pct": 3.9
+        },
+        {
+          "from": 10000,
+          "rate_pct": 4.8
+        },
+        {
+          "from": 20000,
+          "rate_pct": 5.2
+        },
+        {
+          "from": 25000,
+          "rate_pct": 5.55
+        },
+        {
+          "from": 60000,
+          "rate_pct": 6.6
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 2000,
+          "rate_pct": 2.2
+        },
+        {
+          "from": 5000,
+          "rate_pct": 3.9
+        },
+        {
+          "from": 10000,
+          "rate_pct": 4.8
+        },
+        {
+          "from": 20000,
+          "rate_pct": 5.2
+        },
+        {
+          "from": 25000,
+          "rate_pct": 5.55
+        },
+        {
+          "from": 60000,
+          "rate_pct": 6.6
+        }
+      ],
+      "standard_deduction": {
+        "single": 3250,
+        "mfj": 6500
+      },
+      "personal_exemption": null,
+      "personal_credit": {
+        "single": 110,
+        "mfj": 220,
+        "only_if_income_at_most": null
+      },
+      "property_tax_effective_rate_pct": 0.54,
+      "sales_tax_combined_rate_pct": 0,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": {
+        "city": "Wilmington",
+        "rate_pct": 1.25,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [
+        {
+          "program": "PFML",
+          "employee_rate_pct": 0.4,
+          "wage_cap": 184500
+        }
+      ],
+      "note": "No sales tax. Wilmington's 1.25% wage tax is in Largest city mode."
+    },
+    {
+      "abbr": "DC",
+      "name": "District of Columbia",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4
+        },
+        {
+          "from": 10000,
+          "rate_pct": 6
+        },
+        {
+          "from": 40000,
+          "rate_pct": 6.5
+        },
+        {
+          "from": 60000,
+          "rate_pct": 8.5
+        },
+        {
+          "from": 250000,
+          "rate_pct": 9.25
+        },
+        {
+          "from": 500000,
+          "rate_pct": 9.75
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 10.75
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4
+        },
+        {
+          "from": 10000,
+          "rate_pct": 6
+        },
+        {
+          "from": 40000,
+          "rate_pct": 6.5
+        },
+        {
+          "from": 60000,
+          "rate_pct": 8.5
+        },
+        {
+          "from": 250000,
+          "rate_pct": 9.25
+        },
+        {
+          "from": 500000,
+          "rate_pct": 9.75
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 10.75
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.6,
+      "sales_tax_combined_rate_pct": 6,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Taxes like a state; top rate 10.75% over $1M."
+    },
+    {
+      "abbr": "FL",
+      "name": "Florida",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.78,
+      "sales_tax_combined_rate_pct": 6.98,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No income tax."
+    },
+    {
+      "abbr": "GA",
+      "name": "Georgia",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 5.19
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 5.19
+        }
+      ],
+      "standard_deduction": {
+        "single": 12000,
+        "mfj": 24000
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.79,
+      "sales_tax_combined_rate_pct": 7.49,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "HI",
+      "name": "Hawaii",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 1.4
+        },
+        {
+          "from": 9600,
+          "rate_pct": 3.2
+        },
+        {
+          "from": 14400,
+          "rate_pct": 5.5
+        },
+        {
+          "from": 19200,
+          "rate_pct": 6.4
+        },
+        {
+          "from": 24000,
+          "rate_pct": 6.8
+        },
+        {
+          "from": 36000,
+          "rate_pct": 7.2
+        },
+        {
+          "from": 48000,
+          "rate_pct": 7.6
+        },
+        {
+          "from": 125000,
+          "rate_pct": 7.9
+        },
+        {
+          "from": 175000,
+          "rate_pct": 8.25
+        },
+        {
+          "from": 225000,
+          "rate_pct": 9
+        },
+        {
+          "from": 275000,
+          "rate_pct": 10
+        },
+        {
+          "from": 325000,
+          "rate_pct": 11
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 1.4
+        },
+        {
+          "from": 19200,
+          "rate_pct": 3.2
+        },
+        {
+          "from": 28800,
+          "rate_pct": 5.5
+        },
+        {
+          "from": 38400,
+          "rate_pct": 6.4
+        },
+        {
+          "from": 48000,
+          "rate_pct": 6.8
+        },
+        {
+          "from": 72000,
+          "rate_pct": 7.2
+        },
+        {
+          "from": 96000,
+          "rate_pct": 7.6
+        },
+        {
+          "from": 250000,
+          "rate_pct": 7.9
+        },
+        {
+          "from": 350000,
+          "rate_pct": 8.25
+        },
+        {
+          "from": 450000,
+          "rate_pct": 9
+        },
+        {
+          "from": 550000,
+          "rate_pct": 10
+        },
+        {
+          "from": 650000,
+          "rate_pct": 11
+        }
+      ],
+      "standard_deduction": {
+        "single": 4400,
+        "mfj": 8800
+      },
+      "personal_exemption": {
+        "single": 1144,
+        "mfj": 2288
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.29,
+      "sales_tax_combined_rate_pct": 4.5,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "TDI",
+          "employee_rate_pct": 0.5,
+          "wage_cap": 78000
+        }
+      ],
+      "note": "Lowest property tax rate in the country. Hawaii TDI is capped at $7.50 a week."
+    },
+    {
+      "abbr": "ID",
+      "name": "Idaho",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 4811,
+          "rate_pct": 5.3
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 9622,
+          "rate_pct": 5.3
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.5,
+      "sales_tax_combined_rate_pct": 6.03,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "IL",
+      "name": "Illinois",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4.95
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4.95
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 2925,
+        "mfj": 5850
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.88,
+      "sales_tax_combined_rate_pct": 8.96,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Highest effective property tax rate (tied with NJ) and a flat 4.95% income tax."
+    },
+    {
+      "abbr": "IN",
+      "name": "Indiana",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2.95
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2.95
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 1000,
+        "mfj": 2000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.76,
+      "sales_tax_combined_rate_pct": 7,
+      "local_income_tax_state_avg_pct_of_agi": 0.35,
+      "local_income_tax_largest_city": {
+        "city": "Indianapolis",
+        "rate_pct": 2.02,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "IA",
+      "name": "Iowa",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.8
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.8
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": {
+        "single": 40,
+        "mfj": 80,
+        "only_if_income_at_most": null
+      },
+      "property_tax_effective_rate_pct": 1.33,
+      "sales_tax_combined_rate_pct": 6.94,
+      "local_income_tax_state_avg_pct_of_agi": 0.08,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "KS",
+      "name": "Kansas",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 5.2
+        },
+        {
+          "from": 23000,
+          "rate_pct": 5.58
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 5.2
+        },
+        {
+          "from": 46000,
+          "rate_pct": 5.58
+        }
+      ],
+      "standard_deduction": {
+        "single": 3605,
+        "mfj": 8240
+      },
+      "personal_exemption": {
+        "single": 9160,
+        "mfj": 18320
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.21,
+      "sales_tax_combined_rate_pct": 8.69,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "KY",
+      "name": "Kentucky",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.5
+        }
+      ],
+      "standard_deduction": {
+        "single": 3360,
+        "mfj": 6720
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.74,
+      "sales_tax_combined_rate_pct": 6,
+      "local_income_tax_state_avg_pct_of_agi": 0.93,
+      "local_income_tax_largest_city": {
+        "city": "Louisville",
+        "rate_pct": 2.2,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "LA",
+      "name": "Louisiana",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3
+        }
+      ],
+      "standard_deduction": {
+        "single": 12875,
+        "mfj": 25750
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.55,
+      "sales_tax_combined_rate_pct": 10.11,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Highest combined sales tax rate (10.11%); flat 3% income tax since 2025."
+    },
+    {
+      "abbr": "ME",
+      "name": "Maine",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 5.8
+        },
+        {
+          "from": 27399,
+          "rate_pct": 6.75
+        },
+        {
+          "from": 64849,
+          "rate_pct": 7.15
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 5.8
+        },
+        {
+          "from": 54849,
+          "rate_pct": 6.75
+        },
+        {
+          "from": 129749,
+          "rate_pct": 7.15
+        }
+      ],
+      "standard_deduction": {
+        "single": 8350,
+        "mfj": 16700
+      },
+      "personal_exemption": {
+        "single": 5300,
+        "mfj": 10600
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.98,
+      "sales_tax_combined_rate_pct": 5.5,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "PFML",
+          "employee_rate_pct": 0.5,
+          "wage_cap": 184500
+        }
+      ],
+      "note": null
+    },
+    {
+      "abbr": "MD",
+      "name": "Maryland",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 1000,
+          "rate_pct": 3
+        },
+        {
+          "from": 2000,
+          "rate_pct": 4
+        },
+        {
+          "from": 3000,
+          "rate_pct": 4.75
+        },
+        {
+          "from": 100000,
+          "rate_pct": 5
+        },
+        {
+          "from": 125000,
+          "rate_pct": 5.25
+        },
+        {
+          "from": 150000,
+          "rate_pct": 5.5
+        },
+        {
+          "from": 250000,
+          "rate_pct": 5.75
+        },
+        {
+          "from": 500000,
+          "rate_pct": 6.25
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 6.5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 1000,
+          "rate_pct": 3
+        },
+        {
+          "from": 2000,
+          "rate_pct": 4
+        },
+        {
+          "from": 3000,
+          "rate_pct": 4.75
+        },
+        {
+          "from": 150000,
+          "rate_pct": 5
+        },
+        {
+          "from": 175000,
+          "rate_pct": 5.25
+        },
+        {
+          "from": 225000,
+          "rate_pct": 5.5
+        },
+        {
+          "from": 300000,
+          "rate_pct": 5.75
+        },
+        {
+          "from": 600000,
+          "rate_pct": 6.25
+        },
+        {
+          "from": 1200000,
+          "rate_pct": 6.5
+        }
+      ],
+      "standard_deduction": {
+        "single": 3350,
+        "mfj": 6700
+      },
+      "personal_exemption": {
+        "single": 3200,
+        "mfj": 6400
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.92,
+      "sales_tax_combined_rate_pct": 6,
+      "local_income_tax_state_avg_pct_of_agi": 2.4,
+      "local_income_tax_largest_city": {
+        "city": "Baltimore City",
+        "rate_pct": 3.2,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": "County income taxes average 2.4% of AGI; Baltimore City is 3.2%. New 6.25% and 6.5% brackets since 2025."
+    },
+    {
+      "abbr": "MA",
+      "name": "Massachusetts",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 5
+        },
+        {
+          "from": 1083150,
+          "rate_pct": 9
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 5
+        },
+        {
+          "from": 1083150,
+          "rate_pct": 9
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 4400,
+        "mfj": 8800
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1,
+      "sales_tax_combined_rate_pct": 6.25,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "PFML",
+          "employee_rate_pct": 0.46,
+          "wage_cap": 184500
+        }
+      ],
+      "note": "4% surtax on income over $1,083,150 (9% top rate). PFML 0.46%."
+    },
+    {
+      "abbr": "MI",
+      "name": "Michigan",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4.25
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4.25
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 5900,
+        "mfj": 11800
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.19,
+      "sales_tax_combined_rate_pct": 6,
+      "local_income_tax_state_avg_pct_of_agi": 0.16,
+      "local_income_tax_largest_city": {
+        "city": "Detroit",
+        "rate_pct": 2.4,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "MN",
+      "name": "Minnesota",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 5.35
+        },
+        {
+          "from": 33310,
+          "rate_pct": 6.8
+        },
+        {
+          "from": 109430,
+          "rate_pct": 7.85
+        },
+        {
+          "from": 203150,
+          "rate_pct": 9.85
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 5.35
+        },
+        {
+          "from": 48700,
+          "rate_pct": 6.8
+        },
+        {
+          "from": 193480,
+          "rate_pct": 7.85
+        },
+        {
+          "from": 337930,
+          "rate_pct": 9.85
+        }
+      ],
+      "standard_deduction": {
+        "single": 15300,
+        "mfj": 30600
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1,
+      "sales_tax_combined_rate_pct": 8.14,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "PFML",
+          "employee_rate_pct": 0.44,
+          "wage_cap": 184500
+        }
+      ],
+      "note": "Paid leave premiums started January 2026 (0.88%, employee up to half)."
+    },
+    {
+      "abbr": "MS",
+      "name": "Mississippi",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 10000,
+          "rate_pct": 4
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 10000,
+          "rate_pct": 4
+        }
+      ],
+      "standard_deduction": {
+        "single": 2300,
+        "mfj": 4600
+      },
+      "personal_exemption": {
+        "single": 6000,
+        "mfj": 12000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.58,
+      "sales_tax_combined_rate_pct": 7.06,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Rate falls to 4% in 2026 and is scheduled down to 3% by 2030."
+    },
+    {
+      "abbr": "MO",
+      "name": "Missouri",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 1348,
+          "rate_pct": 2
+        },
+        {
+          "from": 2696,
+          "rate_pct": 2.5
+        },
+        {
+          "from": 4044,
+          "rate_pct": 3
+        },
+        {
+          "from": 5392,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 6740,
+          "rate_pct": 4
+        },
+        {
+          "from": 8088,
+          "rate_pct": 4.5
+        },
+        {
+          "from": 9436,
+          "rate_pct": 4.7
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 1348,
+          "rate_pct": 2
+        },
+        {
+          "from": 2696,
+          "rate_pct": 2.5
+        },
+        {
+          "from": 4044,
+          "rate_pct": 3
+        },
+        {
+          "from": 5392,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 6740,
+          "rate_pct": 4
+        },
+        {
+          "from": 8088,
+          "rate_pct": 4.5
+        },
+        {
+          "from": 9436,
+          "rate_pct": 4.7
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.89,
+      "sales_tax_combined_rate_pct": 8.44,
+      "local_income_tax_state_avg_pct_of_agi": 0.18,
+      "local_income_tax_largest_city": {
+        "city": "Kansas City",
+        "rate_pct": 1,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": "Allows a partial federal tax deduction at lower incomes (not modeled)."
+    },
+    {
+      "abbr": "MT",
+      "name": "Montana",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4.7
+        },
+        {
+          "from": 47500,
+          "rate_pct": 5.65
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4.7
+        },
+        {
+          "from": 95000,
+          "rate_pct": 5.65
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.61,
+      "sales_tax_combined_rate_pct": 0,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No sales tax. Top rate cut to 5.65% in 2026."
+    },
+    {
+      "abbr": "NE",
+      "name": "Nebraska",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2.46
+        },
+        {
+          "from": 4130,
+          "rate_pct": 3.51
+        },
+        {
+          "from": 24760,
+          "rate_pct": 4.55
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2.46
+        },
+        {
+          "from": 8250,
+          "rate_pct": 3.51
+        },
+        {
+          "from": 49530,
+          "rate_pct": 4.55
+        }
+      ],
+      "standard_deduction": {
+        "single": 8850,
+        "mfj": 17700
+      },
+      "personal_exemption": null,
+      "personal_credit": {
+        "single": 176,
+        "mfj": 352,
+        "only_if_income_at_most": null
+      },
+      "property_tax_effective_rate_pct": 1.44,
+      "sales_tax_combined_rate_pct": 6.98,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "NV",
+      "name": "Nevada",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.5,
+      "sales_tax_combined_rate_pct": 8.24,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No income tax."
+    },
+    {
+      "abbr": "NH",
+      "name": "New Hampshire",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.5,
+      "sales_tax_combined_rate_pct": 0,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No wage income tax; the interest and dividends tax was repealed starting 2025. High property tax."
+    },
+    {
+      "abbr": "NJ",
+      "name": "New Jersey",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 1.4
+        },
+        {
+          "from": 20000,
+          "rate_pct": 1.75
+        },
+        {
+          "from": 35000,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 40000,
+          "rate_pct": 5.53
+        },
+        {
+          "from": 75000,
+          "rate_pct": 6.37
+        },
+        {
+          "from": 500000,
+          "rate_pct": 8.97
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 10.75
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 1.4
+        },
+        {
+          "from": 20000,
+          "rate_pct": 1.75
+        },
+        {
+          "from": 50000,
+          "rate_pct": 2.45
+        },
+        {
+          "from": 70000,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 80000,
+          "rate_pct": 5.53
+        },
+        {
+          "from": 150000,
+          "rate_pct": 6.37
+        },
+        {
+          "from": 500000,
+          "rate_pct": 8.97
+        },
+        {
+          "from": 1000000,
+          "rate_pct": 10.75
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 1000,
+        "mfj": 2000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.88,
+      "sales_tax_combined_rate_pct": 6.6,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "TDI+FLI",
+          "employee_rate_pct": 0.42,
+          "wage_cap": 171100
+        },
+        {
+          "program": "UI/WF",
+          "employee_rate_pct": 0.425,
+          "wage_cap": 44800
+        }
+      ],
+      "note": "Ties IL for the highest property tax rate. Employees also pay TDI, FLI and unemployment contributions."
+    },
+    {
+      "abbr": "NM",
+      "name": "New Mexico",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 1.5
+        },
+        {
+          "from": 5500,
+          "rate_pct": 3.2
+        },
+        {
+          "from": 16500,
+          "rate_pct": 4.3
+        },
+        {
+          "from": 33500,
+          "rate_pct": 4.7
+        },
+        {
+          "from": 66500,
+          "rate_pct": 4.9
+        },
+        {
+          "from": 210000,
+          "rate_pct": 5.9
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 1.5
+        },
+        {
+          "from": 8000,
+          "rate_pct": 3.2
+        },
+        {
+          "from": 25000,
+          "rate_pct": 4.3
+        },
+        {
+          "from": 50000,
+          "rate_pct": 4.7
+        },
+        {
+          "from": 100000,
+          "rate_pct": 4.9
+        },
+        {
+          "from": 315000,
+          "rate_pct": 5.9
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.63,
+      "sales_tax_combined_rate_pct": 7.67,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "NY",
+      "name": "New York",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.9
+        },
+        {
+          "from": 8500,
+          "rate_pct": 4.4
+        },
+        {
+          "from": 11700,
+          "rate_pct": 5.15
+        },
+        {
+          "from": 13900,
+          "rate_pct": 5.4
+        },
+        {
+          "from": 80650,
+          "rate_pct": 5.9
+        },
+        {
+          "from": 215400,
+          "rate_pct": 6.85
+        },
+        {
+          "from": 1077550,
+          "rate_pct": 9.65
+        },
+        {
+          "from": 5000000,
+          "rate_pct": 10.3
+        },
+        {
+          "from": 25000000,
+          "rate_pct": 10.9
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.9
+        },
+        {
+          "from": 17150,
+          "rate_pct": 4.4
+        },
+        {
+          "from": 23600,
+          "rate_pct": 5.15
+        },
+        {
+          "from": 27900,
+          "rate_pct": 5.4
+        },
+        {
+          "from": 161550,
+          "rate_pct": 5.9
+        },
+        {
+          "from": 323200,
+          "rate_pct": 6.85
+        },
+        {
+          "from": 2155350,
+          "rate_pct": 9.65
+        },
+        {
+          "from": 5000000,
+          "rate_pct": 10.3
+        },
+        {
+          "from": 25000000,
+          "rate_pct": 10.9
+        }
+      ],
+      "standard_deduction": {
+        "single": 8000,
+        "mfj": 16050
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.3,
+      "sales_tax_combined_rate_pct": 8.54,
+      "local_income_tax_state_avg_pct_of_agi": 1.6,
+      "local_income_tax_largest_city": {
+        "city": "New York City",
+        "rate_pct": 0,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": "Benefit recapture above $107,650 AGI is modeled. New York City residents add 3.078%–3.876% (Largest city mode)."
+    },
+    {
+      "abbr": "NC",
+      "name": "North Carolina",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.99
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.99
+        }
+      ],
+      "standard_deduction": {
+        "single": 12750,
+        "mfj": 25500
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.66,
+      "sales_tax_combined_rate_pct": 7,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Flat rate reaches 3.99% in 2026, the final scheduled step."
+    },
+    {
+      "abbr": "ND",
+      "name": "North Dakota",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 48475,
+          "rate_pct": 1.95
+        },
+        {
+          "from": 244825,
+          "rate_pct": 2.5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 80975,
+          "rate_pct": 1.95
+        },
+        {
+          "from": 298075,
+          "rate_pct": 2.5
+        }
+      ],
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.92,
+      "sales_tax_combined_rate_pct": 7.09,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "OH",
+      "name": "Ohio",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 26050,
+          "rate_pct": 2.75
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 26050,
+          "rate_pct": 2.75
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 2400,
+        "mfj": 4800
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.36,
+      "sales_tax_combined_rate_pct": 7.29,
+      "local_income_tax_state_avg_pct_of_agi": 1.2,
+      "local_income_tax_largest_city": {
+        "city": "Columbus",
+        "rate_pct": 2.5,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [],
+      "note": "Flat 2.75% above $26,050 from 2026. Most cities levy 1%–2.5% municipal income tax."
+    },
+    {
+      "abbr": "OK",
+      "name": "Oklahoma",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 3750,
+          "rate_pct": 2.5
+        },
+        {
+          "from": 4900,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 7200,
+          "rate_pct": 4.5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 7500,
+          "rate_pct": 2.5
+        },
+        {
+          "from": 9800,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 14400,
+          "rate_pct": 4.5
+        }
+      ],
+      "standard_deduction": {
+        "single": 6350,
+        "mfj": 12700
+      },
+      "personal_exemption": {
+        "single": 1000,
+        "mfj": 2000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.79,
+      "sales_tax_combined_rate_pct": 9.06,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Brackets collapsed to three with a 4.5% top rate in 2026."
+    },
+    {
+      "abbr": "OR",
+      "name": "Oregon",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4.75
+        },
+        {
+          "from": 4550,
+          "rate_pct": 6.75
+        },
+        {
+          "from": 11400,
+          "rate_pct": 8.75
+        },
+        {
+          "from": 125000,
+          "rate_pct": 9.9
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4.75
+        },
+        {
+          "from": 9100,
+          "rate_pct": 6.75
+        },
+        {
+          "from": 22800,
+          "rate_pct": 8.75
+        },
+        {
+          "from": 250000,
+          "rate_pct": 9.9
+        }
+      ],
+      "standard_deduction": {
+        "single": 2910,
+        "mfj": 5820
+      },
+      "personal_exemption": null,
+      "personal_credit": {
+        "single": 256,
+        "mfj": 512,
+        "only_if_income_at_most": {
+          "single": 100000,
+          "mfj": 200000
+        }
+      },
+      "property_tax_effective_rate_pct": 0.81,
+      "sales_tax_combined_rate_pct": 0,
+      "local_income_tax_state_avg_pct_of_agi": 0.18,
+      "local_income_tax_largest_city": {
+        "city": "Portland",
+        "rate_pct": 0,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [
+        {
+          "program": "Paid Leave",
+          "employee_rate_pct": 0.6,
+          "wage_cap": 184500
+        },
+        {
+          "program": "Transit",
+          "employee_rate_pct": 0.1,
+          "wage_cap": null
+        }
+      ],
+      "note": "No sales tax. Deducts federal tax up to a cap; statewide 0.1% transit tax; Portland-area taxes on high earners."
+    },
+    {
+      "abbr": "PA",
+      "name": "Pennsylvania",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.07
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.07
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.26,
+      "sales_tax_combined_rate_pct": 6.34,
+      "local_income_tax_state_avg_pct_of_agi": 0.99,
+      "local_income_tax_largest_city": {
+        "city": "Philadelphia",
+        "rate_pct": 3.74,
+        "flat_annual": 0
+      },
+      "employee_payroll_programs": [
+        {
+          "program": "UC",
+          "employee_rate_pct": 0.07,
+          "wage_cap": null
+        }
+      ],
+      "note": "Flat 3.07% with no deduction. Most localities levy a 1% earned income tax; Philadelphia is 3.74%."
+    },
+    {
+      "abbr": "RI",
+      "name": "Rhode Island",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.75
+        },
+        {
+          "from": 82050,
+          "rate_pct": 4.75
+        },
+        {
+          "from": 186450,
+          "rate_pct": 5.99
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.75
+        },
+        {
+          "from": 82050,
+          "rate_pct": 4.75
+        },
+        {
+          "from": 186450,
+          "rate_pct": 5.99
+        }
+      ],
+      "standard_deduction": {
+        "single": 11200,
+        "mfj": 22400
+      },
+      "personal_exemption": {
+        "single": 5250,
+        "mfj": 10500
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.12,
+      "sales_tax_combined_rate_pct": 7,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "TDI",
+          "employee_rate_pct": 1.1,
+          "wage_cap": 100000
+        }
+      ],
+      "note": "TDI is 1.1% of the first $100,000 of wages."
+    },
+    {
+      "abbr": "SC",
+      "name": "South Carolina",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 3640,
+          "rate_pct": 3
+        },
+        {
+          "from": 18230,
+          "rate_pct": 6
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 0
+        },
+        {
+          "from": 3640,
+          "rate_pct": 3
+        },
+        {
+          "from": 18230,
+          "rate_pct": 6
+        }
+      ],
+      "standard_deduction": {
+        "single": 8350,
+        "mfj": 16700
+      },
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.49,
+      "sales_tax_combined_rate_pct": 7.49,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Top rate cut to 6% through June 2026, then scheduled back to 6.2%."
+    },
+    {
+      "abbr": "SD",
+      "name": "South Dakota",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1,
+      "sales_tax_combined_rate_pct": 6.11,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No income tax."
+    },
+    {
+      "abbr": "TN",
+      "name": "Tennessee",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.52,
+      "sales_tax_combined_rate_pct": 9.61,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No wage income tax; the Hall tax on interest and dividends ended in 2021. Highest combined sales tax after LA."
+    },
+    {
+      "abbr": "TX",
+      "name": "Texas",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.4,
+      "sales_tax_combined_rate_pct": 8.2,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No income tax, but the seventh-highest property tax rate."
+    },
+    {
+      "abbr": "UT",
+      "name": "Utah",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 4.5
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 4.5
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.48,
+      "sales_tax_combined_rate_pct": 7.42,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "Taxpayer credit phases out quickly with income."
+    },
+    {
+      "abbr": "VT",
+      "name": "Vermont",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.35
+        },
+        {
+          "from": 49400,
+          "rate_pct": 6.6
+        },
+        {
+          "from": 119700,
+          "rate_pct": 7.6
+        },
+        {
+          "from": 249700,
+          "rate_pct": 8.75
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.35
+        },
+        {
+          "from": 82500,
+          "rate_pct": 6.6
+        },
+        {
+          "from": 199450,
+          "rate_pct": 7.6
+        },
+        {
+          "from": 304000,
+          "rate_pct": 8.75
+        }
+      ],
+      "standard_deduction": {
+        "single": 7650,
+        "mfj": 15300
+      },
+      "personal_exemption": {
+        "single": 5300,
+        "mfj": 10600
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.51,
+      "sales_tax_combined_rate_pct": 6.39,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "VA",
+      "name": "Virginia",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 3000,
+          "rate_pct": 3
+        },
+        {
+          "from": 5000,
+          "rate_pct": 5
+        },
+        {
+          "from": 17000,
+          "rate_pct": 5.75
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2
+        },
+        {
+          "from": 3000,
+          "rate_pct": 3
+        },
+        {
+          "from": 5000,
+          "rate_pct": 5
+        },
+        {
+          "from": 17000,
+          "rate_pct": 5.75
+        }
+      ],
+      "standard_deduction": {
+        "single": 8750,
+        "mfj": 17500
+      },
+      "personal_exemption": {
+        "single": 930,
+        "mfj": 1860
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.78,
+      "sales_tax_combined_rate_pct": 5.77,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "WA",
+      "name": "Washington",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.75,
+      "sales_tax_combined_rate_pct": 9.51,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [
+        {
+          "program": "PFML",
+          "employee_rate_pct": 0.807,
+          "wage_cap": 184500
+        },
+        {
+          "program": "WA Cares",
+          "employee_rate_pct": 0.58,
+          "wage_cap": null
+        }
+      ],
+      "note": "No wage income tax, but 7% capital gains tax (9% over $1M) on gains above $278,000, plus PFML and WA Cares payroll premiums."
+    },
+    {
+      "abbr": "WV",
+      "name": "West Virginia",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 2.22
+        },
+        {
+          "from": 10000,
+          "rate_pct": 2.96
+        },
+        {
+          "from": 25000,
+          "rate_pct": 3.33
+        },
+        {
+          "from": 40000,
+          "rate_pct": 4.44
+        },
+        {
+          "from": 60000,
+          "rate_pct": 4.82
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 2.22
+        },
+        {
+          "from": 10000,
+          "rate_pct": 2.96
+        },
+        {
+          "from": 25000,
+          "rate_pct": 3.33
+        },
+        {
+          "from": 40000,
+          "rate_pct": 4.44
+        },
+        {
+          "from": 60000,
+          "rate_pct": 4.82
+        }
+      ],
+      "standard_deduction": null,
+      "personal_exemption": {
+        "single": 2000,
+        "mfj": 4000
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.51,
+      "sales_tax_combined_rate_pct": 6.59,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": null
+    },
+    {
+      "abbr": "WI",
+      "name": "Wisconsin",
+      "wage_income_tax": true,
+      "income_tax_brackets_single": [
+        {
+          "from": 0,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 15110,
+          "rate_pct": 4.4
+        },
+        {
+          "from": 51950,
+          "rate_pct": 5.3
+        },
+        {
+          "from": 332720,
+          "rate_pct": 7.65
+        }
+      ],
+      "income_tax_brackets_mfj": [
+        {
+          "from": 0,
+          "rate_pct": 3.5
+        },
+        {
+          "from": 20150,
+          "rate_pct": 4.4
+        },
+        {
+          "from": 69260,
+          "rate_pct": 5.3
+        },
+        {
+          "from": 443630,
+          "rate_pct": 7.65
+        }
+      ],
+      "standard_deduction": {
+        "single": 13960,
+        "mfj": 25840
+      },
+      "personal_exemption": {
+        "single": 700,
+        "mfj": 1400
+      },
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 1.32,
+      "sales_tax_combined_rate_pct": 5.72,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "The standard deduction phases out with income."
+    },
+    {
+      "abbr": "WY",
+      "name": "Wyoming",
+      "wage_income_tax": false,
+      "income_tax_brackets_single": [],
+      "income_tax_brackets_mfj": [],
+      "standard_deduction": null,
+      "personal_exemption": null,
+      "personal_credit": null,
+      "property_tax_effective_rate_pct": 0.53,
+      "sales_tax_combined_rate_pct": 5.56,
+      "local_income_tax_state_avg_pct_of_agi": 0,
+      "local_income_tax_largest_city": null,
+      "employee_payroll_programs": [],
+      "note": "No income tax and low property and sales taxes."
+    }
+  ]
+}

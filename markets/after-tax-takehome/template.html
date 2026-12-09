@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After-tax take-home by state · 2026</title>
+<style>
+:root{--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;--r:14px}
+[data-theme=dark]{--bg:#0a0e16;--panel:#111724;--panel2:#161d2d;--line:#222b3d;--line2:#2b3650;--text:#e7ebf3;--muted:#8d98ae;--dim:#5f6a80;
+  --accent:#5b8cff;--st:#5b8cff;--lp:#2a3d66;--prop:#f5a524;--sales:#2cc9d6;--track:#1b2334;--hdr:rgba(10,14,22,.88);
+  --d1:#e0364f;--d2:#d98a86;--d3:#9aa0ad;--d4:#8aa6e0;--d5:#4f7cff;--tip:#0b1019;--shadow:0 10px 30px rgba(0,0,0,.3)}
+[data-theme=light]{--bg:#f4f6fa;--panel:#ffffff;--panel2:#f7f9fc;--line:#e3e8f0;--line2:#d4dbe7;--text:#0f172a;--muted:#5b6579;--dim:#8a93a6;
+  --accent:#3366ff;--st:#3366ff;--lp:#b7c7f5;--prop:#d98200;--sales:#0aa6b5;--track:#eef1f7;--hdr:rgba(244,246,250,.9);
+  --d1:#e0364f;--d2:#efb0a8;--d3:#e6e8ee;--d4:#9fb6ec;--d5:#2f5fe0;--tip:#ffffff;--shadow:0 8px 24px rgba(15,23,42,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.num{font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:20;background:var(--hdr);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hin{max-width:1280px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:650;font-size:16px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--muted);font-size:13px}
+.tbtn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:6px 10px;cursor:pointer;font:inherit;font-size:13px}
+main{max-width:1280px;margin:0 auto;padding:24px}
+.hero h1{font-size:30px;line-height:1.15;margin:8px 0 8px;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:900px;margin:0 0 18px}
+section.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:0 0 20px;box-shadow:var(--shadow)}
+.shead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.shead h2{font-size:18px;margin:0;letter-spacing:-.01em}
+.shead h3{font-size:15px;margin:0}
+.cap{color:var(--muted);font-size:13px;margin:4px 0 0}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--panel2);gap:2px}
+.seg button{border:0;background:transparent;color:var(--muted);padding:5px 11px;border-radius:7px;cursor:pointer;font:inherit;font-size:13px}
+.seg button.on{background:var(--panel);color:var(--text);box-shadow:0 0 0 1px var(--line2)}
+[data-theme=dark] .seg button.on{background:#1e2940}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px 28px}
+.fld label{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:13px;margin-bottom:6px}
+.fld label b{color:var(--text);font-size:14px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{border:1px solid var(--line);background:var(--panel2);color:var(--muted);border-radius:999px;padding:3px 10px;cursor:pointer;font:inherit;font-size:12px}
+.chip.on{border-color:var(--accent);color:var(--text)}
+.mini{color:var(--dim);font-size:12px}
+.summary{margin:18px 0 14px;color:var(--text)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.metric{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--panel2)}
+.metric .v{font-size:24px;font-weight:650;letter-spacing:-.02em}
+.metric .l{color:var(--muted);font-size:13px}
+.metric .d{color:var(--dim);font-size:12px}
+.mapwrap{position:relative}
+svg{display:block}
+.st{cursor:pointer;transition:opacity .15s}
+.st:hover{opacity:.82}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:6px;color:var(--dim);font-size:12px}
+.lbar{flex:1 1 160px;max-width:320px;height:8px;border-radius:4px}
+.tip{position:absolute;width:220px;padding:10px 12px;border-radius:10px;background:var(--tip);border:1px solid var(--line2);pointer-events:none;box-shadow:var(--shadow);z-index:5}
+.tip .t{font-weight:650}.tip .s{color:var(--muted);font-size:12px;margin-bottom:6px}
+.tip .r{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.tip .r.k{color:var(--text);font-weight:600}
+.pin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-top:14px;margin-top:10px;border-top:1px solid var(--line)}
+.pin h3{margin:0;font-size:20px}
+.big{display:flex;gap:28px;flex-wrap:wrap}
+.big .l{color:var(--muted);font-size:12px}.big .v{font-size:22px;font-weight:650}
+.stack{display:flex;height:22px;border-radius:6px;overflow:hidden;gap:2px;margin-top:14px}
+.sw{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
+.sw i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.swrow{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:500;font-size:12px}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--panel2)}
+tbody tr.sel{background:var(--panel2);box-shadow:inset 3px 0 0 var(--accent)}
+.scroll{overflow-x:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.rtitle{font-weight:650;margin-bottom:6px}
+.rrow{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}
+.badge{flex:0 0 26px;height:26px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:650;background:var(--panel2);color:var(--muted)}
+.badge.top{background:var(--accent);color:#fff}
+.rbody{flex:1;min-width:0}
+.rline{display:flex;justify-content:space-between;gap:8px}
+.rtrack{flex:1;height:4px;border-radius:2px;background:var(--track)}
+.rfill{height:4px;border-radius:2px;background:var(--accent)}
+.hbar{display:flex;align-items:center;gap:10px;cursor:pointer}
+.hbar .nm{flex:0 0 140px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbar.sel .nm{color:var(--text);font-weight:650}
+.htrack{flex:1;display:flex;align-items:center;gap:8px;min-width:0}
+.hsegs{display:flex;gap:1px;height:12px}
+.hsegs div{border-radius:2px}
+.hval{font-size:12px;color:var(--muted);white-space:nowrap}
+ul{padding-left:20px;margin:12px 0} li{margin:4px 0}
+.callout{border:1px solid var(--line2);background:var(--panel2);border-radius:12px;padding:12px 16px;margin-top:12px}
+select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:5px 8px;font:inherit;font-size:13px}
+.eq{font-family:var(--mono);font-size:13px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;overflow-x:auto}
+.srcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.src{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.src .m{color:var(--dim);font-size:12px}
+footer{max-width:1280px;margin:0 auto;padding:10px 24px 40px;color:var(--dim);font-size:12px}
+@media (max-width:640px){main{padding:14px}section.card{padding:16px}.hero h1{font-size:24px}.hbar .nm{flex-basis:96px}}
+</style>
+</head>
+<body>
+<header><div class="hin">
+  <div class="brand">After-tax take-home by state<small>Tax year 2026 · federal + state + local + property + sales</small></div>
+  <nav><a href="#scenario">Scenario</a><a href="#map">Map</a><a href="#rankings">Rankings</a><a href="#components">Components</a><a href="#compare">Compare</a><a href="#takeaways">Takeaways</a><a href="#table">Table</a><a href="#method">Method</a><a href="#sources">Sources</a></nav>
+  <button class="tbtn" id="theme" title="Toggle light / dark"></button>
+</div></header>
+<main>
+<div class="hero">
+  <h1>What do you actually take home in each state?</h1>
+  <p>An interactive map of after-tax take-home pay for a W-2 earner across all 50 states and DC: federal income tax, FICA, state and local income tax, state payroll programs, property tax and sales tax. Set your scenario once; the map, rankings, charts and table all recompute from the embedded data.</p>
+</div>
+
+<section class="card" id="scenario">
+  <div class="shead"><h2>Your scenario</h2></div>
+  <div class="grid4">
+    <div>
+      <div class="fld"><label>Gross wage income <b id="incv"></b></label><input type="range" id="inc" min="0" max="1000" step="1"></div>
+      <div class="chips" id="incchips"></div>
+    </div>
+    <div>
+      <div class="fld"><label>Filing status</label></div>
+      <div class="seg" id="fs"><button data-v="single">Single</button><button data-v="mfj">Married jointly</button></div>
+      <div class="fld" style="margin-top:12px"><label>Housing</label></div>
+      <div class="seg" id="housing"><button data-v="own">Own</button><button data-v="rent">Rent</button></div>
+    </div>
+    <div>
+      <div class="fld" id="homewrap"><label>Home value <b id="homev"></b></label><input type="range" id="home" min="100000" max="2000000" step="10000"></div>
+      <div class="fld" style="margin-top:14px"><label>Share of income spent on taxable goods <b id="spendv"></b></label><input type="range" id="spend" min="10" max="70" step="1"></div>
+    </div>
+    <div>
+      <div class="fld"><label>Local income tax</label></div>
+      <div class="seg" id="loc"><button data-v="off">Exclude</button><button data-v="avg">State avg</button><button data-v="city">Largest city</button></div>
+      <div class="mini" style="margin-top:8px">State avg spreads local taxes over all residents (MD 2.4%, NY 1.6%, OH 1.2%). Largest city applies NYC, Baltimore, Philadelphia, Detroit, Columbus, Portland and others in full.</div>
+    </div>
+  </div>
+  <p class="summary" id="summary"></p>
+  <div class="metrics" id="metrics"></div>
+</section>
+
+<section class="card" id="map">
+  <div class="shead"><h2>Take-home map</h2>
+    <div class="seg" id="metric"><button data-v="take">Take-home</button><button data-v="eff">Total tax rate</button><button data-v="sl">State + local $</button></div></div>
+  <div class="mapwrap" id="mapwrap"><svg id="usmap" viewBox="0 0 1000 612" width="100%" role="img" aria-label="US map colored by state"></svg>
+    <div class="legend"><span id="leglo"></span><div class="lbar" id="legbar"></div><span id="leghi"></span></div>
+    <div class="tip" id="tip" hidden></div>
+  </div>
+  <div class="pin">
+    <div><h3 id="pn"></h3><div class="mini" id="ps"></div></div>
+    <div class="big"><div><div class="l">Take-home</div><div class="v num" id="pt"></div></div><div><div class="l">Total tax</div><div class="v num" id="pe"></div></div><div><div class="l">State + local</div><div class="v num" id="psl"></div></div></div>
+  </div>
+  <div class="stack" id="break"></div>
+  <div class="swrow" id="breakleg"></div>
+  <div class="scroll"><table id="breaktbl"></table></div>
+  <p class="cap" id="note"></p>
+</section>
+
+<section class="card" id="rankings">
+  <div class="shead"><h2>Top and bottom 10</h2></div>
+  <div class="two"><div><div class="rtitle">Most take-home</div><div id="top10"></div></div><div><div class="rtitle">Least take-home</div><div id="bot10"></div></div></div>
+</section>
+
+<section class="card" id="components">
+  <div class="shead"><div><h2>Where the state and local money goes</h2><p class="cap">Sorted from lightest to heaviest state and local burden. Federal income tax and FICA are left out because they are identical everywhere.</p></div></div>
+  <div class="swrow" id="compleg"></div>
+  <div id="comp" style="display:flex;flex-direction:column;gap:3px"></div>
+</section>
+
+<section class="card" id="ranking-chart">
+  <div class="shead"><h2>Take-home ranking, all states</h2></div>
+  <div id="rankbars" style="display:flex;flex-direction:column;gap:3px"></div>
+</section>
+
+<section class="card" id="compare">
+  <div class="shead"><h2>Compare states</h2><div id="cmpsel" style="display:flex;gap:8px;flex-wrap:wrap"></div></div>
+  <div class="shead" style="margin-top:6px"><h3>Total effective tax rate by income</h3></div>
+  <div id="curve"></div>
+  <p class="cap">Income steps are not evenly spaced. The curve uses your filing status, housing, home value, spending share and local tax setting.</p>
+  <div class="shead" style="margin-top:18px"><h3 id="sideh"></h3></div>
+  <div class="two"><div class="scroll"><table id="sidetbl"></table></div><div id="sidestack"></div></div>
+</section>
+
+<section class="card" id="takeaways">
+  <div class="shead"><h2>Key takeaways</h2></div>
+  <div class="scroll"><table id="levels"></table></div>
+  <ul id="takelist"></ul>
+  <div class="callout" id="bottom"></div>
+</section>
+
+<section class="card" id="table">
+  <div class="shead"><h2>All states table</h2>
+    <div class="seg" id="sort"><button data-v="take">Take-home</button><button data-v="st">Income tax</button><button data-v="prop">Property</button><button data-v="sales">Sales</button><button data-v="name">A–Z</button></div></div>
+  <div class="scroll"><table id="alltbl"></table></div>
+</section>
+
+<section class="card" id="notes">
+  <div class="shead"><h2>State notes</h2></div>
+  <ul>
+    <li>No tax on wage income: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming.</li>
+    <li>Washington taxes only capital gains: 7% on long-term gains above a $278,000 deduction and 9% on gains over $1 million (since 2025). Not in this wage-only model.</li>
+    <li>New Hampshire repealed its interest and dividends tax starting in 2025; Tennessee's Hall tax on interest and dividends ended in 2021.</li>
+    <li>No general sales tax: Delaware, Montana, New Hampshire and Oregon. Alaska has local sales taxes only (1.82% average).</li>
+    <li>Employee payroll programs modeled for 2026: CA SDI 1.3% (no cap); WA PFML 0.807% + WA Cares 0.58%; NJ TDI+FLI 0.42% + UI/WF 0.425%; NY PFL 0.432% (max $411.91) + DBL $31.20; RI TDI 1.1% to $100k; MA 0.46%; CT 0.5%; OR 0.6% + 0.1% transit; CO, MN 0.44%; ME 0.5%; DE 0.4%; HI TDI 0.5% (max $390); PA UC 0.07%; AK UI 0.5%.</li>
+    <li>Maryland's paid leave contributions start in 2027 or later; DC's paid leave is employer-paid. Neither is charged to employees here.</li>
+    <li>Phase-downs in 2026: NC 3.99%, KY 3.5%, MS 4%, IN 2.95%, NE 4.55% top, MT 5.65% top, OH flat 2.75%, OK 4.5% top. SC's 6% top rate reverts to 6.2% in July 2026.</li>
+    <li>Several states (AZ, ME, MD, SC, and others) still conform to a pre-OBBBA federal standard deduction as of February 2026; later conformity bills could raise their deductions.</li>
+  </ul>
+</section>
+
+<section class="card" id="method">
+  <div class="shead"><h2>Method and simplifications</h2></div>
+  <div class="eq">Take-home = Gross − Federal income − FICA − State income − Local income − Payroll programs − Property − Sales</div>
+  <ul>
+    <li>Data year: 2026 for federal, state income tax, sales tax and payroll programs. Property tax rates are ACS 2024 values as published in Tax Foundation's 2026 edition. Local income tax averages are 2023 data (latest).</li>
+    <li>Wage income only, no dependents, under 65. Everyone takes the standard deduction (federal $16,100 single, $32,200 joint), so SALT itemizing and the 2025–2029 $40,000 SALT cap are not modeled. High-tax homeowners who itemize would recover part of their state and property tax.</li>
+    <li>Federal: 2026 brackets; Social Security 6.2% to $184,500; Medicare 1.45% plus 0.9% over $200,000 single or $250,000 joint. OBBBA tip, overtime and senior deductions and all credits (EITC, child) are ignored.</li>
+    <li>Married filing jointly treats the income as one combined wage. Two earners would each have their own Social Security and payroll caps.</li>
+    <li>State income tax uses each state's brackets, standard deduction, personal exemption and personal credits. Approximations: NY benefit recapture, CT 2% phase-out and recapture, WI 2026 phase-out thresholds (estimated from 2025), Oregon's federal tax subtraction cap ($8,500), Utah credit thresholds (2025). Alabama's full federal tax deduction is included; Missouri's partial one is not.</li>
+    <li>Property tax = home value × statewide effective rate on owner-occupied homes (median taxes paid ÷ median value). Renters pay none directly here, though some is passed through in rent. Rates vary a lot by county.</li>
+    <li>Sales tax = gross income × taxable-spending share × combined state plus population-weighted average local rate. Grocery exemptions, excise taxes (fuel, tobacco, alcohol), and the broad bases in HI, NM and SD are not modeled. At high incomes a fixed share overstates real spending.</li>
+    <li>Employer-side payroll taxes, state unemployment paid by employers, vehicle and other fees are excluded.</li>
+  </ul>
+</section>
+
+<section class="card" id="sources">
+  <div class="shead"><h2>Sources and files</h2></div>
+  <div class="srcs" id="srcs"></div>
+</section>
+</main>
+<footer>Standalone HTML version of the Page <a href="https://cursor.com/canvas/store-0e32c3b6-ee27-4164-a689-accc8de802c3/980f2eab-d0d1-437f-8ba0-8b54321ca512">After-tax take-home by state, 2026</a>. Data embedded; no network needed.</footer>
+
+<script>
+/*CORE*/
+</script>
+<script>
+const {D, NOTE, calc, calcAll, PATHS, CENT, SMALL, usd, kusd, pct} = Core;
+const NO_WAGE_TAX = ["AK","FL","NV","NH","SD","TN","TX","WA","WY"];
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SVGNS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, text){ const e = document.createElementNS(SVGNS, tag); for (const k in attrs||{}) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+
+const S = { inc: 100000, fs: "single", housing: "own", home: 350000, spend: 35, loc: "avg", metric: "take", sel: "TX", sort: "take", cmp: ["TX","CA","NY"] };
+const opt = (extra) => Object.assign({ inc: S.inc, mfj: S.fs === "mfj", own: S.housing === "own", home: S.home, spend: S.spend, loc: S.loc }, extra || {});
+const INC_MIN = 30000, INC_MAX = 1000000;
+const incToPos = v => Math.round(1000 * Math.log(v / INC_MIN) / Math.log(INC_MAX / INC_MIN));
+const posToInc = p => { const v = INC_MIN * Math.pow(INC_MAX / INC_MIN, p / 1000); const step = v < 200000 ? 1000 : v < 500000 ? 5000 : 10000; return Math.round(v / step) * step; };
+const CURVE = [30000,40000,50000,60000,75000,100000,125000,150000,200000,250000,300000,400000,500000,750000,1000000];
+const CURVE_LABEL = {30000:"$30k",60000:"$60k",100000:"$100k",200000:"$200k",500000:"$500k",1000000:"$1M"};
+
+function css(v){ return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+function hx(c){ const m = /^#([0-9a-f]{6})$/i.exec(c.trim()); if (!m) return null; const n = parseInt(m[1],16); return [(n>>16)&255,(n>>8)&255,n&255]; }
+function ramp(stops, t){ const tt = Math.max(0, Math.min(1, t)), p = tt*(stops.length-1), i = Math.floor(p), f = p-i;
+  const a = hx(stops[i]), b = hx(stops[Math.min(i+1, stops.length-1)]); if (!a||!b) return stops[Math.round(p)];
+  const m = a.map((v,k) => Math.round(v + (b[k]-v)*f)); return `rgb(${m[0]},${m[1]},${m[2]})`; }
+function inkOn(c){ const m = /rgb\((\d+),(\d+),(\d+)\)/.exec(c); const v = m ? [+m[1],+m[2],+m[3]] : hx(c); if (!v) return "#111"; return (0.299*v[0]+0.587*v[1]+0.114*v[2])/255 > 0.6 ? "#111111" : "#ffffff"; }
+const mval = (r, m) => m === "take" ? r.take : m === "eff" ? r.eff : r.sl;
+const mfmt = (v, m) => m === "eff" ? pct(v) : usd(v);
+const COMP = () => [{k:"st", name:"State income tax", c:css("--st")}, {k:"lp", name:"Local income + payroll", c:css("--lp")}, {k:"prop", name:"Property tax", c:css("--prop")}, {k:"sales", name:"Sales tax", c:css("--sales")}];
+const compVal = (r,k) => k==="st" ? r.st : k==="lp" ? r.loc+r.pay : k==="prop" ? r.prop : r.sales;
+function swatches(list){ return list.map(c => `<span class="sw"><i style="background:${c.c}"></i>${esc(c.name)}</span>`).join(""); }
+function table(elm, cols, rows){ elm.innerHTML = `<thead><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr${r.ab?` data-ab="${r.ab}"`:""}${r.sel?' class="sel"':""}>${r.cells.map(c=>`<td class="num">${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  elm.querySelectorAll("tr[data-ab]").forEach(tr => tr.onclick = () => { S.sel = tr.dataset.ab; render(); }); }
+
+// theme
+let theme = "dark";
+try { theme = localStorage.getItem("ath-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"); } catch(e){}
+function applyTheme(){ document.documentElement.dataset.theme = theme; $("#theme").textContent = theme === "dark" ? "Light mode" : "Dark mode"; render(); }
+$("#theme").onclick = () => { theme = theme === "dark" ? "light" : "dark"; try { localStorage.setItem("ath-theme", theme); } catch(e){} applyTheme(); };
+
+// controls
+function seg(id, key){ const box = $(id); box.querySelectorAll("button").forEach(b => b.onclick = () => { S[key] = b.dataset.v; render(); }); }
+seg("#fs","fs"); seg("#housing","housing"); seg("#loc","loc"); seg("#metric","metric"); seg("#sort","sort");
+$("#inc").oninput = e => { S.inc = posToInc(+e.target.value); render(); };
+$("#home").oninput = e => { S.home = +e.target.value; render(); };
+$("#spend").oninput = e => { S.spend = +e.target.value; render(); };
+$("#incchips").innerHTML = [50000,75000,100000,150000,250000,500000,1000000].map(v => `<button class="chip" data-v="${v}">${kusd(v)}</button>`).join("");
+$("#incchips").querySelectorAll("button").forEach(b => b.onclick = () => { S.inc = +b.dataset.v; render(); });
+const stateOpts = Object.keys(D).sort((a,b) => D[a].n.localeCompare(D[b].n));
+$("#cmpsel").innerHTML = [0,1,2].map(i => `<select data-i="${i}">${stateOpts.map(ab => `<option value="${ab}">${esc(D[ab].n)}</option>`).join("")}</select>`).join("");
+$("#cmpsel").querySelectorAll("select").forEach(s => s.onchange = () => { S.cmp[+s.dataset.i] = s.value; render(); });
+
+function syncControls(){
+  ["#fs","#housing","#loc","#metric","#sort"].forEach(id => { const key = id.slice(1); $(id).querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.v === S[key])); });
+  $("#inc").value = incToPos(S.inc); $("#incv").textContent = usd(S.inc);
+  $("#home").value = S.home; $("#homev").textContent = usd(S.home); $("#homewrap").style.opacity = S.housing === "own" ? 1 : .4;
+  $("#spend").value = S.spend; $("#spendv").textContent = S.spend + "%";
+  $("#incchips").querySelectorAll("button").forEach(b => b.classList.toggle("on", +b.dataset.v === S.inc));
+  $("#cmpsel").querySelectorAll("select").forEach(s => s.value = S.cmp[+s.dataset.i]);
+}
+
+// map
+let hov = null;
+const mapwrap = $("#mapwrap");
+mapwrap.addEventListener("mousemove", e => { const r = mapwrap.getBoundingClientRect(); showTip(e.clientX - r.left, e.clientY - r.top, r.width); });
+mapwrap.addEventListener("mouseleave", () => { hov = null; $("#tip").hidden = true; });
+let tipPos = {x:0,y:0,w:600};
+function showTip(x,y,w){ tipPos = {x,y,w}; const t = $("#tip"); if (!hov) { t.hidden = true; return; } t.hidden = false;
+  t.style.left = Math.min(x + 14, Math.max(0, w - 230)) + "px"; t.style.top = Math.max(0, y - 10) + "px"; }
+function drawMap(rows, byAb){
+  const svg = $("#usmap"); svg.innerHTML = "";
+  const vals = rows.map(r => mval(r, S.metric)); const lo = Math.min(...vals), hi = Math.max(...vals);
+  const stops = ["--d1","--d2","--d3","--d4","--d5"].map(css);
+  const color = ab => { let t = hi > lo ? (mval(byAb[ab], S.metric) - lo) / (hi - lo) : .5; if (S.metric !== "take") t = 1 - t; return ramp(stops, t); };
+  const base = css("--panel"), ink = css("--text"), line = css("--line2");
+  const bind = (node, ab) => { node.classList.add("st"); node.addEventListener("mouseenter", () => { hov = ab; drawTip(byAb); }); node.addEventListener("click", () => { S.sel = ab; render(); }); };
+  Object.keys(PATHS).forEach(ab => { const p = el("path", {d: PATHS[ab], fill: color(ab), stroke: ab === S.sel ? ink : base, "stroke-width": ab === S.sel ? 2.2 : .9, "stroke-linejoin": "round"}); bind(p, ab); svg.appendChild(p); });
+  const dc = el("circle", {cx: 827, cy: 268, r: 4, fill: color("DC"), stroke: S.sel === "DC" ? ink : base, "stroke-width": 1.2}); bind(dc, "DC"); svg.appendChild(dc);
+  Object.keys(CENT).forEach(ab => { const t = el("text", {x: CENT[ab][0], y: CENT[ab][1] + 4, "text-anchor": "middle", fill: inkOn(color(ab)), "font-size": 11, "font-weight": 600, "pointer-events": "none"}, ab); svg.appendChild(t); });
+  SMALL.forEach(s => { const g = el("g"); bind(g, s[0]);
+    g.appendChild(el("line", {x1: s[1], y1: s[2], x2: s[3]-4, y2: s[4], stroke: line, "stroke-width": .8}));
+    g.appendChild(el("rect", {x: s[3]-3, y: s[4]-7, width: 34, height: 14, rx: 3, fill: color(s[0]), stroke: S.sel === s[0] ? ink : "none", "stroke-width": 1.5}));
+    g.appendChild(el("text", {x: s[3]+14, y: s[4]+4, "text-anchor": "middle", fill: inkOn(color(s[0])), "font-size": 11, "font-weight": 600, "pointer-events": "none"}, s[0]));
+    svg.appendChild(g); });
+  $("#legbar").style.background = `linear-gradient(90deg, ${[0,.25,.5,.75,1].map(t => ramp(stops, t)).join(", ")})`;
+  $("#leglo").textContent = (S.metric === "take" ? "Less take-home · " : "Higher burden · ") + mfmt(S.metric === "take" ? lo : hi, S.metric);
+  $("#leghi").textContent = mfmt(S.metric === "take" ? hi : lo, S.metric) + (S.metric === "take" ? " · More take-home" : " · Lower burden");
+}
+function drawTip(byAb){ const h = hov ? byAb[hov] : null; const t = $("#tip"); if (!h) { t.hidden = true; return; }
+  t.innerHTML = `<div class="t">${esc(h.n)}</div><div class="s">Rank ${h.rank} of 51 · ${pct(h.eff)} total tax</div>` +
+    [["Take-home", h.take],["State income", h.st],["Local + payroll", h.loc+h.pay],["Property", h.prop],["Sales", h.sales]].map(x => `<div class="r${x[0]==="Take-home"?" k":""}"><span>${x[0]}</span><span class="num">${usd(x[1])}</span></div>`).join("");
+  showTip(tipPos.x, tipPos.y, tipPos.w); }
+
+function bars(elm, list, label, value, display, meta, max, selAb, color){
+  elm.innerHTML = list.map(r => `<div class="hbar${r.ab === selAb ? " sel" : ""}" data-ab="${r.ab}"><span class="nm">${esc(label(r))}</span><div class="htrack"><div class="hsegs" style="width:${Math.max(0.5, 84 * value(r) / max)}%"><div style="flex:1;background:${color(r)}"></div></div><span class="hval num">${display(r)}${meta ? " · " + meta(r) : ""}</span></div></div>`).join("");
+  elm.querySelectorAll("[data-ab]").forEach(d => d.onclick = () => { S.sel = d.dataset.ab; render(); });
+}
+function rankList(list, best, worst){
+  const tMin = worst.take, tMax = best.take;
+  return list.map(r => `<div class="rrow" data-ab="${r.ab}"><div class="badge${r.rank <= 3 ? " top" : ""}">${r.rank}</div><div class="rbody"><div class="rline"><span>${esc(r.n)}</span><b class="num">${usd(r.take)}</b></div><div class="rline" style="align-items:center;gap:8px;margin-top:4px"><div class="rtrack"><div class="rfill" style="width:${8 + 92 * (tMax > tMin ? (r.take - tMin) / (tMax - tMin) : 1)}%;background:${r.rank <= 25 ? css("--accent") : css("--dim")}"></div></div><span class="mini num" style="min-width:96px;text-align:right">${pct(r.eff)} · ${r.take === best.take ? "best" : "−" + usd(best.take - r.take)}</span></div></div></div>`).join("");
+}
+
+function lineChart(elm, series){
+  const W = elm.clientWidth || 900, H = 340, L = 46, R = 16, T = 30, B = 30;
+  const ymax = Math.ceil(Math.max(...series.flatMap(s => s.values)) / 5) * 5 || 5;
+  const n = CURVE.length, X = i => L + (W - L - R) * i / (n - 1), Y = v => T + (H - T - B) * (1 - v / ymax);
+  const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, width: "100%", height: H});
+  const step = [5, 10, 15, 20, 25].find(st => ymax / st <= 6) || 25;
+  for (let v = 0; v <= ymax + 1e-9; v += step){ svg.appendChild(el("line", {x1: L, x2: W - R, y1: Y(v), y2: Y(v), stroke: css("--line")})); svg.appendChild(el("text", {x: L - 8, y: Y(v) + 4, "text-anchor": "end", fill: css("--dim"), "font-size": 11}, v + "%")); }
+  CURVE.forEach((v, i) => { if (CURVE_LABEL[v]) svg.appendChild(el("text", {x: X(i), y: H - 8, "text-anchor": i === 0 ? "start" : i === n - 1 ? "end" : "middle", fill: css("--dim"), "font-size": 11}, CURVE_LABEL[v])); });
+  series.forEach(s => { svg.appendChild(el("path", {d: s.values.map((v,i) => (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1)).join(""), fill: "none", stroke: s.c, "stroke-width": s.dash ? 1.5 : 2.2, "stroke-dasharray": s.dash ? "5 4" : "none"})); });
+  let lx = L; series.forEach(s => { svg.appendChild(el("line", {x1: lx, x2: lx + 18, y1: 12, y2: 12, stroke: s.c, "stroke-width": 2.2, "stroke-dasharray": s.dash ? "5 4" : "none"}));
+    const t = el("text", {x: lx + 24, y: 16, fill: css("--muted"), "font-size": 12}, s.name); svg.appendChild(t); lx += 24 + s.name.length * 6.8 + 18; });
+  elm.innerHTML = ""; elm.appendChild(svg);
+}
+
+function render(){
+  syncControls();
+  const o = opt(); const rows = calcAll(o); const byAb = {}; rows.forEach(r => byAb[r.ab] = r);
+  const best = rows[0], worst = rows[rows.length - 1], median = rows[25], fedFica = best.fed + best.fica, sr = byAb[S.sel];
+  const scen = `${kusd(S.inc)} ${S.fs === "mfj" ? "married filing jointly" : "single"}, ${S.housing === "own" ? `owning a ${kusd(S.home)} home` : "renting"}, ${S.spend}% of income on taxable goods, local income tax ${S.loc === "off" ? "excluded" : S.loc === "avg" ? "at the state average" : "for the largest city"}`;
+  $("#summary").textContent = `At ${scen}: take-home runs from ${usd(worst.take)} in ${worst.n} to ${usd(best.take)} in ${best.n}, a ${usd(best.take - worst.take)} gap. Federal income tax and FICA are the same ${usd(fedFica)} everywhere; the whole spread is state and local.`;
+  $("#metrics").innerHTML = [
+    [usd(best.take), `Best: ${best.n}`, `${pct(best.eff)} total tax`], [usd(worst.take), `Worst: ${worst.n}`, `${pct(worst.eff)} total tax`],
+    [usd(best.take - worst.take), "Best-to-worst gap", `${pct((best.take - worst.take) / S.inc)} of gross`], [usd(fedFica), "Federal + FICA", "Identical in every state"],
+  ].map(m => `<div class="metric"><div class="v num">${m[0]}</div><div class="l">${esc(m[1])}</div><div class="d">${esc(m[2])}</div></div>`).join("");
+
+  drawMap(rows, byAb); drawTip(byAb);
+  $("#pn").textContent = sr.n; $("#ps").textContent = `Rank ${sr.rank} of 51 · ${NO_WAGE_TAX.includes(S.sel) ? "no wage income tax" : "taxes wages"} · click any state to switch`;
+  $("#pt").textContent = usd(sr.take); $("#pe").textContent = pct(sr.eff); $("#psl").textContent = usd(sr.sl);
+  const parts = [["Federal income", sr.fed, css("--dim")], ["FICA", sr.fica, css("--dim")], ["State income", sr.st, css("--st")], ["Local + payroll", sr.loc + sr.pay, css("--lp")], ["Property", sr.prop, css("--prop")], ["Sales", sr.sales, css("--sales")], ["Take-home", sr.take, css("--track")]];
+  $("#break").innerHTML = parts.filter(p => p[1] > 0).map((p, i) => `<div title="${esc(p[0])}: ${usd(p[1])}" style="flex:${p[1]} 0 0;background:${p[2]};opacity:${p[0] === "FICA" ? .6 : 1}"></div>`).join("");
+  $("#breakleg").innerHTML = swatches([{name:"Federal income + FICA", c:css("--dim")}, ...COMP(), {name:"Take-home", c:css("--track")}]);
+  const cityName = S.loc === "city" && D[S.sel].lc ? ` (${D[S.sel].lc[0]})` : "";
+  const payName = D[S.sel].pay ? ` (${D[S.sel].pay.map(p => p[2]).join(", ")})` : "";
+  table($("#breaktbl"), ["Component", "Amount", "Share of gross"], [
+    ["Federal income tax", sr.fed], ["FICA (Social Security + Medicare)", sr.fica], ["State income tax", sr.st], ["Local income tax" + cityName, sr.loc],
+    ["Payroll programs" + payName, sr.pay], [`Property tax (${D[S.sel].pr.toFixed(2)}% effective)`, sr.prop], [`Sales tax (${D[S.sel].st.toFixed(2)}% combined)`, sr.sales], ["Take-home", sr.take],
+  ].map(x => ({cells: [esc(x[0]), usd(x[1]), pct(x[1] / S.inc)], sel: x[0] === "Take-home"})));
+  $("#note").textContent = NOTE[S.sel] || "";
+
+  $("#top10").innerHTML = rankList(rows.slice(0, 10), best, worst);
+  $("#bot10").innerHTML = rankList(rows.slice(-10).reverse(), best, worst);
+  document.querySelectorAll(".rrow[data-ab]").forEach(d => d.onclick = () => { S.sel = d.dataset.ab; render(); });
+
+  const comp = COMP(); $("#compleg").innerHTML = swatches(comp);
+  const slSorted = [...rows].sort((a, b) => a.sl - b.sl); const slMax = Math.max(...rows.map(r => r.sl));
+  $("#comp").innerHTML = slSorted.map(r => `<div class="hbar${r.ab === S.sel ? " sel" : ""}" data-ab="${r.ab}" title="${esc(r.n)}: state income ${usd(r.st)}, local + payroll ${usd(r.loc + r.pay)}, property ${usd(r.prop)}, sales ${usd(r.sales)}"><span class="nm">${esc(r.n)}</span><div class="htrack"><div class="hsegs" style="width:${Math.max(1, 100 * r.sl / slMax) * 0.86}%">${comp.map(c => { const v = compVal(r, c.k); return v > 0 ? `<div style="flex:${v} 0 0;background:${c.c}"></div>` : ""; }).join("")}</div><span class="hval num">${usd(r.sl)}</span></div></div>`).join("");
+  $("#comp").querySelectorAll("[data-ab]").forEach(d => d.onclick = () => { S.sel = d.dataset.ab; render(); });
+
+  bars($("#rankbars"), rows, r => `${r.rank}. ${r.n}`, r => r.take, r => usd(r.take), r => pct(r.eff), best.take, S.sel, r => r.ab === S.sel ? css("--accent") : css("--d4"));
+
+  // compare
+  const [a, b, c] = S.cmp;
+  const get = ab => CURVE.map(v => Math.round(calc(ab, opt({inc: v})).eff * 1000) / 10);
+  const med = CURVE.map(v => Math.round(calcAll(opt({inc: v}))[25].eff * 1000) / 10);
+  lineChart($("#curve"), [{name: D[a].n, values: get(a), c: css("--st")}, {name: D[b].n, values: get(b), c: css("--prop")}, {name: D[c].n, values: get(c), c: css("--sales")}, {name: "Median state", values: med, c: css("--dim"), dash: true}]);
+  $("#sideh").textContent = `Side by side at ${usd(S.inc)}`;
+  const trio = (f) => [a, b, c].map(ab => f(byAb[ab]));
+  table($("#sidetbl"), ["Component", D[a].n, D[b].n, D[c].n], [
+    ["State income", ...trio(r => usd(r.st))], ["Local + payroll", ...trio(r => usd(r.loc + r.pay))], ["Property", ...trio(r => usd(r.prop))], ["Sales", ...trio(r => usd(r.sales))],
+    ["Federal + FICA", usd(fedFica), usd(fedFica), usd(fedFica)], ["Total tax", ...trio(r => usd(r.total))], ["Effective rate", ...trio(r => pct(r.eff))],
+    ["Take-home", ...trio(r => usd(r.take))], ["Rank", ...trio(r => String(r.rank))],
+  ].map(x => ({cells: x.map(esc), sel: x[0] === "Take-home"})));
+  const sc = [{name:"State income", c:css("--st"), f:r=>r.st}, {name:"Property", c:css("--prop"), f:r=>r.prop}, {name:"Sales", c:css("--sales"), f:r=>r.sales}, {name:"Local + payroll", c:css("--lp"), f:r=>r.loc+r.pay}];
+  const sMax = Math.max(...[a, b, c].map(ab => byAb[ab].sl));
+  $("#sidestack").innerHTML = `<div class="swrow">${swatches(sc)}</div>` + [a, b, c].map(ab => { const r = byAb[ab]; return `<div class="hbar" style="margin:10px 0"><span class="nm">${esc(r.n)}</span><div class="htrack"><div class="hsegs" style="height:22px;gap:2px;width:${Math.max(1, 100 * r.sl / sMax) * 0.84}%">${sc.map(s => s.f(r) > 0 ? `<div style="flex:${s.f(r)} 0 0;background:${s.c}"></div>` : "").join("")}</div><span class="hval num">${usd(r.sl)}</span></div></div>`; }).join("");
+
+  // takeaways
+  const levels = [60000, 100000, 250000, 1000000].map(v => { const r = calcAll(opt({inc: v})); return {v, b: r[0], b2: r[1], w: r[r.length-1]}; });
+  table($("#levels"), ["Income", "Best", "Take-home", "Runner-up", "Worst", "Take-home", "Gap"], levels.map(l => ({cells: [kusd(l.v), l.b.n, usd(l.b.take), l.b2.n, l.w.n, usd(l.w.take), usd(l.b.take - l.w.take)].map(esc)})));
+  const rent = {}; calcAll(opt({own: false})).forEach(r => rent[r.ab] = r.rank);
+  const own = {}; const ownRows = calcAll(opt({own: true})); ownRows.forEach(r => own[r.ab] = r.rank);
+  const shift = ownRows.map(r => ({n: r.n, d: rent[r.ab] - r.rank, rent: rent[r.ab], own: r.rank})).sort((x, y) => x.d - y.d);
+  const f = s => `${s.n} (${s.rent} → ${s.own})`;
+  $("#takelist").innerHTML = [
+    `Federal tax and FICA dominate the bill, but they are identical in every state. At ${kusd(S.inc)} the full best-to-worst spread is ${usd(best.take - worst.take)}, or ${pct((best.take - worst.take) / S.inc)} of gross pay.`,
+    `No-income-tax states are not automatically the winners for homeowners. Owning a ${kusd(S.home)} home, Texas ranks ${own.TX} and New Hampshire ${own.NH}; as renters they rank ${rent.TX} and ${rent.NH}.`,
+    `Owning instead of renting drops ${shift.slice(0, 3).map(f).join(", ")} the most, and lifts ${shift.slice(-3).reverse().map(f).join(", ")}.`,
+    "At high incomes the order flips toward states with no income tax at all (NH, AK, WY, FL, NV) and against progressive top rates in CA, NY, MN, NJ and Oregon.",
+    "Sales tax is regressive in this model: it scales with spending, so states like LA, TN and WA take relatively more from lower earners who spend a larger share.",
+    "Local income taxes matter most in Maryland, New York City, Philadelphia, Ohio cities, Detroit and Portland; switch the local setting to see them move.",
+  ].map(t => `<li>${esc(t)}</li>`).join("");
+  $("#bottom").innerHTML = `<b>Bottom line</b> · In this scenario ${esc(best.n)} leaves you ${usd(best.take - median.take)} more than the median state (${esc(median.n)}) and ${usd(best.take - worst.take)} more than ${esc(worst.n)}. For homeowners, the property tax rate is often the swing factor rather than the income tax.`;
+
+  const sorted = [...rows];
+  if (S.sort === "st") sorted.sort((x, y) => (x.st + x.loc) - (y.st + y.loc));
+  else if (S.sort === "prop") sorted.sort((x, y) => x.prop - y.prop);
+  else if (S.sort === "sales") sorted.sort((x, y) => x.sales - y.sales);
+  else if (S.sort === "name") sorted.sort((x, y) => x.n.localeCompare(y.n));
+  table($("#alltbl"), ["#", "State", "State income", "Local + payroll", "Property", "Sales", "Total tax", "Effective", "Take-home"],
+    sorted.map(r => ({ab: r.ab, sel: r.ab === S.sel, cells: [String(r.rank), esc(r.n), usd(r.st), usd(r.loc + r.pay), usd(r.prop), usd(r.sales), usd(r.total), pct(r.eff), usd(r.take)]})));
+}
+window.addEventListener("resize", () => render());
+applyTheme();
+</script>
+</body>
+</html>
