@@ -1151,3 +1151,85 @@ def _(s,h,md):
         m=re.match(r"^(\d+)\.\s+[‘'“\"](.+?)[’'”\"]\s*$", x.get_text(' ',strip=True))
         if m and 1<=int(m.group(1))<=20: d[int(m.group(1))]=C(m.group(2))
     return [(d[n],'') for n in sorted(d)]
+@reg('Spotify: The 100 Best Songs of 2026')
+def _(s,h,md):
+    out=[]
+    for ol in s.find_all('ol'):
+        lis=ol.find_all('li', recursive=False)
+        if len(lis)<50: continue
+        for li in lis:
+            t=re.sub(r'\s+',' ', li.get_text(' ',strip=True))
+            m=re.match(r'^(.+?)\s+[–—-]\s+[“"‘\'](.+?)[”"’\']$', t)
+            if m: out.append((C(m.group(2)), C(m.group(1))))
+        if len(out)>=50: break
+    return out
+@reg('NPR: The 10 Best Books of 2026 (Maureen Corrigan)')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for p in root.find_all('p'):
+        t=re.sub(r'\s+',' ', p.get_text(' ',strip=True))
+        t=re.sub(r'^Bonus title for the holidays:\s*', '', t)
+        m=re.match(r'^(.{2,160}?) by ([^.]{2,80})$', t)
+        if m and len(t)<220: out.append((C(m.group(1)), C(m.group(2))))
+    return uniq(out)
+@reg('NPR: The Best Games of 2026')
+def _(s,h,md):
+    out=[]
+    for name in re.findall(r'"@type":\s*"VideoGame"\s*,\s*"name":\s*"((?:[^"\\]|\\.)*)"', h or ''):
+        if '\\u' in name:
+            try: name=name.encode().decode('unicode_escape')
+            except Exception: pass
+        t=C(H.unescape(name))
+        if t: out.append((t,''))
+    return uniq(out)
+@reg('The Ringer: The Best Albums of 2026')
+def _(s,h,md):
+    root=s.find('article') or s
+    out=[]
+    for x in root.find_all('h2'):
+        t=re.sub(r'\s+',' ', x.get_text(' ',strip=True))
+        if ',' not in t or len(t)>140 or not ok(t): continue
+        artist, album=t.split(',', 1)
+        artist, album=C(artist), C(album)
+        if artist and album: out.append((album, artist))
+    return uniq(out)
+@reg('No Ripcord: The Best Albums of 2026 (Top 50)')
+def _(s,h,md):
+    d={}
+    for p in s.find_all('p'):
+        t=re.sub(r'\s+',' ', p.get_text(' ',strip=True))
+        m=re.match(r'^(\d+)\.\s+(.+)$', t)
+        if not m: continue
+        n=int(m.group(1))
+        if n in d or not 1<=n<=50: continue
+        st=p.find('strong')
+        artist=re.sub(r'^\d+\.\s+', '', st.get_text(' ',strip=True)) if st else ''
+        body=re.sub(r'\s*\([^)]*\)\s*$', '', m.group(2)).strip()
+        album=body[len(artist):].strip() if artist and body.startswith(artist) else body
+        if album: d[n]=(C(album), C(artist))
+    return [d[n] for n in sorted(d)] if len(d)>=45 else []
+@reg('FLOOD: The Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for m in re.finditer(r'<strong>\s*(\d+)\.\s*(?:</strong>)?(.*?)<br\s*/?>', h or '', re.S|re.I):
+        n=int(m.group(1))
+        if n in d or not 1<=n<=50: continue
+        chunk=m.group(2)
+        em=re.search(r'<em>(.*?)</em>', chunk, re.S)
+        if not em: continue
+        album=C(re.sub(r'<[^>]+>', '', em.group(1))).strip(' ,')
+        pre=chunk.split('<em>')[0]
+        artist=C(re.sub(r'^\d+\.\s*', '', H.unescape(re.sub(r'<[^>]+>', '', pre)))).strip(' ,')
+        if album and artist: d[n]=(album, artist)
+    return [d[n] for n in sorted(d)] if len(d)>=45 else []
+@reg('The Hollywood Reporter: Best TV Shows of 2026 (Angie Han / Daniel Fienberg)')
+def _(s,h,md):
+    out=[]
+    for item in pmc_items(h):
+        raw=plain(item.get('title') or '')
+        m=re.match(r'^\d+\.\s+(.+)$', raw)
+        if not m: continue
+        t=show_title(m.group(1))
+        if t: out.append((t,''))
+    return uniq(out)
