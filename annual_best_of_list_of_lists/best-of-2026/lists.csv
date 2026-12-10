@@ -209,3 +209,13 @@ Slate: Best TV Shows of 2026,TV,Slate,2026-12-04,https://slate.com/culture/2026/
 Slate: 10 Best Books of 2026,Books,Slate,2026-12-06,https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html,HTTP 200 (curl)
 Town & Country: The 20 Best Books of 2026,Books,Town & Country,2026-12-03,https://www.townandcountrymag.com/leisure/arts-and-culture/a74275490/best-books-2026/,HTTP 200 (curl)
 Los Angeles Times: Best Movies of 2026,Movies,Los Angeles Times,2026-12-04,https://www.latimes.com/entertainment-arts/movies/list/movies-best-of-2026-where-to-find-them-backrooms-debut-you-can-see-everything-invite,HTTP 200 (curl)
+Spotify: The 100 Best Songs of 2026,Songs,Spotify,2026-12-09,https://newsroom.spotify.com/2026-12-09/best-songs-of-the-year/,HTTP 200 (curl)
+NPR: The 10 Best Books of 2026 (Maureen Corrigan),Books,NPR,2026-12-09,https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026,HTTP 200 (curl)
+NPR: The Best Games of 2026,Video Games,NPR,2026-12-09,https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda/,HTTP 200 (curl)
+The Ringer: The Best Albums of 2026,Albums,The Ringer,2026-12-09,https://www.theringer.com/2026/12/09/music/best-albums-2026-top-10-charli-xcx-phoebe-bridgers-tinashe,HTTP 200 (curl)
+No Ripcord: The Best Albums of 2026 (Top 50),Albums,No Ripcord,2026-12-07,https://www.noripcord.com/the-best-albums-of-2026/,HTTP 200 (curl)
+FLOOD: The Best Albums of 2026,Albums,FLOOD,2026-12-08,https://floodmagazine.com/237609/the-best-albums-of-2026/,HTTP 200 (curl)
+AllMusic: Best of 2026 (editors' top albums),Albums,AllMusic,2026-12-10,https://www.allmusic.com/year-in-review/2026,403 to curl; page content confirmed via web fetch/search
+RogerEbert.com: The Ten Best Films of 2026,Movies,RogerEbert.com,2026-12-09,https://www.rogerebert.com/features/the-ten-best-films-of-2026,403 to curl; page content confirmed via web fetch/search
+"The Guardian: 2026 in culture (best films, albums, TV of 2026 series)",Culture,The Guardian,2026-12-09,https://www.theguardian.com/culture/series/2026-in-culture,403 to curl; page content confirmed via web fetch/search
+The Hollywood Reporter: Best TV Shows of 2026 (Angie Han / Daniel Fienberg),TV,The Hollywood Reporter,2026-12-08,https://www.hollywoodreporter.com/lists/best-tv-2026/,HTTP 200 (curl)
