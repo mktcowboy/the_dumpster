@@ -27,9 +27,10 @@ const tabs = read('TABS').filter(t => !t.live);
 const added = tabs.filter(t => /escalade|navigator/i.test(t.title));
 function localArray(value) { return JSON.parse(JSON.stringify(value)); }
 const escaladeFamily = { models: ['Escalade', 'Escalade ESV'], minYear: 2025 };
-function fixtureVin(year = 2025, sequence = 1) {
-  const codes = {2025: 'S', 2026: 'T'};
-  const vin = [...`1GYS9DRL0${codes[year]}R${String(sequence).padStart(6, '0')}`];
+const navigatorFamily = { models: ['Navigator', 'Navigator L'], minYear: 2025, maxYear: 2027 };
+function fixtureVin(year = 2025, sequence = 1, prefix = '1GYS9DRL') {
+  const codes = {2025: 'S', 2026: 'T', 2027: 'V'};
+  const vin = [...`${prefix}0${codes[year]}R${String(sequence).padStart(6, '0')}`];
   const values = {A:1,B:2,C:3,D:4,E:5,F:6,G:7,H:8,J:1,K:2,L:3,M:4,N:5,P:7,R:9,S:2,T:3,U:4,V:5,W:6,X:7,Y:8,Z:9};
   const weights = [8,7,6,5,4,3,2,10,0,9,8,7,6,5,4,3,2];
   const remainder = vin.reduce((sum, c, i) => sum + (values[c] ?? Number(c)) * weights[i], 0) % 11;
@@ -56,6 +57,20 @@ test('import normalization rejects bad identity and retains unknown odometer val
     { vin: fixtureVin().slice(0, 8) + (fixtureVin()[8] === '0' ? '1' : '0') + fixtureVin().slice(9) },
     { mileage: -1 }, { mileage: 1.5 }, { price: 0 }, { price: -100 },
   ]) assert.throws(() => normalize(listingFixture(change), escaladeFamily), JSON.stringify(change));
+});
+
+test('Navigator importer accepts 2025 through 2027 and excludes older or later years', () => {
+  for (const model of navigatorFamily.models) for (const year of [2025, 2026, 2027]) {
+    const vin = fixtureVin(year, year - 2024, '5LMJJ2LG');
+    const row = normalize(listingFixture({ model, year, vin, trim: 'Reserve',
+      title: `${year} Lincoln ${model} Reserve` }), navigatorFamily);
+    assert.equal(row.year, year);
+    assert.equal(row.model, model);
+    assert.ok(validVin(row.vin));
+  }
+  for (const year of [2024, 2028]) assert.throws(() => normalize(listingFixture({
+    model: 'Navigator', trim: 'Reserve', year, vin: '', title: `${year} Lincoln Navigator Reserve`,
+  }), navigatorFamily), /Out-of-scope/);
 });
 
 test('dedup merges source asks, newer odometer and rejects conflicting VIN identities', () => {
@@ -160,6 +175,10 @@ test('all existing searches and listing counts remain intact', () => {
   assert.equal(crypto.createHash('sha256').update(JSON.stringify(preserved)).digest('hex'),
     '6a128e894826226de158c9eae32811922aa6921ab38a163dcc6a8ddb86e74268', 'original snapshot facts and source metadata are unchanged');
   assert.ok(read('TABS.some(t => t.live)'), 'live search is preserved');
+  const escalade = tabs.find(t => /escalade/i.test(t.title));
+  assert.equal(escalade.rows.length, 1028, 'Navigator expansion preserves Cadillac inventory');
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(escalade.rows)).digest('hex'),
+    '20fda52f7ff95d4c75219290ba1b2f0a500737a3c6b23b2ca839c4e278fc677e', 'Cadillac listing facts and sources are unchanged');
 });
 
 test('requested SUV searches contain normalized gasoline listings in the required years', () => {
@@ -170,7 +189,7 @@ test('requested SUV searches contain normalized gasoline listings in the require
     assert.ok(rows.length, `${family} has listings`);
     for (const row of rows) {
       assert.ok(Number.isInteger(row.year), row.title);
-      assert.ok(family === 'escalade' ? row.year >= 2025 : row.year === 2025, row.title);
+      assert.ok(family === 'escalade' ? row.year >= 2025 : row.year >= 2025 && row.year <= 2027, row.title);
       assert.ok(!/\b(iq|iql|electric|ev)\b/i.test(row.title), row.title);
       assert.ok(row.price === null || Number.isFinite(row.price) && row.price > 0, row.title);
       assert.ok(row.mileage === null || Number.isInteger(row.mileage) && row.mileage >= 0, row.title);
@@ -189,6 +208,27 @@ test('requested SUV searches contain normalized gasoline listings in the require
     assert.ok(rows.some(r => new RegExp(family === 'escalade' ? '\\bESV\\b' : '\\bNavigator L\\b', 'i').test(r.title + ' ' + (r.model || ''))), `${family} long wheelbase covered`);
     assert.ok(rows.some(r => !new RegExp(family === 'escalade' ? '\\bESV\\b' : '\\bNavigator L\\b', 'i').test(r.title + ' ' + (r.model || ''))), `${family} standard wheelbase covered`);
   }
+});
+
+test('Navigator snapshot preserves sourced years without inventing unavailable 2027 inventory', () => {
+  const tab = added.find(t => /navigator/i.test(t.title));
+  assert.ok(tab);
+  assert.match(tab.title, /2025.*2027/, 'title exposes expanded year scope');
+  assert.equal(tab.slug, 'lincoln-navigator-2025', 'existing tab identity remains stable');
+  const source = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'navigator-research.json'), 'utf8'));
+  const raw = Array.isArray(source) ? source : source.listings || source.rows;
+  const expected = deduplicate(raw.map(r => normalize(r, navigatorFamily)));
+  const expectedYears = [...new Set(expected.map(r => r.year))].sort();
+  const actualYears = [...new Set(tab.rows.map(r => r.year))].sort();
+  assert.deepEqual(actualYears, expectedYears, 'all and only sourced model years are imported');
+  assert.ok(actualYears.includes(2025), '2025 inventory retained');
+  assert.ok(actualYears.includes(2026), '2026 inventory collected and included');
+  for (const year of expectedYears) {
+    assert.equal(tab.rows.filter(r => r.year === year).length, expected.filter(r => r.year === year).length, `complete sourced ${year} inventory`);
+  }
+  const tempest = new URL(tab.url), trader = new URL(tab.autotrader_url);
+  assert.equal(tempest.searchParams.get('maxyear'), '2027');
+  assert.equal(trader.searchParams.get('endYear'), '2027');
 });
 
 test('new inventory is deduplicated by VIN and source listing', () => {
@@ -295,6 +335,23 @@ test('new searches share production filter, chart, listing and comparison pipeli
     const tooltip = context.testTab._chart.config.options.plugins.tooltip.callbacks.label({ raw: plotted[0] });
     assert.ok(tooltip.some(s => s.includes('$')));
     assert.ok(first._specs.length, 'normalized SUV specs produce filter chips');
+    for (const year of [...new Set(tab.rows.map(r => r.year))]) {
+      context.filteredYear = year;
+      read('testTab._state.filters = newState(false).filters; testTab._state.filters.yearMin = filteredYear; testTab._state.filters.yearMax = filteredYear');
+      const expectedRows = tab.rows.filter(r => r.year === year);
+      assert.equal(read('visibleRows(testTab).length'), expectedRows.length, `year filter includes every ${year} listing`);
+      const summary = localArray(read('yearSummaries(visibleRows(testTab))'));
+      assert.equal(summary.length, 1);
+      assert.equal(summary[0].year, year);
+      assert.equal(summary[0].n, expectedRows.length);
+      read('renderTable(testTab, visibleRows(testTab)); renderChart(testTab, visibleRows(testTab)); renderCount(testTab, visibleRows(testTab))');
+      const datasets = context.testTab._chart.config.data.datasets;
+      assert.deepEqual(localArray(datasets.map(d => d.label)), [String(year)], 'filtered chart uses its actual model year');
+      assert.equal(datasets[0].data.length, expectedRows.filter(r => r.price != null && r.mileage != null).length);
+      const usable = expectedRows.filter(r => r.price != null && r.mileage != null);
+      if (usable.length >= 3) assert.ok(context.testTab._model.years.includes(year), `${year} comparisons use a fitted same-year group`);
+      assert.match(nodes.get('[data-role=tbody]').innerHTML, new RegExp(String(year)));
+    }
   }
 });
 

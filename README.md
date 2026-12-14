@@ -61,7 +61,6 @@
 | [CubCrafters tracker](boy-toy-pricer/airplane-pricer/output/cubcrafters.html) | Dedicated CubCrafters for-sale tracker across Carbon Cub SS, FX/EX, XCub, Sport Cub, Top Cub, and NXCub, organized tailwheel-first with OLS market pricing and gear/avionics chips |
 | [Watch for-sale tracker](boy-toy-pricer/watch-pricer/output/report.html) | Patek Philippe Nautilus 5711 and blue or green Aquanaut listings in one HTML report |
 | [Porsche 911 tracker](boy-toy-pricer/911-pricer/report_v2.html) | 6,335 Porsche 911 listings from AutoTempest, one tab per generation from the early 911 to the 992, with Bring a Trailer sold comps and chip filters for trim, body, gearbox, and options |
-| [Toy hangar](toy-hangar-2026-12-08/project/Main.dc.html) | 63 toy aircraft concepts on 6 boards, drawn as flat SVG side views: F-16 and F-15 liveries, other fast movers, a research fleet, icons, and private aircraft |
 
 ## Misc
 
@@ -75,5 +74,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 30 projects and 48 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 29 projects and 42 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.

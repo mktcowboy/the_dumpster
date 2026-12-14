@@ -1,0 +1,7 @@
+# Car Pricer scope
+
+- Navigator and Navigator L cover model years 2025–2027. Keep collector scope,
+  importer limits, search URLs, tab labels, and year-filter/chart regression checks
+  aligned; the earlier 2025-only limit no longer applies.
+- Preserve the source drivetrain. The 2027 Navigator offers RWD as well as 4WD;
+  do not carry forward a blanket 4WD assumption from earlier model years.

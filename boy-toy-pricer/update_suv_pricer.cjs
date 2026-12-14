@@ -9,9 +9,9 @@ const families = [
   { file: 'escalade-research.json', title: 'Cadillac Escalade / ESV 2025+', slug: 'cadillac-escalade-2025', models: ['Escalade', 'Escalade ESV'], minYear: 2025,
     url: 'https://www.autotempest.com/results?make=cadillac&model=escalade&zip=73102&radius=0&minyear=2025',
     autotrader_url: 'https://www.autotrader.com/cars-for-sale/all-cars/cadillac/escalade?startYear=2025&searchRadius=0&zip=73102' },
-  { file: 'navigator-research.json', title: 'Lincoln Navigator / L 2025', slug: 'lincoln-navigator-2025', models: ['Navigator', 'Navigator L'], minYear: 2025, maxYear: 2025,
-    url: 'https://www.autotempest.com/results?make=lincoln&model=navigator&zip=73102&radius=0&minyear=2025&maxyear=2025',
-    autotrader_url: 'https://www.autotrader.com/cars-for-sale/all-cars/lincoln/navigator?startYear=2025&endYear=2025&searchRadius=0&zip=73102' },
+  { file: 'navigator-research.json', title: 'Lincoln Navigator / L 2025–2027', slug: 'lincoln-navigator-2025', models: ['Navigator', 'Navigator L'], minYear: 2025, maxYear: 2027,
+    url: 'https://www.autotempest.com/results?make=lincoln&model=navigator&zip=73102&radius=0&minyear=2025&maxyear=2027',
+    autotrader_url: 'https://www.autotrader.com/cars-for-sale/all-cars/lincoln/navigator?startYear=2025&endYear=2027&searchRadius=0&zip=73102' },
 ];
 function numeric(value) {
   if (value == null || value === '') return null;

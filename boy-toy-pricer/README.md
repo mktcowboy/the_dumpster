@@ -9,7 +9,8 @@ that server is not part of this repository.
 
 The Cadillac search includes gasoline Escalade and Escalade ESV from model year
 2025 onward, including V-Series and year-specific trim names. The Lincoln search
-includes gasoline 2025 Navigator and Navigator L, Reserve and Black Label,
+includes gasoline 2025–2027 Navigator and Navigator L, with each year's Premiere,
+Reserve and Black Label offerings,
 and explicitly advertised Jet Appearance and Black Label Special Edition packages.
 Battery-electric Escalade IQ/IQL and other out-of-scope vehicles are excluded.
 An unadvertised package is unknown, rather than assumed absent.
@@ -40,15 +41,16 @@ coexist, and asking prices are not transaction prices.
 
 ```sh
 node boy-toy-pricer/data/collect-escalade.cjs
+node boy-toy-pricer/data/collect-navigator.cjs
 node boy-toy-pricer/update_suv_pricer.cjs
 node boy-toy-pricer/test_car_pricer.cjs
 python3 scripts/check_privacy.py
 ```
 
 The Cadillac collector re-reads live source pages with bounded concurrency and
-strict year/fuel/VIN filtering. Lincoln's research snapshot requires recollecting
-the source observations documented in `data/navigator-sources.md` before running
-the importer. The importer only replaces the two SUV snapshots and leaves all
+strict year/fuel/VIN filtering. The Lincoln collector gathers current 2026/2027
+source observations; the retained 2025 evidence and additional dealer checks are
+documented in `data/navigator-sources.md`. The importer only replaces the two SUV snapshots and leaves all
 original snapshots unchanged. New static searches intentionally have no backend
 `saved_slug`; their disabled refresh button explains the import workflow. Snapshot
 age warnings still apply. Run commands from the repository root.
