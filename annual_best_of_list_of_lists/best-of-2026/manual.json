@@ -2334,5 +2334,600 @@
  },
  "The Guardian: 2026 in culture (best films, albums, TV of 2026 series)": {
   "note": "items not retrievable: series index of critic roundups, not a list of individual works"
- }
+ },
+"GameSpot: Best Games of 2026": {
+ "items": [
+  [
+   "Big Walk",
+   ""
+  ],
+  [
+   "The Blood of Dawnwalker",
+   ""
+  ],
+  [
+   "Esoteric Ebb",
+   ""
+  ],
+  [
+   "Grand Theft Auto 6",
+   ""
+  ],
+  [
+   "The Incident at Galley House",
+   ""
+  ],
+  [
+   "The Legend of Zelda: Ocarina of Time",
+   ""
+  ],
+  [
+   "Onimusha: Way of the Sword",
+   ""
+  ],
+  [
+   "Pragmata",
+   ""
+  ],
+  [
+   "Saros",
+   ""
+  ],
+  [
+   "Queen's Domain",
+   ""
+  ]
+ ],
+ "how": "page reader (site blocks curl)"
+},
+"Associated Press: Top Movies of 2026": {
+ "items": [
+  [
+   "You Can See Everything",
+   ""
+  ],
+  [
+   "Fatherland",
+   ""
+  ],
+  [
+   "Once Upon a Time in Harlem",
+   ""
+  ],
+  [
+   "Mouse",
+   ""
+  ],
+  [
+   "La Gradiva",
+   ""
+  ],
+  [
+   "Clarissa",
+   ""
+  ],
+  [
+   "The History of Concrete",
+   ""
+  ],
+  [
+   "Miroirs No. 3",
+   ""
+  ],
+  [
+   "Behemoth!",
+   ""
+  ],
+  [
+   "Rose of Nevada",
+   ""
+  ],
+  [
+   "Tender Loving Care",
+   ""
+  ],
+  [
+   "Paper Tiger",
+   ""
+  ],
+  [
+   "All of a Sudden",
+   ""
+  ],
+  [
+   "Everytime",
+   ""
+  ],
+  [
+   "The Invite",
+   ""
+  ],
+  [
+   "Artificial",
+   ""
+  ],
+  [
+   "A Long Winter",
+   ""
+  ],
+  [
+   "Disclosure Day",
+   ""
+  ],
+  [
+   "Digger",
+   ""
+  ],
+  [
+   "The Love That Remains",
+   ""
+  ],
+  [
+   "The Odyssey",
+   ""
+  ],
+  [
+   "NAZA",
+   ""
+  ],
+  [
+   "Blue Heron",
+   ""
+  ],
+  [
+   "Wild Horse Nine",
+   ""
+  ],
+  [
+   "Is God Is",
+   ""
+  ],
+  [
+   "Making Marie Antoinette",
+   ""
+  ],
+  [
+   "Elsinore",
+   ""
+  ],
+  [
+   "Nirvanna the Band the Show the Movie",
+   ""
+  ],
+  [
+   "Rose",
+   ""
+  ],
+  [
+   "My Undesirable Friends: Part II — Exile",
+   ""
+  ],
+  [
+   "Maddie's Secret",
+   ""
+  ],
+  [
+   "The Debut",
+   ""
+  ],
+  [
+   "The Sheep Detectives",
+   ""
+  ]
+ ],
+ "how": "page reader (AP blocks curl); same article read on The Seattle Times"
+},
+"Gizmodo: Best Tech of 2026 Awards": {
+ "items": [
+  [
+   "iPhone 17e",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "Samsung Galaxy S26 Ultra",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "iPhone 18 Pro",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "Samsung Galaxy Z Flip 8",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "iPhone Duo",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "M4 iPad Air",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "Samsung Galaxy Tab S12 Ultra",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "Kindle Colorsoft (2026)",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "Boox Picco",
+   "Phones, Tablets, and E-Readers"
+  ],
+  [
+   "M5 MacBook Air",
+   "Laptops and Desktops"
+  ],
+  [
+   "MacBook Neo",
+   "Laptops and Desktops"
+  ],
+  [
+   "Asus Zenbook Duo",
+   "Laptops and Desktops"
+  ],
+  [
+   "Microsoft Surface Laptop Ultra",
+   "Laptops and Desktops"
+  ],
+  [
+   "Razer Blade 16",
+   "Laptops and Desktops"
+  ],
+  [
+   "M6 Mac mini",
+   "Laptops and Desktops"
+  ],
+  [
+   "Lenovo Googlebook 15",
+   "Laptops and Desktops"
+  ],
+  [
+   "MacBook Pro with PROLED XDR Display",
+   "Laptops and Desktops"
+  ],
+  [
+   "Asus ROG Xbox Ally X20",
+   "Gaming"
+  ],
+  [
+   "Sony H6 Air",
+   "Gaming"
+  ],
+  [
+   "iBuyPower Element Pulse X",
+   "Gaming"
+  ],
+  [
+   "Maingear Zero",
+   "Gaming"
+  ],
+  [
+   "Alienware 16 Area-51",
+   "Gaming"
+  ],
+  [
+   "Steam Controller",
+   "Gaming"
+  ],
+  [
+   "Steam Machine",
+   "Gaming"
+  ],
+  [
+   "Sony WF-1000XM6",
+   "Audio"
+  ],
+  [
+   "AirPods 5",
+   "Audio"
+  ],
+  [
+   "Bose Ultra Open Earbuds (2nd Gen)",
+   "Audio"
+  ],
+  [
+   "Sony WH-CH530",
+   "Audio"
+  ],
+  [
+   "Nothing Headphone 1 Pro",
+   "Audio"
+  ],
+  [
+   "AirPods Max 2",
+   "Audio"
+  ],
+  [
+   "Sonos Play",
+   "Audio"
+  ],
+  [
+   "Bose Lifestyle Ultra",
+   "Audio"
+  ],
+  [
+   "Nothing Ear 3a",
+   "Audio"
+  ],
+  [
+   "Bose Noise-Canceling Wired Earbuds",
+   "Audio"
+  ],
+  [
+   "CMF Speaker M",
+   "Audio"
+  ],
+  [
+   "Insta360 Luna Ultra",
+   "Cameras"
+  ],
+  [
+   "Insta360 X6",
+   "Cameras"
+  ],
+  [
+   "Fujifilm Instax Mini Evo Cinema",
+   "Cameras"
+  ],
+  [
+   "Apple Watch Ultra 4",
+   "Wearables"
+  ],
+  [
+   "Google Pixel Watch 5",
+   "Wearables"
+  ],
+  [
+   "Pebble Time 2",
+   "Wearables"
+  ],
+  [
+   "Oura Ring 5",
+   "Wearables"
+  ],
+  [
+   "Google Fitbit Air",
+   "Wearables"
+  ],
+  [
+   "TP-Link Deco BE77",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Eufy Omni E35",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Philips Hue Liane 360° Rope Light",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Aqara Smart Lock U400",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Segway Navimow X4",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Sonos Beam Ultra",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Amazon Fire TV Stick 4K",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Google Home Speaker",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Apple HomeView",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Awol Vision LuxVision",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Nintendo Talking Flower",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Apple TV 4K (4th generation)",
+   "Smart Home and Home Entertainment"
+  ],
+  [
+   "Ray-Ban Meta (Gen 3)",
+   "Smart Glasses and VR"
+  ],
+  [
+   "Viture 2 Pro",
+   "Smart Glasses and VR"
+  ],
+  [
+   "Steam Frame",
+   "Smart Glasses and VR"
+  ],
+  [
+   "Xreal Aura",
+   "Smart Glasses and VR"
+  ],
+  [
+   "Logitech G Pro X3 Superstrike",
+   "Accessories and Printers"
+  ],
+  [
+   "Virtual Boy for Nintendo Switch 2",
+   "Accessories and Printers"
+  ],
+  [
+   "Anker EufyMake E1 UV Printer",
+   "Accessories and Printers"
+  ],
+  [
+   "Keychron Q3 Ultra 8K",
+   "Accessories and Printers"
+  ],
+  [
+   "Belkin UltraCharge Pro Slim Power Bank",
+   "Accessories and Printers"
+  ],
+  [
+   "AMD Radeon RX 9070 GRE",
+   "PC Components"
+  ],
+  [
+   "AMD Ryzen 7 9850X3D",
+   "PC Components"
+  ],
+  [
+   "Razer Prio",
+   "PC Components"
+  ],
+  [
+   "Hark Pro",
+   "AI"
+  ],
+  [
+   "Soundcore Liberty 5 Pro Max",
+   "AI"
+  ],
+  [
+   "Sony Bravia 9 II",
+   "Monitors and TVs"
+  ],
+  [
+   "Lenovo Legion Pro 27UD-10",
+   "Monitors and TVs"
+  ],
+  [
+   "Alienware AW3926QW 5K2K 39-inch",
+   "Monitors and TVs"
+  ]
+ ],
+ "how": "page reader (site blocks curl)"
+},
+"The Guardian: The Best Books of 2026": {
+ "note": "items not retrievable: series index of critic roundups, not a list of individual works"
+},
+"The Guardian: The Best Fiction of 2026": {
+ "items": [
+  [
+   "Transcription",
+   "Ben Lerner"
+  ],
+  [
+   "Departure(s)",
+   "Julian Barnes"
+  ],
+  [
+   "Switzy",
+   "Emma Cline"
+  ],
+  [
+   "The End of Everything",
+   "M John Harrison"
+  ],
+  [
+   "Black Bag",
+   "Luke Kennard"
+  ],
+  [
+   "Glyph",
+   "Ali Smith"
+  ],
+  [
+   "The Things We Never Say",
+   "Elizabeth Strout"
+  ],
+  [
+   "The Disappearers",
+   "Marlon James"
+  ],
+  [
+   "John of John",
+   "Douglas Stuart"
+  ],
+  [
+   "This Is Where the Serpent Lives",
+   "Daniyal Mueenuddin"
+  ],
+  [
+   "Stations",
+   "Louise Kennedy"
+  ],
+  [
+   "The Palm House",
+   "Gwendoline Riley"
+  ],
+  [
+   "Nonesuch",
+   "Francis Spufford"
+  ],
+  [
+   "The Golden Hours",
+   "Louisa Young"
+  ],
+  [
+   "Cast Away: or, the Surprising Adventures of Alexander Selkirk",
+   "Francesca de Tores"
+  ],
+  [
+   "May We Feed the King",
+   "Rebecca Perry"
+  ],
+  [
+   "The Daffodil Days",
+   "Helen Bain"
+  ],
+  [
+   "The Infamous Gilberts",
+   "Angela Tomaski"
+  ],
+  [
+   "Wimmy Road Boyz",
+   "Sufiyaan Salam"
+  ],
+  [
+   "The Hill",
+   "Harriet Clark"
+  ],
+  [
+   "Dominion",
+   "Addie E Citchens"
+  ],
+  [
+   "Lost Lambs",
+   "Madeline Cash"
+  ],
+  [
+   "Gaining Ground",
+   "Joan Barfoot"
+  ],
+  [
+   "Cool Machine",
+   "Colson Whitehead"
+  ],
+  [
+   "The Newer World",
+   "Sebastian Barry"
+  ],
+  [
+   "Music Against the Night",
+   "Yiyun Li"
+  ],
+  [
+   "A Thought Without Collision",
+   "Adrian Duncan"
+  ],
+  [
+   "Doom Painting",
+   "AK Blakemore"
+  ]
+ ],
+ "how": "page reader (site blocks curl)"
+}
 }

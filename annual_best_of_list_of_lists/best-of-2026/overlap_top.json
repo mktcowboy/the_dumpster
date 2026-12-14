@@ -1,26 +1,32 @@
 [
 [
-19,
-"Albums",
-"You Seem Pretty Sad for a Girl So in Love",
-""
-],
-[
-19,
+22,
 "Albums",
 "Lost Weekend",
 ""
 ],
 [
-18,
+21,
+"Albums",
+"You Seem Pretty Sad for a Girl So in Love",
+""
+],
+[
+20,
 "Albums",
 "U",
 ""
 ],
 [
-18,
+19,
 "Albums",
 "Train on the Island",
+""
+],
+[
+17,
+"Books",
+"The Disappearers",
 ""
 ],
 [
@@ -30,33 +36,45 @@
 " (Patrick Radden Keefe)"
 ],
 [
-16,
-"Books",
-"The Disappearers",
-""
-],
-[
-16,
+17,
 "Books",
 "John of John",
 " (Douglas Stuart)"
 ],
 [
-16,
+17,
 "Albums",
 "WOR$T GIRL IN AMERICA",
 ""
 ],
 [
-15,
+17,
 "Albums",
-"Singin’ to an Empty Chair",
-" (Ratboys)"
+"Popstar",
+""
+],
+[
+16,
+"Movies",
+"You Can See Everything",
+""
+],
+[
+16,
+"Albums",
+"Music, Fashion, Film",
+""
+],
+[
+15,
+"Books",
+"Transcription",
+""
 ],
 [
 15,
 "Albums",
-"Music, Fashion, Film",
+"URGH",
 ""
 ],
 [
@@ -73,21 +91,15 @@
 ],
 [
 14,
-"Books",
-"Transcription",
+"Albums",
+"new avatar",
 ""
 ],
 [
 14,
 "Albums",
-"URGH",
-""
-],
-[
-14,
-"Albums",
-"Popstar",
-""
+"Singin’ to an Empty Chair",
+" (Ratboys)"
 ],
 [
 14,
@@ -104,8 +116,14 @@
 [
 13,
 "Movies",
-"You Can See Everything",
-""
+"The Odyssey",
+" (Christopher Nolan)"
+],
+[
+13,
+"Movies",
+"The Invite",
+" (Olivia Wilde)"
 ],
 [
 13,
@@ -116,8 +134,14 @@
 [
 13,
 "Albums",
-"new avatar",
-""
+"It Goes On",
+" (Westside Cowboy)"
+],
+[
+13,
+"Albums",
+"Cry Baby",
+" (Vince Staples)"
 ],
 [
 12,
@@ -128,14 +152,20 @@
 [
 12,
 "Movies",
-"The Odyssey",
-" (Christopher Nolan)"
+"Blue Heron",
+" (Sophy Romvari)"
 ],
 [
 12,
 "Books",
 "Kin",
 " (Tayari Jones)"
+],
+[
+12,
+"Books",
+"Cool Machine",
+""
 ],
 [
 12,
@@ -146,26 +176,14 @@
 [
 12,
 "Albums",
-"Nothing’s About to Happen to Me",
-" (Mitski)"
-],
-[
-12,
-"Albums",
 "My New Band Believe",
 " (My New Band Believe)"
 ],
 [
 12,
 "Albums",
-"It Goes On",
-" (Westside Cowboy)"
-],
-[
-12,
-"Albums",
-"Cry Baby",
-" (Vince Staples)"
+"An Undying Love for a Burning World",
+" (Neurosis)"
 ],
 [
 11,
@@ -182,38 +200,32 @@
 [
 11,
 "Movies",
-"The Invite",
-" (Olivia Wilde)"
+"Paper Tiger",
+" (James Gray)"
 ],
 [
 11,
-"Movies",
-"Obsession",
-" (Curry Barker)"
+"Albums",
+"Nothing's About to Happen to Me",
+" (Mitski)"
 ],
 [
 11,
-"Movies",
-"Blue Heron",
-" (Sophy Romvari)"
+"Albums",
+"Middle of Nowhere",
+" (Kacey Musgraves)"
 ],
 [
 11,
-"Books",
-"Cool Machine",
+"Albums",
+"Dopamine Chamber",
 ""
 ],
 [
 11,
 "Albums",
-"Vol. II",
-" (Angine de Poitrine)"
-],
-[
-11,
-"Albums",
-"An Undying Love for a Burning World",
-" (Neurosis)"
+"Confessions II",
+" (Madonna)"
 ],
 [
 10,
@@ -226,17 +238,5 @@
 "TV",
 "The Fall and Rise of Reggie Dinkins",
 " (NBC)"
-],
-[
-10,
-"TV",
-"Sterling Point",
-" (Prime Video)"
-],
-[
-10,
-"TV",
-"Cupertino",
-" (CBS)"
 ]
 ]
