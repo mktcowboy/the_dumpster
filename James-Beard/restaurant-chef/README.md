@@ -38,7 +38,7 @@ python3 -m http.server 8080
 
 - 2025 nominees / semifinalists not yet scraped
 - 2026 cycle not published / not included
-- Book, Broadcast Media, Journalism, Leadership awards deferred to a later phase
+- Book, Broadcast Media, Journalism, and Leadership awards are out of scope
 - Some older rows have blank restaurant or location when the source CSV lacked them
 - The source CSV repeats some awards under different recipient IDs; identical rows are merged at build time
 - The source CSV has garbled accents and apostrophes (e.g. `Bullyâ€™s`); the build repairs them (`clean_text` in `scripts/build_data.py`)
@@ -48,7 +48,7 @@ python3 -m http.server 8080
 ## Rebuild data
 
 ```bash
-# refresh CSV (from this directory)
+# refresh CSV (from this directory); this downloads every award category, and the build uses only Restaurant & Chef rows
 curl -sL -A "JamesBeardGraphBot/1.0" \
   "https://raw.githubusercontent.com/cjwinchester/james-beard/master/james-beard-awards.csv" \
   -o raw/james-beard-awards.csv

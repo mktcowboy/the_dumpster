@@ -1,12 +1,8 @@
-# James Beard Award Graphs
+# James Beard Restaurant & Chef Awards
 
-Unofficial Obsidian-style interactive graphs of public James Beard Foundation award results.
+Unofficial Obsidian-style interactive graph of public James Beard Foundation Restaurant & Chef award results.
 
-| Site | Path | Live (GitHub Pages) |
-|------|------|---------------------|
-| Landing | [`index.html`](./index.html) | `James-Beard/` |
-| Restaurant & Chef | [`restaurant-chef/`](./restaurant-chef/) | `James-Beard/restaurant-chef/` |
-| Book / Broadcast / Journalism | [`book-media/`](./book-media/) | `James-Beard/book-media/` |
+The graph lives in [`restaurant-chef/`](./restaurant-chef/). [`index.html`](./index.html) redirects there, so `James-Beard/` and `James-Beard/restaurant-chef/` both open it.
 
 Open locally with any static server from this folder (JSON is loaded via `fetch`):
 
@@ -14,6 +10,6 @@ Open locally with any static server from this folder (JSON is loaded via `fetch`
 python3 -m http.server 8080
 ```
 
-Each subgraph folder is self-contained: its page (`index.html` + `data/*.json`), its own copy of the source CSV in `raw/`, and its own build script in `scripts/`. Relative paths only — works under GitHub Pages subpaths. Publishing notes are in [`docs/PUBLISH.md`](./docs/PUBLISH.md).
+`restaurant-chef/` is self-contained: its page (`index.html` + `data/awards.json`), the source CSV in `raw/`, and its build script in `scripts/`. Relative paths only — works under GitHub Pages subpaths. Publishing notes are in [`docs/PUBLISH.md`](./docs/PUBLISH.md).
 
 **Attribution:** Award names/results are trademarks of the James Beard Foundation. Primary data via [cjwinchester/james-beard](https://github.com/cjwinchester/james-beard) from the official search-past-awards page.
