@@ -1233,3 +1233,223 @@ def _(s,h,md):
         t=show_title(m.group(1))
         if t: out.append((t,''))
     return uniq(out)
+def pmc_ranked(h, split):
+    rows=[]
+    for item in pmc_items(h):
+        try: n=int(item.get('positionDisplay'))
+        except (TypeError, ValueError): continue
+        pair=split(plain(item.get('title') or ''))
+        if pair and pair[0]: rows.append((n, pair))
+    rows.sort()
+    return [pair for n, pair in rows]
+@reg('Billboard: The 50 Best Albums of 2026')
+def _(s,h,md):
+    def split(t):
+        if ', ' not in t: return None
+        artist, _, album=t.partition(', ')
+        album, artist=C(album), C(artist)
+        return (album, artist) if album and artist else None
+    out=pmc_ranked(h, split)
+    return out if len(out)>=45 else []
+@reg('Billboard: The 100 Best Songs of 2026')
+def _(s,h,md):
+    def split(t):
+        title, artist=split_comma_quote(t)
+        return (title, artist) if title and artist else None
+    out=pmc_ranked(h, split)
+    return out if len(out)>=90 else []
+def variety_album(raw):
+    if re.search(r'Top 10|10 Best$', raw): return []
+    raw=re.sub(r'^\d+\.\s*(?:/\s*\d+\.\s*)?','', raw)
+    out=[]
+    for part in re.split(r'\s+/\s+', raw):
+        m=re.match(r'^(.+?),\s*[‘’\'“"](.+?)[‘’\'“"]$', part.strip())
+        if not m: continue
+        album, artist=C(m.group(2)), C(m.group(1))
+        if album and artist: out.append((album, artist))
+    return out
+@reg('Variety: Best Albums of 2026')
+def _(s,h,md):
+    out=[]
+    for item in pmc_items(h):
+        out.extend(variety_album(plain(item.get('title') or '')))
+    return uniq(out) if len(out)>=25 else []
+@reg('Variety: Best Movies of 2026')
+def _(s,h,md):
+    out=[]
+    for item in pmc_items(h):
+        raw=plain(item.get('title') or '')
+        m=re.match(r'^\d+\.\s+(.+)$', raw)
+        if not m: continue
+        t=C(m.group(1))
+        if t: out.append((t,''))
+    return uniq(out) if len(out)>=15 else []
+def thr_named(desc):
+    text=plain(re.sub(r'<br\s*/?>',' ', desc or '', flags=re.I))
+    main, _, hon=text.partition('Honorable mentions')
+    films=[C(t) for n,t in re.findall(r'(\d+)\.\s+(.+?)(?=\s+\d+\.\s+|\s*$)', main) if t and 1<=int(n)<=10]
+    extras=[]
+    m=re.search(r':\s*(.+)$', hon)
+    if m:
+        extras=[C(x) for x in m.group(1).split(',') if C(x)]
+    return films+extras
+@reg('The Hollywood Reporter: Best Movies of 2026')
+def _(s,h,md):
+    out=[]
+    for item in pmc_items(h):
+        raw=plain(item.get('title') or '')
+        m=re.match(r'^(\d+)\.\s+(.+)$', raw)
+        if m and 1<=int(m.group(1))<=10:
+            t=C(m.group(2))
+            if t: out.append((t,''))
+            continue
+        if 'Top 10' in raw:
+            for t in thr_named(item.get('description') or ''):
+                out.append((t,''))
+    return uniq(out) if len(out)>=20 else []
+@reg('NPR: 26 Best Albums of 2026')
+def _(s,h,md):
+    d={}
+    for p in s.find_all('p'):
+        st=p.find_all('strong'); em=p.find('em')
+        if len(st)<2 or not em: continue
+        n=st[0].get_text(strip=True)
+        if not re.fullmatch(r'\d+\.', n): continue
+        num=int(n[:-1])
+        if num in d or not 1<=num<=26: continue
+        artist, album=C(st[1].get_text(' ',strip=True)), C(em.get_text(' ',strip=True))
+        if artist and album: d[num]=(album, artist)
+    return [d[n] for n in sorted(d)] if len(d)>=24 else []
+@reg('NPR: 50 Best Songs of 2026')
+def _(s,h,md):
+    d={}
+    for p in s.find_all('p'):
+        st=p.find_all('strong')
+        if len(st)<2 or p.find('em'): continue
+        n=st[0].get_text(strip=True)
+        if not re.fullmatch(r'\d+\.', n): continue
+        num=int(n[:-1])
+        if num in d or not 1<=num<=50: continue
+        bits=[]; seen=False
+        for child in p.children:
+            if child is st[1]:
+                seen=True; continue
+            if not seen: continue
+            bits.append(child.get_text(' ',strip=True) if getattr(child,'get_text',None) else str(child))
+        title, artist=C(' '.join(bits)), C(st[1].get_text(' ',strip=True))
+        if title and artist: d[num]=(title, artist)
+    return [d[n] for n in sorted(d)] if len(d)>=45 else []
+@reg('The New Yorker: The Best Podcasts of 2026')
+def _(s,h,md):
+    d={}
+    for x in s.find_all('h2'):
+        t=re.sub(r'\s+',' ', x.get_text(' ',strip=True))
+        m=re.match(r'^(\d+)\.\s+[“"](.+?)[”"]\s*$', t)
+        if m and 1<=int(m.group(1))<=10:
+            d[int(m.group(1))]=C(m.group(2))
+    return [(d[n],'') for n in sorted(d)] if len(d)>=8 else []
+@reg('The Verge: The Best Games of 2026')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        if re.match(r'^(More |Most Popular|The Verge|Top Stories)', t): break
+        if ok(t): out.append((t,''))
+    return out
+@reg('Mashable: Best Gadgets of 2026')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        if ':' not in t: continue
+        cat, _, prod=t.partition(':')
+        prod, cat=C(prod), C(cat)
+        if prod and cat: out.append((prod, cat))
+    return out if len(out)>=30 else []
+@reg("TechRadar: Readers' Choice Awards 2026")
+def _(s,h,md):
+    art=s.find('article') or s
+    out=[]
+    for h2 in art.find_all('h2'):
+        cat=C(h2.get_text(' ',strip=True))
+        if not cat or re.search(r'useful links|follow us|about|contact', cat, re.I): continue
+        model=''
+        for el in h2.find_all_next():
+            if getattr(el,'name',None)=='h2': break
+            if el.has_attr('data-model-name'):
+                model=C(el.get('data-model-name') or ''); break
+        if model: out.append((model, cat))
+    return uniq(out)
+@reg('GQ: Best of Culture 2026')
+def _(s,h,md):
+    out=[]
+    for x in s.find_all('h2'):
+        t=re.sub(r'\s+',' ', x.get_text(' ',strip=True))
+        if not t or re.fullmatch(r'[\W_]+', t): continue
+        if re.search(r'More Great Stories|Hyperspecific Reddit|Video Game Nostalgia|^Being Bored$', t): continue
+        if 'Baauer' in t and 'Prateek' in t:
+            out += [('U','Baauer'), ('Full Moon Chamber','Prateek Kuhad')]; continue
+        if t.startswith('Metro With '):
+            out.append(('Metro', C(t[len('Metro With '):]))); continue
+        if 'Sugar Town' in t:
+            out.append(('A 1967 Cantonese Cover of Sugar Town','')); continue
+        if re.search(r'\bby\b', t):
+            title, author=split_by(t)
+            title=re.sub(r'\s+Book Series$', '', title)
+            out.append((title, author)); continue
+        m=re.match(r"^(.+?)['’]s (.+)$", t)
+        if m:
+            out.append((C(m.group(2)), C(m.group(1)))); continue
+        out.append((C(t), ''))
+    return uniq(out)
+@reg("The World's 50 Best Restaurants 2026")
+def _(s,h,md):
+    vis=s.select_one('.list-grid.visible') or s
+    d={}
+    for it in vis.select('.list-item'):
+        rank, name=it.select_one('.rank'), it.select_one('h2')
+        city=it.select_one('.item-bottom p')
+        if not (rank and name): continue
+        try: n=int(rank.get_text(strip=True))
+        except ValueError: continue
+        if 1<=n<=50 and n not in d:
+            d[n]=(C(name.get_text(' ',strip=True)), C(city.get_text(' ',strip=True)) if city else '')
+    return [d[n] for n in sorted(d)] if len(d)>=45 else []
+@reg('Fine Dining Lovers: The 50 Best Restaurants 2026')
+def _(s,h,md):
+    head=next((x for x in s.find_all('h2') if 'full list' in x.get_text(' ',strip=True).lower()), None)
+    ol=head.find_next('ol') if head else None
+    if not ol: return []
+    out=[]
+    for li in ol.find_all('li', recursive=False):
+        t=re.sub(r'\s*\([^)]*\)\s*$','', re.sub(r'\s+',' ', li.get_text(' ',strip=True))).strip()
+        name, sep, loc=t.rpartition(' – ')
+        if not sep: name, sep, loc=t.rpartition(' — ')
+        if sep: out.append((C(name), C(loc)))
+    return out if len(out)>=45 else []
+@reg("Bon Appétit: The World's 50 Best Restaurants 2026")
+def _(s,h,md):
+    d={}
+    for p in s.find_all('p'):
+        t=re.sub(r'\s+',' ', p.get_text(' ',strip=True))
+        m=re.match(r'^(\d{1,2})\.\s+(.+)$', t)
+        if not m: continue
+        n=int(m.group(1))
+        if n in d or not 1<=n<=50: continue
+        body=m.group(2)
+        if body=='Le Calandre Padua, Italy':
+            d[n]=('Le Calandre','Padua, Italy'); continue
+        if ', ' in body:
+            name, _, loc=body.partition(', ')
+            d[n]=(C(name), C(loc))
+        else:
+            d[n]=(C(body),'')
+    return [d[n] for n in sorted(d)] if len(d)>=45 else []
+@reg('Condé Nast Traveler: The Best Places to Eat in 2026')
+def _(s,h,md):
+    return [(t,'') for t in hs(s,'h2') if ok(t) and len(t)<80]
+@reg('Eater: Best Food Destinations of 2026')
+def _(s,h,md):
+    out=[]
+    for t in hs(s,'h2'):
+        if re.match(r'^(More |The Latest)', t): break
+        if ok(t): out.append((t,''))
+    return out

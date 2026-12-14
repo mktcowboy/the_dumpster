@@ -2,23 +2,23 @@
 
 Every list in the Best of 2026 directory, grouped by topic, with the items each list names. Ranked lists keep their order (numbered); unranked lists are bulleted. Where a list could not be read, its heading stays with the reason. An overlap section at the end shows items that appear on two or more lists within the same topic.
 
-Lists: 220 total, 199 with items extracted, 21 not retrievable.
+Lists: 238 total, 216 with items extracted, 22 not retrievable.
 
 ## Contents
 
-- [Books](#books) (54 lists)
+- [Books](#books) (56 lists)
 - [Comics & Graphic Novels](#comics--graphic-novels) (2 lists)
 - [Cookbooks](#cookbooks) (2 lists)
-- [Albums](#albums) (38 lists)
-- [Songs](#songs) (13 lists)
-- [Movies](#movies) (20 lists)
+- [Albums](#albums) (40 lists)
+- [Songs](#songs) (14 lists)
+- [Movies](#movies) (22 lists)
 - [TV](#tv) (22 lists)
-- [Podcasts](#podcasts) (8 lists)
-- [Video Games](#video-games) (9 lists)
-- [Tech & Gadgets](#tech--gadgets) (9 lists)
-- [Restaurants & Food](#restaurants--food) (10 lists)
+- [Podcasts](#podcasts) (9 lists)
+- [Video Games](#video-games) (10 lists)
+- [Tech & Gadgets](#tech--gadgets) (12 lists)
+- [Restaurants & Food](#restaurants--food) (13 lists)
 - [Hotels](#hotels) (4 lists)
-- [Destinations](#destinations) (5 lists)
+- [Destinations](#destinations) (7 lists)
 - [Bars & Cocktails](#bars--cocktails) (4 lists)
 - [Theater](#theater) (2 lists)
 - [Kids & YA Books](#kids--ya-books) (1 list)
@@ -32,7 +32,7 @@ Lists: 220 total, 199 with items extracted, 21 not retrievable.
 - [Sports](#sports) (1 list)
 - [Board Games](#board-games) (1 list)
 - [Anime](#anime) (2 lists)
-- [Culture](#culture) (2 lists)
+- [Culture](#culture) (3 lists)
 - [Music](#music) (1 list)
 - [Overlap across lists](#overlap-across-lists)
 
@@ -2214,6 +2214,43 @@ NPR · [link](https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026)
 9. Death of an Ordinary Man — Sarah Perry
 10. Oh Now! — Niall Williams
 
+### The Guardian: The Best Books of 2026
+The Guardian · [link](https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026)
+
+*items not retrievable: series index of critic roundups, not a list of individual works*
+
+### The Guardian: The Best Fiction of 2026
+The Guardian · [link](https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026)
+
+- Transcription — Ben Lerner
+- Departure(s) — Julian Barnes
+- Switzy — Emma Cline
+- The End of Everything — M John Harrison
+- Black Bag — Luke Kennard
+- Glyph — Ali Smith
+- The Things We Never Say — Elizabeth Strout
+- The Disappearers — Marlon James
+- John of John — Douglas Stuart
+- This Is Where the Serpent Lives — Daniyal Mueenuddin
+- Stations — Louise Kennedy
+- The Palm House — Gwendoline Riley
+- Nonesuch — Francis Spufford
+- The Golden Hours — Louisa Young
+- Cast Away: or, the Surprising Adventures of Alexander Selkirk — Francesca de Tores
+- May We Feed the King — Rebecca Perry
+- The Daffodil Days — Helen Bain
+- The Infamous Gilberts — Angela Tomaski
+- Wimmy Road Boyz — Sufiyaan Salam
+- The Hill — Harriet Clark
+- Dominion — Addie E Citchens
+- Lost Lambs — Madeline Cash
+- Gaining Ground — Joan Barfoot
+- Cool Machine — Colson Whitehead
+- The Newer World — Sebastian Barry
+- Music Against the Night — Yiyun Li
+- A Thought Without Collision — Adrian Duncan
+- Doom Painting — AK Blakemore
+
 ## Comics & Graphic Novels
 
 ### Publishers Weekly: Best Comics 2026
@@ -2570,59 +2607,59 @@ AlbumOfTheYear.org · [link](https://www.albumoftheyear.org/list/summary/2026/)
 40. The Singer in My Band
 41. 12 Conversations — Ryuichi Sakamoto
 
-### Billboard: 50 Best Albums of 2026 So Far
-Billboard · [link](https://www.billboard.com/lists/best-albums-2026-so-far/)
+### Billboard: The 50 Best Albums of 2026
+Billboard · [link](https://www.billboard.com/lists/best-albums-2026/)
 
-1. Vol. II — Angine de Poitrine
-2. Ambiguous Desire — Arlo Parks
-3. Real Damn Deal — Braxton Keith
-4. The Romantic — Bruno Mars
-5. ARIRANG — BTS
-6. Free Spirits — Ca7riel & Paco Amoroso
-7. Wuthering Heights — Charli xcx
-8. Radio Venezuela — Chyno y Nacho
-9. Octane — Don Toliver
-10. Iceman — Drake
-11. Bernarr — Durand Bernarr
-12. Dandelion — Ella Langley
-13. O — Fcukers
-14. Girlfriend — Grace Ives
-15. Kiss All the Time. Disco, Occasionally — Harry Styles
-16. The Apple Tree Under the Sea — Hemlocke Springs
-17. Luck… or Something — Hilary Duff
-18. Cruel World — Holly Humberstone
-19. For Love of Grace & The Hereafter — Iceage
-20. Serial Romantic — Jai’len Josey
-21. Trying Times — James
-22. To Whom This May Concern — Jill Scott
-23. DEP\</3$$SED MFKZ — Junior H & Gael Valenzuela
-24. Middle of Nowhere — Kacey Musgraves
-25. Act 1 — Kashus Culpepper
-26. Kehlani — Kehlani
-27. Detour — Kim Petras
-28. Mastiff: Pink Tiles — Lelo
-29. The Way I Am — Luke Combs
-30. Cloud 9 — Megan Moroney
-31. Nothing’s About to Happen to Me — Mitski
-32. The Great Divide — Noah Kahan
-33. You Seem Pretty Sad for a Girl So in Love — Olivia Rodrigo
-34. The Boys of Dungeon Lane — Paul McCartney
-35. El Baifo — Quevedo
-36. Singin’ to an Empty Chair — Ratboys
-37. Donde Es El After? — Rawayama
-38. This Music May Contain Hope — RAYE
-39. Sexistential — Robyn
-40. 656 — Roc Marciano
-41. Supernova — Runkus
-42. Soma — Skrillex
-43. Wor$t Girl in America — Slayyyter
-44. Is This Heaven? — Stella Lefty
-45. TURR4ZO — Trueno
-46. u — Underscores
-47. Be Sweet to Me — Violet Grohl
-48. HELP(2) — War Child
-49. Dream Chaser — Willie Nelson
-50. With Heaven on Top — Zach Bryan
+1. Popstar — Tinashe
+2. You Seem Pretty Sad for a Girl So in Love — Olivia Rodrigo
+3. Middle of Nowhere — Kacey Musgraves
+4. Confessions II — Madonna
+5. Lost Weekend — Phoebe Bridgers
+6. Music, Fashion, Film — Charli xcx
+7. Dandelion — Ella Langley
+8. The Great Divide — Noah Kahan
+9. Wor$t Girl in America — Slayyyter
+10. U — Underscores
+11. Octane — Don Toliver
+12. This Music May Contain Hope — RAYE
+13. Kiss All the Time. Disco, Occasionally — Harry Styles
+14. Kehlani — Kehlani
+15. Luck… or Something — Hilary Duff
+16. Prima — ADÉLA
+17. No Me Arrepiento de Sentir Tanto — Karol G
+18. ICEMAN — Drake
+19. Wuthering Heights — Charli xcx
+20. She’s the Best — Troye Sivan
+21. Mud — Remi Wolf
+22. Dopamine Chamber — Fontaines D.C.
+23. Petal — Ariana Grande
+24. So Much for Goodbyes — Billy Strings
+25. Cloud 9 — Megan Moroney
+26. FREE SPIRITS — CA7RIEL & Paco Amoroso
+27. New Avatar — Kelela
+28. God Gotta Afro & Gold Hoops — Rapsody
+29. Sexistential — Robyn
+30. Mutiny After Midnight — Johnny Blue Skies
+31. To Whom It May Concern — Jill Scott
+32. Day and Night — Carly Rae Jepsen
+33. Don’t Be Dumb — A$AP Rocky
+34. Visitor — Sienna Spiro
+35. Arirang — BTS
+36. ¿Dónde Es El After? — Rawayana
+37. Blue Island — Ravyn Lenae
+38. The Fall Off — J. Cole
+39. Trying Times — James
+40. No Rest for the Wicked — AZ Chike
+41. Cruel World — Holly Humberstone
+42. 9 Months & 50 Hours — Fred again.. & Latin Mafia
+43. I Think I Spoke Too Soon — Rachel Chinouriri
+44. Supernova — Runkus
+45. Casino — Baby Keem
+46. Oh Yeah? — Steve Lacy
+47. ⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ — Four Tet
+48. Ambiguous Desire — Arlo Parks
+49. Detour — Kim Petras
+50. The Romantic — Bruno Mars
 
 ### Rolling Stone: The 100 Best Albums of 2026
 Rolling Stone · [link](https://www.rollingstone.com/music/music-lists/best-albums-of-2026-1235656512/)
@@ -4130,6 +4167,68 @@ AllMusic · [link](https://www.allmusic.com/year-in-review/2026)
 - The Hard Truth — Wynonna
 - Eyes Full — Zoh Amba
 
+### NPR: 26 Best Albums of 2026
+NPR · [link](https://www.npr.org/2026/12/07/nx-s1-6060297/npr-music-26-best-albums-2026)
+
+1. Lost Weekend — Phoebe Bridgers
+2. IT'S BEEN AWFUL — Isaiah Rashad
+3. Animative — Josh Johnson
+4. The Pleasure is Yours — GENA
+5. U — underscores
+6. fata morgana — L'Rain
+7. you seem pretty sad for a girl so in love — Olivia Rodrigo
+8. HALO — Tiffany Day
+9. With Every Breath I Take — Cécile McLorin Salvant
+10. Um Corpo Preto — Rincon Sapiência
+11. Train on the Island — Aldous Harding
+12. Snakes & Ladders — Armand Hammer
+13. Popstar — Tinashe
+14. Criolo Amaro e Dino — Criolo, Amaro Freitas, Dino D'Santiago
+15. Vila — Fabiano do Nascimento & Vittor Santos e Orquestra
+16. The Universal Bubba — Willi Carlisle
+17. The Deeps Have Music — Beth Taylor
+18. Why Not You, Brother? — Lawrence Matthews
+19. URGH — Mandy, Indiana
+20. Jason Moran plays Duke Ellington — Jason Moran
+21. Cry Baby — Vince Staples
+22. It Goes On — Westside Cowboy
+23. Gongbu — Balming Tiger
+24. Dopamine Chamber — Fontaines D.C.
+25. Canto Ostinato — Metropolis Ensemble, Erik Hall and Sandbox Percussion
+26. An Undying Love for a Burning World — Neurosis
+
+### Variety: Best Albums of 2026
+Variety · [link](https://variety.com/lists/best-albums-2026)
+
+- Live at Coachella 2026 — Geese
+- No Bad Memories — The Avalanches
+- Icon — Brent Faiyaz
+- Girlfriend — Grace Ives
+- Marcriá — RaiNao
+- Ö — Fcukers
+- Wor$t Girl in America — Slayyyter
+- This Music May Contain Hope — Raye
+- Frequency of Love — Victoria Monét
+- Legendary Love — Snoh Aalegra
+- Confessions II — Madonna
+- Popstar — Tinashe
+- Kehlani — Kehlani
+- Sweet Fortune — Ryan Beatty
+- Whatever’s Clever! — Charlie Puth
+- U — Underscores
+- Day and Night — Carly Rae Jepsen
+- Luck… or Something — Hilary Duff
+- She’s the Best — Troye Sivan
+- You Seem Pretty Sad for a Girl So in Love — Olivia Rodrigo
+- Lost Weekend — Phoebe Bridgers
+- So Much for Goodbyes — Billy Strings
+- Visitor — Sienna Spiro
+- In the Hour of Chaos — Allison Russell
+- Middle of Nowhere — Kacey Musgraves
+- Good Grief — Sara Bareilles
+- The Boys of Dungeon Lane — Paul McCartney
+- The Womack Sisters — The Womack Sisters
+
 ## Songs
 
 ### Rolling Stone: The 100 Best Songs of 2026
@@ -4236,59 +4335,109 @@ Rolling Stone · [link](https://www.rollingstone.com/music/music-lists/best-song
 99. Out My Body — Memphis LK
 100. Boston — Stella Lefty
 
-### Billboard: 50 Best Songs of 2026 So Far
-Billboard · [link](https://www.billboard.com/lists/best-songs-2026-so-far/)
+### Billboard: The 100 Best Songs of 2026
+Billboard · [link](https://www.billboard.com/lists/best-songs-2026/)
 
-1. Runway — Lady Gaga & Doechii
-2. Estilo Sudaka — Trueno
-3. The Wave — Jungle
-4. White Feather Hawk Tail Deer Hunter — Lana Del Rey
-5. Never Really Mine — Kaitlin Butts
-6. Pinky Up — KATSEYE
-7. Idea 1 — Kelela
-8. BBB — Juvenile feat. Megan Thee Stallion
-9. La Buena — Carin Léon
-10. Change My Mind — Riley Green
-11. Chance to Bleed — Kurt Vile
-12. Stay Here 4 Life — A$AP Rocky feat. Brent Faiyaz
-13. Más Cara — Bad Gyal
-14. I Just Might — Bruno Mars
-15. Good Flirts — Baby Keem feat. Kendrick Lamar & Momo Boyd
-16. Friends Again — Baby Rose feat. Leon Thomas
-17. Going Shopping — The Strokes
-18. Brunette — Tucker Wetmore
-19. E85 — Don Toliver
-20. Sleepless in a Hotel Room — Luke Combs
-21. Motion Party — Bossman Dlow
-22. L.U.C.K.Y. — Fcukers
-23. Drop Dead — Olivia Rodrigo
-24. DANCE… — Slayyyter
-25. Hit the Wall — Gracie Abrams
-26. Swim — BTS
-27. Inglés en Miami — Rawayana & Manuel Turizo
-28. Talk to Me — Robyn
-29. Die on This Hill — Sienna Spiro
-30. Roommates — Hilary Duff
-31. The Great Divide — Noah Kahan
-32. Dying for You — Charli xcx
-33. Shabang — Drake
-34. Dancing on the Wall — MUNA
-35. Click Clack Symphony — RAYE feat. Hans Zimmer
-36. Dracula — Tame Impala & JENNIE
-37. I Feel So Free — Madonna
-38. Girl, Get Up — Doechii feat. SZA
-39. Aperture — Harry Styles
-40. Homewrecker — Sombr
-41. I Knew It, I Knew You — Taylor Swift
-42. Streets of Minneapolis — Bruce Springsteen
-43. Be Her — Ella Langley
-44. Roots Picnic Freestyle — Jay-Z
-45. iloveitiloveiloveit — Bella Kay
-46. Dry Spell — Kacey Musgraves
-47. So Easy — Olivia Dean
-48. Stateside — PinkPantheress feat. Zara Larsson
-49. Hate That I Made You Love Me — Ariana Grande
-50. The Cure — Olivia Rodrigo
+1. Nicole Kidman — ADÉLA
+2. So Easy (To Fall in Love) — Olivia Dean
+3. The Cure — Olivia Rodrigo
+4. Dry Spell — Kacey Musgraves
+5. Melatonin — Tinashe
+6. Hate That I Made You Love Me — Ariana Grande
+7. Flower in a Hurricane — Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard
+8. Be Her — Ella Langley
+9. Stateside — PinkPantheress feat. Zara Larsson
+10. Shabang — Drake
+11. Danceteria — Madonna
+12. Homewrecker — Sombr
+13. Bottle — Remi Wolf
+14. DANCE… — Slayyyter
+15. Aperture — Harry Styles
+16. Girl, Get Up — Doechii feat. SZA
+17. Camera — Charli xcx
+18. The Great Divide — Noah Kahan
+19. Bby Wow — Karol G feat. Judeline & Rusowsky
+20. Good Flirts — Baby Keem feat. Kendrick Lamar & Momo Boyd
+21. Lost Boys — Phoebe Bridgers
+22. Music — Underscores
+23. Idea 1 — Kelela
+24. Stop the Wedding! — Ashe
+25. Spend Dat — Yung Miami
+26. I Knew It, I Knew You — Taylor Swift
+27. Dai Dai — Shakira & Burna Boy
+28. Ain’t in LA — ADÉLA
+29. Stupid Song — Olivia Rodrigo
+30. Dancing on the Wall — MUNA
+31. White Feather Hawk Tail Deer Hunter — Lana Del Rey
+32. I Just Might — Bruno Mars
+33. Click Clack Symphony — RAYE feat. Hans Zimmer
+34. Rein Me In — Sam Fender & Olivia Dean
+35. Dying for You — Charli xcx
+36. E85 — Don Toliver
+37. iloveitiloveitiloveit — Bella Kay
+38. Die on This Hill — Sienna Spiro
+39. Talk to Me — Robyn
+40. Swim — BTS
+41. Roots Picnic Freestyle — Jay-Z
+42. Future Tripping — Hilary Duff
+43. What You Need — Tems
+44. Hit the Wall — Gracie Abrams
+45. Horses and Divorces — Kacey Musgraves feat. Miranda Lambert
+46. Brand New Chanel$ — Slayyyter
+47. She’s the Best — Troye Sivan
+48. Te Estoy Correteando — Latin Mafia & Fred again..
+49. Streets of Minneapolis — Bruce Springsteen
+50. Where’s My Phone — Mitski
+51. Janice STFU — Drake
+52. Dracula — Tame Impala & JENNIE
+53. Bring Your Love — Madonna & Sabrina Carpenter
+54. Let Em Know — T.I.
+55. Going Shopping — The Strokes
+56. Lies — Zach Bryan feat. Lana Del Rey
+57. Need for Speed — Kim Petras
+58. Housewife — Tate McRae
+59. Morning Dew (Donk) — Beyoncé
+60. Nobody Wanna Dance Anymore — Tinashe
+61. Petal — Ariana Grande
+62. Potential — Ravyn Lenae
+63. To Love Somebody — Holly Humberstone
+64. The Feeling — Steve Lacy
+65. Los Despechaos — Dale Pututi, Nesty & Tito el Bambino
+66. Demolition — Fontaines D.C.
+67. Bass Persuades — Miley Cyrus
+68. Ever Since U Left Me — French Montana & Max B
+69. Witch Doctor — Erykah Badu & The Alchemist
+70. Medicine — Megan Moroney
+71. L.U.C.K.Y. — Fcukers
+72. Broken Chair — Rachel Chinouriri
+73. Loving Life Again — Ella Langley
+74. Talk to You — ANOTR feat. 54 Ultra
+75. Chanel — Tyla
+76. Sleepless in a Hotel Room — Luke Combs
+77. Motion Party — BossMan Dlow
+78. Stupid Bitches — Grace Ives
+79. Situation — Johnny Blue Skies
+80. AH HA — Cardi B
+81. Don’t Leave Me on the Dance Floor — Carly Rae Jepsen
+82. Brunette — Tucker Wetmore
+83. 4 Raws — EsDeeKid
+84. Ayer Hablé Con Dios — Corridos Del Rey & Farruko
+85. Boston — Stella Lefty
+86. Stay Here 4 Life — A$AP Rocky feat. Brent Faiyaz
+87. Crescendo — NMIXX
+88. Freakin’ Out — Dexter and the Moonrocks
+89. Slip & Slide — Masicka & Di Genius
+90. Prophecy at 1420 MHz — Boards of Canada
+91. Fabienk — Angine de Poitrine
+92. Could It Be Love — threetwenty
+93. Shoulda Never — Kehlani feat. Usher
+94. Al Golpito — Quevedo & Nueva Linea
+95. Lights Go Out — John Summit
+96. Chance to Bleed — Kurt Vile
+97. FDO — Pooh Shiesty
+98. If You’re Going to Be Dumb, You Gotta Be Tough — Billy Strings
+99. Get Geeked — Lelo
+100. Bound to Ride — Dolly Parton and the First Ladies of Bluegrass
 
 ### iHeartRewind 2026: Top Artists & Songs of the Year
 iHeartRadio · [link](https://www.iheart.com/content/2026-11-11-iheartrewind-2026-check-out-iheartradios-top-artists-songs-of-the-year/)
@@ -4936,6 +5085,60 @@ Spotify · [link](https://newsroom.spotify.com/2026-12-09/best-songs-of-the-year
 99. WannaCry — Ninajirachi, Porter Robinson
 100. Seeing Is Forgetting — Elori Saxl, Henry Solomon
 
+### NPR: 50 Best Songs of 2026
+NPR · [link](https://www.npr.org/2026/12/08/nx-s1-6060298/npr-music-50-best-songs-2026)
+
+1. No Le Regales Tu Corazón — Mon Laferte
+2. Everyone Around Me Dancing — Gia Margaret
+3. Dirt Dance — Colin Stetson & Brìghde Chaimbeul
+4. Now I've Got a Lot You Know — Sophia Stel
+5. Your Whisper — Andrew Sa
+6. The Great Divide — Noah Kahan
+7. blocking a scene you can't remember — PISS
+8. Dry Spell — Kacey Musgraves
+9. Expectations — Olivia Rodrigo feat. Chappell Roan
+10. Yellow Eyes — Yebba
+11. So What — MUNA
+12. Beadie — Sluice
+13. Election Day — Lily Seabird
+14. Leadbelly — Earl Sweatshirt feat. MIKE
+15. Blood — mary in the junkyard
+16. dance! skip! hop! — Tomeka Reid Quartet
+17. Friends Again — Baby Rose feat. Leon Thomas
+18. Talk to Me — Robyn
+19. I'm Into Livin — Stevie Wonder
+20. WAX PAPER — Tierra Whack
+21. Caught in a Jam — Portraits of Tracy
+22. Your Ghost Again — Mastodon
+23. Seven Degrees — Friko
+24. Don't Let Go — Johnny Blue Skies
+25. Bottle — Remi Wolf
+26. Lights Burn Dimmer — Fred again.. and Jamie T
+27. bobinov — Bricknasty
+28. Click Clack Symphony — RAYE
+29. Grannie's Cherry Pie — Third Coast Percussion and Jlin
+30. Gelando — Silvia Perez Cruz
+31. Unicornio — X Alfonso feat. Silvio Rodriguez
+32. DMT — feeble little horse
+33. Non t'amo per il ciel — Jakub Jósef Orliński
+34. G.O.D. And The Broken Ribs — Jack White
+35. Brain of the Firm — Horse Lords
+36. Be Careful II — Dawuna
+37. SKN — Danielle Ponder
+38. R.I.P Peace — Liim
+39. Goodbye to All That — Jess Williamson
+40. Crisp Pop — Gilla Band
+41. idk idk — Jim Legxacy
+42. E85 — Don Toliver
+43. Build "In My Gut — Medium
+44. Wish I Knew — Joyce Wrice feat. Odeal
+45. Sensación — Helado Tropical
+46. White Feather Hawk Tail Deer Hunter — Lana Del Rey
+47. Levante — Daniil Trifonov
+48. Negative — AZ Chike
+49. Baby Don't Hurt Me — Emma Ogier
+50. Maggie — Isaia Huron
+
 ## Movies
 
 ### Time Out: Best Movies of 2026 (So Far)
@@ -5204,19 +5407,28 @@ Rotten Tomatoes · [link](https://editorial.rottentomatoes.com/guide/best-new-mo
 - Scarlet
 - Lady
 
-### Variety: Best Movies of 2026 (So Far)
-Variety · [link](https://variety.com/lists/best-movies-of-2026-so-far/)
+### Variety: Best Movies of 2026
+Variety · [link](https://variety.com/lists/best-movies-of-2026/)
 
-- Blue Heron
-- EPiC: Elvis Presley in Concert
+- You Can See Everything
+- Artificial
+- Club Kid
 - The Invite
-- Is God Is
-- Obsession
-- Our Hero, Balthazar
+- Minotaur
+- EPiC: Elvis Presley in Concert
+- Tony
 - Power Ballad
-- Rose of Nevada
+- Fjord
+- Godzilla Minus Zero
+- Remake
+- All of a Sudden
 - Silent Friend
-- Toy Story 5
+- La Gradiva
+- Rose of Nevada
+- Rose
+- Your Mother Your Mother Your Mother
+- Blue Heron
+- Is God Is
 
 ### IndieWire: The 25 Best Movies of 2026
 IndieWire · [link](https://www.indiewire.com/lists/best-movies-2026/)
@@ -5642,6 +5854,90 @@ RogerEbert.com · [link](https://www.rogerebert.com/features/the-ten-best-films-
 - Teenage Sex and Death at Camp Miasma
 - Coyote vs. Acme
 - Project Hail Mary
+
+### The Hollywood Reporter: Best Movies of 2026
+The Hollywood Reporter · [link](https://www.hollywoodreporter.com/lists/best-movies-2026)
+
+- Possible Love
+- All of a Sudden
+- Paper Tiger
+- Once Upon a Time in Harlem
+- Everytime
+- La Gradiva
+- Clarissa
+- Disclosure Day
+- Tender Loving Care
+- Godzilla Minus Zero
+- The Little Sister
+- Minotaur
+- Remake
+- Mouse
+- You Can See Everything
+- Artificial
+- The Currents
+- Dreams in Nightmares
+- The Friend’s House Is Here
+- I Want Your Sex
+- NAZA
+- Young Mothers
+- Elsinore
+- It Ends
+- La Bola Negra
+- The Devil Wears Prada 2
+- Fatherland
+- The Invite
+- Oasis: Don’t Look Back in Anger
+- Saipan
+- Sense and Sensibility
+- The Sheep Detectives
+- Tony
+- 28 Years Later: The Bone Temple
+- Late Fame
+- Behemoth!
+- Club Kid
+- The Debut
+- If I Go Will They Miss Me
+- Josephine
+- The Only Living Pickpocket in New York
+- A Private Life
+- Rose
+
+### Associated Press: Top Movies of 2026
+Associated Press · [link](https://apnews.com/article/top-movies-2026-011072959d6703bf734fc5e766db5650)
+
+- You Can See Everything
+- Fatherland
+- Once Upon a Time in Harlem
+- Mouse
+- La Gradiva
+- Clarissa
+- The History of Concrete
+- Miroirs No. 3
+- Behemoth!
+- Rose of Nevada
+- Tender Loving Care
+- Paper Tiger
+- All of a Sudden
+- Everytime
+- The Invite
+- Artificial
+- A Long Winter
+- Disclosure Day
+- Digger
+- The Love That Remains
+- The Odyssey
+- NAZA
+- Blue Heron
+- Wild Horse Nine
+- Is God Is
+- Making Marie Antoinette
+- Elsinore
+- Nirvanna the Band the Show the Movie
+- Rose
+- My Undesirable Friends: Part II — Exile
+- Maddie's Secret
+- The Debut
+- The Sheep Detectives
 
 ## TV
 
@@ -6523,6 +6819,20 @@ Apple Podcasts · [link](https://www.apple.com/newsroom/2026/11/apple-podcasts-r
 - WARNING: AI Voice Cloning and Virtual Kidnappings — Crime Junkie
 - Unveiling the Hidden World of Telepathic Communication in a Silenced Community — The Telepathy Tapes
 
+### The New Yorker: The Best Podcasts of 2026
+The New Yorker · [link](https://www.newyorker.com/culture/2026-in-review/the-best-podcasts-of-2026)
+
+- Paper Trail
+- Love + Radio: Blood Memory
+- OnlyFantasy
+- Bear Brook: A Private Matter
+- Our Town
+- The Idiot
+- Dan Taberski’s Manifesto
+- Invisible Hands: The American Century
+- A History of the United States in 100 Objects
+- Raven
+
 ## Video Games
 
 ### The Game Awards 2026: Nominees
@@ -6544,59 +6854,19 @@ Polygon · [link](https://www.polygon.com/best-2026-games-so-far/)
 - Zero Parades: For Dead Spies
 - Forza Horizon 6
 
-### GameSpot: Best Games of 2026 (So Far)
-GameSpot · [link](https://www.gamespot.com/gallery/the-best-games-of-2026/2900-7436/)
+### GameSpot: Best Games of 2026
+GameSpot · [link](https://www.gamespot.com/articles/gamespots-10-best-games-of-2026/)
 
-- Castlevania: Belmont’s Curse
-- Grand Theft Auto 6
 - Big Walk
-- Cairn
-- Control Resonant
-- Diablo 4: Lord of Hatred
+- The Blood of Dawnwalker
 - Esoteric Ebb
-- Fire Emblem: Fortune’s Weave
+- Grand Theft Auto 6
+- The Incident at Galley House
 - The Legend of Zelda: Ocarina of Time
-- Marathon
-- Marvel Tokon: Fighting Souls
-- Mewgenics
-- Mina the Hollower
-- Mixtape
-- Monster Hunter Stories 3: Twisted Reflection
-- Nintendo Switch Sports Resort
-- Nioh 3
-- Order of the Sinking Star
-- Pokemon Pokopia
+- Onimusha: Way of the Sword
 - Pragmata
 - Saros
-- Star Wars: Galactic Racer
-- 007 First Light
-- Ace Combat 8: Wings of Theve
-- Big Hops
-- The Blood of Dawnwalker
-- Call of Duty: Modern Warfare 4
-- Dragon’s Dogma 2: Dark Arisen
-- Forza Horizon 6
-- Halo: Campaign Evolved
-- Halloween: The Game
-- Hellraiser: Revival
-- Lego Batman: Legacy of the Dark Knight
-- Mario Tennis Fever
-- Mouse: P.I. For Hire
-- Mortal Shell 2
-- No More Room In Hell 2
-- Onimusha: Way of the Sword
-- Phantom Blade Zero
-- Planet of Lana II: Children of the Leaf
-- Reanimal
-- Resident Evil Requiem
-- Rhythm Heaven Groove
-- Silent Hill: Townfall
-- Splatoon Raiders
-- Star Wars Zero Company
-- Vampire Crawlers
-- World of Warcraft: Midnight
-- WWE 2K26
-- Zero Parades: For Dead Spies
+- Queen's Domain
 
 ### IGN: Best Video Games of 2026 (So Far)
 IGN · [link](https://sea.ign.com/cairn/240652/feature/the-best-video-games-of-2026-so-far)
@@ -6971,6 +7241,19 @@ NPR · [link](https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-g
 - Control Resonant
 - Scarlet Deer Inn
 - Librarian: Tidy Up the Arcane Library!
+
+### The Verge: The Best Games of 2026
+The Verge · [link](https://www.theverge.com/entertainment/1048609/best-games-2026)
+
+- Big Walk
+- Control Resonant
+- Final Fantasy Resonance
+- Grand Theft Auto VI
+- The Legend of Zelda: Ocarina of Time
+- Pokémon Pokopia
+- Queen’s Domain
+- Ribbit
+- Silver Pines
 
 ## Tech & Gadgets
 
@@ -7492,6 +7775,224 @@ Stuff · [link](https://www.stuff.tv/award/the-stuff-gadget-awards-2026-our-gadg
 - Acer Vero 16 (2026) — 2026 Sustainability Award
 - Anker Solix C2000 Gen 2 Portable Power Station — 2026 Sustainability Award highly commended
 
+### Mashable: Best Gadgets of 2026
+Mashable · [link](https://me.mashable.com/tech/79115/the-40-best-gadgets-of-2026-tvs-smart-glasses-laptops-ai-wearables-and-one-duck-robot)
+
+- iPhone Duo — Best foldable
+- Samsung Galaxy Z TriFold — Most innovative smartphone
+- Samsung Galaxy Z Fold 8 — Best Android foldable
+- Nimble Sharepower Portable Charger — Best portable phone charger
+- Samsung S95H OLED — Best OLED TV
+- LG OLED evo AI W6 4K Smart TV 2026 Wallpaper — Best design-forward TV
+- Alienware 39 5K OLED Gaming Monitor (AW3926QW) — Best ultrawide gaming monitor
+- MacBook Neo — Best budget MacBook
+- Apple MacBook Air (M5) — Best everyday laptop
+- MacBook Pro PROLED — Best pro laptop
+- Asus Zenbook Duo (2026) — Best dual-screen laptop
+- Boox Pico — Best mini e-reader
+- Ray-Ban Meta Audio — Best audio smart glasses
+- VITURE Beast XR/AR Glasses — Best XR glasses for big-screen entertainment
+- TCL RayNeo Air 4 Pro — Best budget AR glasses
+- XREAL 1S — Best XR glasses for productivity
+- Bose QuietComfort Headphones (2nd Gen) — Best noise-canceling headphones
+- Nothing Headphone (a) — Coolest headphones
+- Shokz OpenFit Pro — Best earbuds for athletes
+- CMF Clip Pro — Best budget open-ear earbuds
+- JBL Cove — Best whole-home audio system
+- Apple Watch Series 12 — Best smartwatch
+- Oura Ring 5 — Best smart ring
+- Google Fitbit Air — Best budget fitness tracker
+- Meta Muse Charm — Best AI wearable
+- GoPro Mission 1 Pro and Mission 1 Pro ILS — Best compact cinema camera
+- Camp Snap 2 — Best screen-free digital camera
+- Apple HomeView — Best smart home hub
+- Jackery FridgeGuard — Best emergency fridge backup
+- Anker Solix E10 — Best whole-home backup system
+- Anker Solix S2000 — Best 2kWh power station
+- Bluetti Elite 300 — Best 3kWh portable power station
+- Pollen Robotics MicroDuck — Best robot
+- Lego Pokémon Smart Play Sets — Best interactive building toy
+- Shark BlastBoss Handheld Blower — Most unexpected appliance
+- Dyson PencilVac Fluffycones — Best stick vacuum of 2026
+- Eufy Robot Vacuum Omni S2 Pro — Best robot vacuum
+- Kodak Charmera — Honorable Mention
+- MSI Claw 8 EX AI+ — Honorable Mention
+- Grand Theft Auto VI — Honorable Mention
+
+### Gizmodo: Best Tech of 2026 Awards
+Gizmodo · [link](https://gizmodo.com/gizmodo-best-tech-of-2026-awards-2000835086)
+
+- iPhone 17e — Phones, Tablets, and E-Readers
+- Samsung Galaxy S26 Ultra — Phones, Tablets, and E-Readers
+- iPhone 18 Pro — Phones, Tablets, and E-Readers
+- Samsung Galaxy Z Flip 8 — Phones, Tablets, and E-Readers
+- iPhone Duo — Phones, Tablets, and E-Readers
+- M4 iPad Air — Phones, Tablets, and E-Readers
+- Samsung Galaxy Tab S12 Ultra — Phones, Tablets, and E-Readers
+- Kindle Colorsoft (2026) — Phones, Tablets, and E-Readers
+- Boox Picco — Phones, Tablets, and E-Readers
+- M5 MacBook Air — Laptops and Desktops
+- MacBook Neo — Laptops and Desktops
+- Asus Zenbook Duo — Laptops and Desktops
+- Microsoft Surface Laptop Ultra — Laptops and Desktops
+- Razer Blade 16 — Laptops and Desktops
+- M6 Mac mini — Laptops and Desktops
+- Lenovo Googlebook 15 — Laptops and Desktops
+- MacBook Pro with PROLED XDR Display — Laptops and Desktops
+- Asus ROG Xbox Ally X20 — Gaming
+- Sony H6 Air — Gaming
+- iBuyPower Element Pulse X — Gaming
+- Maingear Zero — Gaming
+- Alienware 16 Area-51 — Gaming
+- Steam Controller — Gaming
+- Steam Machine — Gaming
+- Sony WF-1000XM6 — Audio
+- AirPods 5 — Audio
+- Bose Ultra Open Earbuds (2nd Gen) — Audio
+- Sony WH-CH530 — Audio
+- Nothing Headphone 1 Pro — Audio
+- AirPods Max 2 — Audio
+- Sonos Play — Audio
+- Bose Lifestyle Ultra — Audio
+- Nothing Ear 3a — Audio
+- Bose Noise-Canceling Wired Earbuds — Audio
+- CMF Speaker M — Audio
+- Insta360 Luna Ultra — Cameras
+- Insta360 X6 — Cameras
+- Fujifilm Instax Mini Evo Cinema — Cameras
+- Apple Watch Ultra 4 — Wearables
+- Google Pixel Watch 5 — Wearables
+- Pebble Time 2 — Wearables
+- Oura Ring 5 — Wearables
+- Google Fitbit Air — Wearables
+- TP-Link Deco BE77 — Smart Home and Home Entertainment
+- Eufy Omni E35 — Smart Home and Home Entertainment
+- Philips Hue Liane 360° Rope Light — Smart Home and Home Entertainment
+- Aqara Smart Lock U400 — Smart Home and Home Entertainment
+- Segway Navimow X4 — Smart Home and Home Entertainment
+- Sonos Beam Ultra — Smart Home and Home Entertainment
+- Amazon Fire TV Stick 4K — Smart Home and Home Entertainment
+- Google Home Speaker — Smart Home and Home Entertainment
+- Apple HomeView — Smart Home and Home Entertainment
+- Awol Vision LuxVision — Smart Home and Home Entertainment
+- Nintendo Talking Flower — Smart Home and Home Entertainment
+- Apple TV 4K (4th generation) — Smart Home and Home Entertainment
+- Ray-Ban Meta (Gen 3) — Smart Glasses and VR
+- Viture 2 Pro — Smart Glasses and VR
+- Steam Frame — Smart Glasses and VR
+- Xreal Aura — Smart Glasses and VR
+- Logitech G Pro X3 Superstrike — Accessories and Printers
+- Virtual Boy for Nintendo Switch 2 — Accessories and Printers
+- Anker EufyMake E1 UV Printer — Accessories and Printers
+- Keychron Q3 Ultra 8K — Accessories and Printers
+- Belkin UltraCharge Pro Slim Power Bank — Accessories and Printers
+- AMD Radeon RX 9070 GRE — PC Components
+- AMD Ryzen 7 9850X3D — PC Components
+- Razer Prio — PC Components
+- Hark Pro — AI
+- Soundcore Liberty 5 Pro Max — AI
+- Sony Bravia 9 II — Monitors and TVs
+- Lenovo Legion Pro 27UD-10 — Monitors and TVs
+- Alienware AW3926QW 5K2K 39-inch — Monitors and TVs
+
+### TechRadar: Readers' Choice Awards 2026
+TechRadar · [link](https://www.techradar.com/tech/techradar-readers-choice-awards-2026-winners)
+
+- Apple iPhone 18 Pro — Phone of the Year
+- Apple — Phone Brand of the Year
+- Samsung Galaxy Z Fold 8 — Phones Innovation of the Year
+- Apple iPhone 17e — Best Value Phone
+- Apple iPhone 17 — Best Mid-Range Phone
+- Samsung Galaxy Z Fold 8 Ultra — Best Folding Phone
+- Samsung Galaxy Z Flip 8 — Best Flip Phone
+- Apple iPhone 18 Pro — Best Camera Phone
+- Apple iPhone 18 Pro — Best Gaming Phone
+- Google Pixel 11 Pro — Best AI Phone
+- UGreen Qi2 25W Wireless Power Bank — Best Phone Accessory
+- Apple iPad Pro (M5) — Best Tablet
+- reMarkable Paper Pure — Best eReader
+- Sony A7R VI — Camera of the Year
+- Sony — Camera Brand of the Year
+- Antigravity A1 — Camera Innovation of the Year
+- Fujifilm X-T30 III — Best Beginner Camera
+- Sony A7 V — Best Mid-range camera
+- Sony A7R VI — Best Professional Camera
+- Sony RX10 V — Best Compact and Instant Camera
+- Insta 360 Luna Ultra — Best Action and Vlogging Camera
+- Sony FE 100mm F2.8 Macro GM OSS — Best Camera Lens
+- Birdfy Bird Bath Pro — Best camera accessory
+- Antigravity A1 — Best drone
+- Apple — Computing Brand of the Year
+- Nvidia DLSS 4.5 — Best Computing Innovation
+- Apple MacBook Neo — Best Value Laptop
+- Apple MacBook Pro 14-inch M5 (2025) — Best AI Laptop
+- Asus ROG Strix Scar 18 (2026) — Best Gaming Laptop
+- Asus ROG Xbox Ally X20 — Best PC Gaming Handheld
+- Turtle Beach Command Series KB7 TKL — Best Gaming Keyboard
+- Samsung Odyssey OLED G6 G60SF — Best Gaming Monitor
+- Logitech G Pro X2 Superstrike — Best Gaming Mouse
+- Turtle Beach Stealth Pro 2 — Gaming Device of the Year
+- Turtle Beach — Gaming Brand of the Year
+- Turtle Beach MC7 — Gaming Innovation of the Year
+- Turtle Beach VelocityOne Race KD3 wheel — Best Console Accessory
+- Xbox Game Pass — Best Gaming Service
+- Turtle Beach Pacific Skyline Wireless Controller — Best Gaming Controller
+- Turtle Beach Stealth Pro 2 — Best Gaming Headset
+- Secretlab Atlas — Best Gaming Chair
+- Sony Bravia 9 II — TV of the year
+- Sony — Home Entertainment Brand of the Year
+- Sony True RGB — Home Entertainment Innovation of the Year
+- TCL QM8L — Best Gaming TV
+- Sony Bravia 9 II — Best TV for Sound
+- LG G6 — Best OLED TV
+- Sony Bravia 9 II — Best mini-LED TV
+- TCL QM7L — Best Value TV
+- Anker Soundcore Nebula P1 — Best Projector
+- Sonos Beam Ultra — Best Soundbar
+- Sony Bravia Theater Trio — Best Wireless Home Theater Speakers
+- Netflix — Streaming Service of the Year
+- Netflix — Best Streaming Service for Movies
+- Netflix — Best Streaming Service for Documentaries
+- Apple TV — Best Streaming Service for TV Series
+- Tubi — Best Free Streaming Service of the Year
+- Apple AirPods Max 2 — Headphones of the Year
+- Bowers & Wilkins — Audio Brand of the Year
+- Cambridge L/R S speakers — Audio Innovation of the Year
+- Sony 1000X The Collexion — Best Wireless Headphones
+- Sony WF-1000XM6 — Best Wireless Earbuds
+- Shokz OpenFit Pro — Best Open Earbuds
+- Sony WH-CH730N — Best Value Headphones
+- Earfun Air Pro 4 Plus — Best Value Earbuds
+- Anker Soundcore Aeroclip 2 — Best Value Open Earbuds
+- Audio-Technica ATH-ADX7000 — Best Wired Headphones
+- Sennheiser CX 80U — Best Wired Earbuds
+- JBL Xtreme 5 — Best Bluetooth Speaker
+- Bose Lifestyle Ultra Speaker — Best Wireless Speaker
+- Astell & Kern PD5 — Best Portable Audio Player
+- Sony PS-LX5BT — Best Turntable
+- Astell & Kern AK HC5 — Best DAC
+- Cambridge L/R S — Best Stereo Speakers
+- Apple Watch Ultra 4 — Health and Fitness Device of the Year
+- Garmin — Health & Fitness Brand of the Year
+- Google Fitbit Air — Health and Fitness Innovation of the Year
+- Apple Watch Ultra 4 — Best Smartwatch
+- Garmin Fenix 9 Pro — Best Running Watch
+- Garmin Cirqa — Best Fitness Tracker
+- Oura Ring 5 — Best Smart Ring
+- Suri Core 1.0 — Best Electric Toothbrush
+- Withings BodyScan 2 — Best Connected Fitness Tech
+- Philips Hue Essential — Home Device of the Year
+- Philips Hue — Home Tech Brand of the Year
+- Philips Hue Essential — Home Tech Innovation of the Year
+- Philips Hue Essential — Best Home Light Tech
+- TP-Link Tapo C660 — Best Home Security Device
+- Dyson Spot+Scrub Ai — Best Robot Vacuum
+- Dyson V10 Konical Cordless Vacuum and Auto-Empty Dok — Best Vacuum
+- Ninja Crispi Pro Glass Air Fryer — Best Air Fryer
+- Lavazza Assoluta — Best Coffee Machine
+- Philips Baristina — Best Value Coffee Machine
+- Dyson Hot+Cool HF1 — Best Fan
+
 ## Restaurants & Food
 
 ### Eater: Best New Restaurants in America 2026
@@ -7745,6 +8246,168 @@ Yelp · [link](https://www.yelp.com/article/best-new-restaurants-of-2026)
 - Gianni & Mac’s Ristorante — Marietta, Georgia
 - Palm Palm — Pittsburgh, Pennsylvania
 - The Chapman — Winter Park, Florida
+
+### The World's 50 Best Restaurants 2026
+The World's 50 Best · [link](https://www.the50.com/restaurants/best-in-the-world/list/1-50)
+
+1. Asador Etxebarri — Atxondo
+2. Gaggan — Bangkok
+3. Alchemist — Copenhagen
+4. Quintonil — Mexico City
+5. Wing — Hong Kong
+6. The Chairman — Hong Kong
+7. Kjolle — Lima
+8. Kadeau — Copenhagen
+9. Diverxo — Madrid
+10. Plénitude — Paris
+11. Atomix — New York
+12. Sorn — Bangkok
+13. Mérito — Lima
+14. Sühring — Bangkok
+15. Odette — Singapore
+16. Tuju — São Paulo
+17. Mingles — Seoul
+18. Nusara — Bangkok
+19. Jan — Munich
+20. Piazza Duomo — Alba
+21. Meet the Bund — Shanghai
+22. Boragó — Santiago
+23. Vyn — Skillinge
+24. Al Gatto Verde — Modena
+25. Lasai — Rio de Janeiro
+26. Masque — Mumbai
+27. Reale — Castel di Sangro
+28. Trèsind Studio — Dubai
+29. Enigma — Barcelona
+30. Steirereck — Vienna
+31. Celele — Cartagena
+32. Potong — Bangkok
+33. Elkano — Getaria
+34. Le Coquillage — Saint-Méloir-des-Ondes
+35. La Colombe — Cape Town
+36. Ru Yuan — Hangzhou
+37. Nuema — Quito
+38. Atelier Moessmer Norbert Niederkofler — Brunico
+39. Schloss Schauenstein — Fürstenau
+40. Jordnær — Copenhagen
+41. Onjium — Seoul
+42. Bozar — Brussels
+43. Le Calandre — Rubano
+44. Don Julio — Buenos Aires
+45. Mayta — Lima
+46. El Chato — Bogotá
+47. Le Louis XV – Alain Ducasse — Monte Carlo
+48. Ikoyi — London
+49. Naar — Kasauli
+50. Saint Peter — Sydney
+
+### Fine Dining Lovers: The 50 Best Restaurants 2026
+Fine Dining Lovers · [link](https://www.finedininglovers.co.uk/explore/articles/50-best-restaurants-2026-full-list-trends)
+
+1. Asador Etxebarri — Atxondo, Spain
+2. Gaggan — Bangkok, Thailand
+3. Alchemist — Copenhagen, Denmark
+4. Quintonil — Mexico City, Mexico
+5. Wing — Hong Kong
+6. The Chairman — Hong Kong
+7. Kjolle — Lima, Peru
+8. Kadeau — Copenhagen, Denmark
+9. DiverXO — Madrid, Spain
+10. Plénitude — Paris, France
+11. Atomix — New York City, USA
+12. Sorn — Bangkok, Thailand
+13. Mérito — Lima, Peru
+14. Sühring — Bangkok, Thailand
+15. Odette — Singapore
+16. Tuju — São Paulo, Brazil
+17. Mingles — Seoul, South Korea
+18. Nusara — Bangkok, Thailand
+19. Jan — Munich, Germany
+20. Piazza Duomo — Alba, Italy
+21. Meet the Bund — Shanghai, China
+22. Boragó — Santiago, Chile
+23. Vyn — Skillinge, Sweden
+24. Al Gatto Verde — Modena, Italy
+25. Lasai — Rio de Janeiro, Brazil
+26. Masque — Mumbai, India
+27. Reale — Castel di Sangro, Italy
+28. Trèsind Studio — Dubai, UAE
+29. Enigma — Barcelona, Spain
+30. Steirereck — Vienna, Austria
+31. Celele — Cartagena, Colombia
+32. Potong — Bangkok, Thailand
+33. Elkano — Getaria, Spain
+34. Le Coquillage — Saint-Méloir-des-Ondes, France
+35. La Colombe — Cape Town, South Africa
+36. Ru Yuan — Hangzhou, China
+37. Nuema — Quito, Ecuador
+38. Atelier Moessmer Norbert Niederkofler — Brunico, Italy
+39. Schloss Schauenstein — Fürstenau, Switzerland
+40. Jordnær — Copenhagen, Denmark
+41. Onjium — Seoul, South Korea
+42. Bozar — Brussels, Belgium
+43. Le Calandre — Rubano, Italy
+44. Don Julio — Buenos Aires, Argentina
+45. Mayta — Lima, Peru
+46. El Chato — Bogotá, Colombia
+47. Le Louis XV – Alain Ducasse — Monte Carlo, Monaco
+48. Ikoyi — London, UK
+49. Naar — Kasauli, India
+50. Saint Peter — Sydney, Australia
+
+### Bon Appétit: The World's 50 Best Restaurants 2026
+Bon Appétit · [link](https://www.bonappetit.com/story/50-best-restaurants-2026)
+
+1. Asador Etxebarri — Axpe, Spain
+2. Gaggan — Bangkok, Thailand
+3. Alchemist — Copenhagen, Denmark
+4. Quintonil — Mexico City, Mexico
+5. Wing — Hong Kong
+6. The Chairman — Hong Kong
+7. Kjolle — Lima, Peru
+8. Kadeau — Copenhagen, Denmark
+9. Diverxo — Madrid, Spain
+10. Plénitude — Paris, France
+11. Atomix — New York, United States
+12. Sorn — Bangkok, Thailand
+13. Mérito — Lima, Peru
+14. Sühring — Bangkok, Thailand
+15. Odette — Singapore
+16. Tuju — São Paulo, Brazil
+17. Mingles — Seoul, Korea
+18. Nusara — Bangkok, Thailand
+19. Jan — Munich, Germany
+20. Piazza Duomo — Alba, Italy
+21. Meet the Bund — Shanghai, China
+22. Boragó — Santiago, Chile
+23. Vyn — Simrishamn, Sweden
+24. Al Gatto Verde — Modena, Italy
+25. Lasai — Rio de Janeiro, Brazil
+26. Masque — Mumbai, India
+27. Reale — Castel di Sangro, Italy
+28. Trèsind Studio — Dubai, United Arab Emirates
+29. Enigma — Barcelona, Spain
+30. Steirereck — Vienna, Austria
+31. Celele — Cartagena, Colombia
+32. Potong — Bangkok, Thailand
+33. Elkano — Getaria, Spain
+34. La Coquillage — Saint-Méloir-des-Ondes, France
+35. La Colombe — Cape Town, South Africa
+36. Ru Yuan — Hangzhou, China
+37. Nuema — Quito, Ecuador
+38. Atelier Moessmer Norbert Niederkofler — Brunico, Italy
+39. Schloss Schauenstein — Fürstenau, Switzerland
+40. Jordnaer — Copenhagen, Denmark
+41. Onjium — Seoul, Korea
+42. Bozar — Brussels, Belgium
+43. Le Calandre — Padua, Italy
+44. Don Julio — Buenos Aires, Argentina
+45. Mayta — Lima, Peru
+46. El Chato — Bogotá, Colombia
+47. Le Louis XV—Alain Ducasse — Monaco
+48. Ikoyi — London, U.K.
+49. Naar — Kasauli, India
+50. Saint Peter — Sydney, Australia
 
 ## Hotels
 
@@ -8184,6 +8847,42 @@ CN Traveller · [link](https://www.cntraveller.com/article/readers-choice-winner
 - Mauritius
 - Zermatt, Switzerland
 - Deer Valley, Utah, United States
+
+### Condé Nast Traveler: The Best Places to Eat in 2026
+Condé Nast Traveler · [link](https://www.cntraveler.com/story/best-places-to-eat-in-2026)
+
+- Boston
+- Crete, Greece
+- Fès, Morocco
+- Hong Kong
+- Medellín, Colombia
+- Minas Gerais, Brazil
+- Parramatta, Sydney, Australia
+- Patan, Nepal
+- Prince Edward County, Canada
+- Seville, Spain
+
+### Eater: Best Food Destinations of 2026
+Eater · [link](https://www.eater.com/dining-out/936672/best-places-to-eat-restaurants-travel-2026)
+
+- Aguascalientes, Mexico
+- Almaty, Kazakhstan
+- Bengaluru, India
+- Eric Sze’s Taipei
+- Birmingham, Alabama
+- Cape Town, South Africa
+- The Dominican Republic
+- Gaziantep, Turkey
+- Mashama Bailey and John O. Morisano’s Paris
+- Isle of Skye, Scotland
+- Kelowna, Canada
+- La Paz, Bolivia
+- Mauritius
+- Marcus Samuelsson’s Addis Ababa
+- Milan, Italy
+- Okinawa, Japan
+- Route 66, United States
+- Traverse City, Michigan
 
 ## Bars & Cocktails
 
@@ -9012,6 +9711,25 @@ The Guardian · [link](https://www.theguardian.com/culture/series/2026-in-cultur
 
 *items not retrievable: series index of critic roundups, not a list of individual works*
 
+### GQ: Best of Culture 2026
+GQ · [link](https://www.gq.com/story/best-of-culture-2026)
+
+- The Gilded Age
+- Lonesome Dove — Larry McMurtry
+- Live at Carnegie Hall — Cameron Winter
+- The Good Wife
+- Shameless
+- Famesick: A Memoir — Lena Dunham
+- Who’s the Clown — Audrey Hobert
+- A 1967 Cantonese Cover of Sugar Town
+- Nashville
+- Summer Wars
+- On the Calculation of Volume — Solvej Balle
+- A Knight of the Seven Kingdoms
+- Metro — Sarah Koenig
+- U — Baauer
+- Full Moon Chamber — Prateek Kuhad
+
 ## Music
 
 ### Qobuz: The Qobuz Guide to the Best of 2026
@@ -9071,20 +9789,24 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Books
 
+- **John of John** (Douglas Stuart) — 17 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan); The Guardian: The Best Fiction of 2026
 - **London Falling** (Patrick Radden Keefe) — 17 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; Town & Country: The 20 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
-- **John of John** (Douglas Stuart) — 16 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
-- **The Disappearers** — 16 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; Town & Country: The 20 Best Books of 2026
-- **Transcription** — 14 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
+- **The Disappearers** — 17 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; Town & Country: The 20 Best Books of 2026; The Guardian: The Best Fiction of 2026
+- **Transcription** — 15 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan); The Guardian: The Best Fiction of 2026
 - **American Hagwon** (Min Jin Lee) — 13 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026; Town & Country: The 20 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
+- **Cool Machine** — 12 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Slate: 10 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan); The Guardian: The Best Fiction of 2026
 - **Kin** (Tayari Jones) — 12 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
-- **Cool Machine** — 11 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Slate: 10 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
 - **Exit Party** (Emily St. John Mandel) — 10 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Town & Country: The 20 Best Books of 2026
 - **On Morrison** — 10 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Los Angeles Times: The 21 Best Nonfiction Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026; Book Riot: Best Books of 2026; Slate: 10 Best Books of 2026
+- **Switzy** (Emma Cline) — 10 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026; Slate: 10 Best Books of 2026; The Guardian: The Best Fiction of 2026
 - **Whistler** (Ann Patchett) — 10 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Town & Country: The 20 Best Books of 2026
-- **Switzy** (Emma Cline) — 9 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Fiction Books of 2026; Slate: 10 Best Books of 2026
 - **Partita** (Barbara Kingsolver) — 8 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **Yesteryear** (Caro Claire Burke) — 8 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026
+- **Lost Lambs** (Madeline Cash) — 7 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; The Guardian: The Best Fiction of 2026
+- **May We Feed the King** (Rebecca Perry) — 7 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; The Guardian: The Best Fiction of 2026
 - **Strangers** (Belle Burden) — 7 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: Book of the Year 2026 (Whale Harbor); The New Yorker: The Best Books of 2026; Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026; Town & Country: The 20 Best Books of 2026
+- **The Things We Never Say** (Elizabeth Strout) — 7 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan); The Guardian: The Best Fiction of 2026
+- **This Is Where the Serpent Lives** (Daniyal Mueenuddin) — 7 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026; The Guardian: The Best Fiction of 2026
 - **Whidbey** (T Kira Madden) — 7 lists: TIME: 100 Must-Read Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **A Hymn to Life** (Gisèle Pelicot) — 6 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **A Tender Age** — 6 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
@@ -9092,27 +9814,25 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Dèy** — 6 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026
 - **Etna** (Paul Yoon) — 6 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
 - **Land** — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Kirkus: Best Fiction of 2026 (full list page)
-- **Lost Lambs** (Madeline Cash) — 6 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026
 - **Luna, Phoenix, Queen** (Julie Orringer) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026
-- **May We Feed the King** (Rebecca Perry) — 6 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Fiction Books of 2026
+- **Music Against the Night** (Yiyun Li) — 6 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Guardian: The Best Fiction of 2026
 - **Public Access Afterworld** — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Chicago Public Library: Top 10 Favorite Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Chicago Tribune: 10 Best Books of 2026
-- **The Things We Never Say** (Elizabeth Strout) — 6 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: The 10 Best Books of 2026 (Maureen Corrigan)
+- **The End of Everything** — 6 lists: The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Booker Prize 2026 Winner; The Globe and Mail: The 100 Best Books of 2026; The Observer: The Best Fiction Books of 2026; The Guardian: The Best Fiction of 2026
 - **The Vanishing Family** (Robert Kolker) — 6 lists: Amazon Editors: Best Books of 2026 (Top 20); TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Slate: 10 Best Books of 2026
-- **This Is Where the Serpent Lives** (Daniyal Mueenuddin) — 6 lists: Kirkus: Best Fiction of 2026 (full list page); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); BBC Culture: 14 of the Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
+- **Black Bag** (Luke Kennard) — 5 lists: The Globe and Mail: The 100 Best Books of 2026; The Observer: The Best Fiction Books of 2026; Book Riot: Best Books of 2026; Chicago Tribune: 10 Best Books of 2026; The Guardian: The Best Fiction of 2026
 - **Country People** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: The Best Fiction Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; NPR: 10 Top Novels of 2026; Chicago Tribune: 10 Best Books of 2026
 - **Famesick** (Lena Dunham) — 5 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **Fruit Fly** — 5 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Audible: The Best Audiobooks of 2026; Book Riot: Best Books of 2026
 - **Good People** (Patmeena Sabit) — 5 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; NPR: 10 Top Novels of 2026; Book Riot: Best Books of 2026
 - **Mazywood** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Audible: The Best Audiobooks of 2026; Book Riot: Best Books of 2026
-- **Music Against the Night** (Yiyun Li) — 5 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Paradiso 17** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); National Book Awards 2026 Winners
 - **Said the Dead** — 5 lists: The New Yorker: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026; The Observer: The Best Fiction Books of 2026; Chicago Tribune: 10 Best Books of 2026
-- **The End of Everything** — 5 lists: The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026; Booker Prize 2026 Winner; The Globe and Mail: The 100 Best Books of 2026; The Observer: The Best Fiction Books of 2026
+- **The Palm House** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Los Angeles Times: The 21 Best Fiction Books of 2026; The Guardian: The Best Fiction of 2026
 - **The Rush** — 5 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **American Scoundrel** (Kai Bird with Susan Goldmark) — 4 lists: TIME: 100 Must-Read Books of 2026; The Telegraph: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Slate: 10 Best Books of 2026
 - **Beginning Middle End** (Valeria Luiselli) — 4 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Chicago Tribune: 10 Best Books of 2026
-- **Black Bag** (Luke Kennard) — 4 lists: The Globe and Mail: The 100 Best Books of 2026; The Observer: The Best Fiction Books of 2026; Book Riot: Best Books of 2026; Chicago Tribune: 10 Best Books of 2026
 - **Dangerous, Dirty, Violent, and Young** (Zayd Ayers Dohrn) — 4 lists: Chicago Public Library: Top 10 Favorite Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Chicago Tribune: 10 Best Books of 2026
+- **Departure(s)** (Julian Barnes) — 4 lists: The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026; The Guardian: The Best Fiction of 2026
 - **End Times Fascism: And the Fight for the Living World** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **Go Gentle** (Maria Semple) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Book Riot: Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **In Trees** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; NPR: Staffers' Favorite Nonfiction of the Year So Far; The Globe and Mail: The 100 Best Books of 2026
@@ -9122,7 +9842,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Sunrise** (Téa Obreht) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Esquire: The Best Books of 2026 (So Far); Oprah Daily: The Best Books of 2026
 - **The Castle** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; Audible: The Best Audiobooks of 2026; Oprah Daily: The Best Books of 2026
 - **The Nightingales** — 4 lists: Amazon Editors: Best Books of 2026 (Top 20); Publishers Weekly: Best Books 2026 (all 150); BookPage: The Best Fiction of 2026; Kirkus: Best Fiction of 2026 (full list page)
-- **The Palm House** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; Los Angeles Times: The 21 Best Fiction Books of 2026
 - **The Rise and Fall of the Artificial State** — 4 lists: Publishers Weekly: Best Books 2026 (all 150); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Savage Mind** (David Treuer) — 4 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Nonfiction of 2026; Kirkus: Best Nonfiction of 2026 (full list page); Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **The True Confessions of First Lady Freeman** (Deesha Philyaw) — 4 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; Kirkus: Best Fiction of 2026 (full list page); Book Riot: Best Books of 2026
@@ -9137,7 +9856,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Blockers: Rebels in the Deep State** (Michael Lewis) — 3 lists: The New Yorker: The Best Books of 2026; Mother Jones: The Books We Loved Most in 2026; The Observer: The Best Nonfiction Books of 2026
 - **Brawler** (Lauren Groff) — 3 lists: TIME: 100 Must-Read Books of 2026; BookPage: The Best Fiction of 2026; Kirkus: Best Fiction of 2026 (full list page)
 - **Days of Love and Rage** (Anand Gopal) — 3 lists: TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
-- **Departure(s)** (Julian Barnes) — 3 lists: The New Yorker: The Best Books of 2026; BBC Culture: 14 of the Best Books of 2026 So Far; The Telegraph: The Best Books of 2026
 - **Eating Ashes** — 3 lists: Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026; The New Yorker: The Best Books of 2026
 - **Famous Men** (Julie Buntin) — 3 lists: Kirkus: Best Fiction of 2026 (full list page); Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026
 - **Here Where We Live Is Our Country** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); Book Riot: Best Books of 2026
@@ -9156,6 +9874,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Python’s Kiss** — 3 lists: The New Yorker: The Best Books of 2026; Esquire: The Best Books of 2026 (So Far); Kirkus: Best Fiction of 2026 (full list page)
 - **Seasons of Glass and Iron** (Amal El-Mohtar) — 3 lists: Esquire: The Best Books of 2026 (So Far); The Globe and Mail: The 100 Best Books of 2026; Book Riot: Best Books of 2026
 - **Spawning Season** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; Electric Literature: Top 10 Nonfiction Books of 2026
+- **Stations** (Louise Kennedy) — 3 lists: Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026; The Guardian: The Best Fiction of 2026
 - **Stay Alive** (Ian Buruma) — 3 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **The AGI Chronicles** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Nonfiction of 2026 (full list page); The Globe and Mail: The 100 Best Books of 2026
 - **The Birthing Tree** (Amanda Peters) — 3 lists: Barnes & Noble: The Best Fiction Books of 2026; Oprah Daily: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
@@ -9164,6 +9883,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Four Wives and Five Deaths of Richard Milford** (Nafissa Thompson-Spires) — 3 lists: Kirkus: Best Fiction of 2026 (full list page); Oprah Daily: The Best Books of 2026; Town & Country: The 20 Best Books of 2026
 - **The Frenchmen** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026; Kirkus: Best Nonfiction of 2026 (full list page)
 - **The Great Wherever** (Shannon Sanders) — 3 lists: Esquire: The Best Books of 2026 (So Far); NPR: 10 Top Novels of 2026; Electric Literature: Top 10 Novels of 2026
+- **The Hill** (Harriet Clark) — 3 lists: The New Yorker: The Best Books of 2026; Electric Literature: Top 10 Novels of 2026; The Guardian: The Best Fiction of 2026
 - **The Occidental Book of the Dead** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); TIME: 100 Must-Read Books of 2026
 - **The Shampoo Effect** (Jenny Jackson) — 3 lists: TIME: 100 Must-Read Books of 2026; Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026
 - **The Song of Stork and Dromedary** — 3 lists: Publishers Weekly: Best Books 2026 (all 150); Kirkus: Best Fiction of 2026 (full list page); Chicago Public Library: Top 10 Favorite Books of 2026
@@ -9192,9 +9912,12 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Contrapposto** (Dave Eggers) — 2 lists: Oprah Daily: The Best Books of 2026; Slate: 10 Best Books of 2026
 - **Cosmic Music: The Life, Art, and Transcendence of Alice Coltrane** (Andy Beta) — 2 lists: Kirkus: Best Nonfiction of 2026 (full list page); Los Angeles Times: The 21 Best Nonfiction Books of 2026
 - **Death of the Soccer God** (Dimitry Elias Léger) — 2 lists: The New Yorker: The Best Books of 2026; Kirkus: Best Fiction of 2026 (full list page)
+- **Doom Painting** (AK Blakemore) — 2 lists: The Observer: The Best Fiction Books of 2026; The Guardian: The Best Fiction of 2026
 - **Dooneen** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
 - **Endless Endings** (Ricard Solé) — 2 lists: The New Yorker: The Best Books of 2026; The Telegraph: The Best Books of 2026
 - **Fights!** (Scott McClanahan) — 2 lists: Los Angeles Times: The 21 Best Fiction Books of 2026; Electric Literature: Top 10 Novels of 2026
+- **Gaining Ground** (Joan Barfoot) — 2 lists: The Observer: The Best Fiction Books of 2026; The Guardian: The Best Fiction of 2026
+- **Glyph** (Ali Smith) — 2 lists: The New Yorker: The Best Books of 2026; The Guardian: The Best Fiction of 2026
 - **Guilt** (Keigo Higashino, translated by Giles Murray) — 2 lists: The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **Holding Lightning** (Emily Lordi (Mariner)) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); BookPage: The Best Nonfiction of 2026
 - **Homebound** (Portia Elan) — 2 lists: Kirkus: Best Fiction of 2026 (full list page); The New Yorker: The Best Books of 2026
@@ -9237,7 +9960,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Sisters in Yellow** (Mieko Kawakami) — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
 - **Small Town Girls** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
 - **Something We Said** (Elizabeth Stordeur Pryor) — 2 lists: TIME: 100 Must-Read Books of 2026; Chicago Tribune: 10 Best Books of 2026
-- **Stations** (Louise Kennedy) — 2 lists: Barnes & Noble: The Best Fiction Books of 2026; The New Yorker: The Best Books of 2026
 - **Staying Still** (Hieu Minh Nguyen) — 2 lists: TIME: 100 Must-Read Books of 2026; Electric Lit: Top 10 Poetry Collections of 2026
 - **Still House in the Desert: An Eco-Contemplation** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); National Book Awards 2026 Winners
 - **Stolen Revolution** (Yeganeh Torbati and Bozorgmehr Sharafedin) — 2 lists: Esquire: The Best Books of 2026 (So Far); The Globe and Mail: The 100 Best Books of 2026
@@ -9255,7 +9977,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Frenzy** — 2 lists: Publishers Weekly: Best Books 2026 (all 150); The New Yorker: The Best Books of 2026
 - **The Ghost of the Mountains** (Kulbhushansingh Suryawanshi) — 2 lists: The Telegraph: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **The Glorians** (Terry Tempest Williams) — 2 lists: The Globe and Mail: The 100 Best Books of 2026; Los Angeles Times: The 21 Best Nonfiction Books of 2026
-- **The Hill** (Harriet Clark) — 2 lists: The New Yorker: The Best Books of 2026; Electric Literature: Top 10 Novels of 2026
 - **The Infinity Machine** (Sebastian Mallaby) — 2 lists: The New Yorker: The Best Books of 2026; NPR: Staffers' Favorite Nonfiction of the Year So Far
 - **The Intangibles** (Nick Paumgarten) — 2 lists: The New Yorker: The Best Books of 2026; The Globe and Mail: The 100 Best Books of 2026
 - **The Keeper** (Tana French) — 2 lists: BBC Culture: 14 of the Best Books of 2026 So Far; The Globe and Mail: The 100 Best Books of 2026
@@ -9291,154 +10012,161 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Albums
 
-- **Lost Weekend** — 19 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Los Angeles Times: The 20 Best Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **You Seem Pretty Sad for a Girl So in Love** — 19 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 2026 Year-End Billboard 200 Albums; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Train on the Island** — 18 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Gorilla vs. Bear: Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **U** — 18 lists: Billboard: 50 Best Albums of 2026 So Far; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NPR/MPR: Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **WOR$T GIRL IN AMERICA** — 16 lists: Rough Trade: Albums of the Year 2026; Billboard: 50 Best Albums of 2026 So Far; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Music, Fashion, Film** — 15 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Los Angeles Times: The 20 Best Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Singin’ to an Empty Chair** (Ratboys) — 15 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; The Ringer: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
+- **Lost Weekend** — 22 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Los Angeles Times: The 20 Best Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026; Variety: Best Albums of 2026
+- **You Seem Pretty Sad for a Girl So in Love** — 21 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 2026 Year-End Billboard 200 Albums; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026; Variety: Best Albums of 2026
+- **U** — 20 lists: Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NPR/MPR: Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026; Variety: Best Albums of 2026
+- **Train on the Island** — 19 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Gorilla vs. Bear: Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026
+- **Popstar** — 17 lists: Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026; Variety: Best Albums of 2026
+- **WOR$T GIRL IN AMERICA** — 17 lists: Rough Trade: Albums of the Year 2026; Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
+- **Music, Fashion, Film** — 16 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Los Angeles Times: The 20 Best Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
+- **URGH** — 15 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; NPR: 26 Best Albums of 2026
 - **Inferno** (Boards of Canada) — 14 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Popstar** — 14 lists: Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **URGH** — 14 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
-- **new avatar** — 13 lists: Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026
-- **Cry Baby** (Vince Staples) — 12 lists: Rough Trade: Albums of the Year 2026; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; The Ringer: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **It Goes On** (Westside Cowboy) — 12 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
+- **new avatar** — 14 lists: Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026
+- **Singin’ to an Empty Chair** (Ratboys) — 14 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; The Ringer: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
+- **Cry Baby** (Vince Staples) — 13 lists: Rough Trade: Albums of the Year 2026; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; The Ringer: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026
+- **It Goes On** (Westside Cowboy) — 13 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; NPR: 26 Best Albums of 2026
+- **An Undying Love for a Burning World** (Neurosis) — 12 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NPR/MPR: Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; NPR: 26 Best Albums of 2026
 - **My New Band Believe** (My New Band Believe) — 12 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026
-- **Nothing’s About to Happen to Me** (Mitski) — 12 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Consequence: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Exclaim: 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **The Singer in My Band** (This Is Lorelei) — 12 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Glide: 20 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **An Undying Love for a Burning World** (Neurosis) — 11 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; NPR/MPR: Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026
-- **Vol. II** (Angine de Poitrine) — 11 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; The Guardian: The Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Polaris Music Prize 2026 Winner; PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Middle of Nowhere** (Kacey Musgraves) — 10 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Billboard: 2026 Year-End Billboard 200 Albums; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Los Angeles Times: The 20 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Confessions II** (Madonna) — 9 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); Time Out: The 29 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Dopamine Chamber** — 9 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026
+- **Confessions II** (Madonna) — 11 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: The 50 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); Time Out: The 29 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
+- **Dopamine Chamber** — 11 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026; NPR: 26 Best Albums of 2026
+- **Middle of Nowhere** (Kacey Musgraves) — 11 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Billboard: 2026 Year-End Billboard 200 Albums; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Los Angeles Times: The 20 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
+- **Nothing's About to Happen to Me** (Mitski) — 11 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Consequence: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Exclaim: 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
+- **Vol. II** (Angine de Poitrine) — 10 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; The Guardian: The Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Polaris Music Prize 2026 Winner; PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Frozen Charlotte** (Jack White) — 9 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Sexistential** (Robyn) — 9 lists: Billboard: 50 Best Albums of 2026 So Far; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; The Line of Best Fit: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
+- **Sexistential** (Robyn) — 9 lists: Billboard: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; The Line of Best Fit: The Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **The Mountain** (Gorillaz) — 9 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Wendy Eisenberg** (Wendy Eisenberg) — 9 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Loud and Quiet: Albums of the Year 2026
 - **Who Loves the Sun** (Chat Pile) — 9 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Girlfriend** (Grace Ives) — 8 lists: Billboard: 50 Best Albums of 2026 So Far; Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; Exclaim: 50 Best Albums of 2026
+- **Girlfriend** (Grace Ives) — 8 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Time Out: The 29 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Variety: Best Albums of 2026
+- **It’s Been Awful** (Isaiah Rashad) — 8 lists: Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026
 - **Play Me** (Kim Gordon) — 8 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Rolling Stone: The 100 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Pugnello** (Gilla Band) — 8 lists: Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Secret Love** (Dry Cleaning) — 8 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); Exclaim: 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
+- **Snakes & Ladders** — 8 lists: Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026
 - **you made me / skin on linen** — 8 lists: Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026
 - **Emotional Junglist** — 7 lists: Stereogum: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026; The Ringer: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
+- **fata morgana** — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); NPR: 26 Best Albums of 2026
 - **Fenian** — 7 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; NME: The Best Albums of 2026... So Far; PopMatters: The 80 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Exclaim: 50 Best Albums of 2026
 - **Highway to Hell** — 7 lists: Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Gorilla vs. Bear: Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
-- **It’s Been Awful** (Isaiah Rashad) — 7 lists: Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Jazz dreams** — 7 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; Gorilla vs. Bear: Albums of 2026
 - **Punching the Clown** (Lambchop) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026
-- **Snakes & Ladders** — 7 lists: Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Somewhere Good** (Tara Clerkin Trio) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; AllMusic: Best of 2026 (editors' top albums)
-- **The Boys of Dungeon Lane** (Paul McCartney) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
-- **To Whom This May Concern** (Jill Scott) — 7 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: 50 Best Albums of 2026 So Far; Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); AllMusic: Best of 2026 (editors' top albums)
-- **Ö** (Fcukers) — 7 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: 50 Best Albums of 2026 So Far; Consequence: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026
+- **The Boys of Dungeon Lane** (Paul McCartney) — 7 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Clash: The 60 Best Albums of 2026 (So Far); No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
+- **This Music May Contain Hope** — 7 lists: Billboard: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); Mercury Prize 2026 Winner; Time Out: The 29 Best Albums of 2026; Variety: Best Albums of 2026
+- **Ö** (Fcukers) — 7 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Consequence: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; PopMatters: The 80 Best Albums of 2026; Variety: Best Albums of 2026
 - **Autosmile** (@) — 6 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026
 - **Doctrine of Love** (Jalen Ngonda) — 6 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Clash: The 60 Best Albums of 2026 (So Far); The Line of Best Fit: The Best Albums of 2026
-- **Fata Morgana** — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50)
-- **For Love of Grace & the Hereafter** (Iceage) — 6 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Loud and Quiet: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50)
 - **Foreign Tongues** (The Rolling Stones) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Hotel Usona** (Protomartyr) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Consequence: The 50 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
 - **Little Wide Open** (Kevin Morby) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Stereogum: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026
 - **Live at Carnegie Hall** (Cameron Winter) — 6 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **My Days of 58** (Bill Callahan) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
 - **Redstar Wu & The Worldwide Scourge** (Genesis Owusu) — 6 lists: Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **This Music May Contain Hope** (RAYE) — 6 lists: Billboard: 50 Best Albums of 2026 So Far; Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); Mercury Prize 2026 Winner; Time Out: The 29 Best Albums of 2026
+- **The Womack Sisters** (The Womack Sisters) — 6 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Glide: 20 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
+- **To Whom This May Concern** (Jill Scott) — 6 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Consequence: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); AllMusic: Best of 2026 (editors' top albums)
 - **Beauty Land** (Greg Mendez) — 5 lists: Paste: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Loud and Quiet: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
+- **For Love of Grace & the Hereafter** (Iceage) — 5 lists: Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Louder Than War: Top 100 Albums of 2026; Loud and Quiet: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50)
 - **Happy Today** — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Pitchfork: The 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Hard Life** (The Tubs) — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50)
+- **Mutiny After Midnight** — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Billboard: The 50 Best Albums of 2026; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026
+- **So Much for Goodbyes** (Billy Strings) — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Billboard: The 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
 - **Spontaneous Music Live** (SML) — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **The Apple Tree Under the Sea** — 5 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: The 100 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **the greatest album of all time** — 5 lists: Stereogum: The 50 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026
-- **The Womack Sisters** (The Womack Sisters) — 5 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Glide: 20 Best Albums of 2026; FLOOD: The Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
-- **656** (Roc Marciano) — 4 lists: Billboard: 50 Best Albums of 2026 So Far; Stereogum: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; No Ripcord: The Best Albums of 2026 (Top 50)
 - **A Mile South of Heaven** — 4 lists: Paste: The 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; Glide: 20 Best Albums of 2026; The Ringer: The Best Albums of 2026
 - **All Set the Bone** (Greg Freeman) — 4 lists: Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026; Glide: 20 Best Albums of 2026
 - **Almost Waking** — 4 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); The Guardian: The Best Albums of 2026 So Far; Crack Magazine: The Top 50 Albums of 2026; Loud and Quiet: Albums of the Year 2026
 - **Before the World Blows** — 4 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Time Out: The 29 Best Albums of 2026; FLOOD: The Best Albums of 2026
+- **Day and Night** (Carly Rae Jepsen) — 4 lists: Billboard: The 50 Best Albums of 2026; Exclaim: 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums); Variety: Best Albums of 2026
 - **Follow The Light** — 4 lists: Stereogum: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; Gorilla vs. Bear: Albums of 2026; FLOOD: The Best Albums of 2026
 - **For The First Time, Again** (Tyler Ballgame) — 4 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists); No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
 - **Here Because of Hope** (Ezra Collective) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; No Ripcord: The Best Albums of 2026 (Top 50)
 - **Hurts Like Hell** (Charlotte Cornfield) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Polaris Music Prize 2026 Winner; Exclaim: 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026
 - **Look for Your Mind!** (The Lemon Twigs) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; The Guardian: The Best Albums of 2026 So Far
 - **Love Is Not Enough** (Converge) — 4 lists: Decibel: Top 40 Albums of 2026; Consequence: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); Louder Than War: Top 100 Albums of 2026
+- **Luck… or Something** (Hilary Duff) — 4 lists: Billboard: The 50 Best Albums of 2026; Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026; Variety: Best Albums of 2026
 - **Marrow Deep** (Mastodon) — 4 lists: Decibel: Top 40 Albums of 2026; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; PopMatters: The 80 Best Albums of 2026
-- **Mutiny After Midnight** — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026
 - **MY SKYSCRAPER** — 4 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; Gorilla vs. Bear: Albums of 2026
+- **No Bad Memories** (The Avalanches) — 4 lists: Pitchfork: The 50 Best Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026; Variety: Best Albums of 2026
 - **Philadelphia's Been Good to Me** (Kurt Vile) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Crack Magazine: The Top 50 Albums of 2026; Glide: 20 Best Albums of 2026
 - **Poem 1** (Ana Roxanne) — 4 lists: Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026
 - **Renascent** (The Durutti Column) — 4 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026
 - **Ride Lonesome** (Beck) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate; Louder Than War: Top 100 Albums of 2026
+- **She’s the Best** (Troye Sivan) — 4 lists: Billboard: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; Variety: Best Albums of 2026
 - **Spatial, No Problem** — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; AllMusic: Best of 2026 (editors' top albums)
+- **the apple tree under the sea** — 4 lists: Rolling Stone: The 100 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **The Gem** (Julia Jacklin) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Exclaim: 50 Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **The Ground Above** (Beth Orton) — 4 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Written Into Changes** — 4 lists: The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); Time Out: The 29 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026
-- **Wuthering Heights** — 4 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026
+- **Wuthering Heights** — 4 lists: Billboard: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026
 - **Xavier** — 4 lists: Rolling Stone: The 100 Best Albums of 2026; Pitchfork: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far; Dazed: The 20 Best Albums of 2026, Ranked
 - **Your Day Will Come** (Chanel Beads) — 4 lists: Pitchfork: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); The Line of Best Fit: The Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **Zero** — 4 lists: Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; Gorilla vs. Bear: Albums of 2026
 - **388** (The Coral) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
+- **656** (Roc Marciano) — 3 lists: Stereogum: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; No Ripcord: The Best Albums of 2026 (Top 50)
 - **A ? of When** — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Gorilla vs. Bear: Albums of 2026
 - **Amaro** (Bibi Club) — 3 lists: BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Polaris Music Prize 2026 Winner; Exclaim: 50 Best Albums of 2026
-- **Ambiguous Desire** (Arlo Parks) — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
+- **Ambiguous Desire** (Arlo Parks) — 3 lists: Billboard: The 50 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far); PopMatters: The 80 Best Albums of 2026
 - **Apples for Isaac** — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026
 - **Arirang** (BTS) — 3 lists: Billboard: 2026 Year-End Billboard 200 Albums; NME: The Best Albums of 2026... So Far; AllMusic: Best of 2026 (editors' top albums)
 - **Beckoning the Void of Eternal Silence** (Funebrarum) — 3 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Time Out: The 29 Best Albums of 2026
 - **bitknot** — 3 lists: Pitchfork: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026
 - **Cancel Me (I’m Tired)** (Fat Dog) — 3 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Louder Than War: Top 100 Albums of 2026
+- **Casino** (Baby Keem) — 3 lists: Billboard: The 50 Best Albums of 2026; Rolling Stone: The 100 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far)
 - **Creature of Habit** (Courtney Barnett) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); PopMatters: The 80 Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **Crystalpunk** (Chalk) — 3 lists: The Guardian: The Best Albums of 2026 So Far; NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Dandelion** (Ella Langley) — 3 lists: Billboard: 2026 Year-End Billboard 200 Albums; Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
-- **Detour** — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Paste: The 50 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
+- **Detour** — 3 lists: Billboard: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
 - **Echo** — 3 lists: Time Out: The 29 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked; The Line of Best Fit: The Best Albums of 2026
 - **Everyday, Everything Is at Stake** — 3 lists: Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026; Gorilla vs. Bear: Albums of 2026
 - **Fly 1111** (Emma Ogier) — 3 lists: Rolling Stone: The 100 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **Forever** — 3 lists: The Guardian: The Best Albums of 2026 So Far; Crack Magazine: The Top 50 Albums of 2026; Gorilla vs. Bear: Albums of 2026
 - **From the Toolkit of Lovers** — 3 lists: Pitchfork: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026; Gorilla vs. Bear: Albums of 2026
+- **HALO** (Tiffany Day) — 3 lists: Stereogum: The 50 Best Albums of 2026; NPR/MPR: Best Albums of 2026 So Far; NPR: 26 Best Albums of 2026
 - **Highway to Heavenly** (Heavenly) — 3 lists: Louder Than War: Top 100 Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
 - **Hippies, Thugs and Heroes** (Richard Thompson) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **Johnny’s Dreamworld** (Modern Woman) — 3 lists: Louder Than War: Top 100 Albums of 2026; Loud and Quiet: Albums of the Year 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Kwengletaria: Ragamyff** — 3 lists: Clash: The 60 Best Albums of 2026 (So Far); Dazed: The 20 Best Albums of 2026, Ranked; Crack Magazine: The Top 50 Albums of 2026
-- **Luck … or Something** (Hilary Duff) — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Masquerade** (Cardinals) — 3 lists: Rolling Stone: The 100 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; No Ripcord: The Best Albums of 2026 (Top 50)
 - **My Name** (Tony Bontana) — 3 lists: The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far); Crack Magazine: The Top 50 Albums of 2026
 - **Necropalace** (Worm) — 3 lists: Decibel: Top 40 Albums of 2026; Stereogum: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **No Bad Memories** (The Avalanches) — 3 lists: Pitchfork: The 50 Best Albums of 2026; The Ringer: The Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **No Human Tongue Can Tell** (Radie Peat) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Stereogum: The 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026
-- **No Me Arrepiento de Sentir Tanto** (Karol G) — 3 lists: Consequence: The 50 Best Albums of 2026; Billboard: 2026 Year-End Billboard 200 Albums; Los Angeles Times: The 20 Best Albums of 2026
+- **No Me Arrepiento de Sentir Tanto** (Karol G) — 3 lists: Billboard: 2026 Year-End Billboard 200 Albums; Consequence: The 50 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Of the Earth** (Shabaka) — 3 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); The Guardian: The Best Albums of 2026 So Far; Clash: The 60 Best Albums of 2026 (So Far)
-- **Oh yeah?** — 3 lists: Clash: The 60 Best Albums of 2026 (So Far); Dazed: The 20 Best Albums of 2026, Ranked; Billboard: 2026 Year-End Billboard 200 Albums
+- **Oh yeah?** — 3 lists: Billboard: 2026 Year-End Billboard 200 Albums; Clash: The 60 Best Albums of 2026 (So Far); Dazed: The 20 Best Albums of 2026, Ranked
 - **Role Model Hermit** — 3 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate; Loud and Quiet: Albums of the Year 2026
 - **Sd-3** — 3 lists: Clash: The 60 Best Albums of 2026 (So Far); Exclaim: 50 Best Albums of 2026; Gorilla vs. Bear: Albums of 2026
 - **Second Song** — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Album of the Year: 2026 Critic Year-End List Aggregate
 - **So Help Me God** (Kelsey Lu) — 3 lists: Paste: The 50 Best Albums of 2026; Loud and Quiet: Albums of the Year 2026; FLOOD: The Best Albums of 2026
-- **So Much for Goodbyes** (Billy Strings) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); AllMusic: Best of 2026 (editors' top albums)
 - **Sunn O)))** (Sunn O)))) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Rolling Stone: The 100 Best Albums of 2026
+- **Sweet Fortune** (Ryan Beatty) — 3 lists: Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026; Variety: Best Albums of 2026
 - **Thanatos** (Atlas Sound) — 3 lists: Pitchfork: The 50 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50)
 - **The Old Beloved Path** (Jake Xerxes Fussell) — 3 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists); AllMusic: Best of 2026 (editors' top albums)
+- **The Pleasure Is Yours** (GENA) — 3 lists: Clash: The 60 Best Albums of 2026 (So Far); AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026
 - **This Mirror Weighs a Ton** (Interpol) — 3 lists: Rough Trade: Albums of the Year 2026; No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
 - **TIGRAY FUNK** (Sideshow) — 3 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026
-- **TURR4ZO** (Trueno) — 3 lists: Billboard: 50 Best Albums of 2026 So Far; Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026
 - **westside trapped** (heavensouls) — 3 lists: Paste: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026
+- **Whatever’s Clever!** (Charlie Puth) — 3 lists: Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026; Variety: Best Albums of 2026
 - **WIRED** (Basement) — 3 lists: Rough Trade: Albums of the Year 2026; Clash: The 60 Best Albums of 2026 (So Far); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
-- **With Heaven On Top** (Zach Bryan) — 3 lists: Billboard: 2026 Year-End Billboard 200 Albums; Consequence: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **With Heaven On Top** (Zach Bryan) — 3 lists: Consequence: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Billboard: 2026 Year-End Billboard 200 Albums
 - **XXXXX** (Arca) — 3 lists: Album of the Year: 2026 Critic Year-End List Aggregate; The Line of Best Fit: The Best Albums of 2026; Exclaim: 50 Best Albums of 2026
 - **1783** (Aquakultre) — 2 lists: Polaris Music Prize 2026 Winner; Exclaim: 50 Best Albums of 2026
 - **A Rush To Nowhere** (Arima Ederra) — 2 lists: Stereogum: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026
 - **All Clouds Bring Not Rain** — 2 lists: Rough Trade: Albums of the Year 2026; Uncut: 80 Best Albums of 2026 (via Year-End Lists)
 - **Alouette!** (Les Louanges) — 2 lists: Polaris Music Prize 2026 Winner; Exclaim: 50 Best Albums of 2026
+- **Animative** (Josh Johnson) — 2 lists: Paste: The 50 Best Albums of 2026; NPR: 26 Best Albums of 2026
 - **Archives** (Vanishing Twin) — 2 lists: Rough Trade: Albums of the Year 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **Beard** (Syd) — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Los Angeles Times: The 20 Best Albums of 2026
 - **Birds of Paradise** (Thomas Dollbaum) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Blame the Clown** (Twisted Teens) — 2 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026
 - **Blue Angel Sparkling Silver 2** (Quiet Light) — 2 lists: Stereogum: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026
-- **Casino** (Baby Keem) — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Clash: The 60 Best Albums of 2026 (So Far)
+- **Blue Island** (Ravyn Lenae) — 2 lists: Billboard: The 50 Best Albums of 2026; Rolling Stone: The 100 Best Albums of 2026
+- **Canto Ostinato** — 2 lists: NPR/MPR: Best Albums of 2026 So Far; NPR: 26 Best Albums of 2026
 - **Chrome** (Ty Segall) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026
 - **Cold 2 the Touch** (Angel Du$t) — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Stereogum: The 50 Best Albums of 2026
 - **Come Closer** — 2 lists: PopMatters: The 80 Best Albums of 2026; FLOOD: The Best Albums of 2026
 - **Confession** — 2 lists: The Guardian: The Best Albums of 2026 So Far; Gorilla vs. Bear: Albums of 2026
 - **Cost of Living Adjustment** (Cola) — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Exclaim: 50 Best Albums of 2026
-- **Day and Night** (Carly Rae Jepsen) — 2 lists: Exclaim: 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Decay** (Godflesh) — 2 lists: Decibel: Top 40 Albums of 2026; Rolling Stone: The 100 Best Albums of 2026
 - **Demand to Be Taken to Heaven Alive!** (Horse Lords) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Stereogum: The 50 Best Albums of 2026
 - **Devotion** (The Keening) — 2 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate
@@ -9452,9 +10180,9 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Fenceline** (Mildred) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); PopMatters: The 80 Best Albums of 2026
 - **Florida Water Blues** (Twisted Teens) — 2 lists: Time Out: The 29 Best Albums of 2026; No Ripcord: The Best Albums of 2026 (Top 50)
 - **Fold** — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Gorilla vs. Bear: Albums of 2026
+- **Frequency of Love** (Victoria Monét) — 2 lists: Los Angeles Times: The 20 Best Albums of 2026; Variety: Best Albums of 2026
 - **Give U Space** (K Wata) — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Crack Magazine: The Top 50 Albums of 2026
 - **Half Told Tales** (Arab Strap) — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026
-- **Halo** (Tiffany Day) — 2 lists: Stereogum: The 50 Best Albums of 2026; NPR/MPR: Best Albums of 2026 So Far
 - **Hoggar** (Tinariwen) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Honora** (Flea) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Hoopla** (Weird Nightmare) — 2 lists: No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
@@ -9463,11 +10191,14 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **I Guess U Had to Be There** (ELUCID & Sebb Bash) — 2 lists: Paste: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **I Have to Get Hotter** — 2 lists: Pitchfork: The 50 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
 - **I Must Be Dreaming** (Alabama Shakes) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
+- **I Think I Spoke Too Soon** (Rachel Chinouriri) — 2 lists: Billboard: The 50 Best Albums of 2026; Rolling Stone: The 100 Best Albums of 2026
 - **I Used To Go To This Bar** (Joyce Manor) — 2 lists: BrooklynVegan: Our 50 Favorite Albums of 2026 So Far; Exclaim: 50 Best Albums of 2026
+- **In the Hour of Chaos** (Allison Russell) — 2 lists: PopMatters: The 80 Best Albums of 2026; Variety: Best Albums of 2026
 - **In Times of Dragons** (Tori Amos) — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); AllMusic: Best of 2026 (editors' top albums)
 - **Injury Episode** (Static Dress) — 2 lists: NME: The Best Albums of 2026... So Far; Clash: The 60 Best Albums of 2026 (So Far)
 - **Iron Mountain** — 2 lists: Loud and Quiet: Albums of the Year 2026; Gorilla vs. Bear: Albums of 2026
 - **It's the Long Goodbye** (The Twilight Sad) — 2 lists: No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
+- **Kehlani** (Kehlani) — 2 lists: Billboard: The 50 Best Albums of 2026; Variety: Best Albums of 2026
 - **Khudgarzi** (Sheherazaad) — 2 lists: The Line of Best Fit: The Best Albums of 2026; Louder Than War: Top 100 Albums of 2026
 - **Late Loop** — 2 lists: Gorilla vs. Bear: Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Laughter In Summer** (Beverly Glenn-Copeland) — 2 lists: Polaris Music Prize 2026 Winner; Time Out: The 29 Best Albums of 2026
@@ -9480,6 +10211,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Magazine** (YHWH Nailgun) — 2 lists: Crack Magazine: The Top 50 Albums of 2026; The Line of Best Fit: The Best Albums of 2026
 - **Massive Champion** (Getdown Services) — 2 lists: Rough Trade: Albums of the Year 2026; Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Memory Be A Blade** (Waterbaby) — 2 lists: NME: The Best Albums of 2026... So Far; Loud and Quiet: Albums of the Year 2026
+- **Mud** (Remi Wolf) — 2 lists: Billboard: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026
 - **Mule** (Orville Peck) — 2 lists: Los Angeles Times: The 20 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **My Ghosts Go Ghost** (By Storm) — 2 lists: No Ripcord: The Best Albums of 2026 (Top 50); FLOOD: The Best Albums of 2026
 - **My Heart Is A Room With No Cameras In It** (Victoryland) — 2 lists: Stereogum: The 50 Best Albums of 2026; The Line of Best Fit: The Best Albums of 2026
@@ -9488,25 +10220,24 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Of Earth Wires** (Dua Saleh) — 2 lists: Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far
 - **Paddywhackery** — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Time Out: The 29 Best Albums of 2026
 - **Perfecth** (Queens of the Stone Age) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
-- **Petal** (Ariana Grande) — 2 lists: PopMatters: The 80 Best Albums of 2026; Billboard: 2026 Year-End Billboard 200 Albums
+- **petal** (Ariana Grande) — 2 lists: Billboard: 2026 Year-End Billboard 200 Albums; PopMatters: The 80 Best Albums of 2026
+- **Prima** — 2 lists: Billboard: The 50 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Reality Awaits** (The Strokes) — 2 lists: Consequence: The 50 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Roses** — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Gorilla vs. Bear: Albums of 2026
 - **Rumspringa** — 2 lists: Stereogum: The 50 Best Albums of 2026; Dazed: The 20 Best Albums of 2026, Ranked
 - **Saputjiji** (Tanya Tagaq) — 2 lists: Polaris Music Prize 2026 Winner; Louder Than War: Top 100 Albums of 2026
 - **Setting** (Setting) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
 - **Shadows** — 2 lists: Crack Magazine: The Top 50 Albums of 2026; Gorilla vs. Bear: Albums of 2026
-- **Shes The Best** (Troye Sivan) — 2 lists: Consequence: The 50 Best Albums of 2026; Time Out: The 29 Best Albums of 2026
 - **Sinking** (Beatrice M.) — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); Crack Magazine: The Top 50 Albums of 2026
 - **Slippers 08** (Slippers) — 2 lists: Stereogum: The 50 Best Albums of 2026; AllMusic: Best of 2026 (editors' top albums)
 - **Something Worth Waiting For** (Friko) — 2 lists: Rough Trade: Albums of the Year 2026; Stereogum: The 50 Best Albums of 2026
 - **Stick Around for Tea** — 2 lists: Pitchfork: The 50 Best Albums of 2026; Exclaim: 50 Best Albums of 2026
 - **Still Coming Down** (Wild Pink) — 2 lists: Stereogum: The 50 Best Albums of 2026; Consequence: The 50 Best Albums of 2026
 - **Swallow!** (Shygirl) — 2 lists: Rough Trade: Albums of the Year 2026; AllMusic: Best of 2026 (editors' top albums)
-- **Sweet Fortune** (Ryan Beatty) — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Thank You** (Mike D) — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026
 - **The Color of Rain** (Aja Monet) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); AllMusic: Best of 2026 (editors' top albums)
 - **The Demise of Planet X** (Sleaford Mods) — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026
-- **The Fall-Off** — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Billboard: 2026 Year-End Billboard 200 Albums
+- **The Fall-Off** — 2 lists: Billboard: 2026 Year-End Billboard 200 Albums; Rolling Stone: The 100 Best Albums of 2026
 - **The Ghost of a Future Dead** (At the Gates) — 2 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **The Great Divide** (Noah Kahan) — 2 lists: Billboard: 2026 Year-End Billboard 200 Albums; NPR/MPR: Best Albums of 2026 So Far
 - **The Holy Cross Tigers** (Twisted Teens) — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Glide: 20 Best Albums of 2026
@@ -9514,7 +10245,6 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **The Light That Keeps Us** — 2 lists: Decibel: Top 40 Albums of 2026; Album of the Year: 2026 Critic Year-End List Aggregate
 - **The Mirror** (Buck Meek) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **The New World** (Shearwater) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); No Ripcord: The Best Albums of 2026 (Top 50)
-- **The Pleasure Is Yours** (GENA) — 2 lists: Clash: The 60 Best Albums of 2026 (So Far); AllMusic: Best of 2026 (editors' top albums)
 - **The Romantic** (Bruno Mars) — 2 lists: Billboard: 2026 Year-End Billboard 200 Albums; Rolling Stone: The 100 Best Albums of 2026
 - **The Same Place** (The Olivia Tremor Control) — 2 lists: No Ripcord: The Best Albums of 2026 (Top 50); AllMusic: Best of 2026 (editors' top albums)
 - **Theft World** (Lip Critic) — 2 lists: Consequence: The 50 Best Albums of 2026; NME: The Best Albums of 2026... So Far
@@ -9522,85 +10252,97 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **THIS IS SPA TOWN!** — 2 lists: Pitchfork: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026
 - **Total Dive** (Brown Horse) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
 - **Tragic Magic** (Julianna Barwick and Mary Lattimore) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); AllMusic: Best of 2026 (editors' top albums)
-- **Trying Times** (James) — 2 lists: Billboard: 50 Best Albums of 2026 So Far; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Trying Times** — 2 lists: Billboard: The 50 Best Albums of 2026; BrooklynVegan: Our 50 Favorite Albums of 2026 So Far
+- **Turr4Zo** (Trueno) — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Consequence: The 50 Best Albums of 2026
 - **ULTIMATE LOVE FOREVER** (Lex Walton) — 2 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026
 - **Uuuuuuuu** (Picture) — 2 lists: Pitchfork: The 50 Best Albums of 2026; Crack Magazine: The Top 50 Albums of 2026
+- **Vila** (Fabiano do Nascimento & Vittor Santos e Orquestra) — 2 lists: AllMusic: Best of 2026 (editors' top albums); NPR: 26 Best Albums of 2026
+- **Visitor** (Sienna Spiro) — 2 lists: Billboard: 2026 Year-End Billboard 200 Albums; Variety: Best Albums of 2026
 - **We Are Together Again** (Bonnie “Prince” Billy) — 2 lists: Uncut: 80 Best Albums of 2026 (via Year-End Lists); Mojo: The 75 Best Albums of 2026 (via Year-End Lists)
-- **Whatever’s Clever** (Charlie Puth) — 2 lists: Rolling Stone: The 100 Best Albums of 2026; Los Angeles Times: The 20 Best Albums of 2026
 - **Who's Keeping Time?** (Alela Diane) — 2 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Glide: 20 Best Albums of 2026
+- **With Every Breath I Take** (Cécile McLorin Salvant) — 2 lists: NPR/MPR: Best Albums of 2026 So Far; NPR: 26 Best Albums of 2026
 
 ### Songs
 
-- **the cure** (Olivia Rodrigo) — 7 lists: Billboard: 2026 Year-End Hot 100 Songs; The Current: Top 89 of 2026 – Gannon's Top Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked; Spotify: The 100 Best Songs of 2026
-- **Spend Dat** (Yung Miami) — 6 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
-- **Janice STFU** (Drake) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Los Angeles Times: Best Songs of 2026, Ranked; Stereogum: The 50 Best Songs of 2026
-- **Melatonin** (Tinashe) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **White Feather Hawk Tail Deer Hunter** (Lana Del Rey) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **Aperture** (Harry Styles) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026
+- **the cure** (Olivia Rodrigo) — 7 lists: Billboard: The 100 Best Songs of 2026; The Current: Top 89 of 2026 – Gannon's Top Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked; Spotify: The 100 Best Songs of 2026
+- **Melatonin** (Tinashe) — 6 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **Spend Dat** (Yung Miami) — 6 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
+- **White Feather Hawk Tail Deer Hunter** (Lana Del Rey) — 6 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026; NPR: 50 Best Songs of 2026
+- **brand new chanel$** (Slayyyter) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
+- **Danceteria** (Madonna) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **E85** (Don Toliver) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked; NPR: 50 Best Songs of 2026
+- **Janice STFU** (Drake) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked; Stereogum: The 50 Best Songs of 2026
+- **Stupid Bitches** (Grace Ives) — 5 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
+- **Talk to Me** (Robyn) — 5 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026; NPR: 50 Best Songs of 2026
+- **Aperture** (Harry Styles) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026
 - **Autosmile** (@) — 4 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
-- **brand new chanel$** (Slayyyter) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
-- **Danceteria** (Madonna) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **DANCE…** (Slayyyter) — 4 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **E85** (Don Toliver) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs; Pitchfork: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked
-- **idea 1** (Kelela) — 4 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **L.U.C.K.Y** (Fcukers) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
-- **Stupid Bitches** (Grace Ives) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
-- **Talk to Me** (Robyn) — 4 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **DANCE…** (Slayyyter) — 4 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **Dry Spell** (Kacey Musgraves) — 4 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026; NPR: 50 Best Songs of 2026
+- **idea 1** (Kelela) — 4 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
+- **L.U.C.K.Y** (Fcukers) — 4 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
+- **Nicole Kidman** — 4 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
+- **The Great Divide** (Noah Kahan) — 4 lists: Billboard: The 100 Best Songs of 2026; The Current: Top 89 of 2026 – Gannon's Top Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks; NPR: 50 Best Songs of 2026
 - **The Peace** (underscores) — 4 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **B.B.B.** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far; Los Angeles Times: Best Songs of 2026, Ranked
+- **Ain’t in LA** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
 - **back to friends** (sombr) — 3 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
+- **BbY WOW** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
+- **Blood** (mary in the junkyard) — 3 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
 - **Blow the Speaker** (fakemink) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
+- **Bottle** (Remi Wolf) — 3 lists: Billboard: The 100 Best Songs of 2026; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; NPR: 50 Best Songs of 2026
 - **Brutalist** (Kim Petras) — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
-- **Chance to Bleed** (Kurt Vile) — 3 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
+- **Caught in a Jam** — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; NPR: 50 Best Songs of 2026
+- **Chance to Bleed** (Kurt Vile) — 3 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
 - **Choosin' Texas** (Ella Langley) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
-- **Dry Spell** (Kacey Musgraves) — 3 lists: Billboard: 50 Best Songs of 2026 So Far; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
+- **Click Clack Symphony** — 3 lists: Billboard: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
 - **Emperor XIII in Shades** (Cameron Winter) — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
 - **Everything in the shade** (Fine) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
+- **expectations** — 3 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026; NPR: 50 Best Songs of 2026
+- **Fabienk** (Angine de Poitrine) — 3 lists: Billboard: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
+- **idk idk** (Jim Legxacy) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
 - **Man I Need** (Olivia Dean) — 3 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **Marianne** (Fontaines D.C.) — 3 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
-- **Nicole Kidman** — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **One Stop** (Aldous Harding) — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
+- **R.I.P Peace** (Liim) — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
 - **Risk It All** (Bruno Mars) — 3 lists: Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Shattered** — 3 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **SS26** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
-- **stupid song** (Olivia Rodrigo) — 3 lists: Billboard: 2026 Year-End Hot 100 Songs; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **The Great Divide** (Noah Kahan) — 3 lists: Billboard: 2026 Year-End Hot 100 Songs; The Current: Top 89 of 2026 – Gannon's Top Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
+- **stupid song** (Olivia Rodrigo) — 3 lists: Billboard: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **Wink Wink** (Charli xcx) — 3 lists: The Current: Top 89 of 2026 – Gannon's Top Songs; Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **WTF Goin** — 3 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
-- **Ain’t in LA** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
+- **B.B.B.** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked
 - **Babydoll** (Dominic Fike) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
-- **BbY WOW** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
-- **Be Her** (Ella Langley) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify: The 100 Best Songs of 2026
+- **Be Her** (Ella Langley) — 2 lists: Billboard: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
 - **Beat Up Chanel$** (Slayyyter) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Billy Came Back** (This Is Lorelei) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026
-- **Blood** (mary in the junkyard) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026
+- **blocking a scene you can't remember** (PISS) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; NPR: 50 Best Songs of 2026
 - **Bobby** (Phoebe Bridgers) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **Born Again** (Star Moles) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
-- **Boston** (Stella Lefty) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
-- **Caught in a Jam** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
+- **Boston** (Stella Lefty) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **Bring Your Love** — 2 lists: Billboard: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Certainty** (Friko) — 2 lists: The Current: Top 89 of 2026 – Gannon's Top Songs; Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs
-- **Click Clack Symphony** — 2 lists: Billboard: 50 Best Songs of 2026 So Far; Spotify: The 100 Best Songs of 2026
-- **Dai Dai** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
+- **Dai Dai** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **dance! skip! hop!** (Tomeka Reid Quartet) — 2 lists: Pitchfork: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
 - **Después de ti** — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
-- **Die On This Hill** (Sienna Spiro) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Los Angeles Times: Best Songs of 2026, Ranked
-- **Dracula** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
+- **Die on This Hill** (Sienna Spiro) — 2 lists: Billboard: The 100 Best Songs of 2026; Los Angeles Times: Best Songs of 2026, Ranked
+- **Dracula** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
 - **DtMF** (Bad Bunny) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
 - **End Of Beginning** (Djo) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
-- **expectations** — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
-- **Fabienk** (Angine de Poitrine) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Spotify: The 100 Best Songs of 2026
+- **Ever Since U Left Me** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
 - **Folded** (Kehlani) — 2 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
 - **Free Byrd** (Lily Konigsberg) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
-- **Friends Again** — 2 lists: Billboard: 50 Best Songs of 2026 So Far; Spotify: The 100 Best Songs of 2026
+- **Friends Again** — 2 lists: Spotify: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
 - **Ghetto Love Story** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
-- **Good Flirts** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far
+- **Good Flirts** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
 - **Hellbent** (Naomi Scott) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Pitchfork: The 100 Best Songs of 2026
-- **Homewrecker** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
-- **I Just Might** (Bruno Mars) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; iHeartRewind 2026: Top Artists & Songs of the Year
-- **I Knew It, I Knew You** (Taylor Swift) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
-- **idk idk** (Jim Legxacy) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
+- **Homewrecker** (Sombr) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **I Just Might** (Bruno Mars) — 2 lists: Billboard: The 100 Best Songs of 2026; iHeartRewind 2026: Top Artists & Songs of the Year
+- **I Knew It, I Knew You** (Taylor Swift) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
 - **Javelin** (Kevin Morby) — 2 lists: The Current: Top 89 of 2026 – Gannon's Top Songs; Pitchfork: The 100 Best Songs of 2026
 - **Klouds Will Carry Me to Sleep** (Gelli Haha) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
-- **Let 'Em Know** (T.I.) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
+- **Leadbelly** — 2 lists: Pitchfork: The 100 Best Songs of 2026; NPR: 50 Best Songs of 2026
+- **Let Em Know** (T.I.) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **Lies** (Zach Bryan feat. Lana Del Rey) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **Lost Boys** (Phoebe Bridgers) — 2 lists: Billboard: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
 - **Love Story** (My New Band Believe) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **Lucky Day** (Ally Evenson) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Los Angeles Times: Best Songs of 2026, Ranked
 - **Mexico Honey** (Kacey Musgraves) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
@@ -9611,20 +10353,22 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Ne Plus Ultra** (ear) — 2 lists: Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
 - **Ordinary** (Alex Warren) — 2 lists: iHeartRewind 2026: Top Artists & Songs of the Year; Billboard: 2026 Year-End Hot 100 Songs
 - **PQC** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
-- **R.I.P Peace** (Liim) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Pitchfork: The 100 Best Songs of 2026
 - **Real Here Now** (Nick Hakim) — 2 lists: Stereogum: The 50 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
 - **Rock Music** — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **Royal Courts (Great Misfortune)** (Portraits Of Tracy) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026
 - **Self Aware** (Temper City) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
-- **So Easy (To Fall In Love)** (Olivia Dean) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; iHeartRewind 2026: Top Artists & Songs of the Year
+- **So Easy (To Fall in Love)** (Olivia Dean) — 2 lists: Billboard: The 100 Best Songs of 2026; iHeartRewind 2026: Top Artists & Songs of the Year
 - **soulless cycle** (L'Rain) — 2 lists: Album of the Year: Best Songs of 2026 Aggregate; Stereogum: The 50 Best Songs of 2026
 - **STAMPEDE** (Genesis Owusu) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Album of the Year: Best Songs of 2026 Aggregate
-- **Stateside** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 2026 Year-End Hot 100 Songs
-- **Streets of Minneapolis** (Bruce Springsteen) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: 50 Best Songs of 2026 So Far
-- **Swim** (BTS) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
+- **Stateside** — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **Stop the Wedding!** (Ashe) — 2 lists: Billboard: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
+- **Streets of Minneapolis** (Bruce Springsteen) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
+- **Swim** (BTS) — 2 lists: Billboard: The 100 Best Songs of 2026; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
+- **Te Estoy Correteando** — 2 lists: Billboard: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
 - **The Ballad of St Nick's Park** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Album of the Year: Best Songs of 2026 Aggregate
 - **the cops are coming** (Junior Mesa) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026
 - **The Fate Of Ophelia** (Taylor Swift) — 2 lists: Billboard: 2026 Year-End Hot 100 Songs; Spotify Wrapped 2026: Top Artists, Songs, Albums, Podcasts and Audiobooks
+- **To Love Somebody** (Holly Humberstone) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Billboard: The 100 Best Songs of 2026
 - **Twiggy** (Remi Wolf) — 2 lists: Rolling Stone: The 100 Best Songs of 2026; Spotify: The 100 Best Songs of 2026
 - **Whatever You Wanna** (Annabelle Dinda) — 2 lists: Off the Record Press: CTRL+ALT+REPEAT 2026: 100 Best Songs; Spotify: The 100 Best Songs of 2026
 - **Who's That** — 2 lists: Pitchfork: The 100 Best Songs of 2026; Stereogum: The 50 Best Songs of 2026
@@ -9633,74 +10377,90 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Movies
 
-- **You Can See Everything** — 13 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **The Odyssey** (Christopher Nolan) — 12 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
-- **Blue Heron** (Sophy Romvari) — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **Obsession** (Curry Barker) — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); Rolling Stone: The 20 Best Movies of 2026; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; John Waters: The Best Films of 2026
-- **The Invite** (Olivia Wilde) — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
-- **28 Years Later: The Bone Temple** (Nia DaCosta) — 9 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
+- **You Can See Everything** — 16 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **The Invite** (Olivia Wilde) — 13 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **The Odyssey** (Christopher Nolan) — 13 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Blue Heron** (Sophy Romvari) — 12 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026; Associated Press: Top Movies of 2026
+- **Paper Tiger** (James Gray) — 11 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **28 Years Later: The Bone Temple** (Nia DaCosta) — 10 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026
+- **NAZA** — 10 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Obsession** (Curry Barker) — 10 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; John Waters: The Best Films of 2026
+- **All of a Sudden** (Ryusuke Hamaguchi) — 9 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
 - **Backrooms** (Kane Parsons) — 9 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; John Waters: The Best Films of 2026; Los Angeles Times: Best Movies of 2026
-- **Paper Tiger** (James Gray) — 9 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026
 - **Teenage Sex and Death at Camp Miasma** (Jane Schoenbrun) — 9 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **NAZA** — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
+- **Tender Loving Care** (Mike Leigh) — 9 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Club Kid** — 8 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026
+- **Nirvanna the Band the Show the Movie** — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Associated Press: Top Movies of 2026
+- **Once Upon a Time in Harlem** — 8 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Possible Love** (Lee Chang-dong) — 8 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026; The Hollywood Reporter: Best Movies of 2026
 - **Project Hail Mary** — 8 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **Nirvanna the Band the Show the Movie** — 7 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **Possible Love** (Lee Chang-dong) — 7 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **Tender Loving Care** (Mike Leigh) — 7 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **All of a Sudden** (Ryusuke Hamaguchi) — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **Club Kid** — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
-- **Digger** (Alejandro González Iñárritu) — 6 lists: Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026
+- **Rose** (Markus Schleinzer) — 8 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **The Debut** (Jesse Eisenberg) — 8 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Digger** (Alejandro González Iñárritu) — 7 lists: Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Fatherland** — 7 lists: Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; John Waters: The Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Wild Horse Nine** — 7 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Everytime** (Sandra Wollner) — 6 lists: IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Is God Is** (Aleshea Harris) — 6 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Associated Press: Top Movies of 2026
+- **La Bola Negra** (Javier Ambrossi and Javier Calvo) — 6 lists: Time Out: Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026
+- **La Gradiva** (Marine Atlan) — 6 lists: Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Maddie's Secret** — 6 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; Vanity Fair: The 17 Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Minotaur** (Andrey Zvyagintsev) — 6 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026
 - **My Father’s Shadow** — 6 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far
-- **Once Upon a Time in Harlem** — 6 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **The Debut** (Jesse Eisenberg) — 6 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Brian Formo: 2026 Year in Review; Vanity Fair: The 17 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **The Drama** — 6 lists: Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **Wild Horse Nine** — 6 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **Coyote vs. Acme** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026; RogerEbert.com: The Ten Best Films of 2026
-- **Fatherland** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; John Waters: The Best Films of 2026
-- **Is God Is** (Aleshea Harris) — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); IndieWire: The 25 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
-- **La Bola Negra** (Javier Ambrossi and Javier Calvo) — 5 lists: Time Out: Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026; Vanity Fair: The 17 Best Movies of 2026
-- **Maddie’s Secret** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; Vanity Fair: The 17 Best Movies of 2026
+- **Disclosure Day** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Josephine** (Beth de Araújo) — 5 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Los Angeles Times: Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026
 - **Primetime** (Lance Oppenheim) — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far)
-- **Rose** (Markus Schleinzer) — 5 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026
+- **Rose of Nevada** — 5 lists: Time Out: Best Movies of 2026 (So Far); Variety: Best Movies of 2026; The Guardian: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026; Associated Press: Top Movies of 2026
 - **Send Help** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); Vanity Fair: The 17 Best Movies of 2026
 - **The Christophers** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
+- **The History of Concrete** (John Wilson) — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Associated Press: Top Movies of 2026
+- **Tony** — 5 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **Two Prosecutors** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
 - **Wildwood** — 5 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film; Sight & Sound: The 50 Best Films of 2026
-- **Everytime** (Sandra Wollner) — 4 lists: IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
+- **Your Mother Your Mother Your Mother** (Bassim Tariq) — 5 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
+- **Artificial** — 4 lists: Variety: Best Movies of 2026; Vanity Fair: The 17 Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Godzilla Minus Zero** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **Hoppers** — 4 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
 - **I Love Boosters** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026; Los Angeles Times: Best Movies of 2026
-- **Josephine** (Beth de Araújo) — 4 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; Los Angeles Times: Best Movies of 2026
-- **Minotaur** (Andrey Zvyagintsev) — 4 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Brian Formo: 2026 Year in Review; Sight & Sound: The 50 Best Films of 2026
+- **Miroirs No. 3** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far); Associated Press: Top Movies of 2026
+- **Mouse** ((dirs. Kelly O’Sullivan & Alex Thompson) — 4 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
 - **Our Land** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
+- **Remake** — 4 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; The Hollywood Reporter: Best Movies of 2026
 - **Resident Evil** — 4 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **Rose of Nevada** — 4 lists: Time Out: Best Movies of 2026 (So Far); Variety: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
 - **The Furious** — 4 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
-- **The History of Concrete** (John Wilson) — 4 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
-- **Toy Story 5** — 4 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far)
-- **Your Mother Your Mother Your Mother** (Bassim Tariq) — 4 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
+- **The Sheep Detectives** — 4 lists: BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **Behemoth!** — 3 lists: /Film: 49 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
 - **Boorman and the Devil** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **Buddy** (Casper Kelly) — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); John Waters: The Best Films of 2026
 - **Chronovisor** — 3 lists: Vulture: The Best Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
+- **Clarissa** — 3 lists: Sight & Sound: The 50 Best Films of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
 - **Crime 101** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
-- **Disclosure Day** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **EPiC: Elvis Presley in Concert** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far
+- **Elsinore** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Hollywood Reporter: Best Movies of 2026; Associated Press: Top Movies of 2026
+- **EPiC: Elvis Presley in Concert** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; The A.V. Club: The Best Films of 2026 So Far
 - **Everybody To Kenmure Street** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far
 - **Exit 8** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
+- **Fjord** (Cristian Mungiu) — 3 lists: Variety: Best Movies of 2026; Vulture: The Best Movies of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **Hope** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far)
+- **I Want Your Sex** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **Ink** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
+- **It Ends** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **Kokuho** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
-- **La Gradiva** (Marine Atlan) — 3 lists: IndieWire: The 25 Best Movies of 2026; Vulture: The Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
-- **Miroirs No. 3** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
+- **Late Fame** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **Mother Mary** — 3 lists: Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
+- **My Undesirable Friends: Part II — Exile** (Julia Loktev) — 3 lists: IndieWire: The 25 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026; Associated Press: Top Movies of 2026
 - **Pillion** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far
-- **Power Ballad** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
+- **Power Ballad** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **Queen at Sea** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Sight & Sound: The 50 Best Films of 2026
 - **Spider-Man: Brand New Day** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); Collider: 10 Movies That Prove 2026 Is An All-Time Great Year for Film
 - **The End of Oak Street** (David Robert Mitchell) — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; Brian Formo: 2026 Year in Review
+- **The Love That Remains** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); Associated Press: Top Movies of 2026
+- **The Only Living Pickpocket in New York** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **The Stranger** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **The Voice of Hind Rajab** — 3 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far; Esquire: The 36 Best Movies of 2026 (So Far)
-- **Tony** — 3 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far); /Film: 49 Best Movies of 2026 (So Far)
+- **Toy Story 5** — 3 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **A Poet** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
+- **A Private Life** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Hollywood Reporter: Best Movies of 2026
 - **All That's Left of You** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far
 - **André Is an Idiot** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **Bitter Christmas** — 2 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026
@@ -9708,47 +10468,42 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Dead Lover** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
 - **Dead Man's Wire** — 2 lists: BBC Culture: 12 of the Best Films of 2026 So Far; The Guardian: The Best Films of 2026 So Far
 - **Eagles of the Republic** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
-- **Fjord** (Cristian Mungiu) — 2 lists: Vulture: The Best Movies of 2026; Vanity Fair: The 17 Best Movies of 2026
 - **Forgotten Island** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
-- **Godzilla Minus Zero** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **Hamlet** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **Hokum** — 2 lists: The A.V. Club: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
 - **I Am Frankelda** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far
 - **I Play Rocky** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **I See Buildings Fall Like Lightning** — 2 lists: Time Out: Best Movies of 2026 (So Far); Sight & Sound: The 50 Best Films of 2026
-- **I Want Your Sex** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
+- **If I Go Will They Miss Me** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Hollywood Reporter: Best Movies of 2026
 - **If I Had Legs I’d Kick You** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
-- **It Ends** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
 - **Jackass: Best and Last** (Jeff Tremaine) — 2 lists: Rotten Tomatoes: Best New Movies of 2026; John Waters: The Best Films of 2026
 - **La Grazia** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
-- **Late Fame** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
 - **Magellan** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The A.V. Club: The Best Films of 2026 So Far
+- **Making Marie Antoinette** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Associated Press: Top Movies of 2026
 - **Man on the Run** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
-- **Mouse** ((dirs. Kelly O’Sullivan & Alex Thompson) — 2 lists: Rotten Tomatoes: Best New Movies of 2026; IndieWire: The 25 Best Movies of 2026
-- **My Undesirable Friends: Part II – Exile** (Julia Loktev) — 2 lists: IndieWire: The 25 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
 - **Normal** — 2 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026
-- **Our Hero, Balthazar** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far)
+- **Oasis: Don’t Look Back in Anger** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **Pompei: Below the Clouds** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **Pressure** — 2 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026
 - **Primate** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
-- **Remake** — 2 lists: Time Out: Best Movies of 2026 (So Far); Rotten Tomatoes: Best New Movies of 2026
 - **Romería** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
-- **Silent Friend** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026 (So Far)
+- **Saipan** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Hollywood Reporter: Best Movies of 2026
+- **Sense and Sensibility** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Hollywood Reporter: Best Movies of 2026
+- **Silent Friend** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Variety: Best Movies of 2026
 - **Sound of Falling** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
 - **The Beloved** — 2 lists: Rolling Stone: The 20 Best Movies of 2026; Sight & Sound: The 50 Best Films of 2026
 - **The Blue Trail** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Los Angeles Times: Best Movies of 2026
 - **The Bride!** — 2 lists: The Guardian: The Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
+- **The Currents** — 2 lists: The A.V. Club: The Best Films of 2026 So Far; The Hollywood Reporter: Best Movies of 2026
+- **The Devil Wears Prada 2** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Hollywood Reporter: Best Movies of 2026
 - **The Further Mis-Adventures of Cliff Booth** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **The Incomer** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
-- **The Love That Remains** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Esquire: The 36 Best Movies of 2026 (So Far)
 - **The Magic Faraway Tree** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
-- **The Only Living Pickpocket in New York** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **The President's Cake** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **The Python Hunt** — 2 lists: Esquire: The 36 Best Movies of 2026 (So Far); The A.V. Club: The Best Films of 2026 So Far
 - **The Rivals of Amziah King** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; Vulture: The Best Movies of 2026
 - **The Samurai and the Prisoner** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **The Secret Agent** — 2 lists: The Guardian: The Best Films of 2026 So Far; Sight & Sound: The 50 Best Films of 2026
-- **The Sheep Detectives** — 2 lists: BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
 - **Time and Water** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; /Film: 49 Best Movies of 2026 (So Far)
 - **Tuner** — 2 lists: The Guardian: The Best Films of 2026 So Far; The A.V. Club: The Best Films of 2026 So Far
 - **Twinless** — 2 lists: Time Out: Best Movies of 2026 (So Far); The Guardian: The Best Films of 2026 So Far
@@ -9756,6 +10511,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Wasteman** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Guardian: The Best Films of 2026 So Far
 - **Wuthering Heights** — 2 lists: BBC Culture: 12 of the Best Films of 2026 So Far; /Film: 49 Best Movies of 2026 (So Far)
 - **Yes** (Nadav Lapid) — 2 lists: IndieWire: The 25 Best Movies of 2026; Rolling Stone: The 20 Best Movies of 2026
+- **Young Mothers** — 2 lists: Rotten Tomatoes: Best New Movies of 2026; The Hollywood Reporter: Best Movies of 2026
 
 ### TV
 
@@ -9868,17 +10624,19 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Podcasts
 
+- **A History of the United States in 100 Objects** — 3 lists: The Guardian: Best Podcasts of 2026 So Far; BBC Culture: 18 of the Best Podcasts of 2026 So Far; The New Yorker: The Best Podcasts of 2026
+- **Dan Taberski’s Manifesto** — 3 lists: Audible: The 20 Best Podcasts of 2026; Vulture: Best New Podcasts of 2026 (So Far); The New Yorker: The Best Podcasts of 2026
+- **Love+Radio: Blood Memory** — 3 lists: Vulture: Best New Podcasts of 2026 (So Far); The Guardian: Best Podcasts of 2026 So Far; The New Yorker: The Best Podcasts of 2026
+- **The Idiot** (Top New Shows) — 3 lists: BBC Culture: 18 of the Best Podcasts of 2026 So Far; Apple Podcasts: Top Shows of 2026; The New Yorker: The Best Podcasts of 2026
 - **A Great Book with Barack Obama** — 2 lists: Audible: The 20 Best Podcasts of 2026; BBC Culture: 18 of the Best Podcasts of 2026 So Far
-- **A History of the United States in 100 Objects** — 2 lists: The Guardian: Best Podcasts of 2026 So Far; BBC Culture: 18 of the Best Podcasts of 2026 So Far
 - **City of Lights** — 2 lists: Audible: The 20 Best Podcasts of 2026; BBC Culture: 18 of the Best Podcasts of 2026 So Far
-- **Dan Taberski's Manifesto** — 2 lists: Audible: The 20 Best Podcasts of 2026; Vulture: Best New Podcasts of 2026 (So Far)
 - **Dr. Death** (Top Series) — 2 lists: Audible: The 20 Best Podcasts of 2026; Apple Podcasts: Top Shows of 2026
 - **Foundling** — 2 lists: Spotify: Best Podcasts of the Year (So Far); The Guardian: Best Podcasts of 2026 So Far
 - **Friends Keep Secrets** (Top Video Shows) — 2 lists: Apple Podcasts: Top Shows of 2026; Spotify: Best Podcasts of the Year (So Far)
 - **Get Birding With Sean Bean** — 2 lists: The Guardian: Best Podcasts of 2026 So Far; BBC Culture: 18 of the Best Podcasts of 2026 So Far
-- **Love+Radio: Blood Memory** — 2 lists: Vulture: Best New Podcasts of 2026 (So Far); The Guardian: Best Podcasts of 2026 So Far
+- **OnlyFantasy** — 2 lists: Audible: The 20 Best Podcasts of 2026; The New Yorker: The Best Podcasts of 2026
+- **Our Town** — 2 lists: Vulture: Best New Podcasts of 2026 (So Far); The New Yorker: The Best Podcasts of 2026
 - **Serial** (Top Series) — 2 lists: The Guardian: Best Podcasts of 2026 So Far; Apple Podcasts: Top Shows of 2026
-- **The Idiot** (Top New Shows) — 2 lists: BBC Culture: 18 of the Best Podcasts of 2026 So Far; Apple Podcasts: Top Shows of 2026
 - **The Mindhunter** — 2 lists: Audible: The 20 Best Podcasts of 2026; BBC Culture: 18 of the Best Podcasts of 2026 So Far
 - **This American Life** — 2 lists: Vulture: Best New Podcasts of 2026 (So Far); Apple Podcasts: Top Shows of 2026
 - **What to Carry, What to Burn** — 2 lists: Audible: The 20 Best Podcasts of 2026; BBC Culture: 18 of the Best Podcasts of 2026 So Far
@@ -9886,107 +10644,175 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 
 ### Video Games
 
-- **007 First Light** — 7 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Resident Evil Requiem** — 7 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Big Walk** — 6 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
-- **Cairn** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Control Resonant** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Fire Emblem: Fortune's Weave** — 6 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
-- **Forza Horizon 6** — 6 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
-- **Grand Theft Auto 6** — 6 lists: GameSpot: Best Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Lego Batman: Legacy of the Dark Knight** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Marvel Tokon: Fighting Souls** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Mina the Hollower** — 6 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
-- **Mixtape** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Phantom Blade Zero** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Pokémon Pokopia** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Star Wars: Galactic Racer** — 6 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
-- **The Legend of Zelda: Ocarina of Time** — 6 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Ace Combat 8: Wings of Theve** — 5 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Big Walk** — 7 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **Grand Theft Auto VI** — 7 lists: GameSpot: Best Games of 2026; Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **The Legend of Zelda: Ocarina of Time** — 7 lists: GameSpot: Best Games of 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **007 First Light** — 6 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
+- **Control Resonant** — 6 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **Pokémon Pokopia** — 6 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **Resident Evil Requiem** — 6 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
+- **Cairn** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
+- **Final Fantasy Resonance** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **Fire Emblem: Fortune's Weave** — 5 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
+- **Forza Horizon 6** — 5 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
 - **Gears of War: E-Day** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Marathon** — 5 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Mewgenics** — 5 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Saros** — 5 lists: GameSpot: Best Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **The Blood of Dawnwalker** — 5 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
-- **Call of Duty: Modern Warfare 4** — 4 lists: GameSpot: Best Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Castlevania: Belmont’s Curse** — 4 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; TIME: The 10 Best Video Games of 2026
+- **Lego Batman: Legacy of the Dark Knight** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
+- **Marvel Tokon: Fighting Souls** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
+- **Mina the Hollower** — 5 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
+- **Mixtape** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Phantom Blade Zero** — 5 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Saros** — 5 lists: GameSpot: Best Games of 2026; Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Star Wars: Galactic Racer** — 5 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; NPR: The Best Games of 2026
+- **The Blood of Dawnwalker** — 5 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026; IGN: Best Video Games of 2026 (So Far); TIME: The 10 Best Video Games of 2026; NPR: The Best Games of 2026
+- **Ace Combat 8: Wings of Theve** — 4 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **Denshattack!** — 4 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026
-- **Final Fantasy Resonance** — 4 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Monster Hunter Stories 3: Twisted Reflection** — 4 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Metacritic: Best Games of 2026; Polygon: Game of the Year 2026
-- **Nioh 3** — 4 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026
-- **Onimusha: Way of the Sword** — 4 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Pragmata** — 4 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Splatoon Raiders** — 4 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; NPR: The Best Games of 2026
-- **Star Wars Zero Company** — 4 lists: Polygon: Game of the Year 2026; GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); NPR: The Best Games of 2026
+- **Marathon** — 4 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Mewgenics** — 4 lists: IGN: Best Video Games of 2026 (So Far); Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Onimusha: Way of the Sword** — 4 lists: GameSpot: Best Games of 2026; IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Pragmata** — 4 lists: GameSpot: Best Games of 2026; IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Queen's Domain** — 4 lists: GameSpot: Best Games of 2026; Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; The Verge: The Best Games of 2026
 - **Trails in the Sky 2nd Chapter** — 4 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026; Polygon: Game of the Year 2026
 - **Assassin’s Creed Black Flag Resynced** — 3 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Diablo 4: Lord of Hatred** — 3 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026
+- **Call of Duty: Modern Warfare 4** — 3 lists: Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Castlevania: Belmont's Curse** — 3 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; TIME: The 10 Best Video Games of 2026
 - **Dressmaker** — 3 lists: Metacritic: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Esoteric Ebb** — 3 lists: GameSpot: Best Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Esoteric Ebb** — 3 lists: GameSpot: Best Games of 2026; Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **Marvel’s Wolverine** — 3 lists: Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026; TIME: The 10 Best Video Games of 2026
-- **Mouse PI For Hire** — 3 lists: GameSpot: Best Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Nintendo Switch Sports Resort** — 3 lists: GameSpot: Best Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Monster Hunter Stories 3: Twisted Reflection** — 3 lists: IGN: Best Video Games of 2026 (So Far); Metacritic: Best Games of 2026; Polygon: Game of the Year 2026
+- **Nioh 3** — 3 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026
 - **Orbitals** — 3 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **Planet Zoo 2** — 3 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Rhythm Heaven Groove** — 3 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026
-- **World of Warcraft: Midnight** — 3 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026
-- **Zero Parades: For Dead Spies** — 3 lists: Polygon: Best New Video Games of 2026 (So Far); GameSpot: Best Games of 2026 (So Far); NPR: The Best Games of 2026
+- **Silver Pines** — 3 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026; The Verge: The Best Games of 2026
+- **Splatoon Raiders** — 3 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026; NPR: The Best Games of 2026
+- **Star Wars Zero Company** — 3 lists: Polygon: Game of the Year 2026; IGN: Best Video Games of 2026 (So Far); NPR: The Best Games of 2026
 - **Avatar Legends: The Fighting Game** — 2 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026
 - **Battlestar Galactica: Scattered Hopes** — 2 lists: IGN: Best Video Games of 2026 (So Far); NPR: The Best Games of 2026
 - **Crimson Desert** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **Desktop Explorer** — 2 lists: Metacritic: Best Games of 2026; NPR: The Best Games of 2026
+- **Diablo 4: Lord of Hatred** — 2 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026
 - **Doom: The Dark Ages - Revelations** — 2 lists: IGN: Best Video Games of 2026 (So Far); Metacritic: Best Games of 2026
-- **Dragon's Dogma 2: Dark Arisen** — 2 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far)
 - **Forefront** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Halo: Campaign Evolved** — 2 lists: GameSpot: Best Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026
 - **Hermit and Pig** — 2 lists: Metacritic: Best Games of 2026; NPR: The Best Games of 2026
 - **Invincible VS** — 2 lists: Game Informer: Top Scoring Reviews of 2026; Polygon: Game of the Year 2026
 - **Life is Strange Reunion** — 2 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026
 - **Meccha Chameleon** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **MIO: Memories in Orbit** — 2 lists: Game Informer: Top Scoring Reviews of 2026; NPR: The Best Games of 2026
-- **Mortal Shell 2** — 2 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far)
+- **Mouse PI For Hire** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
+- **Nintendo Switch Sports Resort** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **Paranormasight: The Mermaid's Curse** — 2 lists: Game Informer: Top Scoring Reviews of 2026; NPR: The Best Games of 2026
 - **Perfect Tides: Station to Station** — 2 lists: Metacritic: Best Games of 2026; NPR: The Best Games of 2026
 - **Pokémon Champions** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
-- **Queen's Domain** — 2 lists: Game Informer: Top Scoring Reviews of 2026; Metacritic: Best Games of 2026
-- **Reanimal** — 2 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far)
+- **Rhythm Heaven Groove** — 2 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026
 - **Screamer** — 2 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026
-- **Silent Hill: Townfall** — 2 lists: GameSpot: Best Games of 2026 (So Far); IGN: Best Video Games of 2026 (So Far)
-- **Silver Pines** — 2 lists: Polygon: Game of the Year 2026; NPR: The Best Games of 2026
 - **Slay the Spire 2** — 2 lists: IGN: Best Video Games of 2026 (So Far); Polygon: Game of the Year 2026
 - **Super Mario Bros. Wonder Nintendo Switch 2 Edition + Meetup in Bellabel Park** — 2 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026
+- **The Incident at Galley House** — 2 lists: GameSpot: Best Games of 2026; Game Informer: Top Scoring Reviews of 2026
 - **The Witcher 3: Wild Hunt** — 2 lists: Metacritic: Best Games of 2026; Polygon: Game of the Year 2026
 - **Valheim** — 2 lists: IGN: Best Video Games of 2026 (So Far); Metacritic: Best Games of 2026
 - **Warhammer 40,000: Dawn of War 4** — 2 lists: Game Informer: Top Scoring Reviews of 2026; NPR: The Best Games of 2026
 - **Well Dweller** — 2 lists: Metacritic: Best Games of 2026; NPR: The Best Games of 2026
+- **World of Warcraft: Midnight** — 2 lists: IGN: Best Video Games of 2026 (So Far); Game Informer: Top Scoring Reviews of 2026
+- **Zero Parades: For Dead Spies** — 2 lists: Polygon: Best New Video Games of 2026 (So Far); NPR: The Best Games of 2026
 
 ### Tech & Gadgets
 
-- **Samsung Galaxy Z Fold 8** — 6 lists: The Verge: Best of 2026; Engadget: Best of 2026; Tom's Guide Awards 2026; TechRadar: Product of the Year 2026 Winners; 9to5Google: Best of 2026; Stuff Gadget Awards 2026
-- **Apple MacBook Neo** — 5 lists: The Verge: Best of 2026; Engadget: Best of 2026; Tom's Guide Awards 2026; TechRadar: Product of the Year 2026 Winners; Stuff Gadget Awards 2026
-- **Fitbit Air** — 3 lists: The Verge: Best of 2026; Tom's Guide Awards 2026; 9to5Google: Best of 2026
+- **MacBook Neo** (Laptops and Desktops) — 7 lists: The Verge: Best of 2026; Engadget: Best of 2026; Tom's Guide Awards 2026; TechRadar: Product of the Year 2026 Winners; Stuff Gadget Awards 2026; Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards
+- **Samsung Galaxy Z Fold 8** — 7 lists: The Verge: Best of 2026; Engadget: Best of 2026; Tom's Guide Awards 2026; TechRadar: Product of the Year 2026 Winners; 9to5Google: Best of 2026; Stuff Gadget Awards 2026; Mashable: Best Gadgets of 2026
+- **Fitbit Air** (Wearables) — 6 lists: The Verge: Best of 2026; Tom's Guide Awards 2026; 9to5Google: Best of 2026; Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards; TechRadar: Readers' Choice Awards 2026
+- **Oura Ring 5** (Wearables) — 5 lists: The Verge: Best of 2026; TechRadar: Product of the Year 2026 Winners; Stuff Gadget Awards 2026; Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards
+- **Asus Zenbook Duo** (Laptops and Desktops) — 4 lists: TIME: Best Inventions of 2026; Engadget: Best of 2026; Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards
+- **iPhone 18 Pro** (Phones, Tablets, and E-Readers) — 4 lists: The Verge: Best of 2026; Engadget: Best of 2026; TechRadar: Product of the Year 2026 Winners; Gizmodo: Best Tech of 2026 Awards
+- **Steam Controller** (Gaming) — 4 lists: The Verge: Best of 2026; Engadget: Best of 2026; 9to5Google: Best of 2026; Gizmodo: Best Tech of 2026 Awards
 - **Honor Robot Phone** — 3 lists: TIME: Best Inventions of 2026; TechRadar: Product of the Year 2026 Winners; Stuff Gadget Awards 2026
-- **Apple iPhone 18 Pro** — 3 lists: The Verge: Best of 2026; Engadget: Best of 2026; TechRadar: Product of the Year 2026 Winners
-- **Oura Ring 5** — 3 lists: The Verge: Best of 2026; TechRadar: Product of the Year 2026 Winners; Stuff Gadget Awards 2026
-- **Steam Controller** — 3 lists: The Verge: Best of 2026; Engadget: Best of 2026; 9to5Google: Best of 2026
+- **Boox Pico** (Phones, Tablets, and E-Readers) — 3 lists: 9to5Google: Best of 2026; Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards
+- **Samsung Galaxy S26 Ultra** (Phones, Tablets, and E-Readers) — 3 lists: TIME: Best Inventions of 2026; Stuff Gadget Awards 2026; Gizmodo: Best Tech of 2026 Awards
+- **Sonos Beam Ultra** (Smart Home and Home Entertainment) — 3 lists: Engadget: Best of 2026; TechRadar: Product of the Year 2026 Winners; Gizmodo: Best Tech of 2026 Awards
+- **Sony Bravia 9 II** (Monitors and TVs) — 3 lists: The Verge: Best of 2026; TechRadar: Product of the Year 2026 Winners; Gizmodo: Best Tech of 2026 Awards
+- **XReal Aura** (Smart Glasses and VR) — 3 lists: TIME: Best Inventions of 2026; 9to5Google: Best of 2026; Gizmodo: Best Tech of 2026 Awards
 - **Xteink X4 Pro** — 3 lists: TIME: Best Inventions of 2026; The Verge: Best of 2026; 9to5Google: Best of 2026
 - **Adidas Adizero Adios Pro Evo 3** — 2 lists: TIME: Best Inventions of 2026; Tom's Guide Awards 2026
+- **AirPods 5** (Audio) — 2 lists: Engadget: Best of 2026; Gizmodo: Best Tech of 2026 Awards
+- **AirPods Max 2** (Audio) — 2 lists: TechRadar: Product of the Year 2026 Winners; Gizmodo: Best Tech of 2026 Awards
+- **Apple HomeView** (Smart Home and Home Entertainment) — 2 lists: Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards
+- **M6 Mac mini** (Laptops and Desktops) — 2 lists: Engadget: Best of 2026; Gizmodo: Best Tech of 2026 Awards
+- **M5 MacBook Air** (Laptops and Desktops) — 2 lists: Engadget: Best of 2026; Gizmodo: Best Tech of 2026 Awards
+- **Apple Watch Series 12** — 2 lists: Engadget: Best of 2026; Mashable: Best Gadgets of 2026
+- **Apple Watch Ultra 4** (Wearables) — 2 lists: TechRadar: Product of the Year 2026 Winners; Gizmodo: Best Tech of 2026 Awards
+- **Asus ROG Xbox Ally X20** (Gaming) — 2 lists: Gizmodo: Best Tech of 2026 Awards; TechRadar: Readers' Choice Awards 2026
 - **ASUS ROG Zephyrus Duo** — 2 lists: The Verge: Best of 2026; Engadget: Best of 2026
-- **Asus Zenbook Duo** — 2 lists: TIME: Best Inventions of 2026; Engadget: Best of 2026
 - **Framework Laptop 13 Pro** — 2 lists: TIME: Best Inventions of 2026; The Verge: Best of 2026
+- **Fujifilm Instax Mini Evo Cinema** (Cameras) — 2 lists: TIME: Best Inventions of 2026; Gizmodo: Best Tech of 2026 Awards
 - **Garmin Cirqa** — 2 lists: TIME: Best Inventions of 2026; TechRadar: Product of the Year 2026 Winners
+- **Insta360 Luna Ultra** (Cameras) — 2 lists: Gizmodo: Best Tech of 2026 Awards; TechRadar: Readers' Choice Awards 2026
+- **iPhone 17e** (Phones, Tablets, and E-Readers) — 2 lists: Gizmodo: Best Tech of 2026 Awards; TechRadar: Readers' Choice Awards 2026
+- **iPhone Duo** (Phones, Tablets, and E-Readers) — 2 lists: Mashable: Best Gadgets of 2026; Gizmodo: Best Tech of 2026 Awards
 - **Lego Smart Play** — 2 lists: TIME: Best Inventions of 2026; Stuff Gadget Awards 2026
+- **MSI Claw 8 EX AI+** (Honorable Mention) — 2 lists: TechRadar: Product of the Year 2026 Winners; Mashable: Best Gadgets of 2026
+- **Nothing Ear 3a** (Audio) — 2 lists: TIME: Best Inventions of 2026; Gizmodo: Best Tech of 2026 Awards
+- **Nothing Headphone (a)** (Coolest headphones) — 2 lists: TechRadar: Product of the Year 2026 Winners; Mashable: Best Gadgets of 2026
 - **Oppo Find X9 Ultra** — 2 lists: TechRadar: Product of the Year 2026 Winners; 9to5Google: Best of 2026
-- **Samsung Galaxy S26 Ultra** — 2 lists: TIME: Best Inventions of 2026; Stuff Gadget Awards 2026
-- **Sonos Beam Ultra** — 2 lists: Engadget: Best of 2026; TechRadar: Product of the Year 2026 Winners
+- **Ray-Ban Meta Audio** — 2 lists: Engadget: Best of 2026; Mashable: Best Gadgets of 2026
+- **Samsung Galaxy Z Flip 8** (Phones, Tablets, and E-Readers) — 2 lists: Gizmodo: Best Tech of 2026 Awards; TechRadar: Readers' Choice Awards 2026
+- **Samsung Galaxy Tab S12 Ultra** (Phones, Tablets, and E-Readers) — 2 lists: Engadget: Best of 2026; Gizmodo: Best Tech of 2026 Awards
+- **Shokz OpenFit Pro** — 2 lists: TechRadar: Product of the Year 2026 Winners; Mashable: Best Gadgets of 2026
 - **Sony A7R VI** — 2 lists: Engadget: Best of 2026; TechRadar: Product of the Year 2026 Winners
-- **Sony Bravia 9 II** — 2 lists: The Verge: Best of 2026; TechRadar: Product of the Year 2026 Winners
+- **Sony WF-1000XM6** (Audio) — 2 lists: Gizmodo: Best Tech of 2026 Awards; TechRadar: Readers' Choice Awards 2026
+- **Steam Machine** (Gaming) — 2 lists: TIME: Best Inventions of 2026; Gizmodo: Best Tech of 2026 Awards
 - **Withings BodyScan 2** — 2 lists: TIME: Best Inventions of 2026; TechRadar: Product of the Year 2026 Winners
-- **XReal Aura** — 2 lists: TIME: Best Inventions of 2026; 9to5Google: Best of 2026
 
 ### Restaurants & Food
 
+- **Al Gatto Verde** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Alchemist** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Atelier Moessmer Norbert Niederkofler** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Atomix** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Boragó** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Bozar** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Celele** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **DiverXO** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Don Julio** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **El Chato** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Elkano** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Enigma** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Gaggan** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Ikoyi** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Jan** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Jordnær** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Kadeau** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Kjolle** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **La Colombe** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **La Coquillage** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Lasai** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Le Calandre** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Le Louis XV – Alain Ducasse** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Masque** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Mayta** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Meet the Bund** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Mingles** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Mérito** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Naar** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Nuema** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Nusara** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Odette** (Singapore) — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Onjium** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Piazza Duomo** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Plénitude** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Potong** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Quintonil** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Reale** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Ru Yuan** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Saint Peter** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Schloss Schauenstein** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Sorn** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Steirereck** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Sühring** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **The Chairman** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Trèsind Studio** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Tuju** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Wing** — 4 lists: The World's 50 Best Restaurants 2026 – Full List; The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026; Bon Appétit: The World's 50 Best Restaurants 2026
 - **All Well** (Chicago) — 2 lists: Eater Awards 2026 Winners, Mapped; The Infatuation: America's Best New Restaurants of 2026
+- **Asador Etxebarri** (Axpe, Spain) — 2 lists: The World's 50 Best Restaurants 2026 – Full List; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Asador Etxebarri** — 2 lists: The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026
 - **Creepies** (Chicago) — 2 lists: Eater Awards 2026 Winners, Mapped; Robb Report: The 10 Best New Restaurants in America for 2026
 - **Emelina** (West Palm Beach) — 2 lists: Eater Awards 2026 Winners, Mapped; The Infatuation: America's Best New Restaurants of 2026
 - **Junior** (Nashville) — 2 lists: Eater Awards 2026 Winners, Mapped; Robb Report: The 10 Best New Restaurants in America for 2026
@@ -9997,6 +10823,8 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Roya** (Austin) — 2 lists: Eater Awards 2026 Winners, Mapped; The Infatuation: America's Best New Restaurants of 2026
 - **Rye Bunny** (Washington DC) — 2 lists: Eater Awards 2026 Winners, Mapped; The Infatuation: America's Best New Restaurants of 2026
 - **The Happy Crane** (San Francisco) — 2 lists: Robb Report: The 10 Best New Restaurants in America for 2026; Condé Nast Traveler: Best New Restaurants in the World (Hot List 2026)
+- **Vyn** (Simrishamn, Sweden) — 2 lists: The World's 50 Best Restaurants 2026 – Full List; Bon Appétit: The World's 50 Best Restaurants 2026
+- **Vyn** — 2 lists: The World's 50 Best Restaurants 2026; Fine Dining Lovers: The 50 Best Restaurants 2026
 - **Yamada** (New York City) — 2 lists: New York Times: The Restaurant List 2026 (coverage); Robb Report: The 10 Best New Restaurants in America for 2026
 - **Zaranda** (Houston) — 2 lists: Robb Report: The 10 Best New Restaurants in America for 2026; The Infatuation: America's Best New Restaurants of 2026
 
@@ -10023,11 +10851,14 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **Mexico City** — 3 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Lonely Planet: Best in Travel 2026 (CNN coverage); Time Out: 50 Best Cities in the World 2026
 - **Bangkok** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 - **Barbados** — 2 lists: Lonely Planet: Best in Travel 2026 (CNN coverage); CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
+- **Cape Town** — 2 lists: Time Out: 50 Best Cities in the World 2026; Eater: Best Food Destinations of 2026
 - **Deer Valley, Utah** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 - **Edinburgh** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 - **Guadalajara** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Time Out: 50 Best Cities in the World 2026
 - **Hong Kong** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Time Out: 50 Best Cities in the World 2026
+- **Mauritius** — 2 lists: CN Traveller (UK): 2026 Readers' Choice Awards – Destinations; Eater: Best Food Destinations of 2026
 - **Medellín** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Time Out: 50 Best Cities in the World 2026
+- **Okinawa, Japan** — 2 lists: Travel + Leisure: 50 Best Places to Travel in 2026; Eater: Best Food Destinations of 2026
 - **Oulu, Finland** — 2 lists: Condé Nast Traveler: Best Places to Go in 2026; Travel + Leisure: 50 Best Places to Travel in 2026
 - **Paris** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
 - **Porto** — 2 lists: Time Out: 50 Best Cities in the World 2026; CN Traveller (UK): 2026 Readers' Choice Awards – Destinations
