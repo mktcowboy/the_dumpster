@@ -1,4 +1,36 @@
-# 2025 Navigator listing evidence
+# Navigator listing evidence, 2025–2027
+
+## Expanded 2026 and 2027 coverage
+
+The imported search now retains the 77 original 2025 VINs and adds 211 model-year
+2026 VINs and 327 model-year 2027 VINs, for 615 unique gasoline vehicles. Both
+Navigator and Navigator L are represented in each year. The 2026/2027 snapshots
+include Premiere, Reserve and Black Label; 2025 retains its Reserve/Black Label
+scope. Source drivetrain is preserved, including 2027 RWD vehicles.
+
+`collect-navigator.cjs` reads structured live CarGurus pages for all discovered
+trim/body/drivetrain combinations plus nationwide and regional model searches.
+`navigator-new-years.json` stores 535 unique VINs from 922 retained observations
+across 40 successful search requests, fetched December 14, 2026. Every retained
+VIN passes its check digit and matches its T/2026 or V/2027 model-year code.
+The search URLs may broaden years, so the collector filters each vehicle's
+structured year, model and gasoline fuel independently. Retrieval timestamps
+remain distinct from publisher observation timestamps, which are undisclosed.
+
+`navigator-2027-dealer.json` adds four live dealer observations, three of them
+additional VINs, with explicit vehicle-specific package evidence: Jet Appearance,
+Black Label Special Edition and Black Label Atmospheric Special Edition. The
+Ourisman offer includes a disclosed $999 processing fee and advertised cash
+incentives; its fee-exclusive asking price and fee-inclusive total are stored
+separately. Other dealer fee notes remain attached to their source offers.
+Package assignments are never inferred from a generic wheel or color description.
+
+2026/2027 collection is reproducible with the two Navigator collector commands
+in the README. The importer merges the original evidence and both new evidence
+files by VIN and preserves all source offers. Nationwide coverage remains a
+sample of accessible search results, not an exhaustive inventory.
+
+## Preserved 2025 source evidence
 
 Collected December 14, 2026. The dataset contains 77 unique VINs from 106 observations: 41 Navigator and 36 Navigator L vehicles across 31 states. All VIN check digits pass. Every retained vehicle is explicitly model year 2025 and gasoline; no 2024/2026 vehicles are retained. Reserve and Black Label are the 2025 trims. Jet Appearance and Black Label Special Edition are optional packages, not separate base trims.
 

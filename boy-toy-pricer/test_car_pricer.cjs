@@ -215,8 +215,10 @@ test('Navigator snapshot preserves sourced years without inventing unavailable 2
   assert.ok(tab);
   assert.match(tab.title, /2025.*2027/, 'title exposes expanded year scope');
   assert.equal(tab.slug, 'lincoln-navigator-2025', 'existing tab identity remains stable');
-  const source = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'navigator-research.json'), 'utf8'));
-  const raw = Array.isArray(source) ? source : source.listings || source.rows;
+  const raw = ['navigator-research.json', 'navigator-new-years.json', 'navigator-2027-dealer.json'].flatMap(file => {
+    const source = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', file), 'utf8'));
+    return Array.isArray(source) ? source : source.listings || source.rows;
+  });
   const expected = deduplicate(raw.map(r => normalize(r, navigatorFamily)));
   const expectedYears = [...new Set(expected.map(r => r.year))].sort();
   const actualYears = [...new Set(tab.rows.map(r => r.year))].sort();
@@ -362,5 +364,72 @@ test('source links, refresh behavior and HTML escaping remain safe', () => {
   assert.match(html, /id="refreshTabBtn"/);
   assert.match(html, /id="updateBtn"/);
   assert.match(html, /function applySnapshot\(tab, data\)/);
-  assert.match(html, /function visibleBatRows\(tab\)/);
+  assert.match(html, /function visibleBatRows\(tab(?:,[^)]*)?\)/);
+});
+
+test('chart legend years filter tables, summaries and KPIs and remain recoverable after other filters', () => {
+  const rows = [
+    {year:2025,model:'Escalade ESV',trim:'Sport',drivetrain:'4WD',price:100000},
+    {year:2025,model:'Escalade',trim:'Luxury',drivetrain:'RWD',price:101000},
+    {year:2026,model:'Escalade ESV',trim:'Sport',drivetrain:'4WD',price:120000},
+    {year:2026,model:'Escalade ESV',trim:'Premium Luxury',drivetrain:'4WD',price:130000},
+    {year:2027,model:'Escalade ESV',trim:'Sport',drivetrain:'4WD',price:150000},
+    {year:null,model:'Escalade ESV',trim:'Sport',drivetrain:'4WD',price:160000},
+  ].map((r,i)=>({...r,title:`${r.year ?? 'Unknown year'} Cadillac ${r.model} ${r.trim}`,fuel_type:'gasoline',mileage:1000+i*100,
+    link:`https://example.com/legend/${i}`,sources:[],vin:''}));
+  const nodes = new Map();
+  const node = selector => {
+    if (!nodes.has(selector)) nodes.set(selector, {innerHTML:'',textContent:'',hidden:false,
+      querySelector:node,querySelectorAll:()=>[],addEventListener:noop,getContext:()=>({})});
+    return nodes.get(selector);
+  };
+  const panel = {querySelector:node,classList:{contains:()=>true},querySelectorAll:selector=>
+    selector === '[data-role=count], [data-role=listcount]' ? [node('[data-role=count]'),node('[data-role=listcount]')] : []};
+  context.legendTab = {rows,_panel:panel,_years:[2025,2026,2027],_model:null};
+  context.Chart = class {constructor(_,config){this.config=config;this.data=config.data;}destroy(){}};
+  read('legendTab._state = newState(false); legendTab.rows.forEach(prepRow); legendTab.bat = legendTab.rows.filter(r => r.year != null).map(r => prepBatRow({...r,posted_date:"2026-12-14",city:"US"})); legendTab._state.bat.days = null; legendTab._state.bat.matchSearch = false; globalThis.legendRenders = 0');
+  const originalRender = read('renderTab');
+  context.savedLegendRender = originalRender;
+  try {
+    read('renderTab = () => {legendRenders++}; renderChart(legendTab, visibleRows(legendTab))');
+    assert.equal(typeof context.legendTab._chart.config.options.plugins.legend.onClick,'function', 'legend uses the shared filter handler');
+    // Dispatch through Chart.js configuration exactly as a clicked legend item would.
+    const clickYear = year => {
+      const chart = context.legendTab._chart;
+      const index = chart.config.data.datasets.findIndex(d => d.label === String(year));
+      assert.ok(index >= 0, `legend entry ${year} is present`);
+      chart.config.options.plugins.legend.onClick({}, {datasetIndex:index,text:String(year)}, {chart});
+    };
+    clickYear(2025);
+    assert.equal(read('legendRenders'),1);
+    assert.deepEqual(localArray(read('legendTab._state.filters.hiddenYears')),[2025]);
+    assert.equal(read('visibleRows(legendTab).length'),4);
+    assert.equal(read('visibleBatRows(legendTab).length'),3);
+    assert.equal(read('visibleRows(legendTab,true).length'),6);
+    assert.equal(read('visibleBatRows(legendTab,true).length'),5);
+    read('renderTable(legendTab, visibleRows(legendTab)); renderYearSummary(legendTab, visibleRows(legendTab)); renderKpis(legendTab); renderCount(legendTab, visibleRows(legendTab)); renderChart(legendTab, visibleRows(legendTab))');
+    assert.equal((node('[data-role=tbody]').innerHTML.match(/<tr>/g)||[]).length,4);
+    assert.ok(!node('[data-role=tbody]').innerHTML.includes('2025 Cadillac'));
+    assert.match(node('[data-role=kpis]').innerHTML, /For sale<\/span><b>4<\/b>/);
+    assert.match(node('[data-role=count]').textContent,/4 of 6/);
+    assert.match(node('[data-role=analysiscount]').textContent,/4 of 6/);
+    assert.ok(!node('[data-role=yearrows]').innerHTML.includes('<td>2025</td>'));
+    assert.equal(context.legendTab._chart.config.data.datasets.find(d=>d.label==='2025').hidden,true,'hidden year stays in legend');
+    read('legendTab._state.filters.specs = ["4WD", "Escalade ESV"]; renderChart(legendTab,visibleRows(legendTab))');
+    assert.equal(read('visibleRows(legendTab).length'),4);
+    assert.equal(context.legendTab._chart.config.data.datasets.find(d=>d.label==='2025').hidden,true,'spec redraw preserves year exclusion');
+    read('legendTab._state.filters.yearMin = 2025; legendTab._state.filters.yearMax = 2026');
+    assert.equal(read('visibleRows(legendTab).length'),2);
+    read('legendTab._state.filters.yearMin = null; legendTab._state.filters.yearMax = null; renderChart(legendTab, visibleRows(legendTab))');
+    clickYear(2025);
+    assert.equal(read('visibleRows(legendTab).length'),5,'re-including year respects remaining spec filters');
+    read('toggleChartYear(legendTab, null)');
+    assert.equal(read('visibleRows(legendTab).length'),4,'unknown model year can be hidden');
+    read('legendTab._state.filters = newState(false).filters');
+    assert.deepEqual(localArray(read('legendTab._state.filters.hiddenYears')),[]);
+    assert.equal(read('visibleRows(legendTab).length'),6,'Reset filters restores hidden years and specs');
+    assert.equal(read('visibleBatRows(legendTab).length'),5);
+  } finally {
+    read('renderTab = savedLegendRender');
+  }
 });

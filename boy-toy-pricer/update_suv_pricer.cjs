@@ -10,6 +10,8 @@ const families = [
     url: 'https://www.autotempest.com/results?make=cadillac&model=escalade&zip=73102&radius=0&minyear=2025',
     autotrader_url: 'https://www.autotrader.com/cars-for-sale/all-cars/cadillac/escalade?startYear=2025&searchRadius=0&zip=73102' },
   { file: 'navigator-research.json', title: 'Lincoln Navigator / L 2025–2027', slug: 'lincoln-navigator-2025', models: ['Navigator', 'Navigator L'], minYear: 2025, maxYear: 2027,
+    supplements: ['navigator-new-years.json', 'navigator-2027-dealer.json'],
+    warningSummary: 'Some 2025 offers are indexed; 2026/2027 offers were fetched live. Fees, incentives and dealer availability vary. Source dates and price differences are documented with this pricer.',
     url: 'https://www.autotempest.com/results?make=lincoln&model=navigator&zip=73102&radius=0&minyear=2025&maxyear=2027',
     autotrader_url: 'https://www.autotrader.com/cars-for-sale/all-cars/lincoln/navigator?startYear=2025&endYear=2027&searchRadius=0&zip=73102' },
 ];
@@ -44,7 +46,7 @@ function normalize(row, family) {
     return {...s, price:sourcePrice};
   });
   const best = sources.filter(s => s.price != null).sort((a,b) => a.price-b.price)[0];
-  const edition = row.edition === 'Jet Appearance' ? 'Jet Appearance Package' : row.edition || '';
+  const edition = ({'Jet Appearance':'Jet Appearance Package','Special Edition':'Black Label Special Edition','Atmospheric Special Edition':'Black Label Atmospheric Special Edition'})[row.edition] || row.edition || '';
   return { listing_id: row.listing_id || vin || row.link, title: `${year} ${family.models[0].startsWith('Escalade') ? 'Cadillac' : 'Lincoln'} ${row.model} ${row.trim}${edition ? ' · ' + edition : ''}`,
     year, model: row.model, trim: row.trim, edition, fuel_type: 'gasoline', drivetrain: row.drivetrain,
     price:best?.price ?? price, mileage, vin, deal_rating: row.deal_rating || '', is_hot: false, posted_date: row.posted_date || '',
@@ -61,6 +63,7 @@ function deduplicate(rows) {
     const prev = map.get(key);
     if (!prev) { map.set(key, row); continue; }
     if (prev.year !== row.year || prev.model !== row.model || prev.trim !== row.trim) throw Error('Conflicting VIN identity: ' + key);
+    if (!prev.edition && row.edition) { prev.edition = row.edition; prev.title = row.title; }
     const sources = new Map([...prev.sources,...row.sources].map(s => [s.site + '|' + s.link,s]));
     prev.sources = [...sources.values()];
     // The latest observed odometer is retained; asking prices follow the existing lowest-ask rule.
@@ -77,14 +80,14 @@ function main() {
   const tabs = JSON.parse(match[1]).filter(t => !families.some(f => f.slug === t.slug));
   let updatedAt = 0;
   for (const family of families) {
-    const data = JSON.parse(fs.readFileSync(path.join(root,'data',family.file),'utf8'));
-    const raw = Array.isArray(data) ? data : data.listings || data.rows;
+    const datasets = [family.file, ...(family.supplements || [])].map(file => JSON.parse(fs.readFileSync(path.join(root,'data',file),'utf8')));
+    const raw = datasets.flatMap(data => Array.isArray(data) ? data : data.listings || data.rows);
     const rows = deduplicate(raw.map(r => normalize(r,family)));
     if (!rows.length) throw Error('No validated listings for ' + family.slug);
     const fetched = rows.map(r => r.verified_at).filter(Boolean).sort();
     updatedAt = Math.max(updatedAt, ...fetched.map(Date.parse));
-    const warnings = ['Nationwide search snapshot; source pagination and availability limits mean this is not an exhaustive inventory. Asking prices exclude taxes and may depend on dealer conditions. No sold-auction data has been imported for this search.', ...(data.warnings || [])];
-    tabs.push({...family, file:undefined, models:undefined, minYear:undefined, maxYear:undefined, saved_slug:null,
+    const warnings = ['Nationwide search snapshot; source pagination and availability limits mean this is not an exhaustive inventory. Asking prices exclude taxes and may depend on dealer conditions. No sold-auction data has been imported for this search.', ...(family.warningSummary ? [family.warningSummary] : datasets.flatMap(data => data.warnings || []))];
+    tabs.push({...family, file:undefined, models:undefined, minYear:undefined, maxYear:undefined, supplements:undefined, warningSummary:undefined, saved_slug:null,
       scraped_at:fetched[0], warnings, rows, bat:[], snapshot:true});
     console.log(family.title + ': ' + rows.length + ' unique listings');
   }

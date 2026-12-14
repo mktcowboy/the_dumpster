@@ -1,0 +1,93 @@
+{
+  "checked_at": "2026-12-14T20:45:00.450Z",
+  "checks": [
+    {
+      "vin": "5LMJJ2TG0TEL05035",
+      "year": 2026,
+      "model": "Navigator",
+      "trim": "Black Label",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2026-Lincoln-Navigator-Black-Label-4WD-t117158"
+    },
+    {
+      "vin": "5LMJJ2UG0TEL02196",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "vin": "5LMJJ2LG0TEL13491",
+      "year": 2026,
+      "model": "Navigator",
+      "trim": "Reserve",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2026-Lincoln-Navigator-Reserve-4WD-t117161"
+    },
+    {
+      "vin": "5LMJJ3TG0TEL01184",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "vin": "5LMJJ3RG0TEL01998",
+      "year": 2026,
+      "model": "Navigator L",
+      "trim": "Premiere",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2026-Lincoln-Navigator-Charlottesville-c34351_L36782"
+    },
+    {
+      "vin": "5LMJJ3LG0TEL04568",
+      "year": 2026,
+      "model": "Navigator L",
+      "trim": "Reserve",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2027-Lincoln-Navigator-Bellevue-c34723_L37750"
+    },
+    {
+      "vin": "5LMJJ2TG0VEL08553",
+      "year": 2027,
+      "model": "Navigator",
+      "trim": "Black Label",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2027-Lincoln-Navigator-Black-Label-4WD-t119178"
+    },
+    {
+      "vin": "5LMJJ2UG0VEL03190",
+      "year": 2027,
+      "model": "Navigator",
+      "trim": "Premiere",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2027-Lincoln-Navigator-Premiere-4WD-t119174"
+    },
+    {
+      "vin": "5LMJJ2LG0VEL03630",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "vin": "5LMJJ3TG0VEL00796",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "vin": "5LMJJ3RG0VEL02345",
+      "year": 2027,
+      "model": "Navigator L",
+      "trim": "Premiere",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2027-Lincoln-Navigator-L-Premiere-4WD-t119182"
+    },
+    {
+      "vin": "5LMJJ3LG0VEL04055",
+      "year": 2027,
+      "model": "Navigator L",
+      "trim": "Reserve",
+      "status": 200,
+      "match": true,
+      "source": "https://www.cargurus.com/Cars/l-Used-2027-Lincoln-Navigator-L-Reserve-4WD-t119184"
+    }
+  ]
+}

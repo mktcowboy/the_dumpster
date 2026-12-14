@@ -1,5 +1,28 @@
 # Listing accuracy audit
 
+## Follow-up: expanded Navigator years
+
+The current integrated Navigator snapshot contains 615 unique checksum-valid VINs:
+77 from 2025, 211 from 2026 and 327 from 2027. The original 2025 evidence remains
+unchanged. All source records pass the importer scope/numeric/VIN-year checks;
+both body lengths and all three 2026/2027 trims are present. Source-specific
+drivetrains include 2027 RWD; no blanket 4WD assumption is applied.
+
+An independent follow-up sampled one newly collected VIN from each of the twelve
+year/body/trim combinations and re-fetched its saved search URL. Eight requests
+returned HTTP 200 and exactly matched VIN, year, body, trim, gasoline fuel,
+drivetrain, asking price and mileage. Four requests timed out at the 18-second
+limit and remain uncorroborated by this second fetch. The original successful
+collection observations remain retained. Exact results, source links and check
+time are in `navigator-new-years-validation.json`; a timeout is not reported as
+a successful validation or evidence that the vehicle is unavailable.
+
+Four 2027 dealer observations additionally carry explicit vehicle-specific package
+evidence, including Atmospheric Special Edition. Dealer fee/incentive disclosures
+remain attached to source offers. Nationwide sampling and dealer availability
+limitations continue to apply. The earlier audit sections below describe the
+previous 2025-only Navigator snapshot and earlier Cadillac collection stages.
+
 Performed 2026-12-14T17:44:55.334Z. The audit examined the saved research snapshots independently of their collectors. It did not change either research dataset.
 
 ## Cadillac spot checks from the earlier 785-row snapshot

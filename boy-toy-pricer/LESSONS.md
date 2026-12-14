@@ -5,3 +5,6 @@
   aligned; the earlier 2025-only limit no longer applies.
 - Preserve the source drivetrain. The 2027 Navigator offers RWD as well as 4WD;
   do not carry forward a blanket 4WD assumption from earlier model years.
+- Chart legend year selections must update shared listing filters, not only
+  Chart.js dataset visibility. Verify actual table rows, summaries, and reset
+  behavior together with spec chips after a year is hidden or restored.

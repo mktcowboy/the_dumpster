@@ -42,6 +42,7 @@ coexist, and asking prices are not transaction prices.
 ```sh
 node boy-toy-pricer/data/collect-escalade.cjs
 node boy-toy-pricer/data/collect-navigator.cjs
+node boy-toy-pricer/data/collect-navigator-2027-dealer.cjs
 node boy-toy-pricer/update_suv_pricer.cjs
 node boy-toy-pricer/test_car_pricer.cjs
 python3 scripts/check_privacy.py
@@ -54,6 +55,11 @@ documented in `data/navigator-sources.md`. The importer only replaces the two SU
 original snapshots unchanged. New static searches intentionally have no backend
 `saved_slug`; their disabled refresh button explains the import workflow. Snapshot
 age warnings still apply. Run commands from the repository root.
+
+Model-year legend clicks and the keyboard-accessible Show years buttons share the
+same filter state as the listing table, year summaries, counts, and summary cards.
+Spec chips and year/price/mileage ranges combine with those year exclusions.
+Reset filters restores all years; Reset chart filter clears only a dragged region.
 
 Regression coverage includes original snapshot fingerprints, VIN/year/fuel scope,
 numeric normalization, source-price deduplication, exact category filtering,
