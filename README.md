@@ -1,6 +1,6 @@
 [![Yes No GIF](https://media1.tenor.com/m/GQBgOkfrMZ8AAAAC/yes-no.gif)](https://tenor.com/view/yes-no-gif-23142380)
 
-*Last updated: December 14, 2026*
+*Last updated: December 15, 2026*
 
 # Project index
 
@@ -56,7 +56,7 @@
 
 | Project | What it is |
 | --- | --- |
-| [Car search tracker](boy-toy-pricer/Car-pricer.html) | For-sale AutoTempest listings and Bring a Trailer sold comps for cars, trucks, and SUVs, from the Audi RS6 and G63 to the SF90, Huracan STO, and RUF Porsches |
+| [Car search tracker](boy-toy-pricer/Car-pricer.html) | For-sale AutoTempest listings and Bring a Trailer sold comps for cars, trucks, and SUVs, from the Audi RS6 and G63 to the SF90, Huracan STO, and RUF Porsches, plus gasoline Cadillac Escalade and Escalade ESV from 2025 and Lincoln Navigator and Navigator L for 2025–2027 |
 | [Aircraft for-sale tracker](boy-toy-pricer/airplane-pricer/output/report.html) | Cirrus SR22, Vision Jet, CubCrafters, and Piper PA-28-180/181 listings in one HTML report |
 | [CubCrafters tracker](boy-toy-pricer/airplane-pricer/output/cubcrafters.html) | Dedicated CubCrafters for-sale tracker across Carbon Cub SS, FX/EX, XCub, Sport Cub, Top Cub, and NXCub, organized tailwheel-first with OLS market pricing and gear/avionics chips |
 | [Watch for-sale tracker](boy-toy-pricer/watch-pricer/output/report.html) | Patek Philippe Nautilus 5711 and blue or green Aquanaut listings in one HTML report |
