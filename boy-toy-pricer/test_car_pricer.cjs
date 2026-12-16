@@ -155,7 +155,7 @@ test('SUV calculator offers mutually exclusive category choices and a single ref
   assert.ok(!/<input type="checkbox"[^>]*data-calc-spec="(?:Sport|V-Series|Premium Luxury|Escalade ESV)"/.test(analysis.innerHTML));
 });
 
-test('all existing searches and listing counts remain intact', () => {
+test('all searches remain present and untouched snapshots retain their original facts', () => {
   const original = {
     'Audi RS6': 144, 'Mercedes G63 AMG': 846, 'Ford F250 Diesel 2020+': 3909,
     'Lamborghini Huracan STO': 63, 'Ferrari SF90 Stradale': 66,
@@ -168,17 +168,31 @@ test('all existing searches and listing counts remain intact', () => {
   for (const [title, count] of Object.entries(original)) {
     const tab = tabs.find(t => t.title === title);
     assert.ok(tab, title);
-    assert.equal(tab.rows.length, count, title);
+    if (!tab.weekly_refresh?.last_success_at) assert.equal(tab.rows.length, count, title);
+    else {
+      assert.ok(tab.rows.length > 0, title);
+      assert.ok(Number.isFinite(Date.parse(tab.weekly_refresh.last_success_at)), 'real collection timestamp');
+      assert.equal(new Set(tab.rows.map(r => r.vin || r.link.split(/[?#]/)[0])).size, tab.rows.length, 'refreshed inventory is unique');
+    }
   }
   assert.equal(new Set(tabs.map(t => t.slug)).size, tabs.length);
   const preserved = tabs.filter(t => Object.hasOwn(original, t.title));
-  assert.equal(crypto.createHash('sha256').update(JSON.stringify(preserved)).digest('hex'),
-    '6a128e894826226de158c9eae32811922aa6921ab38a163dcc6a8ddb86e74268', 'original snapshot facts and source metadata are unchanged');
+  if (preserved.every(t => !t.weekly_refresh?.last_success_at)) {
+    const originalFacts = preserved.map(t => {
+      const copy = {...t}; delete copy.weekly_refresh;
+      copy.warnings = copy.warnings.filter(w => !w.startsWith('Weekly refresh: '));
+      return copy;
+    });
+    assert.equal(crypto.createHash('sha256').update(JSON.stringify(originalFacts)).digest('hex'),
+      '6a128e894826226de158c9eae32811922aa6921ab38a163dcc6a8ddb86e74268', 'original snapshot facts and source metadata are unchanged');
+  }
   assert.ok(read('TABS.some(t => t.live)'), 'live search is preserved');
   const escalade = tabs.find(t => /escalade/i.test(t.title));
-  assert.equal(escalade.rows.length, 1028, 'Navigator expansion preserves Cadillac inventory');
-  assert.equal(crypto.createHash('sha256').update(JSON.stringify(escalade.rows)).digest('hex'),
-    '20fda52f7ff95d4c75219290ba1b2f0a500737a3c6b23b2ca839c4e278fc677e', 'Cadillac listing facts and sources are unchanged');
+  if (!escalade.weekly_refresh?.last_success_at) {
+    assert.equal(escalade.rows.length, 1028, 'untouched Cadillac inventory is preserved');
+    assert.equal(crypto.createHash('sha256').update(JSON.stringify(escalade.rows)).digest('hex'),
+      '20fda52f7ff95d4c75219290ba1b2f0a500737a3c6b23b2ca839c4e278fc677e', 'Cadillac listing facts and sources are unchanged');
+  }
 });
 
 test('requested SUV searches contain normalized gasoline listings in the required years', () => {
@@ -225,7 +239,7 @@ test('Navigator snapshot preserves sourced years without inventing unavailable 2
   assert.deepEqual(actualYears, expectedYears, 'all and only sourced model years are imported');
   assert.ok(actualYears.includes(2025), '2025 inventory retained');
   assert.ok(actualYears.includes(2026), '2026 inventory collected and included');
-  for (const year of expectedYears) {
+  for (const year of tab.weekly_refresh?.last_success_at ? [] : expectedYears) {
     assert.equal(tab.rows.filter(r => r.year === year).length, expected.filter(r => r.year === year).length, `complete sourced ${year} inventory`);
   }
   const tempest = new URL(tab.url), trader = new URL(tab.autotrader_url);

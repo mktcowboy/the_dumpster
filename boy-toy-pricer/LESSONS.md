@@ -8,3 +8,7 @@
 - Chart legend year selections must update shared listing filters, not only
   Chart.js dataset visibility. Verify actual table rows, summaries, and reset
   behavior together with spec chips after a year is hidden or restored.
+- Weekly listing refreshes must run as deterministic scheduled scripts without
+  AI calls or recurring chat execution. Cover every car tab, preserve original
+  freshness dates on failed collection, and verify public publication rather
+  than assuming a GitHub Actions commit triggers a Pages build.

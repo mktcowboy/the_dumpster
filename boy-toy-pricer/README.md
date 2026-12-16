@@ -39,6 +39,39 @@ coexist, and asking prices are not transaction prices.
 
 ## Refresh and verification
 
+### Weekly automatic refresh (no AI)
+
+`.github/workflows/car-pricer-weekly.yml` runs every Monday at 7:17 AM
+America/Chicago and can also be started with GitHub Actions' **Run workflow**.
+GitHub supplies the runner; the job does not open a chat, call an AI model, or
+require an AI API key. It installs Python Playwright, collects all 17 active
+vehicle searches, validates the results, commits the scoped updates, explicitly
+requests the existing full-site GitHub Pages build, and verifies its public status.
+
+The deterministic entry point is `node boy-toy-pricer/refresh_weekly.cjs`.
+It reuses the existing AutoTempest parser for the original searches and live
+CarGurus search pages for both SUV families, including 2025–2027 Navigators.
+Use `--dry-run` to collect and validate without changing files, and
+`--only <tab-slug>` for a diagnostic run. Python defaults to `python3`; set
+`CAR_PRICER_PYTHON` if another interpreter is needed.
+
+An incomplete collection, invalid listing facts, or an inventory drop over 35%
+retains that category's previous records and freshness date. SUV checks also
+guard against losing a model year, wheelbase or V-Series coverage. Successful
+categories can publish while retained categories show an explicit warning.
+If every category fails, the page is not changed. Partial and failed runs are
+reported as failed Actions runs after any valid partial publication, with evidence
+in the run artifact and `data/weekly-status.json` when published. Source blocking
+or format changes require maintenance; the job never calls AI to repair itself.
+Current-run offers replace old offers only after validation; missing sample
+results are not labeled sold. Historical sold-auction overlays remain unchanged
+and carry their earlier dates. The original research JSON files remain dated
+evidence, while the embedded HTML holds successful weekly snapshots.
+
+The commands below rebuild the original December SUV research snapshot. They
+are useful for reproducing that research, but are not the weekly workflow and
+will replace newer SUV snapshots if run against the current page.
+
 ```sh
 node boy-toy-pricer/data/collect-escalade.cjs
 node boy-toy-pricer/data/collect-navigator.cjs
@@ -46,6 +79,14 @@ node boy-toy-pricer/data/collect-navigator-2027-dealer.cjs
 node boy-toy-pricer/update_suv_pricer.cjs
 node boy-toy-pricer/test_car_pricer.cjs
 python3 scripts/check_privacy.py
+```
+
+Weekly regression checks:
+
+```sh
+node boy-toy-pricer/test_weekly_refresh.cjs
+node boy-toy-pricer/test_suv_weekly.cjs
+node boy-toy-pricer/test_car_pricer.cjs
 ```
 
 The Cadillac collector re-reads live source pages with bounded concurrency and

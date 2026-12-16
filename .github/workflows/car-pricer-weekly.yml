@@ -1,0 +1,191 @@
+name: Refresh Car Pricer weekly
+
+on:
+  schedule:
+    # 7:17 AM America/Chicago, including daylight-saving changes.
+    - cron: '17 12 * * 1'
+    - cron: '17 13 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: car-pricer-weekly
+  cancel-in-progress: false
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Select the Central-time schedule
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import os
+          from zoneinfo import ZoneInfo
+
+          central = datetime.datetime.now(ZoneInfo('America/Chicago'))
+          scheduled = central.replace(hour=7, minute=17, second=0, microsecond=0)
+          utc_hour = scheduled.astimezone(datetime.timezone.utc).hour
+          expected = f'17 {utc_hour} * * 1'
+          # Compare the triggering schedule, not the current hour: queued jobs
+          # must still run when GitHub starts them later than their nominal time.
+          run = os.environ['EVENT_NAME'] == 'workflow_dispatch' or os.environ['EVENT_SCHEDULE'] == expected
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'should_run={str(run).lower()}\n')
+          PY
+
+  refresh:
+    needs: schedule
+    if: needs.schedule.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      pages: write
+    env:
+      PYTHON: python3
+      PYTHONUTF8: '1'
+      REPO_PYTHON: python3
+      GH_TOKEN: ${{ github.token }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install collection browser
+        run: |
+          python3 -m pip install 'playwright==1.58.0'
+          python3 -m playwright install --with-deps chromium
+
+      - name: Install repository privacy hooks
+        run: sh scripts/setup_privacy.sh
+
+      - name: Test refresh safeguards and existing behavior
+        run: |
+          node boy-toy-pricer/test_weekly_refresh.cjs
+          node boy-toy-pricer/test_suv_weekly.cjs
+          node boy-toy-pricer/test_car_pricer.cjs
+
+      - name: Collect all car searches
+        id: collect
+        run: |
+          # An early collection failure must not upload last week's status as new.
+          rm -f -- boy-toy-pricer/data/weekly-status.json
+          node boy-toy-pricer/refresh_weekly.cjs
+
+      - name: Validate updated page and privacy
+        run: |
+          node boy-toy-pricer/test_weekly_refresh.cjs
+          node boy-toy-pricer/test_car_pricer.cjs
+          python3 scripts/check_privacy.py
+
+      - name: Commit and push validated snapshots
+        id: push
+        run: |
+          git add -- boy-toy-pricer/Car-pricer.html boy-toy-pricer/data/weekly-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Car Pricer listing snapshots"
+            # Abort on conflicts rather than overwrite another contributor's work.
+            git pull --rebase origin "$DEFAULT_BRANCH"
+            node boy-toy-pricer/test_weekly_refresh.cjs
+            node boy-toy-pricer/test_car_pricer.cjs
+            python3 scripts/check_privacy.py
+            git push origin "HEAD:$DEFAULT_BRANCH"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Request the existing full-site Pages build
+        env:
+          PUSHED_SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          # GITHUB_TOKEN commits do not trigger Pages automatically. This rebuilds
+          # the existing main-root site without replacing its publishing settings
+          # or publishing only the Car Pricer directory over the rest of the site.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in $(seq 1 60); do
+            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
+            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
+            if [ "$state" = "built" ]; then
+              exit 0
+            fi
+            if [ "$state" = "errored" ]; then
+              echo "::error::Pages could not build the refreshed commit."
+              exit 1
+            fi
+            sleep 10
+          done
+          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
+          exit 1
+
+      - name: Verify the public refresh status
+        run: |
+          export PAGES_URL=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.html_url')
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const expected = JSON.parse(fs.readFileSync('boy-toy-pricer/data/weekly-status.json', 'utf8'));
+          const url = new URL('boy-toy-pricer/data/weekly-status.json', process.env.PAGES_URL);
+          url.searchParams.set('run', expected.started_at);
+          for (let attempt = 0; attempt < 12; attempt++) {
+            try {
+              const response = await fetch(url, {signal: AbortSignal.timeout(20000), cache: 'no-store'});
+              if (!response.ok) throw Error(`HTTP ${response.status}`);
+              const actual = await response.json();
+              if (actual.started_at === expected.started_at && actual.finished_at === expected.finished_at) {
+                console.log('The public site serves this refresh status.');
+                process.exit(0);
+              }
+            } catch (error) { console.warn(error.message); }
+            await new Promise(resolve => setTimeout(resolve, 10000));
+          }
+          throw Error('The public site does not yet serve this refresh status.');
+          JS
+
+      - name: Save refresh evidence
+        if: always() && steps.collect.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: car-pricer-refresh-status
+          path: boy-toy-pricer/data/weekly-status.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Report coverage and flag incomplete refreshes
+        if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const file = 'boy-toy-pricer/data/weekly-status.json';
+          if (!fs.existsSync(file)) throw Error('No refresh status was produced.');
+          const status = JSON.parse(fs.readFileSync(file, 'utf8'));
+          const lines = [
+            '## Car Pricer weekly refresh',
+            '',
+            `Result: **${status.status}**. Refreshed ${status.refreshed}; retained ${status.retained}.`,
+            '',
+            '| Search | Result | Before | After |',
+            '| --- | --- | ---: | ---: |',
+            ...status.tabs.map(tab => `| ${tab.title.replaceAll('|', '\\|')} | ${tab.status} | ${tab.before} | ${tab.after} |`),
+            '',
+            'Retained searches keep their previous listing data and original freshness dates. See the status artifact for source failures and coverage details.',
+          ];
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
+          if (status.status !== 'complete') throw Error('Some searches were not refreshed; last-good data was retained.');
+          JS
