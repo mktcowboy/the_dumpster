@@ -10,6 +10,7 @@
 | --- | --- |
 | [Data center deals](biz-other/data-center-deals/data-center-deals-all.html) | Searchable database of 379 publicly announced data center deals, 2025 H1 through 2026 H2, with company profiles and source links |
 | [Solar farm proforma](biz-other/solar-farm-proforma/solar-farm-proforma.html) | Interactive 30-year proforma for a hypothetical 1,000-acre solar farm near Wichita Falls, TX, plus a decision-first companion model |
+| [Starlink launch timeline](starlink-launch-timeline/index.html) | Designed editorial timeline of Starlink launches as of December 16, 2026: 428 dedicated launches since 2019, 13,050+ satellites launched, about 11,150 in orbit, with a year explorer, launch charts, and a six-generation satellite comparison |
 
 ## Markets
 
@@ -74,5 +75,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 29 projects and 42 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 30 projects and 43 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.
