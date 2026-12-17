@@ -16,6 +16,7 @@ use --force to re-pull them.
     python scrape.py --force               # re-pull today's counties
 """
 import argparse, datetime, gzip, json, math, os, random, sys, time
+from zoneinfo import ZoneInfo
 
 from homeharvest import scrape_property
 
@@ -24,6 +25,7 @@ from privacy_filter import blocked
 HERE = os.path.dirname(os.path.abspath(__file__))
 COUNTIES = os.path.join(HERE, "data", "counties_target.json")
 RAW_DIR = os.path.join(HERE, "data", "raw")
+CENTRAL = ZoneInfo("America/Chicago")
 
 MIN_LOT_SQFT = 217_800  # 5 acres
 # Only property facts are kept; agent/office contact fields are dropped on purpose.
@@ -67,8 +69,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--counties", nargs="*", help="subset of county names (default: all)")
     ap.add_argument("--force", action="store_true", help="re-pull counties already saved today")
-    ap.add_argument("--date", default=datetime.date.today().isoformat(),
-                    help="snapshot folder name (default: today)")
+    ap.add_argument("--date", default=datetime.datetime.now(CENTRAL).date().isoformat(),
+                    help="snapshot folder name (default: today in America/Chicago)")
     args = ap.parse_args()
 
     counties = json.load(open(COUNTIES))
@@ -95,8 +97,11 @@ def main():
             continue
         with gzip.open(path, "wt") as f:
             json.dump(rows, f, separators=(",", ":"))
-        meta["counties"][county] = {"rows": len(rows),
-                                    "at": datetime.datetime.now().isoformat(timespec="seconds")}
+        meta["counties"][county] = {
+            "rows": len(rows),
+            "at": datetime.datetime.now(datetime.timezone.utc)
+                  .isoformat(timespec="seconds").replace("+00:00", "Z"),
+        }
         print(f"    {len(rows)} rows", flush=True)
         json.dump(meta, open(meta_path, "w"), indent=1)
         time.sleep(random.uniform(2, 5))  # be polite

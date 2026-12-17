@@ -6,13 +6,39 @@ overlays), $/acre histogram, filterable/sortable table, CSV export. Leaflet is i
 vendor/ so only the map tiles need network.
 """
 import json, html, math, gzip, base64, os, datetime
+from zoneinfo import ZoneInfo
 
 from geo import V, BUFFER_MI
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data", "listings.json")
+RAW_DIR = os.path.join(HERE, "data", "raw")
 COUNTIES = os.path.join(HERE, "data", "counties_target.json")
 OUT = os.path.join(HERE, "texas-triangle-land.html")
+CENTRAL = ZoneInfo("America/Chicago")
+
+
+def resolve_updated_at(doc, snapshot):
+    raw_ts = doc.get("updated_at")
+    if not raw_ts:
+        meta_path = os.path.join(RAW_DIR, snapshot, "_meta.json")
+        if os.path.exists(meta_path):
+            meta = json.load(open(meta_path))
+            stamps = [info["at"] for info in meta.get("counties", {}).values()
+                      if isinstance(info, dict) and info.get("at")]
+            if stamps:
+                raw_ts = max(stamps)
+    if not raw_ts:
+        label = datetime.date.fromisoformat(snapshot).strftime("%B %-d, %Y")
+        return snapshot, label
+    dt = datetime.datetime.fromisoformat(raw_ts.replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=CENTRAL)
+    local_dt = dt.astimezone(CENTRAL)
+    clock = local_dt.strftime("%I:%M %p").lstrip("0")
+    label = f"{local_dt.strftime('%B')} {local_dt.day}, {local_dt.year} at {clock} {local_dt.tzname()}"
+    iso_utc = dt.astimezone(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    return iso_utc, label
 
 
 def buffer_ring(vertices, miles, n=120):
@@ -48,6 +74,7 @@ def main():
     doc = json.load(open(DATA))
     snapshot, recs = doc["snapshot"], doc["listings"]
     snap_label = datetime.date.fromisoformat(snapshot).strftime("%B %-d, %Y")
+    updated_iso, updated_label = resolve_updated_at(doc, snapshot)
     n_counties = len(json.load(open(COUNTIES)))
     # keep only geocoded inside/buffer records
     recs = [r for r in recs if r.get("zone") in ("inside", "buffer")
@@ -86,6 +113,8 @@ def main():
         "__APPROX__": f"{approx_n:,}",
         "__NCOUNTIES__": str(n_counties),
         "__SNAPLABEL__": snap_label,
+        "__UPDATED_ISO__": updated_iso,
+        "__UPDATED_LABEL__": updated_label,
         "__NEWN__": f"{new_n:,}",
         "__COUNTY_OPTS__": "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>'
                                    for c in counties),
@@ -198,6 +227,7 @@ __VENDOR_CSS__
   <p class="sub">__TOTAL__ for-sale parcels &middot; Realtor.com snapshot, __SNAPLABEL__ &middot;
   __INSIDE__ inside the triangle, __RINGN__ in the 50-mile ring</p>
   <details class="caveat"><summary>About this data</summary>
+  <b>Last updated.</b> <time id="last_updated" datetime="__UPDATED_ISO__">__UPDATED_LABEL__</time><span id="updated_age"></span>. Refreshed automatically every week (snapshot __SNAPSHOT__).
   <b>Coverage.</b> Every Realtor.com for-sale listing with a lot of 5+ acres (land, farm/ranch, houses on acreage, mobile, multi-family; condo/townhome units excluded because they report the shared complex lot), searched
   county by county across the __NCOUNTIES__ Texas counties that touch the triangle or its 50-mile ring; pending and
   contingent listings excluded. Only Realtor.com is covered, so listings exclusive to other land sites are missing.
@@ -295,6 +325,7 @@ __VENDOR_JS__
 <script>
 const DATA_BLOB = "__DATA_BLOB__";
 const SNAPSHOT = "__SNAPSHOT__";
+const UPDATED_AT = "__UPDATED_ISO__";
 const TRI = __TRI__;
 const RING = __RING__;
 const PAGE = 500;  // table rows per "show more"
@@ -319,7 +350,27 @@ const EDGES = [0, 250, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 128000,
 const BLABEL = ["<$250", "$250–500", "$500–1k", "$1k–2k", "$2k–4k", "$4k–8k", "$8k–16k",
   "$16k–32k", "$32k–64k", "$64k–128k", "$128k–256k", "$256k–512k", ">$512k"];
 
+function showUpdatedAge() {
+  const el = $("updated_age");
+  if (!el || !UPDATED_AT || !UPDATED_AT.includes("T")) return;
+  const ms = Date.now() - Date.parse(UPDATED_AT);
+  if (!Number.isFinite(ms) || ms < 0) return;
+  const mins = Math.floor(ms / 60000);
+  let txt = "just now";
+  if (mins >= 60 * 24) {
+    const days = Math.floor(mins / (60 * 24));
+    txt = days === 1 ? "1 day ago" : days + " days ago";
+  } else if (mins >= 60) {
+    const hrs = Math.floor(mins / 60);
+    txt = hrs === 1 ? "1 hour ago" : hrs + " hours ago";
+  } else if (mins >= 2) {
+    txt = mins + " minutes ago";
+  }
+  el.textContent = " (" + txt + ")";
+}
+
 async function boot() {
+  showUpdatedAge();
   try {
     const bin = Uint8Array.from(atob(DATA_BLOB), c => c.charCodeAt(0));
     /* pipe (not write-then-read): a blocking write deadlocks once the data outgrows the stream buffer */

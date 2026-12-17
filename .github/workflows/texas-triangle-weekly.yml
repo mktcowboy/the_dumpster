@@ -1,0 +1,180 @@
+name: Refresh Texas Triangle land listings weekly
+
+on:
+  schedule:
+    # 6:30 AM America/Chicago every Monday, including daylight-saving changes.
+    - cron: '30 11 * * 1'
+    - cron: '30 12 * * 1'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Re-pull counties even if already saved for today
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: texas-triangle-weekly
+  cancel-in-progress: false
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Select the Central-time schedule
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import os
+          from zoneinfo import ZoneInfo
+
+          central = datetime.datetime.now(ZoneInfo('America/Chicago'))
+          scheduled = central.replace(hour=6, minute=30, second=0, microsecond=0)
+          utc_hour = scheduled.astimezone(datetime.timezone.utc).hour
+          expected = f'30 {utc_hour} * * 1'
+          # Compare the triggering schedule, not the current hour: queued jobs
+          # must still run when GitHub starts them later than their nominal time.
+          run = os.environ['EVENT_NAME'] == 'workflow_dispatch' or os.environ['EVENT_SCHEDULE'] == expected
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'should_run={str(run).lower()}\n')
+          PY
+
+  refresh:
+    needs: schedule
+    if: needs.schedule.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      pages: write
+    env:
+      PYTHONUTF8: '1'
+      REPO_PYTHON: python3
+      GH_TOKEN: ${{ github.token }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: real-estate/texas-triangle/requirements.txt
+
+      - name: Install dependencies
+        run: python3 -m pip install -r real-estate/texas-triangle/requirements.txt
+
+      - name: Install repository privacy hooks
+        run: sh scripts/setup_privacy.sh
+
+      - name: Scrape Texas Triangle counties
+        working-directory: real-estate/texas-triangle
+        env:
+          FORCE_PULL: ${{ inputs.force || false }}
+        run: |
+          if [ "$FORCE_PULL" = "true" ]; then
+            python3 scrape.py --force || { sleep 60; python3 scrape.py; } || { sleep 120; python3 scrape.py; }
+          else
+            python3 scrape.py || { sleep 60; python3 scrape.py; } || { sleep 120; python3 scrape.py; }
+          fi
+
+      - name: Process listings and rebuild page
+        working-directory: real-estate/texas-triangle
+        run: |
+          python3 process.py
+          python3 build_page.py
+
+      - name: Validate output and privacy
+        id: validate
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path('real-estate/texas-triangle')
+          doc = json.loads((root / 'data/listings.json').read_text(encoding='utf-8'))
+          listings = doc.get('listings', [])
+          snapshot = doc.get('snapshot', '')
+          updated_at = doc.get('updated_at', '')
+          if len(listings) < 1000:
+              raise SystemExit(f'Refusing to publish suspiciously small dataset: {len(listings)} listings')
+          if not updated_at:
+              raise SystemExit('listings.json is missing updated_at')
+          html_text = (root / 'texas-triangle-land.html').read_text(encoding='utf-8')
+          if f'datetime="{updated_at}"' not in html_text:
+              raise SystemExit('texas-triangle-land.html is missing the updated_at timestamp')
+          new_n = sum(1 for r in listings if r.get('first_seen') == snapshot)
+          print(f'Validated {len(listings):,} listings (snapshot={snapshot}, updated_at={updated_at}, new={new_n:,})')
+          with open(Path(__import__('os').environ['GITHUB_OUTPUT']), 'a', encoding='utf-8') as out:
+              out.write(f'snapshot={snapshot}\n')
+              out.write(f'updated_at={updated_at}\n')
+              out.write(f'count={len(listings)}\n')
+              out.write(f'new_count={new_n}\n')
+          PY
+          python3 scripts/check_privacy.py
+
+      - name: Commit and push refreshed snapshot
+        id: push
+        run: |
+          git add -- \
+            real-estate/texas-triangle/texas-triangle-land.html \
+            real-estate/texas-triangle/data/listings.json \
+            real-estate/texas-triangle/data/geocode_cache.json \
+            real-estate/texas-triangle/data/raw
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "No Texas Triangle land changes to commit."
+          else
+            git commit -m "Refresh Texas Triangle land listings (${{ steps.validate.outputs.snapshot }})"
+            git pull --rebase origin "$DEFAULT_BRANCH"
+            python3 scripts/check_privacy.py
+            git push origin "HEAD:$DEFAULT_BRANCH"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Request the existing full-site Pages build
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          PUSHED_SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          # GITHUB_TOKEN commits do not trigger Pages automatically.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in $(seq 1 60); do
+            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
+            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
+            if [ "$state" = "built" ]; then
+              exit 0
+            fi
+            if [ "$state" = "errored" ]; then
+              echo "::error::Pages could not build the refreshed commit."
+              exit 1
+            fi
+            sleep 10
+          done
+          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
+          exit 1
+
+      - name: Write workflow summary
+        if: always() && steps.validate.outputs.snapshot != ''
+        run: |
+          {
+            echo "## Texas Triangle Land weekly refresh"
+            echo ""
+            echo "- **Snapshot:** ${{ steps.validate.outputs.snapshot }}"
+            echo "- **Last updated (UTC):** ${{ steps.validate.outputs.updated_at }}"
+            echo "- **Parcels:** ${{ steps.validate.outputs.count }} (${{ steps.validate.outputs.new_count }} new)"
+            echo "- **Pushed:** ${{ steps.push.outputs.pushed }}"
+          } >> "$GITHUB_STEP_SUMMARY"

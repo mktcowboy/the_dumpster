@@ -10,7 +10,8 @@ when each listing first appeared across all snapshots.
     python process.py --date 2026-10-18  # a specific one
     python process.py --no-geocode       # skip network lookups for missing coordinates
 """
-import argparse, glob, gzip, json, os, time, urllib.parse, urllib.request
+import argparse, datetime, glob, gzip, json, os, time, urllib.parse, urllib.request
+from zoneinfo import ZoneInfo
 
 from geo import zone_of
 from privacy_filter import blocked
@@ -19,6 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RAW_DIR = os.path.join(HERE, "data", "raw")
 OUT = os.path.join(HERE, "data", "listings.json")
 GEOCODE_CACHE = os.path.join(HERE, "data", "geocode_cache.json")
+CENTRAL = ZoneInfo("America/Chicago")
 
 MIN_ACRES = 5.0
 MIN_PRICE = 1_000  # below this is a placeholder ($1, "call for price") or a lease
@@ -32,6 +34,29 @@ DROP_STYLES = {"CONDOS", "CONDO", "CONDOP", "COOP", "TOWNHOMES", "CONDO_TOWNHOME
 def snapshots():
     return sorted(d for d in os.listdir(RAW_DIR)
                   if os.path.isdir(os.path.join(RAW_DIR, d)) and not d.startswith("."))
+
+
+def parse_ts(ts):
+    dt = datetime.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=CENTRAL)
+    return dt.astimezone(datetime.timezone.utc)
+
+
+def snapshot_updated_at(date):
+    meta_path = os.path.join(RAW_DIR, date, "_meta.json")
+    if os.path.exists(meta_path):
+        meta = json.load(open(meta_path))
+        stamps = []
+        for info in meta.get("counties", {}).values():
+            if isinstance(info, dict) and info.get("at"):
+                try:
+                    stamps.append(parse_ts(info["at"]))
+                except ValueError:
+                    pass
+        if stamps:
+            return max(stamps).isoformat(timespec="seconds").replace("+00:00", "Z")
+    return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 
 
 def load_snapshot(date):
@@ -175,8 +200,9 @@ def main():
         })
     out.sort(key=lambda x: (x["county"] or "", -(x["price"] or 0)))
     print("zones:", counts)
-    json.dump({"snapshot": date, "listings": out}, open(OUT, "w"), indent=1)
-    print(f"wrote {os.path.relpath(OUT, HERE)}: {len(out)} listings")
+    updated_at = snapshot_updated_at(date)
+    json.dump({"snapshot": date, "updated_at": updated_at, "listings": out}, open(OUT, "w"), indent=1)
+    print(f"wrote {os.path.relpath(OUT, HERE)}: {len(out)} listings (updated_at={updated_at})")
 
 
 if __name__ == "__main__":
