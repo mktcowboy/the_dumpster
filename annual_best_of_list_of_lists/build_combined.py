@@ -25,8 +25,8 @@ TYPE = {
         'Letterboxd', 'Rough Trade', 'Spotify', 'Waterstones', 'iHeartRadio',
     ],
     'Newspaper & broadcaster': [
-        'Associated Press', 'BBC', 'CBS Sports', 'CNN', 'CNN (on Lonely Planet)', 'Chicago Tribune',
-        'Eater (on 50 Best)', 'Financial Times', 'Los Angeles Times', 'NPR',
+        'Associated Press', 'BBC', 'Boston Globe', 'CBS Sports', 'CNN', 'CNN (on Lonely Planet)', 'Chicago Tribune',
+        'Eater (on 50 Best)', 'Financial Times', 'Los Angeles Times', 'NPR', 'Sydney Morning Herald', 'The Independent', 'i',
         'NPR (via WBUR)', 'New York Times', 'The Current (MPR)',
         'The Economist', 'The Globe and Mail', 'The Guardian', 'The Observer', 'The Telegraph',
         'Time Out (on NYT list)', 'Wall Street Journal', 'Washington Post',
@@ -64,8 +64,8 @@ TAGS = [
 PENDING_2026 = [
     ['Books', 'Washington Post 10 Best; Goodreads Choice winners (nominees only so far).'],
     ['Albums', 'Apple Music year-end.'],
-    ['Movies', 'TIME, Guardian and AV Club year-end lists.'],
-    ['TV', 'NYT and Guardian year-end lists.'],
+    ['Movies', 'TIME year-end list.'],
+    ['TV', 'NYT year-end list.'],
     ['Podcasts', 'Vulture, Guardian and Esquire year-end lists.'],
     ['Video Games', 'The Game Awards winners on Dec 10; IGN and Polygon year-end lists.'],
     ['Tech & Gadgets', 'Popular Science Best of What\u2019s New (by Dec 10); Wired and CNET year-end picks.'],
