@@ -142,7 +142,9 @@ or the [ASAPbio Preprint Resource Center](https://asapbio.org/focus-areas/prepri
 
 ## Cadence
 
-Weekly, Saturdays ~9am CT, covering the trailing 7 days (cron `beyond-arxiv-weekly-digest`).
+Weekly via GitHub Actions (`.github/workflows/beyond-arxiv-weekly.yml`), Saturdays at 9:00 AM CT, covering the trailing 7 days.
+Each run executes `python3 fetch_weekly.py`, archives the new edition under `editions/<YYYY-MM-DD>/`, and rebuilds
+`beyond-arxiv-top-papers.html` with an in-page edition switcher and an **All saved weeks** cumulative view.
 
 ## Planned improvements
 

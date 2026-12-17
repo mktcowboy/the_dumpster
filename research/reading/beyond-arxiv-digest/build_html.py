@@ -386,23 +386,28 @@ def render_pane(tab, items, notes_html, hidden, src=None):
     count = (f'<span class="n" data-total="{len(items)}">{len(items)} papers</span>'
              + (f" &middot; {TARGET_PER_TAB - len(items)} short of {TARGET_PER_TAB}" if short else ""))
     return (
-        f'<section class="pane" id="pane-{tab["id"]}" role="tabpanel" aria-labelledby="tab-{tab["id"]}"'
+        f'<section class="pane" id="pane-{tab["id"]}" data-tab="{tab["id"]}" role="tabpanel" aria-labelledby="tab-{tab["id"]}"'
         f'{" hidden" if hidden else ""}>'
         f'<div class="method">'
         f'<div class="method-head"><span class="badge {tab["ranking"]}">{RANKING_LABEL[tab["ranking"]]}</span>'
         f'<span class="links-head">'
         + (f'<a href="#explore-{tab["id"]}">How to check these &darr;</a>' if src else "")
         + f'<a class="home" href="{esc(tab["home"])}">{esc(tab["source"])} &rarr;</a></span></div>'
+        f'<div class="method-body">'
         f'<p><strong>Stats:</strong> {inline(tab["stats"])}</p>'
         f'<p><strong>Method:</strong> {inline(tab["method"])}</p>'
         + (f'<p class="checked"><strong>Corroboration pass:</strong> {inline(tab["checked"])}</p>' if tab.get("checked") else "")
-        + '</div>'
+        + '</div></div>'
         f'<div class="count{" short" if short else ""}">{count}</div>'
+        f'<div class="papers-list">'
         + "\n".join(render_card(it, measured) for it in items)
+        + '</div>'
         + '<p class="empty" hidden>No papers in this tab match.</p>'
         + render_explore(tab, src)
+        + '<div class="notes-slot">'
         + (f'<details class="notes"><summary>Scout notes &mdash; stats hunt, caveats, near-misses</summary>'
            f'<div class="notes-body">{notes_html}</div></details>' if notes_html else "")
+        + '</div>'
         + "</section>"
     )
 
@@ -411,7 +416,7 @@ SIGNAL_CLASS = {"key required": "warn", "discontinued": "dead", "too early": "mu
                 "check per paper": "ok", "enumeration": "muted"}
 
 
-def render_methods(tabs, sources, hidden):
+def render_methods(tabs, sources, hidden, editions=None):
     """The Methods & sources tab: how each list was ranked, what can corroborate it, what's next."""
     rows = "".join(
         f'<tr><td><a href="#{t["id"]}">{esc(t["label"])}</a><span class="sub">{esc(t["source"])}</span></td>'
@@ -442,12 +447,32 @@ def render_methods(tabs, sources, hidden):
     roadmap = "".join(f'<li><strong>{esc(r["title"])}.</strong> {inline(r["detail"])}</li>'
                       for r in sources.get("roadmap", []))
     directories = link_list(sources.get("directories", [])) if sources.get("directories") else ""
+    editions_section = ""
+    if editions:
+        ed_rows = "".join(
+            f'<tr><td><strong>{esc(e["slug"])}</strong></td>'
+            f'<td>{esc(e["daterange"])}</td>'
+            f'<td class="num">{e["total"]}</td>'
+            f'<td><button type="button" class="week-jump" data-ed="{esc(e["slug"])}">View here</button>'
+            + (f' &middot; <a href="{esc(e["snapshot"])}">Snapshot</a>' if e.get("snapshot") else "")
+            + '</td></tr>'
+            for e in editions
+        )
+        editions_section = (
+            '<h2>Saved editions archive</h2>'
+            f'<p>Every weekly run is archived so past papers remain browsable and searchable over time '
+            f'({len(editions)} saved edition{"s" if len(editions) != 1 else ""}, '
+            f'{sum(e["total"] for e in editions):,} papers total).</p>'
+            f'<table class="rank-table"><thead><tr><th>Edition</th><th>Window</th><th class="num">Papers</th><th>Open</th></tr></thead>'
+            f'<tbody>{ed_rows}</tbody></table>'
+        )
     return (
         f'<section class="pane methods" id="pane-methods" role="tabpanel" aria-labelledby="tab-methods"'
         f'{" hidden" if hidden else ""}>'
-        '<h2>How each list was ranked</h2>'
-        '<p>Only SocArXiv\u2019s per-paper counts could be read systematically for this edition; SSRN\u2019s were visible on some pages. Where no public ranking '
-        'exists, the list is an editorial pick and its tab says exactly how it was made. Open a field for the details.</p>'
+        + editions_section
+        + '<h2>How each list was ranked</h2>'
+        '<p>Where a real public ranking exists, the list uses it; where none exists, the list is curated from each server&rsquo;s '
+        'public API or feed and its tab documents exactly how it was made. Open a field for the details.</p>'
         f'<table class="rank-table"><thead><tr><th>Field</th><th>Ranking</th><th>Server’s role in the field</th>'
         f'<th class="num">Corroborated</th></tr></thead><tbody>{rows}</tbody></table>'
         f'{why}'
@@ -590,11 +615,39 @@ body.searching .tab .hits { display:inline-block; }
 .tab[aria-selected="true"] { color:var(--ink); border-bottom-color:var(--accent); font-weight:bold; }
 .tab:hover { color:var(--ink); }
 .tab:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
-.toolbar { display:flex; gap:.6rem; align-items:center; padding-top:1rem; }
+.toolbar { display:flex; gap:.6rem; align-items:center; padding-top:.75rem; }
 .toolbar input { flex:1; min-width:0; font:inherit; font-size:.95rem; padding:.5rem .8rem; color:var(--ink);
                  background:var(--card); border:1px solid var(--line); border-radius:6px; }
 .toolbar input:focus { outline:2px solid var(--accent); outline-offset:-1px; }
 .toolbar .hint { color:var(--muted); font-size:.8rem; white-space:nowrap; }
+.editions-bar { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .65rem; padding-top:.95rem;
+                font-family:system-ui, sans-serif; font-size:.82rem; color:var(--soft); }
+.editions-bar .ed-label { font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); font-weight:600; }
+.ed-modes { display:inline-flex; border:1px solid var(--line); border-radius:6px; overflow:hidden; background:var(--card); }
+.ed-mode { font:inherit; font-size:.8rem; padding:.32rem .68rem; border:none; background:transparent; color:var(--soft); cursor:pointer; }
+.ed-mode + .ed-mode { border-left:1px solid var(--line); }
+.ed-mode[aria-pressed="true"] { background:var(--accent); color:#fff; font-weight:600; }
+:root[data-theme="dark"] .ed-mode[aria-pressed="true"] { color:#111; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ed-mode[aria-pressed="true"] { color:#111; }
+}
+.editions-bar select { font:inherit; font-size:.82rem; padding:.3rem .55rem; color:var(--ink); background:var(--card);
+                       border:1px solid var(--line); border-radius:6px; max-width:100%; }
+.ed-nav { display:inline-flex; gap:.3rem; margin-left:auto; }
+.ed-step { font:inherit; font-size:.78rem; padding:.28rem .55rem; color:var(--ink); background:var(--card);
+           border:1px solid var(--line); border-radius:6px; cursor:pointer; }
+.ed-step:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); }
+.ed-step:disabled { opacity:.4; cursor:default; }
+.week-group { margin-bottom:1.4rem; }
+.week-group[hidden] { display:none; }
+.week-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.4rem;
+             padding:.45rem .2rem .4rem; margin:1.1rem 0 .6rem; border-bottom:2px solid var(--line); }
+.week-group:first-child .week-head { margin-top:.2rem; }
+.week-title { font-weight:bold; font-size:1rem; color:var(--ink); }
+.week-meta { font-family:system-ui, sans-serif; font-size:.76rem; color:var(--muted); }
+.week-jump { font:inherit; font-size:.76rem; color:var(--accent); background:none; border:none; padding:0; cursor:pointer; text-decoration:underline; }
+.chip.ed-chip { background:var(--chip); color:var(--accent); font-weight:600; }
+@media (max-width:640px) { .ed-nav { margin-left:0; } }
 main { padding-top:1rem; padding-bottom:4rem; }
 .pane[hidden], .paper[hidden], .empty[hidden] { display:none; }
 .method { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:.8rem 1.1rem;
@@ -703,7 +756,7 @@ footer { padding-bottom:3rem; color:var(--muted); font-size:.82rem; }
   .toolbar .hint { display:none; }
 }
 @media print {
-  nav.tabs, .toolbar { display:none; }
+  nav.tabs, .toolbar, .editions-bar { display:none; }
   .pane[hidden] { display:block; }
   .pane { break-before:page; }
   details.notes { display:none; }
@@ -716,6 +769,14 @@ JS = r"""
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var panes = tabs.map(function(t){ return document.getElementById(t.getAttribute('aria-controls')); });
   var input = document.getElementById('q');
+  var RANKING_LABEL = { measured: 'Measured downloads', mixed: 'Partly measured', editorial: 'Editorial curation' };
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  function fmtInt(n){ return Number(n).toLocaleString('en-US'); }
 
   function select(i, focus, scroll){
     tabs.forEach(function(t, j){
@@ -727,7 +788,10 @@ JS = r"""
     if (focus) tabs[i].focus();
     if (tabs[i].scrollIntoView && tabs[i].parentNode.scrollWidth > tabs[i].parentNode.clientWidth)
       tabs[i].scrollIntoView({block: 'nearest', inline: 'nearest'});
-    try { if (location.hash.slice(1) !== tabs[i].dataset.id) history.replaceState(null, '', '#' + tabs[i].dataset.id); } catch (e) {}
+    try {
+      var targetHash = '#' + tabs[i].dataset.id;
+      if (location.hash !== targetHash) history.replaceState(null, '', location.pathname + location.search + targetHash);
+    } catch (e) {}
     if (scroll) window.scrollTo({top: 0, behavior: 'smooth'});
   }
   function fromHash(){
@@ -735,7 +799,6 @@ JS = r"""
     for (var i = 0; i < tabs.length; i++) if (tabs[i].dataset.id === id) return i;
     return -1;
   }
-  // In-page anchors (#explore-*) aren't tabs: scroll to them without switching panes.
   function onHash(){
     var i = fromHash();
     if (i >= 0) { select(i, false, true); return; }
@@ -755,8 +818,14 @@ JS = r"""
     });
   });
   window.addEventListener('hashchange', onHash);
-  // Handle in-page links in script: some viewers (data: URLs, sandboxed frames) can't navigate to #fragments.
   document.addEventListener('click', function(e){
+    var jump = e.target.closest && e.target.closest('.week-jump');
+    if (jump && jump.dataset.ed && typeof setEdition === 'function') {
+      e.preventDefault();
+      setEdition(jump.dataset.ed, true);
+      window.scrollTo({top: 0, behavior: 'smooth'});
+      return;
+    }
     var a = e.target.closest && e.target.closest('a[href^="#"]');
     if (!a) return;
     var id = a.getAttribute('href').slice(1);
@@ -791,7 +860,8 @@ JS = r"""
     document.body.classList.toggle('searching', terms.length > 0);
     var firstHit = -1;
     panes.forEach(function(p, i){
-      if (!p.querySelector('.paper')) return;
+      var list = p.querySelector('.papers-list');
+      if (!list) return;
       var hits = 0;
       p.querySelectorAll('.paper').forEach(function(card){
         var ok = terms.every(function(t){ return card.dataset.q.indexOf(t) !== -1; });
@@ -799,17 +869,27 @@ JS = r"""
         if (ok) hits++;
         card.querySelectorAll('.title, .meta, .note').forEach(function(el){ highlight(el, ok ? terms : []); });
       });
-      p.querySelector('.empty').hidden = hits > 0;
-      var n = p.querySelector('.count .n'), total = n.dataset.total;
-      n.textContent = terms.length ? hits + ' of ' + total + ' papers' : total + ' papers';
+      p.querySelectorAll('.week-group').forEach(function(g){
+        var vis = g.querySelectorAll('.paper:not([hidden])').length;
+        g.hidden = terms.length > 0 && vis === 0;
+      });
+      var empty = p.querySelector('.empty');
+      if (empty) empty.hidden = hits > 0;
+      var n = p.querySelector('.count .n');
+      if (n) {
+        var total = n.dataset.total;
+        n.textContent = terms.length ? hits + ' of ' + total + ' papers' : total + ' papers';
+      }
       var badge = tabs[i].querySelector('.hits');
-      badge.textContent = hits;
-      badge.classList.toggle('zero', hits === 0);
+      if (badge) {
+        badge.textContent = hits;
+        badge.classList.toggle('zero', hits === 0);
+      }
       if (hits && firstHit < 0) firstHit = i;
     });
     var cur = tabs.findIndex(function(t){ return t.getAttribute('aria-selected') === 'true'; });
-    var curBadge = tabs[cur].querySelector('.hits');
-    var curHits = panes[cur].querySelector('.paper') ? +curBadge.textContent : 0;
+    var curBadge = tabs[cur] && tabs[cur].querySelector('.hits');
+    var curHits = panes[cur] && panes[cur].querySelector('.papers-list') && curBadge ? +curBadge.textContent : 0;
     if (terms.length && !curHits && firstHit >= 0) select(firstHit, false, false);
   }
   var timer;
@@ -819,13 +899,202 @@ JS = r"""
     if (e.key === '/' && document.activeElement !== input && !e.metaKey && !e.ctrlKey) { e.preventDefault(); input.focus(); }
   });
 
+  // --- edition history switcher + cumulative "All saved weeks" archive view
+  var edScript = document.getElementById('editions-data');
+  var editions = edScript ? JSON.parse(edScript.textContent || '[]') : [];
+  var edSelect = document.getElementById('edition-select');
+  var btnLatest = document.getElementById('ed-mode-latest');
+  var btnAll = document.getElementById('ed-mode-all');
+  var btnOlder = document.getElementById('ed-older');
+  var btnNewer = document.getElementById('ed-newer');
+  var currentEdition = editions.length ? editions[0].slug : '';
+
+  function renderCardFromData(it, measured, editionChip){
+    var meta = [];
+    if (it.a) meta.push('<span class="authors">' + it.a + '</span>');
+    if (it.d) {
+      var approx = it.ap ? ' title="Posting date estimated, not confirmed">~' : '>';
+      meta.push('<span class="date"' + approx + esc(it.d) + '</span>');
+    }
+    if (it.ep) meta.push('<span class="venue">ePrint ' + esc(it.ep) + '</span>');
+    if (it.v) meta.push('<span class="venue">' + it.v + '</span>');
+    var chips = [];
+    if (editionChip) chips.push('<span class="chip ed-chip">' + esc(editionChip) + '</span>');
+    if (it.dl !== null && it.dl !== undefined) {
+      chips.push('<span class="chip metric' + (measured ? ' lead' : '') + '">' + fmtInt(it.dl) + ' downloads</span>');
+    }
+    if (it.vw !== null && it.vw !== undefined) {
+      chips.push('<span class="chip metric">' + fmtInt(it.vw) + ' views</span>');
+    }
+    if (it.uv) chips.push('<span class="chip warn" title="Title and DOI confirmed; authors not yet verified">authors unverified</span>');
+    (it.fl || []).forEach(function(f){ chips.push('<span class="chip warn">' + f + '</span>'); });
+    if (it.fx && it.fx.length) chips.push('<span class="chip fix">note corrected</span>');
+    if (it.cr && it.cr.length) chips.push('<span class="chip ok">corroborated</span>');
+    function ev(cls, label, lines){
+      return lines && lines.length ? '<p class="ev ' + cls + '"><span class="ev-label">' + label + '</span> ' + lines.join(' &middot; ') + '</p>' : '';
+    }
+    var q = it.q + (editionChip ? ' ' + editionChip.toLowerCase() : '');
+    return (
+      '<article class="paper" data-q="' + esc(q) + '">' +
+      '<div class="rank">' + it.n + '</div><div class="body">' +
+      '<a class="title" href="' + esc(it.u) + '">' + it.t + '</a>' +
+      (meta.length ? '<div class="meta">' + meta.join(' <span class="sep">&middot;</span> ') + '</div>' : '') +
+      (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
+      (it.nt ? '<p class="note">' + it.nt + '</p>' : '') +
+      ev('fix', 'Correction', it.fx) +
+      ev('corr', 'Corroborated by', it.cr) +
+      ev('rel', 'Related', it.rl) +
+      '</div></article>'
+    );
+  }
+
+  function updateHeroStats(windowText, papersCount, corroboratedCount, editionLabel){
+    var elWin = document.getElementById('stat-window');
+    var elPap = document.getElementById('stat-papers');
+    var elCor = document.getElementById('stat-corroborated');
+    var elKicker = document.getElementById('hero-kicker');
+    if (elWin) elWin.textContent = windowText;
+    if (elPap) elPap.textContent = fmtInt(papersCount);
+    if (elCor) elCor.innerHTML = fmtInt(corroboratedCount) + '<span class="of"> of ' + fmtInt(papersCount) + '</span>';
+    if (elKicker && editionLabel) elKicker.textContent = 'Beyond-arXiv Digest \u00b7 ' + editionLabel;
+    if (input) input.placeholder = 'Search all ' + fmtInt(papersCount) + ' papers \u2014 title, author, venue, note';
+  }
+
+  function setEdition(slug, pushUrl){
+    if (!editions.length) return;
+    var isAll = slug === 'all';
+    var edIndex = isAll ? -1 : editions.findIndex(function(e){ return e.slug === slug; });
+    if (!isAll && edIndex < 0) { slug = editions[0].slug; edIndex = 0; }
+    currentEdition = slug;
+    originals.clear();
+
+    if (edSelect) edSelect.value = slug;
+    if (btnLatest) btnLatest.setAttribute('aria-pressed', (!isAll && edIndex === 0) ? 'true' : 'false');
+    if (btnAll) btnAll.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+    if (btnOlder) btnOlder.disabled = isAll || edIndex >= editions.length - 1;
+    if (btnNewer) btnNewer.disabled = isAll || edIndex <= 0;
+
+    if (isAll) {
+      var grandTotal = editions.reduce(function(s, e){ return s + e.total; }, 0);
+      var grandCorr = editions.reduce(function(s, e){ return s + e.corroborated; }, 0);
+      var span = editions.length > 1
+        ? editions[editions.length - 1].compiled + ' \u2013 ' + editions[0].compiled
+        : editions[0].daterange;
+      updateHeroStats(span, grandTotal, grandCorr, 'All ' + editions.length + ' saved editions');
+    } else {
+      var ed = editions[edIndex];
+      updateHeroStats(ed.daterange, ed.total, ed.corroborated, ed.compiled);
+    }
+
+    panes.forEach(function(p){
+      var tid = p.dataset.tab;
+      if (!tid) return;
+      var list = p.querySelector('.papers-list');
+      var badge = p.querySelector('.method-head .badge');
+      var mbody = p.querySelector('.method-body');
+      var countEl = p.querySelector('.count');
+      var notesSlot = p.querySelector('.notes-slot');
+      if (!list) return;
+
+      if (isAll) {
+        if (badge) { badge.className = 'badge mixed'; badge.textContent = 'All saved weeks'; }
+        var totalTab = 0;
+        var groupsHtml = [];
+        editions.forEach(function(ed){
+          var td = ed.tabs[tid];
+          if (!td || !td.items || !td.items.length) return;
+          totalTab += td.items.length;
+          var measured = td.ranking === 'measured';
+          var cards = td.items.map(function(it){
+            return renderCardFromData(it, measured, ed.compiled);
+          }).join('\n');
+          groupsHtml.push(
+            '<div class="week-group">' +
+            '<div class="week-head">' +
+            '<span class="week-title">' + esc(ed.daterange) + '</span>' +
+            '<span class="week-meta">' + td.items.length + ' papers &middot; ' +
+            '<button type="button" class="week-jump" data-ed="' + esc(ed.slug) + '">Open this edition &rarr;</button>' +
+            '</span></div>' + cards + '</div>'
+          );
+        });
+        if (mbody) {
+          mbody.innerHTML = '<p>Showing all <strong>' + fmtInt(totalTab) + '</strong> saved papers across <strong>' +
+            editions.length + '</strong> editions (newest week first). Pick any single week above to read that edition&rsquo;s full method and scout notes.</p>';
+        }
+        list.innerHTML = groupsHtml.join('\n');
+        if (countEl) {
+          countEl.classList.remove('short');
+          countEl.innerHTML = '<span class="n" data-total="' + totalTab + '">' + totalTab + ' papers</span> &middot; across ' + editions.length + ' editions';
+        }
+        if (notesSlot) notesSlot.innerHTML = '';
+      } else {
+        var ed = editions[edIndex];
+        var td = ed.tabs[tid];
+        if (!td) return;
+        var measured = td.ranking === 'measured';
+        if (badge) {
+          badge.className = 'badge ' + td.ranking;
+          badge.textContent = RANKING_LABEL[td.ranking] || td.ranking;
+        }
+        if (mbody) {
+          mbody.innerHTML =
+            '<p><strong>Stats:</strong> ' + td.stats + '</p>' +
+            '<p><strong>Method:</strong> ' + td.method + '</p>' +
+            (td.checked ? '<p class="checked"><strong>Corroboration pass:</strong> ' + td.checked + '</p>' : '');
+        }
+        list.innerHTML = td.items.map(function(it){ return renderCardFromData(it, measured, ''); }).join('\n');
+        if (countEl) {
+          var shortN = td.items.length < 20;
+          countEl.classList.toggle('short', shortN);
+          countEl.innerHTML = '<span class="n" data-total="' + td.items.length + '">' + td.items.length + ' papers</span>' +
+            (shortN ? ' &middot; ' + (20 - td.items.length) + ' short of 20' : '');
+        }
+        if (notesSlot) {
+          notesSlot.innerHTML = td.notes
+            ? '<details class="notes"><summary>Scout notes &mdash; stats hunt, caveats, near-misses</summary><div class="notes-body">' + td.notes + '</div></details>'
+            : '';
+        }
+      }
+    });
+
+    if (pushUrl) {
+      try {
+        var params = new URLSearchParams(location.search);
+        if (slug === editions[0].slug) params.delete('edition');
+        else params.set('edition', slug);
+        var qs = params.toString();
+        history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+      } catch (e) {}
+    }
+    run();
+  }
+
+  if (editions.length && edSelect) {
+    edSelect.addEventListener('change', function(){ setEdition(edSelect.value, true); });
+    if (btnLatest) btnLatest.addEventListener('click', function(){ setEdition(editions[0].slug, true); });
+    if (btnAll) btnAll.addEventListener('click', function(){ setEdition('all', true); });
+    if (btnOlder) btnOlder.addEventListener('click', function(){
+      var idx = editions.findIndex(function(e){ return e.slug === currentEdition; });
+      if (idx >= 0 && idx < editions.length - 1) setEdition(editions[idx + 1].slug, true);
+    });
+    if (btnNewer) btnNewer.addEventListener('click', function(){
+      var idx = editions.findIndex(function(e){ return e.slug === currentEdition; });
+      if (idx > 0) setEdition(editions[idx - 1].slug, true);
+    });
+    try {
+      var initEd = new URLSearchParams(location.search).get('edition');
+      if (initEd && initEd !== editions[0].slug) setEdition(initEd, false);
+    } catch (e) {}
+  }
+
   select(Math.max(fromHash(), 0), false, false);
 })();
 """
 
 
-def build(args):
-    src = pathlib.Path(args.src)
+def load_edition_tabs(src_dir):
+    """Parse the six tab reports + beyond.md from a single edition directory."""
+    src = pathlib.Path(src_dir)
     tabs_out, problems, data = [], [], []
     for tab in TABS:
         t = dict(tab)
@@ -870,6 +1139,9 @@ def build(args):
                 problems.append(f"beyond.md line {lineno}: expected `- [Title](URL) \u2014 ...`")
         for t in tabs_out:
             t["beyond"] = by_tab.get(t["id"], [])
+    else:
+        for t in tabs_out:
+            t["beyond"] = []
 
     seen = {}
     for t in tabs_out:
@@ -878,6 +1150,106 @@ def build(args):
                 problems.append(f"{t['file']}: duplicate URL also in {seen[it['url']]}: {it['url']}")
             seen.setdefault(it["url"], t["file"])
     return tabs_out, problems, data
+
+
+def build(args):
+    return load_edition_tabs(args.src)
+
+
+def serialize_edition(slug, daterange, compiled, tabs, snapshot_href=""):
+    """Build a compact JSON-serializable payload for one edition so JS can switch weeks or merge all weeks."""
+    tabs_payload = {}
+    total = 0
+    corroborated = 0
+    corrected = 0
+    for t in tabs:
+        items_out = []
+        for it in t["items"]:
+            corr = it.get("corroboration") or []
+            rel = it.get("related") or []
+            fix = it.get("correction") or []
+            flags = it.get("flags") or []
+            if corr:
+                corroborated += 1
+            if fix:
+                corrected += 1
+            search = " ".join([it["title"], it["authors"], it["venue"], it["eprint"], it["note"], *corr, *rel])
+            items_out.append({
+                "n": it["num"],
+                "t": inline(it["title"]),
+                "u": it["url"],
+                "a": inline(it["authors"]) if it["authors"] else "",
+                "d": it["date"],
+                "ap": bool(it["approx"]),
+                "ep": it["eprint"],
+                "v": inline(it["venue"]) if it["venue"] else "",
+                "dl": it["downloads"],
+                "vw": it["views"],
+                "uv": bool(it["unverified"]),
+                "nt": inline(it["note"]) if it["note"] else "",
+                "cr": [inline(c) for c in corr],
+                "rl": [inline(c) for c in rel],
+                "fx": [inline(c) for c in fix],
+                "fl": [inline(f) for f in flags],
+                "q": strip_md(search).lower(),
+            })
+        total += len(items_out)
+        tabs_payload[t["id"]] = {
+            "ranking": t["ranking"],
+            "stats": inline(t["stats"]),
+            "method": inline(t["method"]),
+            "checked": inline(t["checked"]) if t.get("checked") else "",
+            "notes": t["notes_html"],
+            "beyond": [
+                {"t": inline(e["title"]), "u": e["url"], "r": inline(e["rest"])}
+                for e in t.get("beyond", [])
+            ],
+            "items": items_out,
+        }
+    return {
+        "slug": slug,
+        "daterange": daterange,
+        "compiled": compiled,
+        "snapshot": snapshot_href,
+        "total": total,
+        "corroborated": corroborated,
+        "corrected": corrected,
+        "tabs": tabs_payload,
+    }
+
+
+def load_all_editions(current_slug, current_daterange, current_compiled, current_tabs):
+    """Return list of serialized editions (newest first), always including the current edition plus editions/*/."""
+    editions_by_slug = {}
+    root = HERE / "editions"
+    if root.exists():
+        for d in sorted((p for p in root.iterdir() if p.is_dir() and (p / "edition.json").exists()), reverse=True):
+            try:
+                meta = json.loads((d / "edition.json").read_text(encoding="utf-8"))
+                ed_tabs, _, _ = load_edition_tabs(d)
+                pages = sorted(d.glob("*.html"))
+                snap = f"editions/{d.name}/{pages[0].name}" if pages else ""
+                editions_by_slug[d.name] = serialize_edition(
+                    d.name,
+                    meta.get("daterange", d.name),
+                    meta.get("compiled", d.name),
+                    ed_tabs,
+                    snapshot_href=snap,
+                )
+            except Exception as e:
+                print(f"warning: could not load archived edition {d.name}: {e}", file=sys.stderr)
+
+    # Always ensure the freshly built edition is up-to-date and first in order.
+    slug = current_slug or "latest"
+    snap_path = root / slug / "beyond-arxiv-top-papers.html"
+    snap_href = f"editions/{slug}/beyond-arxiv-top-papers.html" if (current_slug and (snap_path.exists() or current_slug)) else ""
+    editions_by_slug[slug] = serialize_edition(
+        slug, current_daterange, current_compiled, current_tabs, snapshot_href=snap_href
+    )
+
+    # Sort newest slug first (ISO dates sort chronologically descending).
+    ordered = [editions_by_slug[k] for k in sorted(editions_by_slug.keys(), reverse=True)]
+    return ordered
 
 
 def load_sources(path, tabs):
@@ -968,8 +1340,8 @@ def check_links(tabs, sources, workers=8, timeout=15):
     return len(broken)
 
 
-def archive(args, tabs, out_path, slug):
-    """Snapshot this edition (reports, sources, page) under editions/<slug>/ and refresh the index."""
+def archive(args, tabs, snapshot_html, out_name, slug):
+    """Snapshot this edition (reports, sources, standalone page) under editions/<slug>/ and refresh the index."""
     import shutil
     root = HERE / "editions"
     dest = root / slug
@@ -981,18 +1353,29 @@ def archive(args, tabs, out_path, slug):
     for extra in (HERE / "sources.json", src / "beyond.md"):
         if extra.exists():
             shutil.copy2(extra, dest / extra.name)
-    shutil.copy2(out_path, dest / out_path.name)
+    (dest / out_name).write_text(snapshot_html, encoding="utf-8")
     (dest / "edition.json").write_text(json.dumps({
         "daterange": args.daterange, "compiled": args.compiled,
         "papers": {t["id"]: len(t["items"]) for t in tabs}}, indent=1) + "\n", encoding="utf-8")
     lines = ["# Past editions", "", "<!-- Generated by build_html.py --archive -->", "",
              "| Edition | Window | Papers | Page |", "|---|---|---|---|"]
+    manifest = []
     for d in sorted((p for p in root.iterdir() if (p / "edition.json").exists()), reverse=True):
         meta = json.loads((d / "edition.json").read_text(encoding="utf-8"))
         pages = sorted(d.glob("*.html"))
         page = f"[{pages[0].name}]({d.name}/{pages[0].name})" if pages else ""
-        lines.append(f"| {d.name} | {meta['daterange']} | {sum(meta['papers'].values())} | {page} |")
+        total_p = sum(meta["papers"].values())
+        lines.append(f"| {d.name} | {meta['daterange']} | {total_p} | {page} |")
+        manifest.append({
+            "slug": d.name,
+            "daterange": meta["daterange"],
+            "compiled": meta.get("compiled", d.name),
+            "total": total_p,
+            "papers": meta["papers"],
+            "page": f"{d.name}/{pages[0].name}" if pages else "",
+        })
     (root / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (root / "index.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
     print(f"archived edition to editions/{slug}/")
 
 
@@ -1007,7 +1390,33 @@ def render_legend(tabs):
     return "".join(out)
 
 
-def render_page(tabs, sources, daterange, compiled):
+def render_editions_bar(editions):
+    if not editions:
+        return ""
+    grand_total = sum(e["total"] for e in editions)
+    opts = [
+        f'<option value="{esc(e["slug"])}">{esc(e["daterange"])} ({e["total"]} papers)</option>'
+        for e in editions
+    ]
+    opts.insert(1, f'<option value="all">All saved weeks ({len(editions)} editions &middot; {grand_total:,} papers)</option>')
+    older_disabled = " disabled" if len(editions) <= 1 else ""
+    return (
+        '<div class="wrap editions-bar" role="region" aria-label="Edition history">'
+        '<span class="ed-label">Edition</span>'
+        '<div class="ed-modes" role="group" aria-label="View mode">'
+        '<button type="button" class="ed-mode" id="ed-mode-latest" aria-pressed="true">Latest week</button>'
+        f'<button type="button" class="ed-mode" id="ed-mode-all" aria-pressed="false">All saved weeks ({len(editions)})</button>'
+        '</div>'
+        f'<select id="edition-select" aria-label="Choose edition">{"".join(opts)}</select>'
+        '<div class="ed-nav">'
+        f'<button type="button" class="ed-step" id="ed-older"{older_disabled}>&larr; Older</button>'
+        '<button type="button" class="ed-step" id="ed-newer" disabled>Newer &rarr;</button>'
+        '</div>'
+        '</div>'
+    )
+
+
+def render_page(tabs, sources, daterange, compiled, editions=None):
     total = sum(len(t["items"]) for t in tabs)
     corroborated = sum(1 for t in tabs for it in t["items"] if it.get("corroboration"))
     corrected = sum(1 for t in tabs for it in t["items"] if it.get("correction"))
@@ -1024,7 +1433,19 @@ def render_page(tabs, sources, daterange, compiled):
         buttons += ('\n<button class="tab about" id="tab-methods" data-id="methods" role="tab" aria-controls="pane-methods" '
                     'aria-selected="false" tabindex="-1">Methods<span class="hits">0</span>'
                     '<span class="src">&amp; sources</span></button>')
-        panes += "\n" + render_methods(tabs, sources, True)
+        panes += "\n" + render_methods(tabs, sources, True, editions=editions)
+    if editions:
+        ed_total_papers = sum(e["total"] for e in editions)
+        fourth_stat = (
+            f'<div><dt>Saved editions</dt><dd>{len(editions)}'
+            f'<span class="of"> ({ed_total_papers:,} papers)</span></dd></div>'
+        )
+        ed_json = json.dumps(editions, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        ed_script = f'<script id="editions-data" type="application/json">{ed_json}</script>\n'
+    else:
+        fourth_stat = f'<div><dt>Notes corrected</dt><dd>{corrected}</dd></div>'
+        ed_script = ""
+    editions_bar = render_editions_bar(editions)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1036,16 +1457,16 @@ def render_page(tabs, sources, daterange, compiled):
 </head>
 <body>
 <header class="wrap hero">
-  <p class="kicker">Beyond-arXiv Digest &middot; {esc(compiled)}</p>
+  <p class="kicker" id="hero-kicker">Beyond-arXiv Digest &middot; {esc(compiled)}</p>
   <h1>Beyond arXiv</h1>
-  <p class="dek">The month&rsquo;s top papers from six preprint servers outside arXiv &mdash; psychology, sociology,
-  economics, philosophy, cryptography and chemistry &mdash; then checked against outside evidence, with corrections where the
-  scouts got it wrong.</p>
+  <p class="dek">Weekly top papers from six preprint servers outside arXiv &mdash; psychology, sociology,
+  economics, philosophy, cryptography and chemistry &mdash; archived every week so you can browse past editions
+  or search across all saved papers over time.</p>
   <dl class="stats">
-    <div><dt>Window</dt><dd>{esc(daterange)}</dd></div>
-    <div><dt>Papers</dt><dd>{total}</dd></div>
-    <div><dt>Corroborated</dt><dd>{corroborated}<span class="of"> of {total}</span></dd></div>
-    <div><dt>Notes corrected</dt><dd>{corrected}</dd></div>
+    <div><dt>Window</dt><dd id="stat-window">{esc(daterange)}</dd></div>
+    <div><dt>Papers</dt><dd id="stat-papers">{total}</dd></div>
+    <div><dt>Corroborated</dt><dd id="stat-corroborated">{corroborated}<span class="of"> of {total}</span></dd></div>
+    {fourth_stat}
   </dl>
   <div class="legend" aria-label="How each tab was ranked">{legend}</div>
   <p class="honesty">Where a real download ranking exists, the list uses it; where none does, the tab says exactly how its
@@ -1055,6 +1476,7 @@ def render_page(tabs, sources, daterange, compiled):
 <nav class="tabs"><div class="wrap" role="tablist" aria-label="Preprint servers">
 {buttons}
 </div></nav>
+{editions_bar}
 <div class="wrap toolbar">
   <input id="q" type="search" placeholder="Search all {total} papers &mdash; title, author, venue, note" aria-label="Search papers" autocomplete="off">
   <span class="hint">press <kbd>/</kbd></span>
@@ -1063,11 +1485,11 @@ def render_page(tabs, sources, daterange, compiled):
 {panes}
 </main>
 <footer class="wrap">
-  Compiled {esc(compiled)}. Rankings mix measured downloads with editorial curation where no public metrics
-  exist &mdash; each tab documents its method, ends with ways to check its picks, and keeps the scout&rsquo;s full notes.
+  Compiled {esc(compiled)}. Updated weekly with every past edition preserved. Rankings mix measured downloads with
+  editorial curation where no public metrics exist &mdash; each tab documents its method and keeps the full scan notes.
   Preprint servers are unrefereed; treat claims accordingly.
 </footer>
-<script>{JS}</script>
+{ed_script}<script>{JS}</script>
 </body>
 </html>
 """
@@ -1098,7 +1520,8 @@ def main():
     for p in problems:
         print(f"warning: {p}", file=sys.stderr)
     for t in tabs:
-        n = lambda k: sum(1 for it in t["items"] if it.get(k))
+        def n(k):
+            return sum(1 for it in t["items"] if it.get(k))
         extra = ", ".join(f"{n(k)} {label}" for k, label in
                           (("corroboration", "corroborated"), ("related", "related"),
                            ("correction", "corrected"), ("flags", "flagged")) if n(k))
@@ -1110,10 +1533,15 @@ def main():
     if args.check:
         return 1 if (problems and args.strict) else 0
 
-    page = render_page(tabs, sources, args.daterange, args.compiled)
     out = pathlib.Path(args.out)
+    if args.archive:
+        snapshot_html = render_page(tabs, sources, args.daterange, args.compiled, editions=None)
+        archive(args, tabs, snapshot_html, out.name, args.archive)
+
+    editions = load_all_editions(args.archive, args.daterange, args.compiled, tabs)
+    page = render_page(tabs, sources, args.daterange, args.compiled, editions=editions)
     out.write_text(page, encoding="utf-8")
-    print(f"wrote {out.name} ({len(page) // 1024} KB, {sum(len(t['items']) for t in tabs)} papers)")
+    print(f"wrote {out.name} ({len(page) // 1024} KB, {sum(len(t['items']) for t in tabs)} papers, {len(editions)} saved editions)")
     if sources["tabs"]:
         md_path = sources_path.parent / "SOURCES.md"
         md_path.write_text(render_sources_md(tabs, sources, args.daterange), encoding="utf-8")
@@ -1123,8 +1551,6 @@ def main():
             {"daterange": args.daterange, "compiled": args.compiled, "tabs": data},
             ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"wrote {pathlib.Path(args.json).name}")
-    if args.archive:
-        archive(args, tabs, out, args.archive)
     return 1 if (problems and args.strict) else 0
 
 

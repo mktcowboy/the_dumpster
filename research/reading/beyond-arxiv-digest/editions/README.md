@@ -4,4 +4,5 @@
 
 | Edition | Window | Papers | Page |
 |---|---|---|---|
+| 2026-12-16 | December 9 – December 16, 2026 | 120 | [beyond-arxiv-top-papers.html](2026-12-16/beyond-arxiv-top-papers.html) |
 | 2026-10-18 | September 18 – October 18, 2026 | 105 | [beyond-arxiv-top-papers.html](2026-10-18/beyond-arxiv-top-papers.html) |

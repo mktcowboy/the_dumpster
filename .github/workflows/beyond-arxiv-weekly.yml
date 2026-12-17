@@ -1,0 +1,173 @@
+name: Refresh Beyond-arXiv weekly digest
+
+on:
+  schedule:
+    # 9:00 AM America/Chicago every Saturday, including daylight-saving changes.
+    - cron: '0 14 * * 6'
+    - cron: '0 15 * * 6'
+  workflow_dispatch:
+    inputs:
+      end_date:
+        description: Window end date YYYY-MM-DD (blank = today UTC)
+        required: false
+        default: ''
+        type: string
+      days:
+        description: Trailing days to cover
+        required: false
+        default: '7'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: beyond-arxiv-weekly
+  cancel-in-progress: false
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Select the Central-time schedule
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import os
+          from zoneinfo import ZoneInfo
+
+          central = datetime.datetime.now(ZoneInfo('America/Chicago'))
+          scheduled = central.replace(hour=9, minute=0, second=0, microsecond=0)
+          utc_hour = scheduled.astimezone(datetime.timezone.utc).hour
+          expected = f'0 {utc_hour} * * 6'
+          # Compare the triggering schedule, not the current hour: queued jobs
+          # must still run when GitHub starts them later than their nominal time.
+          run = os.environ['EVENT_NAME'] == 'workflow_dispatch' or os.environ['EVENT_SCHEDULE'] == expected
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'should_run={str(run).lower()}\n')
+          PY
+
+  refresh:
+    needs: schedule
+    if: needs.schedule.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pages: write
+    env:
+      PYTHONUTF8: '1'
+      GH_TOKEN: ${{ github.token }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 10
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install repository privacy hooks
+        run: sh scripts/setup_privacy.sh
+
+      - name: Fetch weekly preprints and rebuild digest archive
+        env:
+          END_DATE: ${{ inputs.end_date || '' }}
+          DAYS: ${{ inputs.days || '7' }}
+        run: |
+          if [ -n "$END_DATE" ]; then
+            python3 research/reading/beyond-arxiv-digest/fetch_weekly.py --end-date "$END_DATE" --days "$DAYS"
+          else
+            python3 research/reading/beyond-arxiv-digest/fetch_weekly.py --days "$DAYS"
+          fi
+
+      - name: Validate digest and privacy
+        id: validate
+        run: |
+          python3 research/reading/beyond-arxiv-digest/build_html.py --check
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          root = Path('research/reading/beyond-arxiv-digest')
+          manifest = json.loads((root / 'editions/index.json').read_text(encoding='utf-8'))
+          if not manifest:
+              raise SystemExit('No archived editions found in editions/index.json')
+          latest = manifest[0]
+          total = int(latest.get('total', 0))
+          if total < 60:
+              raise SystemExit(f'Refusing to publish suspiciously small weekly edition: {total} papers')
+          html_text = (root / 'beyond-arxiv-top-papers.html').read_text(encoding='utf-8')
+          if 'id="editions-data"' not in html_text:
+              raise SystemExit('beyond-arxiv-top-papers.html is missing embedded editions archive data')
+          grand_total = sum(int(e.get('total', 0)) for e in manifest)
+          print(f"Validated edition {latest['slug']} ({latest['daterange']}): {total} papers; {len(manifest)} saved editions ({grand_total} total)")
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+              out.write(f"slug={latest['slug']}\n")
+              out.write(f"daterange={latest['daterange']}\n")
+              out.write(f"total={total}\n")
+              out.write(f"editions={len(manifest)}\n")
+              out.write(f"grand_total={grand_total}\n")
+          PY
+          python3 scripts/check_privacy.py
+
+      - name: Commit and push weekly edition
+        id: push
+        run: |
+          git config user.name "data-refresh-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -- research/reading/beyond-arxiv-digest
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "No Beyond-arXiv digest changes to commit."
+          else
+            git commit -m "Refresh Beyond-arXiv weekly digest (${{ steps.validate.outputs.slug }})"
+            git pull --rebase origin "$DEFAULT_BRANCH"
+            python3 scripts/check_privacy.py
+            git push origin "HEAD:$DEFAULT_BRANCH"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Request the existing full-site Pages build
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          PUSHED_SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          # GITHUB_TOKEN commits do not trigger Pages automatically.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in $(seq 1 60); do
+            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
+            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
+            if [ "$state" = "built" ]; then
+              exit 0
+            fi
+            if [ "$state" = "errored" ]; then
+              echo "::error::Pages could not build the refreshed commit."
+              exit 1
+            fi
+            sleep 10
+          done
+          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
+          exit 1
+
+      - name: Write workflow summary
+        if: always() && steps.validate.outputs.slug != ''
+        run: |
+          {
+            echo "## Beyond-arXiv Digest weekly refresh"
+            echo ""
+            echo "- **Edition:** ${{ steps.validate.outputs.slug }} (${{ steps.validate.outputs.daterange }})"
+            echo "- **Papers this week:** ${{ steps.validate.outputs.total }}"
+            echo "- **Saved editions:** ${{ steps.validate.outputs.editions }} (${{ steps.validate.outputs.grand_total }} papers total)"
+            echo "- **Pushed:** ${{ steps.push.outputs.pushed }}"
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,12 @@
+{
+ "daterange": "December 9 \u2013 December 16, 2026",
+ "compiled": "Dec 16, 2026",
+ "papers": {
+  "psychology": 20,
+  "sociology": 20,
+  "economics": 20,
+  "philosophy": 20,
+  "cryptography": 20,
+  "chemistry": 20
+ }
+}
