@@ -190,9 +190,14 @@ section.view.on { display: block; animation: fade .35s ease; }
 
 /* ---------- ledger tables ---------- */
 .ledger { overflow-x: auto; background: var(--paper-2); border: 1px solid var(--rule-2); box-shadow: var(--shadow); }
-table { border-collapse: collapse; width: 100%; font-size: 15.5px; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 15.5px; }
 th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--rule); vertical-align: top; }
-th { font-weight: 500; font-variant: small-caps; letter-spacing: .07em; color: var(--ink-2); font-size: 14.5px; border-bottom: 3px double var(--rule-2); white-space: nowrap; background: var(--paper-2); position: sticky; top: 0; }
+th { font-weight: 500; font-variant: small-caps; letter-spacing: .07em; color: var(--ink-2); font-size: 14.5px; border-bottom: 3px double var(--rule-2); white-space: nowrap; background: var(--paper-2); position: sticky; top: 0; z-index: 2; }
+/* Header rows stay in view. A table that fits sticks to the page under the tabs; one too
+   wide for the screen scrolls both ways in its own box, with the header at the box's top. */
+.ledger.fits { overflow: visible; }
+.ledger.fits th { top: var(--nav-h, 0px); }
+.ledger.wide { overflow: auto; max-height: calc(100vh - var(--nav-h, 0px) - 24px); }
 tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--paper-3) 45%, transparent); }
 tbody tr:hover td { background: color-mix(in srgb, var(--wine-soft) 60%, transparent); }
 td.num, th.num { text-align: right; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
@@ -253,7 +258,7 @@ details.tbl .ledger { max-height: 320px; overflow: auto; margin-top: 8px; box-sh
 .ti .org { font-size: 14px; color: var(--muted); }
 
 /* ---------- estates ---------- */
-.yrchips { display: flex; flex-wrap: wrap; gap: 4px; }
+.yrchips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 300px; }
 .yrchips a { font-size: 13px; padding: 0 6px; border: 1px solid var(--rule); color: var(--ink-2); font-variant-numeric: lining-nums tabular-nums; border-radius: 2px; }
 .yrchips a:hover { border-color: var(--wine); color: var(--wine); text-decoration: none; }
 .yrchips a.one { background: var(--wine); border-color: var(--wine); color: var(--paper-2); }
@@ -292,7 +297,7 @@ footer .colo { font-variant: small-caps; letter-spacing: .1em; color: var(--ink-
   .wrap { padding: 0 16px; }
   .engr { height: 140px; }
 }
-@media print { nav.tabs, .controls, .more, .themeBtn { display: none; } section.view { display: block; } body::before { display: none; } }
+@media print { nav.tabs, .controls, .more, .themeBtn { display: none; } section.view { display: block; } .ledger.wide { max-height: none; overflow: visible; } th { position: static; } body::before { display: none; } }
 </style>
 </head>
 <body>
@@ -1134,6 +1139,19 @@ renderLatest(); setupAll(); drawAll(); renderWoty(); countryTable(); renderSourc
 colorPage({ c: "Red", id: "reds", pre: "rd", word: "red", v: "--w-red", p0: 10 });
 colorPage({ c: "White", id: "whites", pre: "wh", word: "white", v: "--c2", p0: 15 });
 route();
+
+/* ---------- sticky table headers ---------- */
+const ledgers = [...document.querySelectorAll(".ledger")].filter(l => !l.closest("details"));
+function fitLedgers() {
+  document.documentElement.style.setProperty("--nav-h", $("nav.tabs").offsetHeight + "px");
+  ledgers.filter(l => l.clientWidth).map(l => [l, l.querySelector("table").offsetWidth <= l.clientWidth]).forEach(([l, fits]) => {
+    l.classList.toggle("fits", fits); l.classList.toggle("wide", !fits);
+  });
+}
+const ledgerObs = new ResizeObserver(fitLedgers);
+[$("nav.tabs"), ...ledgers, ...ledgers.map(l => l.querySelector("table"))].forEach(el => ledgerObs.observe(el));
+addEventListener("hashchange", fitLedgers);
+fitLedgers();
 </script>
 </body>
 </html>
