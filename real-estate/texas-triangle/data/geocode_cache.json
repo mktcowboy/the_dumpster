@@ -8,13 +8,17 @@
 "000 Charcoal Rd, Waelder, Texas 78959": null,
 "000 County Road 304, Lexington, Texas 78947": null,
 "000 Lot43 Majestic Creek Dr, Blanco, Texas 78606": null,
+"000 Scales Ranch Rd, Huntsville, Texas 77320": null,
+"000 Tbd County Road 273, Snook, Texas 77878": null,
 "000 Tbd Fm 972, Bartlett, Texas 78673": null,
 "000 Tbd Highway 183, Briggs, Texas 76527": null,
+"000 Tbd Martinez Rd, Yoakum, Texas 77995": null,
 "000 Tract 19, Sidney, Texas 76474": null,
 "000-C Juan Antonio Rd, Victoria, Texas 77904": null,
 "0000 County Road 447, Waelder, Texas 78959": null,
 "0000-C Hare Cook, Crosby, TX 77532": null,
 "0000-C Hare Cook, Crosby, Texas": null,
+"000000 E FM 831, Buffalo, Texas 75833": null,
 "000000 Farm to Market, Corrigan, Texas 77351": [
 31.0099951,
 -94.8292701
@@ -34,6 +38,9 @@
 32.950221,
 -96.4427528
 ],
+"00011 County Road 171, Nixon, Texas 78140": null,
+"00011A County Road 171, Nixon, Texas 78140": null,
+"00011B County Road 171, Nixon, Texas 78140": null,
 "0002 Clearwater, Comfort, Texas 78013": null,
 "0002 County Road 584, Anna, Texas 95409": null,
 "0003 Clearwater, Comfort, Texas 78013": null,
@@ -43,8 +50,10 @@
 "0007 Purvis Blvd, Corrigan, Texas 77351": null,
 "0008 Clearwater, Comfort, Texas 78013": null,
 "0009 Clearwater, Comfort, Texas 78013": null,
+"000TBD Metz Rd, Weesatche, Texas 77993": null,
 "001 County Road 266, Gillett, Texas 78116": null,
 "001 County Road 354, Charlotte, Texas 78011": null,
+"001 Mountain Crk, Pipe Creek, Texas 78063": null,
 "001 Steele Rd, Highlands, TX 77562": [
 29.8019228,
 -95.0434989
@@ -55,6 +64,8 @@
 "0019 Clearwater, Comfort, Texas 78013": null,
 "002 County Road 346, Milano, Texas 76556": null,
 "002 County Road 354, Charlotte, Texas 78011": null,
+"002 Mountain Crk, Pipe Creek, Texas 78063": null,
+"002 Timber Rd, Livingston, Texas 77351": null,
 "0020 Clearwater, Comfort, Texas 78013": null,
 "01 Boontown Rd, Trinity, Texas 75845": [
 31.0800662,
@@ -154,6 +165,7 @@
 "10.24 Acres Townley Ranch Rd, Dodge, Texas 77334": null,
 "10.33 Midway Rd, Inez, Texas 77968": null,
 "10.69 Acres Olive St, Jourdanton, Texas 78026": null,
+"10.99 Acres N State Highway 16, Helotes, Texas 78023": null,
 "100 Acres N Cranes Mill Rd, Canyon Lake, Texas 78133": null,
 "100 Pr 617 Rds, Kosse, Texas 76652": null,
 "100 S County Road 236, Stockdale, Texas 78160": null,
@@ -236,6 +248,7 @@
 "1070 County Road 162, Evant, Texas": null,
 "10700 E Osr Rd, Bryan, Texas 77808": null,
 "1075 S Seventh St, Poteet, Texas 78065": null,
+"108 Acres Morgan Cemetery Rd, Cleveland, Texas 77328": null,
 "108 Lost Canyon Crk, Bertram, Texas 78605": null,
 "1080 S Eagle St, Fredericksburg, Texas 78624": [
 30.252563,
@@ -253,6 +266,7 @@
 "10947 Kosub Ln Lot 0, San Antonio, Texas": null,
 "10947 Kosub Ln, San Antonio, Texas 78223": null,
 "10960 FM 1602 Hwy, Jonesboro, Texas 76538": null,
+"10AC County Road 261, Buffalo, Texas 75831": null,
 "10AC Sralla, Crosby, TX 77532": [
 29.8825471,
 -95.0358368
@@ -300,7 +314,13 @@
 -97.6028365
 ],
 "114 Acres County Road 199, Karnes City, Texas 78118": null,
+"114 Acres Sattler Rd, Spring Branch, Texas 78070": null,
 "11402 FM 2004, Santa Fe, Texas 77510": null,
+"1142 County Road 106, Castell, Texas 76831": null,
+"1142 County Road 106, Llano, Texas 78643": [
+30.6808011,
+-98.8858078
+],
 "1145 Longview Ln, San Saba, Texas 76877": null,
 "11474 Cooksey Rd, Adkins, Texas 78101": null,
 "115 Ac Fm 902, Gunter, Texas 76258": null,
@@ -340,6 +360,7 @@
 30.3392291,
 -96.5156218
 ],
+"12068 Dunns Fort Rd, Wheelock, Texas 77882": null,
 "12080 S US Highway 79, Palestine, Texas 75801": null,
 "12145 Fischer Rd Lot 495, Von Ormy, TX 78073": null,
 "12145 Fischer Rd Lot 495, Von Ormy, Texas": null,
@@ -433,6 +454,10 @@
 -96.4699799
 ],
 "1358 County Road 233, Florence, Texas 78633": null,
+"13600 2410, Harker Heights, Texas 76548": [
+31.0677882,
+-97.6673756
+],
 "13699 281 Hwy": [
 42.6777835,
 -74.9936162
@@ -445,6 +470,7 @@
 29.8858717,
 -95.022896
 ],
+"13861 FM 1344, Falls City, Texas 78113": null,
 "13929 Jackson Rd, Krum, Texas 76249": null,
 "14 FM 350, Livingston, Texas 77352": [
 30.7201174,
@@ -453,6 +479,10 @@
 "14 Tbd Will Clayton Pkwy, Humble, TX 77396": null,
 "14 Tbd Will Clayton Pkwy, Humble, Texas": null,
 "14 Windmill Ranchettes County Road 329, Jourdanton, Texas 78026": null,
+"14040 Nw, Frost, Texas 76641": [
+32.0786303,
+-96.8011142
+],
 "14096 Greenwood Rd Lot 14, Atascosa, TX 78002": null,
 "14096 Greenwood Rd Lot 14, Atascosa, Texas": null,
 "14119 Wheeler Rd Lot Se, Atascosa, TX 78002": null,
@@ -476,6 +506,7 @@
 30.0907638,
 -98.5211603
 ],
+"1449 Blue Creek Rd, La Vernia, Texas 78121": null,
 "14575 County Road 227, Caldwell, TX 77836": null,
 "14575 County Road 227, Caldwell, Texas": [
 29.875904,
@@ -492,6 +523,7 @@
 30.7219986,
 -94.9657976
 ],
+"15 Native Trail Way, Harper, Texas 78631": null,
 "15 State Highway 204, Rusk, Texas 75785": null,
 "15 Windmill Ranchettes County Road 329, Jourdanton, Texas 78026": null,
 "15.117 Acres Scenic Loop, Pipe Creek, Texas 78063": null,
@@ -499,6 +531,10 @@
 "150 Pr, Palestine, Texas 75801": [
 31.7621153,
 -95.6307891
+],
+"1500 County Road 106, Llano, Texas 78643": [
+30.6847627,
+-98.8856778
 ],
 "151 Pr Arroyo Vis Lot 65, Somerset, TX 78069": null,
 "151 Pr Arroyo Vis Lot 65, Somerset, Texas": null,
@@ -552,6 +588,7 @@
 30.0047425,
 -95.7290308
 ],
+"15AC County Road 261, Buffalo, Texas 75831": null,
 "16 29 /-Acres County Road 158, Kenedy, Texas 78119": null,
 "16 Bonita View Ranch Rd, Kerrville, Texas 78028": null,
 "16 County Road 127, Hico, Texas 76457": null,
@@ -565,8 +602,17 @@
 "16 Windmill Ranchettes County Road 329, Jourdanton, Texas 78026": null,
 "1600 County Road 121, Garwood, Texas 77460": null,
 "1604 County Road 4040, Savoy, Texas 75479": null,
+"16050 W McLennan Rd, Troy, Texas 76579": null,
 "1611 Gena Rd Lot TR-E": null,
 "1611 Gena Rd Lot TR-E, San Antonio, Texas": null,
+"16116 Farm-Market Rd, Crockett, Texas 75835": [
+31.3018109,
+-95.4649587
+],
+"16128 Farm-Market Rd, Crockett, Texas 75835": [
+31.3018109,
+-95.4649587
+],
 "1613 2078, Wadsworth, Texas 77483": [
 28.8216859,
 -95.9559214
@@ -698,13 +744,23 @@
 30.2831625,
 -97.6819233
 ],
+"187.85 Highway 7, Eddy, Texas 76524": [
+31.2946592,
+-97.2513236
+],
+"18729 Kopetsky Rd, Bryan, Texas 77808": null,
 "1875 County Road 273, Cameron, Texas 76520": null,
+"188 Pr, Bend, Texas 76824": [
+29.604299,
+-95.9637587
+],
 "1881 Grand Oaks, Hondo, Texas 78861": null,
 "18915 FM 2920 Rd, Tomball, TX 77377": null,
 "18915 FM 2920 Rd, Tomball, Texas": [
 30.0982272,
 -95.6136179
 ],
+"19 Native Trail Way, Harper, Texas 78631": null,
 "19.11 Ac Mackey Rd, Gunter, Texas 75058": null,
 "19000 Monday Hargrove Rd, New Caney, TX 77357": null,
 "19000 Monday Hargrove Rd, New Caney, Texas": null,
@@ -724,6 +780,10 @@
 "19455 Luckey Rd Lot 0": [
 42.42643,
 -78.1606588
+],
+"1947 County Road 257, Egypt, Texas 77436": [
+29.4043411,
+-96.2458324
 ],
 "19511 FM 2920 Rd, Tomball, TX 77377": null,
 "19511 FM 2920 Rd, Tomball, Texas": [
@@ -850,6 +910,7 @@
 30.0251647,
 -95.0825247
 ],
+"2252 Bluestem Crest Ln, Seguin, Texas 78155": null,
 "2255 County Road 1104, Cleburne, Texas 76031": null,
 "22563 FM 362, Waller, Texas": [
 30.1629167,
@@ -933,6 +994,10 @@
 30.0278246,
 -95.088481
 ],
+"24430 1488, Waller, Texas 77484": [
+30.1896171,
+-95.8220235
+],
 "246 River Rd, Hunt, Texas 78024": [
 30.0737199,
 -99.3312375
@@ -941,7 +1006,9 @@
 "2465 County Road 58, Caldwell, Texas": null,
 "24831 River Terrace Rd, Huffman, TX 77336": null,
 "24831 River Terrace Rd, Huffman, Texas": null,
+"25 Acres Bentwood Dr, Boerne, Texas 78006": null,
 "25 Seep Spgs, Camp Verde, Texas 78010": null,
+"25.11 Acres Bentwood Dr, Boerne, Texas 78006": null,
 "25.528 Acres Ratcliffe Rnch, Bandera, Texas 78003": null,
 "2510 W Cedar Bayou Lynchburg Rd, Baytown, TX 77521": [
 29.7781841,
@@ -1016,6 +1083,7 @@
 29.4602851,
 -97.5299658
 ],
+"2840 Stone Creek Ranch Dr, Evant, Texas 76525": null,
 "29 Acres S US Highway 181 Lot 982, San Antonio, TX 78223": null,
 "29 Acres S US Highway 181 Lot 982, San Antonio, Texas": null,
 "29 Clearwater Canyon Rd, Bandera, Texas 78003": null,
@@ -1028,6 +1096,10 @@
 "2904 US Highway 59, Victoria, Texas 77905": [
 28.812169,
 -96.9742241
+],
+"2909 71 Highway, La Grange, Texas 78495": [
+29.9235706,
+-96.8787726
 ],
 "293 County Road 371A, San Saba, Texas 76877": null,
 "2932 County Road 307, Jourdanton, Texas 78026": null,
@@ -1138,6 +1210,7 @@
 "33 Feild Ranch Rd, Burnet, Texas 78611": null,
 "33.16 Acres Fm 479-33 Acres Available, Harper, Texas 78631": null,
 "330 S Encino Xing, Natalia, Texas 78059": null,
+"3300 W Ditto Rd, Poteet, Texas 78065": null,
 "3314 Huffman Eastgate Rd, Huffman, TX 77336": null,
 "3314 Huffman Eastgate Rd, Huffman, Texas": null,
 "3330 Spring Creek Dr, Spring, TX 77373": [
@@ -1150,6 +1223,7 @@
 29.2388968,
 -98.433176
 ],
+"3383 County Road 252, Stockdale, Texas 78160": null,
 "34 County Road 340, McGregor, TX 76657": null,
 "34 County Road 340, McGregor, Texas": [
 31.3836301,
@@ -1220,6 +1294,10 @@
 29.9064426,
 -98.8874948
 ],
+"3808, Gober, Texas 75452": [
+33.4691042,
+-96.0893636
+],
 "381 W Gates Valley Rd, Poteet, Texas 78065": null,
 "385 Marrou Rd, Seguin, Texas 78155": null,
 "387 Black Watch Ln, Lockhart, Texas 78644": null,
@@ -1247,6 +1325,7 @@
 ],
 "406 Rocky Rd, Gatesville, TX 76528": null,
 "406 Rocky Rd, Gatesville, Texas": null,
+"40AC County Road 278, Bremond, Texas 76629": null,
 "413 W Gates Valley Rd, Poteet, Texas 78065": null,
 "4141 FM 60 W, Somerville, TX 77879": null,
 "4141 FM 60 W, Somerville, Texas": null,
@@ -1262,6 +1341,10 @@
 "422 FM 791, Campbellton, Texas 78008": [
 28.7527828,
 -98.3008718
+],
+"4231 Spalding Rd, Sadler, Texas 76264": [
+33.6843292,
+-96.8339342
 ],
 "424 Pr 324, D Hanis, Texas 78850": null,
 "424 S Avenue D, Humble, TX 77396": [
@@ -1319,6 +1402,7 @@
 "4568 FM 2828, Bandera, Texas 78003": null,
 "4587 County Road 1134, Leonard, Texas 75452": null,
 "4597 Kubenka, Schulenburg, Texas 78956": null,
+"45AC 45 Feeder Rd, Centerville, Texas 75831": null,
 "4600 1862, Blessing, Texas 77419": null,
 "4610 Sloangate Dr, Spring, TX 77373": null,
 "4610 Sloangate Dr, Spring, Texas": null,
@@ -1328,6 +1412,7 @@
 ],
 "463 W Gates Valley Rd, Poteet, Texas 78065": null,
 "464 County Road 1270, Alvord, Texas 76255": null,
+"465 Big Valley Cir, Lipan, Texas 76462": null,
 "466_476 County Road 7421, Yancey, Texas 78886": null,
 "4680 FM 532, Moulton, Texas 77975": [
 29.5742862,
@@ -1336,6 +1421,10 @@
 "4703 Scenic Lake Dr, Schertz, TX 78255": [
 29.4831266,
 -98.2910316
+],
+"4765 884, Goliad, Texas 77993": [
+28.8200953,
+-97.5036661
 ],
 "478_498 County Road 7421, Yancey, Texas 78886": null,
 "48 Acres Tbd Harmon Rd, Copperas Cove, Texas 76522": null,
@@ -1347,6 +1436,7 @@
 "49 Cool Crk, Camp Verde, Texas 78010": null,
 "49 Grand Ter Lot 7, San Antonio, TX 78257": null,
 "49 Grand Ter Lot 7, San Antonio, Texas": null,
+"4995 Morris Ranch Rd, Fredericksburg, Texas 78624": null,
 "5 Barlow Dr, Briggs, Texas 78608": null,
 "5 Burlin Ln, Meyersville, Texas 77974": null,
 "5 FM 2989 Rd, Huntsville, Texas 77320": null,
@@ -1374,6 +1464,10 @@
 "5155 Almeda Genoa Rd, Houston, TX 77048": [
 29.6210358,
 -95.3340297
+],
+"518 Waring Welfare Rd, Waring, Texas 78074": [
+29.9508527,
+-98.8037968
 ],
 "52 97AC Cross Rd, Seguin, Texas 78155": null,
 "5223 Barkuloo Rd, Baytown, TX 77521": [
@@ -1416,10 +1510,15 @@
 29.9101367,
 -96.6760786
 ],
+"55 Lassman Rd, Goliad, Texas 77963": [
+28.8361357,
+-97.3071736
+],
 "55 Twin Caverns, Oglesby, Texas 75651": null,
 "552 Pr Arroyo Vis Lot 41, Somerset, TX 78069": null,
 "552 Pr Arroyo Vis Lot 41, Somerset, Texas": null,
 "552 Pr Arroyo Vis, Somerset, Texas 78069": null,
+"554 Herman Migura Rd, Yorktown, Texas 78164": null,
 "5551 Allison Rd, Houston, TX 77048": [
 29.6165864,
 -95.3254865
@@ -1450,12 +1549,18 @@
 -95.8395116
 ],
 "5744 NW County Road 1270, Corsicana, Texas 75110": null,
+"576 Pr, Grapeland, Texas 75844": null,
 "59 Acs Grove Crk, Waco, Texas 76708": null,
 "59 Bypass Feedercounty Rd, Edna, Texas 77957": null,
 "59.51 Acres County Road 208, Giddings, Texas 78942": null,
+"590 Coastal Ln, Luling, Texas 78648": null,
 "5914 E Orem Dr, Houston, TX 77048": [
 29.6276538,
 -95.379082
+],
+"592 Mustang Pass, Bandera, Texas 78006": [
+29.6287388,
+-99.1575429
 ],
 "5984 Fm 1107 Tract 1, Stockdale, Texas 78160": null,
 "5984 Fm 1107 Tract, Stockdale, Texas 78160": null,
@@ -1491,11 +1596,16 @@
 -95.308562
 ],
 "650 Evans Creek Rd, Vanderpool, Texas 78885": null,
+"6542 Highway 71, Garwood, Texas 77442": [
+29.5307195,
+-96.4427361
+],
 "6615 County Road 308, Caldwell, TX 77836": null,
 "6615 County Road 308, Caldwell, Texas": [
 33.7661922,
 -101.959972
 ],
+"6625 N Old Smithville Rd, Flatonia, Texas 78941": null,
 "665 Cool Creek Rd, Camp Verde, Texas 78010": null,
 "665 and 699 Cool Creek Rd, Camp Verde, Texas 78010": null,
 "6703 Pitts Rd, Katy, TX 77493": [
@@ -1536,6 +1646,10 @@
 "7.28 Acres Country Club Dr, Caldwell, Texas": null,
 "70 Acres Ih 10, Seguin, Texas 78155": null,
 "70.43 Acres Highway 87, Gilchrist, Texas 77617": null,
+"700 County Road 106, Llano, Texas 78643": [
+30.6808011,
+-98.8858078
+],
 "7075 State Highway 47, Bryan, Texas 78599": null,
 "71 Highway, Bastrop, Texas 78057": [
 30.1448303,
@@ -1545,13 +1659,22 @@
 "7132 Serenity Ranch Rd, Somerville, TX 77879": null,
 "7132 Serenity Ranch Rd, Somerville, Texas": null,
 "718 Ranch to Market, Comfort, Texas 78013": null,
+"7229 FM 1690, Izoro, Texas 76528": [
+31.2985732,
+-98.072512
+],
 "7237 County Road 170, Caldwell, TX 77836": [
 29.9990494,
 -97.5899116
 ],
+"7273 Pr, Midway, Texas 75852": null,
 "728 County Road 1756, Bend, Texas 76824": null,
 "73 Tbd Fm, Coolidge, Texas 76678": null,
 "73.86 Ac Dreibrodt Rd, San Marcos, Texas 78666": null,
+"7310 Ranch Road 12, San Marcos, Texas 78666": [
+29.8916775,
+-97.9572156
+],
 "7417 E Houston Rd, Houston, TX 77028": [
 29.8289799,
 -95.2701321
@@ -1583,6 +1706,10 @@
 "75032, Texas": [
 32.8759352,
 -96.4398187
+],
+"75033, Texas": [
+33.182216,
+-96.842947
 ],
 "75034, Texas": [
 33.1349534,
@@ -1694,6 +1821,10 @@
 32.4382337,
 -96.6904267
 ],
+"75153, Texas": [
+32.1536006,
+-96.3458114
+],
 "75155, Texas": [
 32.233919,
 -96.4936575
@@ -1713,6 +1844,10 @@
 "75161, Texas": [
 32.7196363,
 -96.2063079
+],
+"75167, Texas": [
+32.3948014,
+-96.906407
 ],
 "75169, Texas": [
 32.7382581,
@@ -1738,6 +1873,7 @@
 43.5128161,
 -76.2509362
 ],
+"754 High Plains Dr, San Saba, Texas 76877": null,
 "75401, Texas": [
 33.1399663,
 -96.1111305
@@ -1774,6 +1910,10 @@
 33.1632747,
 -96.3751806
 ],
+"75443, Texas": [
+33.468623,
+-96.094671
+],
 "75446, Texas": [
 33.5934214,
 -95.8973075
@@ -1809,6 +1949,10 @@
 "75490, Texas": [
 33.4315353,
 -96.3375757
+],
+"75491, Texas": [
+33.4922885,
+-96.398156
 ],
 "75492, Texas": [
 33.5737523,
@@ -1932,6 +2076,10 @@
 31.0756904,
 -95.5393619
 ],
+"75852, Texas": [
+31.0106678,
+-95.7417534
+],
 "75853, Texas": [
 31.8874196,
 -95.7762313
@@ -1989,6 +2137,10 @@
 32.9069836,
 -97.5466002
 ],
+"76023, Texas": [
+33.0596949,
+-97.5869683
+],
 "76031, Texas": [
 32.3522677,
 -97.3681609
@@ -2010,6 +2162,10 @@
 32.2727974,
 -97.1868073
 ],
+"76065, Texas": [
+32.4727393,
+-96.9744653
+],
 "76067, Texas": [
 32.8067745,
 -98.0978653
@@ -2020,6 +2176,10 @@
 -97.4684161
 ],
 "76080, Texas": null,
+"76082, Texas": [
+32.9614694,
+-97.6854694
+],
 "76085, Texas": [
 32.862327,
 -97.6832829
@@ -2038,6 +2198,7 @@
 ],
 "761 Chafin Ln, Gatesville, TX 76528": null,
 "761 Chafin Ln, Gatesville, Texas": null,
+"76103 Hannah Ln, Boerne, Texas 78006": null,
 "76116, Texas": [
 32.724604,
 -97.4472179
@@ -2160,6 +2321,10 @@
 33.2207381,
 -98.1747862
 ],
+"76462, Texas": [
+32.5478521,
+-98.0111301
+],
 "76474, Texas": [
 31.96782,
 -98.784102
@@ -2179,6 +2344,10 @@
 "76490, Texas": [
 32.9460394,
 -98.0196072
+],
+"76501, Texas": [
+31.0960271,
+-97.3138413
 ],
 "76502, Texas": [
 31.1080495,
@@ -2211,6 +2380,10 @@
 "76522, Texas": [
 31.1252891,
 -97.9075329
+],
+"76523, Texas": [
+30.7753702,
+-97.2706184
 ],
 "76525, Texas": [
 31.4706733,
@@ -2252,6 +2425,10 @@
 31.0820416,
 -97.9532472
 ],
+"76548, Texas": [
+31.0687336,
+-97.6551088
+],
 "76549, Texas": [
 31.0932194,
 -97.7820853
@@ -2272,6 +2449,10 @@
 31.2868686,
 -97.3805827
 ],
+"76558, Texas": [
+31.353198,
+-97.6411059
+],
 "76561, Texas": [
 31.3267141,
 -97.5132855
@@ -2283,6 +2464,10 @@
 "76566, Texas": [
 31.5079352,
 -97.9576303
+],
+"76567, Texas": [
+30.6523804,
+-97.0108916
 ],
 "76569, Texas": [
 30.9354822,
@@ -2335,6 +2520,10 @@
 "76629, Texas": [
 31.1688347,
 -96.679864
+],
+"76631, Texas": [
+31.9634992,
+-96.9943769
 ],
 "76632, Texas": [
 31.3130045,
@@ -2412,6 +2601,10 @@
 31.7581768,
 -96.8856488
 ],
+"76676, Texas": [
+31.8550698,
+-96.9318475
+],
 "76678, Texas": [
 31.656056,
 -96.777975
@@ -2459,6 +2652,10 @@
 "76824, Texas": [
 30.5488896,
 -99.0348819
+],
+"76831, Texas": [
+30.6902529,
+-99.0036965
 ],
 "76849, Texas": [
 30.4830666,
@@ -2614,6 +2811,10 @@
 28.8856819,
 -96.1955099
 ],
+"77420, Texas": [
+29.267456,
+-95.9364722
+],
 "77422, Texas": [
 29.0212971,
 -95.5697048
@@ -2673,6 +2874,10 @@
 "77461, Texas": [
 29.3985983,
 -95.8164414
+],
+"77463, Texas": [
+29.082412,
+-95.742765
 ],
 "77464, Texas": [
 29.6056956,
@@ -2859,6 +3064,7 @@
 30.5779415,
 -96.2903289
 ],
+"7785 San Marcos Highway 80, Fentress, Texas 78622": null,
 "77851, Texas": [
 41.4236628,
 -83.9516105
@@ -2878,6 +3084,10 @@
 "77859, Texas": [
 30.8758351,
 -96.5857324
+],
+"77861, Texas": [
+30.655858,
+-96.140276
 ],
 "77864, Texas": [
 30.9531035,
@@ -2918,6 +3128,10 @@
 "77880, Texas": [
 30.3094072,
 -96.1891359
+],
+"77882, Texas": [
+30.897844,
+-96.39264
 ],
 "77901, Texas": [
 28.8123832,
@@ -3115,6 +3329,10 @@
 29.5026666,
 -98.3165945
 ],
+"78112, Texas": [
+29.2483082,
+-98.3620507
+],
 "78113, Texas": [
 28.9747151,
 -98.0450489
@@ -3252,6 +3470,10 @@
 30.752811,
 -98.2411824
 ],
+"78612, Texas": [
+30.1187032,
+-97.5042633
+],
 "78614, Texas": [
 29.4191136,
 -97.5964357
@@ -3275,6 +3497,10 @@
 "78621, Texas": [
 30.3498579,
 -97.4031534
+],
+"78622, Texas": [
+29.7498074,
+-97.7726271
 ],
 "78623, Texas": [
 29.9560592,
@@ -3340,6 +3566,10 @@
 30.2973962,
 -97.2390565
 ],
+"78653, Texas": [
+30.3501097,
+-97.5323859
+],
 "78654, Texas": [
 30.5456869,
 -98.2087399
@@ -3367,6 +3597,10 @@
 "78669, Texas": [
 30.4149292,
 -98.0732803
+],
+"78671, Texas": [
+30.2343269,
+-98.6598401
 ],
 "78673, Texas": [
 30.7331877,
@@ -3400,6 +3634,10 @@
 "78850, Texas": [
 29.3312321,
 -99.2928259
+],
+"78860, Texas": [
+28.4854466,
+-100.2990401
 ],
 "78861, Texas": [
 29.3563979,
@@ -3518,6 +3756,9 @@
 29.4551917,
 -98.3301657
 ],
+"82 Highway New of, Honey Grove, Texas 75446": null,
+"8417 County Road 317 Countyroad, Centerville, Texas 75833": null,
+"8417 County Road 317, Centerville, Texas 75833": null,
 "8424 W Ennis Ave, Ennis, Texas 75119": [
 32.3265264,
 -96.6297393
@@ -3526,6 +3767,7 @@
 31.7692262,
 -98.366862
 ],
+"85 Majestic Hls, Blanco, Texas 78606": null,
 "850 Sisterdale Rd, Boerne, Texas 78006": [
 29.9293415,
 -98.7185852
@@ -3683,10 +3925,15 @@
 "9C Quesenberry Rd Lot P9, Von Ormy, Texas": null,
 "9C Quesenberry Rd, Von Ormy, Texas 78073": null,
 "A00930 County Road 331, Jourdanton, Texas 78026": null,
+"Adcock Ln, Somerset, Texas 78069": null,
 "Addax Ct, Lampasas, Texas 76550": null,
 "Adkins, Texas": [
 29.3930129,
 -98.2372329
+],
+"Airport Rd, Conroe, Texas 77301": [
+30.3195675,
+-95.4477997
 ],
 "Alexander Rd, Moody, Texas 76557": null,
 "Allendale Rd, Houston, TX 77017": [
@@ -3770,6 +4017,7 @@
 ],
 "Black St, Splendora, Texas 77372": null,
 "Blackbuck Trl, Pipe Creek, Texas 78063": null,
+"Bluntzer Rd, Jourdanton, Texas 78026": null,
 "Boerne, Texas": [
 29.7946641,
 -98.7319703
@@ -3808,6 +4056,7 @@
 "Bruce Rd, Poteet, Texas 78065": null,
 "Brushy Branch Rd, Lockhart, Texas 78644": null,
 "Bryce Trl, Briggs, Texas 78608": null,
+"Buck Run Rd, San Saba, Texas 76877": null,
 "Buck Run, San Saba, Texas 76877": null,
 "Burdette Wells Rd, Lockhart, Texas 78644": null,
 "Burnet Oaks Dr, Burnet, Texas 78611": [
@@ -3848,6 +4097,10 @@
 ],
 "Cherokee Trl, Lovelady, Texas 77851": null,
 "Cherry Creek Rd, Hunt, Texas 78024": null,
+"Cherry Point Dr, Mont Belvieu, Texas 77523": [
+29.8774042,
+-94.8801623
+],
 "Christine Rd, Jourdanton, Texas 78026": null,
 "Cielo Vista Dr Lot CB45, San Antonio, TX 78255": null,
 "Cielo Vista Dr Lot CB45, San Antonio, Texas": null,
@@ -3902,6 +4155,7 @@
 "County 206 Rd, Smiley, Texas 78159": null,
 "County 2109 Rd, Lometa, Texas 76853": null,
 "County 2235 Rd, Cleveland, Texas 77328": null,
+"County 253 Tract Rd, Weimar, Texas 78956": null,
 "County 265 Tx Rd, Hondo, Texas 78861": null,
 "County 2759 Rd, Mico, Texas 78056": null,
 "County 2763 Rd, Mico, Texas 78056": null,
@@ -3916,6 +4170,7 @@
 "County 340 Rd Lot 3, Caldwell, Texas": null,
 "County 3805 Rd, Leonard, Texas 75452": null,
 "County 401 Rd, Waelder, Texas 78959": null,
+"County 418A Rd, Bartlett, Texas 76511": null,
 "County 421 Rd, Evant, Texas 76525": null,
 "County 421 Rd, Evant, Texas 76566": null,
 "County 421 Rd, Jourdanton, Texas 78026": null,
@@ -3933,14 +4188,17 @@
 -97.9634699
 ],
 "County 475 Rd, De Leon, Texas 76444": null,
+"County 491 Rd, Elgin, Texas 78621": null,
 "County 511 Rd, Hamilton, Texas 76531": null,
 "County 5722 Rd, Castroville, Texas 78009": null,
 "County 619 Rd, Hamilton, Texas 76565": null,
+"County 665 14 93 Acres Rd, Devine, Texas 78016": null,
 "County 781 Rd, Natalia, Texas 78059": null,
 "County Road 1, Edna, Texas 77957": [
 29.007437,
 -96.6339776
 ],
+"County Road 100, Boling, Texas 77420": null,
 "County Road 1006, Glen Rose, Texas 76043": null,
 "County Road 102, Gatesville, Texas 76528": [
 31.4349009,
@@ -3966,10 +4224,22 @@
 30.7319836,
 -98.2373713
 ],
+"County Road 1125, Bonham, Texas 75418": [
+33.5859652,
+-96.2112692
+],
+"County Road 113, Llano, Texas 78643": [
+30.5930001,
+-98.7733165
+],
 "County Road 1139 575 Acres, Lampasas, Texas 76550": null,
 "County Road 121, Dime Box, Texas 77853": [
 30.3653547,
 -96.8146227
+],
+"County Road 121, Kenedy, Texas 78119": [
+28.8017147,
+-97.8572064
 ],
 "County Road 1255 500 Acres, Lampasas, Texas 76550": null,
 "County Road 126, Wharton, Texas 77488": [
@@ -3979,6 +4249,10 @@
 "County Road 127, Giddings, Texas 78942": [
 30.1955104,
 -96.9347111
+],
+"County Road 128, Pearland, Texas 77584": [
+29.5534633,
+-95.377648
 ],
 "County Road 132, Caldwell, Texas 77836": [
 30.5445688,
@@ -4028,8 +4302,13 @@
 31.4773574,
 -95.464506
 ],
+"County Road 175, Hallettsville, Texas 77964": [
+29.4554415,
+-96.9249991
+],
 "County Road 180, Smiley, Texas 78159": null,
 "County Road 182, Raywood, Texas 77582": null,
+"County Road 190, Raywood, Texas 77582": null,
 "County Road 192, Liverpool, Texas 77577": [
 29.3097841,
 -95.259062
@@ -4038,6 +4317,10 @@
 "County Road 201, Cameron, Texas 76520": [
 30.8725974,
 -96.9655441
+],
+"County Road 201, Snook, Texas 77878": [
+30.496497,
+-96.472684
 ],
 "County Road 205, Gonzales, Texas 78629": [
 29.5750055,
@@ -4050,6 +4333,15 @@
 "County Road 210, Liverpool, Texas 77577": [
 29.3097841,
 -95.259062
+],
+"County Road 2100, Kemp, Texas 75134": [
+32.448516,
+-96.2604887
+],
+"County Road 211, Smiley, Texas 78159": null,
+"County Road 213, McCoy, Texas 78113": [
+28.8518466,
+-98.3384447
 ],
 "County Road 216, Caldwell, TX 77836": [
 30.5447686,
@@ -4092,6 +4384,10 @@
 32.3691319,
 -96.1213955
 ],
+"County Road 2510, Caddo Mills, Texas 75136": [
+33.0314132,
+-96.1934538
+],
 "County Road 252, Burnet, Texas 78611": [
 30.7776377,
 -98.1119031
@@ -4100,6 +4396,10 @@
 29.1591304,
 -98.9207353
 ],
+"County Road 266, Gustine, Texas 76455": [
+31.8353109,
+-98.407051
+],
 "County Road 268, Snook, TX 77878": [
 30.5005355,
 -96.4613232
@@ -4107,6 +4407,10 @@
 "County Road 269, Oglesby, TX 76561": [
 31.4235157,
 -97.5038695
+],
+"County Road 269, Snook, Texas 77878": [
+30.4849861,
+-96.4683877
 ],
 "County Road 273, Edna, Texas 77957": [
 28.9619438,
@@ -4118,6 +4422,10 @@
 ],
 "County Road 2763 Lot 439 Bear Spring Rnch, Mico, Texas 78056": null,
 "County Road 2801 Rd, Mabank, Texas 75147": null,
+"County Road 2801, Mabank, Texas 75147": [
+32.3691319,
+-96.1213955
+],
 "County Road 284, Edna, Texas 77964": [
 28.9931552,
 -96.6438211
@@ -4129,6 +4437,10 @@
 "County Road 2975, Honey Grove, Texas 75446": [
 33.5930847,
 -95.9170544
+],
+"County Road 301 N, Cleveland, Texas 77327": [
+30.3652327,
+-95.095546
 ],
 "County Road 301, Gonzales, Texas 78629": [
 29.3266929,
@@ -4147,6 +4459,7 @@
 30.5450931,
 -96.6846623
 ],
+"County Road 310, Charlotte, Texas 78011": null,
 "County Road 310, Cleburne, Texas 76031": [
 32.4001779,
 -97.3712627
@@ -4253,6 +4566,7 @@
 31.3849869,
 -98.1633693
 ],
+"County Road 391 Robbins Slough Rd, Matagorda, Texas 77457": null,
 "County Road 394, El Campo, Texas 77437": [
 29.1940131,
 -96.3059423
@@ -4267,6 +4581,11 @@
 ],
 "County Road 406/Branecky Rd, Flatonia, Texas 78629": null,
 "County Road 409, Bay City, Texas 77432": null,
+"County Road 409, El Campo, Texas 77432": null,
+"County Road 4117, Ben Wheeler, Texas 75754": [
+32.4157763,
+-95.6925924
+],
 "County Road 4120, Lovelady, Texas 75851": [
 31.1242945,
 -95.4317904
@@ -4279,6 +4598,7 @@
 30.5753532,
 -97.4598305
 ],
+"County Road 418B, Thorndale, Texas 76523": null,
 "County Road 420, Waelder, Texas 78959": [
 29.6945709,
 -97.284184
@@ -4311,6 +4631,10 @@
 29.6945709,
 -97.284184
 ],
+"County Road 429, Hamilton, Texas 76531": [
+31.583988,
+-98.0242746
+],
 "County Road 434, Stockdale, Texas 78155": [
 29.2225291,
 -97.9733496
@@ -4322,6 +4646,10 @@
 "County Road 447, Waelder, Texas 78959": [
 29.7052688,
 -97.2967553
+],
+"County Road 448, Hallettsville, Texas 77964": [
+29.47066,
+-96.9420105
 ],
 "County Road 453 Pr, Taylor, Texas 76574": null,
 "County Road 454, Stockdale, Texas 78160": [
@@ -4348,6 +4676,10 @@
 31.5757923,
 -98.2670217
 ],
+"County Road 5223, D Hanis, Texas 78850": [
+29.3257428,
+-99.2589874
+],
 "County Road 534, Whitewright, Texas 75491": [
 33.5119998,
 -96.3851292
@@ -4359,6 +4691,10 @@
 "County Road 6242, Huffman, Texas": [
 30.0002343,
 -95.1599349
+],
+"County Road 654, Devine, Texas 78016": [
+29.1590792,
+-98.9180805
 ],
 "County Road 654, Kosse, Texas 76653": [
 31.3309726,
@@ -4437,6 +4773,10 @@
 -98.2469496
 ],
 "Dentler Rd, Meyersville, Texas 77974": null,
+"Diebel Rd, Victoria, Texas 77905": [
+28.7936884,
+-97.1275899
+],
 "Dockal Rd, Houston, TX 77028": [
 29.8286876,
 -95.2771852
@@ -4444,6 +4784,7 @@
 "Doehrman Ln, Meyersville, Texas 77974": null,
 "Doehrman Rd, Meyersville, Texas 77974": null,
 "Donnie Dr, Lampasas, Texas 76550": null,
+"Doss Spring Creek Rd, Fredericksburg, Texas 78624": null,
 "Dowdy Rd, Seguin, Texas 78155": [
 29.57264,
 -97.77806
@@ -4528,6 +4869,7 @@
 -98.5647099
 ],
 "Fallow Dr, Harper, Texas 78631": null,
+"Fallow Trl, Pipe Creek, Texas 78063": null,
 "Far Hills Tract Rnch, Comfort, Texas 78013": null,
 "Farm Rd # 50, Caldwell, TX 77836": [
 30.5339366,
@@ -4536,6 +4878,7 @@
 "Farm to Market Rd # 1361, Somerville, TX 77879": null,
 "Farm to Market Rd # 1361, Somerville, Texas": null,
 "Fiedler Rd, Harper, Texas 78631": null,
+"Firsching Rd, Kerrville, Texas 78028": null,
 "Fisher Rd, Humble, TX 77338": [
 29.9948441,
 -95.264935
@@ -4661,6 +5004,10 @@
 ],
 "Grassland Ln, Chico, Texas 76458": null,
 "Gravel Pit Rd, Seguin, Texas 78155": null,
+"Graytown Rd, Saint Hedwig, Texas 78152": [
+29.4282507,
+-98.211199
+],
 "Great Sky Ranch Ave, Kerrville, Texas 78028": null,
 "Great Sky Rnch, Kerrville, Texas 78028": null,
 "Green Dewitt Rd, Cuero, Texas 77954": [
@@ -4687,6 +5034,7 @@
 -96.8980838
 ],
 "Happy Holw, New Braunfels, Texas 78132": null,
+"Hare Rd, Salado, Texas 76571": null,
 "Hargraves Rd, Huffman, TX 77336": null,
 "Hargraves Rd, Huffman, Texas": null,
 "Harmon Rd Lot 2, Copperas Cove, TX 76522": null,
@@ -4698,11 +5046,13 @@
 -98.6884208
 ],
 "Hermann Sons Rd, Comfort, Texas 78013": null,
+"Hidden Oak Rd, Dale, Texas 78616": null,
 "Hidden Pne, Luling, Texas 78648": null,
 "Hidden Valley Dr, Pipe Creek, Texas 78063": [
 29.7435116,
 -98.9355604
 ],
+"High Blf, Helotes, Texas 78023": null,
 "High Point Dr, Kempner, Texas 76539": null,
 "High Valley Rd, Hondo, Texas 78861": null,
 "Highlands, Texas": [
@@ -4711,6 +5061,10 @@
 ],
 "Highway 124, Stowell, Texas 77661": null,
 "Highway 16, Jourdanton, Texas 78026": null,
+"Highway 173, Hondo, Texas 78861": [
+29.3485598,
+-99.1235485
+],
 "Highway 175, Mabank, Texas 75147": [
 32.3744231,
 -96.1116247
@@ -4759,6 +5113,7 @@
 30.0693833,
 -99.3272432
 ],
+"Highway 46 / Madrona Ranch Rd, Pipe Creek, Texas 78063": null,
 "Highway 50, Snook, TX 77878": null,
 "Highway 50, Snook, Texas": null,
 "Highway 6, Clifton, Texas 76634": null,
@@ -4774,15 +5129,28 @@
 29.4697305,
 -96.4098468
 ],
+"Highway 77, Lott, Texas 76656": [
+31.2025892,
+-97.0360814
+],
+"Highway 77, Rockdale, Texas 76567": null,
 "Highway 80, Leesville, Texas 78122": [
 29.4049121,
 -97.745567
+],
+"Highway 87, Gilchrist, Texas 77617": [
+29.5285066,
+-94.4452562
 ],
 "Highway 87, Stockdale, Texas 78160": [
 29.2561042,
 -97.9671361
 ],
 "Highway 90, Rock Island, Texas 77470": null,
+"Highway 95, Elgin, Texas 78615": [
+30.3360747,
+-97.3663969
+],
 "Highway, Rogers, Texas 76569": null,
 "Hills of Bandera, Bandera, Texas 78003": [
 29.6338576,
@@ -4796,6 +5164,7 @@
 29.4467113,
 -96.0220855
 ],
+"Hines Br Rd, Blanco, Texas 78606": null,
 "Hockley, Texas": [
 33.5714311,
 -102.3110415
@@ -4842,6 +5211,15 @@
 29.9988312,
 -95.2621553
 ],
+"Hwy, Belton, Texas 76513": [
+31.0538255,
+-97.4547425
+],
+"I 20 Access Rd, Van, Texas 75790": null,
+"I-10 E, Wallisville, Texas 77597": [
+29.8389791,
+-94.7444497
+],
 "I-10 Lot 3, Baytown, TX 77521": [
 29.8016622,
 -95.0004934
@@ -4871,6 +5249,7 @@
 29.7857853,
 -95.8243956
 ],
+"Kelly Crk, Bulverde, Texas 78163": null,
 "Kendalia Rd, Blanco, Texas 78606": [
 30.0924081,
 -98.4373653
@@ -4904,6 +5283,7 @@
 ],
 "L28 Lipan Apache Run, Blanco, Texas 78606": null,
 "L92 Billings Frst, Boerne, Texas 78006": null,
+"LA Cancion Dr, Boerne, Texas 78006": null,
 "La Due, Crosby, TX 77532": null,
 "La Due, Crosby, Texas": null,
 "Ladue Rd, Crosby, TX 77532": null,
@@ -4914,8 +5294,19 @@
 -98.9915298
 ],
 "Lake Vw, Lakehills, Texas 78063": null,
+"Lake Vw, Pipe Creek, Texas 78063": null,
+"Lakepark Dr, Lakehills, Texas 78063": null,
+"Lakeside Dr, Harker Heights, Texas 76513": [
+31.0420791,
+-97.604749
+],
+"Lakeside Dr, Harker Heights, Texas 76548": [
+31.0420791,
+-97.604749
+],
 "Lazy Kay Ln, Hockley, TX 77447": null,
 "Lazy Kay Ln, Hockley, Texas": null,
+"Lazy Valley Rd, Comfort, Texas 78013": null,
 "Leal Rd, Pleasanton, Texas 78064": null,
 "Legacy Hills Dr, Johnson City, Texas 78636": null,
 "Legacy Rd # 5ACRES, Caldwell, TX 77836": null,
@@ -4927,6 +5318,10 @@
 "Leveritts Loop, Wimberley, Texas 78676": [
 29.9943511,
 -98.107435
+],
+"Lincoln Dr, Streetman, Texas 76681": [
+31.871463,
+-96.3188634
 ],
 "Lindeman Ln, Blanco, Texas 78606": [
 30.0827498,
@@ -4954,6 +5349,10 @@
 ],
 "Long Bow, Hockley, TX 77447": null,
 "Long Bow, Hockley, Texas": null,
+"Longhorn Pkwy, Axtell, Texas 76524": [
+31.6500179,
+-96.9773774
+],
 "Loop, Conroe, Texas 77302": [
 30.2905198,
 -95.4180659
@@ -4983,6 +5382,7 @@
 29.680314,
 -97.6473265
 ],
+"Lynn Rd, Chappell Hill, Texas 77426": null,
 "Madden Ranch Rd, Valley Spring, Texas 76855": null,
 "Majestic Hills Dr, Blanco, Texas 78606": null,
 "Majestic Hls, Blanco, Texas 78606": null,
@@ -4991,6 +5391,11 @@
 -94.344488
 ],
 "Maverick Way, Briggs, Texas 78608": null,
+"Maxdale Rd, Killeen, Texas 76549": [
+31.054594,
+-97.784979
+],
+"McDaniel Rd, Aledo, Texas 76008": null,
 "McVea Woods Rd, Kerrville, Texas 78028": null,
 "Meadow Creek Rd, Hockley, TX 77447": null,
 "Meadow Creek Rd, Hockley, Texas": null,
@@ -5013,6 +5418,7 @@
 "Mount Villa Rd, Pipe Creek, Texas 78063": null,
 "Mountain Creek Rd, Pipe Creek, Texas 78063": null,
 "Mountain Creek Rnch, Marble Falls, Texas 78654": null,
+"Mountain Crk, Pipe Creek, Texas 78063": null,
 "Mountain View Dr, Mountain Home, Texas 78058": null,
 "Mulder Dr, Camp Verde, Texas 78010": null,
 "Mystic Ridge Ests, Kerrville, Texas 78028": null,
@@ -5021,6 +5427,11 @@
 "N Custer Rd, Prosper, Texas 75078": [
 33.2385257,
 -96.7325959
+],
+"N Grape Creek Rd, Stonewall, Texas 78671": null,
+"N Harvey Mitchell Pkwy, Bryan, Texas 77802": [
+30.6359597,
+-96.3785861
 ],
 "N Highway 183, Lockhart, Texas 78640": [
 29.924413,
@@ -5079,8 +5490,10 @@
 42.5463249,
 -79.0426713
 ],
+"Nina Dr, Center Point, Texas 78010": null,
 "No 225 Rd # County, Valley Mills, TX 76689": null,
 "No 225 Rd # County, Valley Mills, Texas": null,
+"Norma Ln, Cleveland, Texas 77328": null,
 "North Rd Parcel Peters, Crosby, TX 77532": null,
 "North Rd Parcel Peters, Crosby, Texas": null,
 "Northpoint Rd, Belton, Texas 76513": null,
@@ -5096,10 +5509,14 @@
 31.4185003,
 -97.5072379
 ],
+"Old Cuero Rd, Yoakum, Texas 77995": null,
 "Old Highway 105, Cleveland, Texas 77327": null,
 "Old Kelley Rd, Lockhart, Texas 78644": null,
 "Old Mission Rd, Kempner, Texas 76539": null,
 "Old Sherman off of Rd, Southmayd, Texas 76268": null,
+"Old Woehler Rd, Seguin, Texas 78155": null,
+"Oryx Trl, Pipe Creek, Texas 78023": null,
+"Oryx View Dr, Harper, Texas 78631": null,
 "Overhills Rd, Fredericksburg, Texas 78264": null,
 "Painted Tepee Lot P66, San Antonio, TX 78242": null,
 "Painted Tepee Lot P66, San Antonio, Texas": null,
@@ -5128,6 +5545,10 @@
 "Penrod St, Houston, TX 77028": [
 29.8258474,
 -95.2754174
+],
+"Pettytown Rd, Red Rock, Texas 78662": [
+29.9446487,
+-97.4507303
 ],
 "Pierce Rd, Goliad, Texas 77963": [
 28.736218,
@@ -5178,10 +5599,16 @@
 "Private 42112 Rd, Evant, Texas 76525": null,
 "Private 4220 Rd, Hamilton, Texas 76566": null,
 "Private 5754 Rd, Castroville, Texas 78009": null,
+"Private 8496 Rd, Athens, Texas 75752": null,
 "Private Rd # 4016, Snook, TX 77878": null,
 "Private Rd # 4016, Snook, Texas": null,
 "Private Rd, Carlton, Texas 76436": null,
 "Private Rd, Francitas, Texas 77961": null,
+"Private Rd, Giddings, Texas 78942": [
+30.184519,
+-96.9098416
+],
+"Private Rd, Milano, Texas 76558": null,
 "Province Point Dr, Houston, TX 77015": null,
 "Province Point Dr, Houston, Texas": null,
 "Puppy Ln, Crosby, TX 77532": null,
@@ -5206,6 +5633,11 @@
 "R53358 Tract 1 Highway 94, Apple Springs, Texas 75926": null,
 "R53358 Tract 2 Highway 94, Apple Springs, Texas 75926": null,
 "R53358 Tract 3 Highway 94, Apple Springs, Texas 75926": null,
+"Railroad St, Scurry, Texas 75157": [
+32.70636,
+-100.88909
+],
+"Rambling Creek Rd, Kerrville, Texas 78028": null,
 "Rambling Oaks Rnch, Spring Branch, Texas 78070": null,
 "Ramsey Rd, Dayton, Texas 77336": null,
 "Ranch 165 Rd, Blanco, Texas 78606": [
@@ -5218,6 +5650,7 @@
 ],
 "Ranch Rd, Lexington, Texas 78947": null,
 "Ranch Road off County Rd, Lexington, Texas 78947": null,
+"Ranch to Market Rd, Comfort, Texas 78013": null,
 "Ranches of Denison Katy Ln, Pottsboro, Texas 75076": null,
 "Reba Ln, Houston, TX 77336": [
 30.0582191,
@@ -5247,6 +5680,7 @@
 "River Bend Rd, Hunt, Texas 78024": null,
 "River Shoals Dr, Kempner, Texas 76539": null,
 "Rockport Rd, Sherman, Texas 75092": null,
+"Rocky Hollow Rd, San Saba, Texas 76877": null,
 "Rocky Rd, Cuero, Texas 77954": null,
 "Rolling Crk, Spring Branch, Texas 78070": [
 29.851842,
@@ -5271,7 +5705,9 @@
 32.0727256,
 -96.444132
 ],
+"SE Santa Clara Rd, Marion, Texas 78124": null,
 "SV-49 FM 1333, Poteet, Texas 78065": null,
+"SW Country Rd, Dawson, Texas 76639": null,
 "Sabinas Ridge Rd, Boerne, Texas 78006": null,
 "Sabinas Springs Rd, Boerne, Texas 78006": null,
 "Sable Pass, Lampasas, Texas 76550": null,
@@ -5291,16 +5727,22 @@
 29.6853065,
 -97.6562946
 ],
+"Sanctuary Ln, Blanco, Texas 78606": [
+30.1623105,
+-98.520284
+],
 "Sandstone Ln, Seguin, Texas 78155": null,
 "Sandy /A Pne, Luling, Texas 78648": null,
 "Sattler Rd, Spring Branch, Texas 78070": null,
 "Sawmill Rd, Franklin, Texas 77837": null,
+"Scales Ranch Rd, Huntsville, Texas 77320": null,
 "Scamper Ln, Crosby, TX 77532": null,
 "Scamper Ln, Crosby, Texas": null,
 "Schertz, Texas": [
 29.5641617,
 -98.2695702
 ],
+"Schuettig Rd, Poteet, Texas 78065": null,
 "Schumanns Bch, New Braunfels, Texas 78130": null,
 "Seabrook, Texas": [
 29.5633199,
@@ -5323,6 +5765,7 @@
 -99.1170529
 ],
 "Sharpwest Trl, Montgomery, Texas 77316": null,
+"Shell Dr, Old Ocean, Texas 77463": null,
 "Shepherd Rd, Atascosa, TX 78002": null,
 "Shepherd Rd, Atascosa, Texas": null,
 "Shin Oak Dr, Burnet, Texas 78611": [
@@ -5352,6 +5795,7 @@
 30.4892145,
 -96.4654297
 ],
+"Snowhill Rd, Pointblank, Texas 77364": null,
 "Solo Vw, San Antonio, TX 78260": null,
 "Solo Vw, San Antonio, Texas": null,
 "Somerset Rd": [
@@ -5369,6 +5813,14 @@
 "Sophie Dr, Bandera, Texas 78003": null,
 "South Rd Parcel Peters, Crosby, TX 77532": null,
 "South Rd Parcel Peters, Crosby, Texas": null,
+"Spanish Grant Rd, Goliad, Texas 77963": [
+28.8466341,
+-97.2150878
+],
+"Spring Rd, Bandera, Texas 78003": [
+29.7677689,
+-98.9503897
+],
 "Spring, Texas": [
 30.070979,
 -95.4013419
@@ -5381,7 +5833,15 @@
 "Stargazer Dr, Lampasas, Texas 76550": null,
 "Starlight Path, Caldwell, TX 77836": null,
 "Starlight Path, Caldwell, Texas": null,
+"State Highway 16, San Antonio, Texas 78264": [
+29.2821302,
+-98.565485
+],
 "State Highway 171, Hillsboro, Texas 76045": null,
+"State Highway 173, Devine, Texas 78016": [
+29.1532751,
+-98.8927711
+],
 "State Highway 185, Victoria, Texas 77905": [
 28.578811,
 -96.8289282
@@ -5402,6 +5862,7 @@
 -96.3964027
 ],
 "State Highway 321, Dayton, Texas 77327": null,
+"State Highway 35, Edna, Texas 77957": null,
 "State Highway 72, Kenedy, Texas 78119": [
 28.8194003,
 -97.8445769
@@ -5415,6 +5876,7 @@
 -95.0245732
 ],
 "Stock Pond Dr, Harper, Texas 78631": null,
+"Stratton Rd, Yoakum, Texas 77995": null,
 "Stroker Rd, Crosby, TX 77532": null,
 "Stroker Rd, Crosby, Texas": null,
 "Stuart Lot 108, Adkins, TX 78101": null,
@@ -5436,6 +5898,7 @@
 ],
 "T-1 Fm 355 Eliot, Groveton, Texas 75845": null,
 "T-10 Providence Rd, Calvert, Texas 77837": null,
+"T-10 Red Hill Rd, Calvert, Texas 77837": null,
 "T-4 Red Hill Rd, Calvert, Texas 77837": null,
 "T-8 Fountain Creek Rd, Groveton, Texas 75845": null,
 "TBD-1 Elmer King, Belton, Texas 76513": null,
@@ -5443,6 +5906,7 @@
 "TBD-384 Acres, Gatesville, TX 76528": null,
 "TBD-384 Acres, Gatesville, Texas": null,
 "TBD-384 Acres, Gatesville, Texas 76528": null,
+"TBD-430 Acres, Gatesville, Texas 76528": null,
 "TX 34 Hwy, Kaufman, Texas 75142": [
 32.5920814,
 -96.2958797
@@ -5451,11 +5915,14 @@
 30.1217863,
 -98.3799701
 ],
+"Tbc Bell Canyon Way, Bulverde, Texas 78163": null,
 "Tbd /-12 Acres T M Pkwy, West, Texas 76691": null,
+"Tbd 00 Hostetter Hostetter Rd, Willis, Texas 77378": null,
 "Tbd 000 County 108 Rd, Burnet, Texas 78611": null,
 "Tbd 1 Bethel Rd, Richards, Texas 77873": null,
 "Tbd 1 County Rd, Milano, Texas 76556": null,
 "Tbd 10 5 Acres Thomas J Egan Rd, Krum, Texas 76249": null,
+"Tbd 10acres E Line Rd, Whitewright, Texas 75491": null,
 "Tbd 11 1 Interstate 35 Hwy, Milford, Texas 76670": null,
 "Tbd 11 Gremminger Ct, Weatherford, Texas 76088": null,
 "Tbd 14 Upper Leggett Rd, Leggett, Texas 77350": null,
@@ -5464,6 +5931,7 @@
 "Tbd 2 Bethel Rd, Richards, Texas 77873": null,
 "Tbd 2109 Rd, Lometa, Texas 76853": null,
 "Tbd 26-Acre Rudeloff Rd, Seguin, Texas 78155": null,
+"Tbd 311 County Rd, D Hanis, Texas 78850": null,
 "Tbd 37 Acres Elm Pass, Bandera, Texas 78003": null,
 "Tbd 5 3 Acres China Spring Rd, China Spring, Texas 76633": null,
 "Tbd 50 Acres Rodeo Rd, Bandera, Texas 78003": null,
@@ -5471,10 +5939,12 @@
 "Tbd 7 38 Acres I-45 Frontage Fwy, Corsicana, Texas 75108": null,
 "Tbd 8 96 Acres Grand Canyon Dr Lot 150, Oglesby, TX 76561": null,
 "Tbd 8 96 Acres Grand Canyon Dr Lot 150, Oglesby, Texas": null,
+"Tbd 90 Ac Saint Beulah Chapel Rd, Montgomery, Texas 77356": null,
 "Tbd A Fm 1362 N, Caldwell, TX 77836": null,
 "Tbd A Fm 1362 N, Caldwell, Texas": null,
 "Tbd Armstrong Rd, Flatonia, Texas 78941": null,
 "Tbd Biggs Rd, Luling, Texas 78296": null,
+"Tbd Byrd Rd, La Vernia, Texas 78064": null,
 "Tbd Cherry Laurel Ln, Lampasas, Texas 76550": null,
 "Tbd Davis Rd, Muldoon, Texas 78949": null,
 "Tbd Fm 166, Caldwell, TX 77836": null,
@@ -5484,12 +5954,16 @@
 "Tbd Highway 36 S, Caldwell, Texas": null,
 "Tbd Hopfe Rd, Hockley, TX 77447": null,
 "Tbd Hopfe Rd, Hockley, Texas": null,
+"Tbd Indian Creek Rd, Bartlett, Texas 76511": null,
+"Tbd Kieke Rd, Carmine, Texas 78932": null,
 "Tbd Legacy Rd Lot 26, Somerville, TX 77879": null,
 "Tbd Legacy Rd Lot 26, Somerville, Texas": null,
+"Tbd Legacy Rd, Somerville, Texas 77879": null,
 "Tbd Lipan Run, Fischer, Texas 78623": null,
 "Tbd Lot 109 Pitchfork Ranch Rd, Copperas Cove, Texas 76522": null,
 "Tbd Lot 135 Ph 2 Waggener Ranch Rd Lot 135, Copperas Cove, TX 76522": null,
 "Tbd Lot 135 Ph 2 Waggener Ranch Rd Lot 135, Copperas Cove, Texas": null,
+"Tbd Lot 135 Ph 2 Waggener Ranch Rd, Copperas Cove, Texas 76522": null,
 "Tbd Lot 153 Heartleaf Dr, Lampasas, Texas 76550": null,
 "Tbd Lot 48 County Road 104 Dr, Lampasas, Texas 76550": null,
 "Tbd State Highway 36 S, Caldwell, TX 77836": null,
@@ -5498,6 +5972,7 @@
 "Tbd T1 Highway 239, Goliad, Texas 77963": null,
 "Tbd T10 Pierce Rd, Goliad, Texas 77963": null,
 "Tbd Tr 1 County Rd, Milano, Texas 76556": null,
+"Tbd Tract 1 State Highway 119, Stockdale, Texas 78160": null,
 "Tbd Tract 1 Wallace Rd, Madisonville, Texas 77864": null,
 "Tbd Tract 2 Wallace Rd, Madisonville, Texas 77864": null,
 "Tbd Tract 28 Brooklyn Dr, Harper, Texas 78631": null,
@@ -5509,6 +5984,8 @@
 "Tbd Tract 6 Wallace Rd, Madisonville, Texas 77864": null,
 "Tbd Tract 7 Pr Two A Ln, Poteet, Texas 78065": null,
 "Tbd Tract 91 Citadel Dr, Center Point, Texas 78010": null,
+"Tbd Tract A Sandy Ridge Ln, Rogers, Texas 76569": null,
+"Tbd Tract H County Rd, Thorndale, Texas 76577": null,
 "Tbd Tract H Scull Rd, Martindale, Texas 78655": null,
 "Tbd W Gates Valley Rd, Poteet, Texas 78065": null,
 "Tbd Waggener Ranch Rd Lot 101, Copperas Cove, TX 76522": null,
@@ -5539,13 +6016,17 @@
 "Tr 15 1313 Pr, Centerville, Texas 75833": null,
 "Track 4 Hudson Farms Rd, Franklin, Texas 77856": null,
 "Tract 1 Elm Pass, Bandera, Texas 78003": null,
+"Tract 1 Hall Ranch Rd, Huntsville, Texas 77340": null,
 "Tract 1 Regan Ln, Victoria, Texas 77905": null,
+"Tract 11 Schultz Rd, Elmendorf, Texas 78112": null,
 "Tract 136 Gdn, Conroe, Texas 77302": null,
 "Tract 14 Miller Creek Rnch, Briggs, Texas 78608": null,
 "Tract 14 the Ranches at Woodland Trl, Caldwell, TX 77836": null,
 "Tract 14 the Ranches at Woodland Trl, Caldwell, Texas": null,
 "Tract 14 the Ranches at Woodland Trl, Caldwell, Texas 77836": null,
+"Tract 142 Morgan Spgs, Hondo, Texas 78861": null,
 "Tract 2 Elm Pass, Bandera, Texas 78003": null,
+"Tract 2 Hall Ranch Rd, Huntsville, Texas 77340": null,
 "Tract 2 Regan Ln, Victoria, Texas 77905": null,
 "Tract 21 Indian Spg, Hamilton, Texas 76531": null,
 "Tract 27 Fox Hollow Ct, Kennard, Texas 75847": null,
@@ -5574,8 +6055,11 @@
 "Tract A S 1604 Loop E Lot 2016, San Antonio, TX 78264": null,
 "Tract A S 1604 Loop E Lot 2016, San Antonio, Texas": null,
 "Tract A S 1604 Loop, San Antonio, Texas 78264": null,
+"Tract A Sharpwest Trl, Montgomery, Texas 77316": null,
 "Tract B 15970 Shepherd Rd, Atascosa, TX 78002": null,
 "Tract B 15970 Shepherd Rd, Atascosa, Texas": null,
+"Tract B Sharpwest Trl, Montgomery, Texas 77316": null,
+"Tract C Sharpwest Trl, Montgomery, Texas 77316": null,
 "Tract D Vitek Ln, Inez, Texas 77968": null,
 "Tract D-2 Sh 95 Hwy, Smithville, Texas 78957": null,
 "Tract G Vitek Ln, Inez, Texas 77968": null,
@@ -5605,9 +6089,18 @@
 28.7427152,
 -97.0226682
 ],
+"US Highway 77A, Yoakum, Texas 77995": [
+29.297027,
+-97.1598895
+],
+"US Highway 90, Kingsbury, Texas 78638": null,
 "US Highway 90A, Belmont, Texas 78604": [
 29.5136862,
 -97.6573468
+],
+"US Highway 90A, Hallettsville, Texas 77964": [
+29.4322262,
+-96.9809281
 ],
 "Upper Vann Rd, Cleveland, Texas 77328": null,
 "Utopia Frst, D Hanis, Texas 78850": null,
@@ -5636,6 +6129,7 @@
 29.8356442,
 -95.3986727
 ],
+"Volo Rd, Holland, Texas 76534": null,
 "Von Ormy, Texas": [
 29.286868,
 -98.6482144
@@ -5661,6 +6155,10 @@
 -96.5648247
 ],
 "W Old Lockhart Rd, Flatonia, Texas 78941": null,
+"W Park Row Blvd, Corsicana, Texas 75110": [
+32.0782116,
+-96.4860154
+],
 "W Point Tap Rd, Palestine, Texas 75803": [
 31.7336768,
 -95.6800387
@@ -5669,12 +6167,14 @@
 33.5546446,
 -96.6335507
 ],
+"W Starview Cv, Blanco, Texas 78606": null,
 "W State Highway 31, Purdon, Texas 76679": null,
 "W Wallisville Rd, Highlands, TX 77562": [
 29.8187451,
 -95.0616827
 ],
 "Waggener Ranch Rd, Copperas Cove, Texas 76522": null,
+"Wagon Rd, Red Rock, Texas 78662": null,
 "Wainright Spgs, Boerne, Texas 78006": null,
 "Walden Rdg, Bandera, Texas 78003": [
 29.738022,
@@ -5715,6 +6215,10 @@
 32.7092955,
 -96.0083018
 ],
+"Winans Creek Rnch, Bandera, Texas 78003": [
+29.7175306,
+-99.1735142
+],
 "Winans Creek Rnch, Bandera, Texas 78055": [
 29.7175306,
 -99.1735142
@@ -5753,5 +6257,9 @@
 ],
 "Zamanek Rd, Needville, Texas 77461": null,
 "Zengerle Tract Rd, Thomaston, Texas 77954": null,
-"Zenner-Ahrens Rd, Kerrville, Texas 78028": null
+"Zenner-Ahrens Rd, Kerrville, Texas 78028": null,
+"Zion Hill Rd, Seguin, Texas 78155": [
+29.483598,
+-97.9234626
+]
 }
