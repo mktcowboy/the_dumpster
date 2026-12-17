@@ -2,8 +2,11 @@ name: Refresh daily market reports
 
 on:
   schedule:
-    # GitHub Actions cron is UTC. Both hours are checked so this runs at
-    # 5:10 PM America/New_York (after US market close) across DST changes.
+    # GitHub Actions cron is UTC. Both hours are listed so one of them is
+    # 5:10 PM America/New_York after US market close, including daylight-saving
+    # changes. The job below matches github.event.schedule, not the clock when
+    # the runner starts: Actions often queues this cron for hours, and a
+    # wall-clock check then skips the refresh and still reports success.
     - cron: '10 21 * * 1-5'
     - cron: '10 22 * * 1-5'
   workflow_dispatch:
@@ -21,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: markets-daily-refresh
@@ -29,20 +33,56 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - name: Run only at 5 PM Eastern on scheduled runs
+      - name: Run the 5:10 PM Eastern schedule even if Actions starts it late
         id: schedule
         env:
           EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "$EVENT_NAME" = "workflow_dispatch" ] || [ "$(TZ=America/New_York date +%H)" = "17" ]; then
-            echo "should_run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "should_run=false" >> "$GITHUB_OUTPUT"
-          fi
+          python3 - <<'PY'
+          import datetime
+          import os
+          from zoneinfo import ZoneInfo
+
+          eastern = datetime.datetime.now(ZoneInfo("America/New_York"))
+          scheduled = eastern.replace(hour=17, minute=10, second=0, microsecond=0)
+          utc_hour = scheduled.astimezone(datetime.timezone.utc).hour
+          expected = f"10 {utc_hour} * * 1-5"
+          # Compare the triggering schedule, not the current hour: queued jobs
+          # must still run when GitHub starts them later than their nominal time.
+          run = os.environ["EVENT_NAME"] == "workflow_dispatch" or os.environ["EVENT_SCHEDULE"] == expected
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"should_run={str(run).lower()}\n")
+          print(
+              f"event={os.environ['EVENT_NAME']} "
+              f"schedule={os.environ['EVENT_SCHEDULE']!r} "
+              f"expected={expected!r} "
+              f"should_run={str(run).lower()}"
+          )
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              if run:
+                  reason = "manual run" if os.environ["EVENT_NAME"] == "workflow_dispatch" else f"schedule `{os.environ['EVENT_SCHEDULE']}`"
+                  text = f"Refreshing market reports ({reason}).\n"
+              else:
+                  actual = os.environ["EVENT_SCHEDULE"]
+                  text = (
+                      f"Skipped. Trigger `{actual}` is the other daylight-saving cron; "
+                      f"5:10 PM Eastern is `{expected}` today.\n"
+                  )
+              with open(summary, "a", encoding="utf-8") as handle:
+                  handle.write(text)
+          PY
 
       - uses: actions/checkout@v4
         if: steps.schedule.outputs.should_run == 'true'
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         if: steps.schedule.outputs.should_run == 'true'
@@ -88,6 +128,7 @@ jobs:
         run: python3 scripts/check_privacy.py
 
       - name: Commit refreshed reports
+        id: commit
         if: steps.schedule.outputs.should_run == 'true'
         env:
           SIZE_STYLE_OUTCOME: ${{ steps.size_style.outcome }}
@@ -105,13 +146,42 @@ jobs:
           fi
           if git diff --cached --quiet; then
             echo "No market report changes to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
           git commit -m "Refresh daily market reports"
-          git pull --rebase --autostash
-          git push
+          # Abort on conflicts rather than overwrite another contributor's work.
+          git pull --rebase origin "$DEFAULT_BRANCH"
+          python3 scripts/check_privacy.py
+          git push origin "HEAD:$DEFAULT_BRANCH"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Request the existing full-site Pages build
+        if: steps.schedule.outputs.should_run == 'true' && steps.commit.outputs.pushed == 'true'
+        env:
+          PUSHED_SHA: ${{ steps.commit.outputs.sha }}
+        run: |
+          # GITHUB_TOKEN commits do not trigger Pages automatically. This rebuilds
+          # the existing main-root site without replacing its publishing settings
+          # or publishing only one project directory over the rest of the site.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in $(seq 1 60); do
+            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
+            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
+            if [ "$state" = "built" ]; then
+              exit 0
+            fi
+            if [ "$state" = "errored" ]; then
+              echo "::error::Pages could not build the refreshed commit."
+              exit 1
+            fi
+            sleep 10
+          done
+          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
+          exit 1
 
       - name: Verify all refreshes succeeded
         if: steps.schedule.outputs.should_run == 'true' && (steps.size_style.outcome == 'failure' || steps.futures_curves.outcome == 'failure' || steps.crypto_deep_dive.outcome == 'failure')
