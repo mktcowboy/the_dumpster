@@ -301,7 +301,7 @@ footer a{color:var(--navy);text-decoration-color:var(--rule);text-underline-offs
 <!-- 05 generations -->
 <section>
   <div class="sec-head"><span class="sec-no">05</span><h2>Six generations of satellite</h2></div>
-  <p class="sec-sub">Each generation traded batch size for capability. Bars are scaled to the
+  <p class="sec-sub">Each generation traded batch size for capability. Newest first. Bars are scaled to the
   largest value in each column; capacity figures are SpaceX’s own comparisons, so treat them as
   directional rather than audited.</p>
   <div class="gen" id="gens"></div>
@@ -314,21 +314,21 @@ footer a{color:var(--navy);text-decoration-color:var(--rule);text-underline-offs
 <!-- 06 cadence -->
 <section>
   <div class="sec-head"><span class="sec-no">06</span><h2>What “every three days” looks like</h2></div>
-  <p class="sec-sub">One dot per dedicated Starlink launch. In 2020 a Starlink launch was a
-  monthly event; by 2025 it was closer to a <strong>standing appointment</strong> — and that
+  <p class="sec-sub">One dot per dedicated Starlink launch, newest year first. By 2025 a launch was a
+  <strong>standing appointment</strong>; in 2020 it was still a monthly event — and that
   cadence, more than any single rocket, is what built the constellation.</p>
   <div class="waffles">
-    <div class="waffle">
-      <h3>2020 — the service takes shape</h3>
-      <p class="csub">14 dedicated launches · 833 satellites · beta service begins</p>
-      <div class="dots" id="dots2020"></div>
-      <div class="big">One launch every <span>26 days</span></div>
-    </div>
     <div class="waffle">
       <h3>2025 — the peak year</h3>
       <p class="csub">122 dedicated launches · 3,171 satellites · 10,000th satellite</p>
       <div class="dots" id="dots2025"></div>
       <div class="big">One launch every <span>3.0 days</span></div>
+    </div>
+    <div class="waffle">
+      <h3>2020 — the service takes shape</h3>
+      <p class="csub">14 dedicated launches · 833 satellites · beta service begins</p>
+      <div class="dots" id="dots2020"></div>
+      <div class="big">One launch every <span>26 days</span></div>
     </div>
   </div>
   <p class="note" style="margin-top:22px">2026 is the transition year: 87 dedicated launches
@@ -558,18 +558,20 @@ var GENS=[
   desc:"Built for Starship’s payload bay. <strong>26 per flight</strong>, each adding roughly 1 Tbps by SpaceX’s account — one Starship launch ≈ ten Falcon 9 Starlink launches in capacity."}
 ];
 var maxMass=1900,maxPer=60,maxCap=10;
-$("gens").innerHTML=GENS.map(function(g,i){
+var latestGen=GENS[GENS.length-1];
+$("gens").innerHTML=GENS.slice().reverse().map(function(g){
   function meter(label,val,frac,hot){
     return '<div class="meter'+(hot?" hot":"")+'"><div class="ml">'+label+'</div>'+
       '<div class="mv num">'+val+'</div><div class="track"><div class="fill" style="width:'+
       Math.max(3,Math.round(frac*100))+'%"></div></div></div>';
   }
+  var hot=g===latestGen;
   return '<div class="gen-row"><div><div class="gen-name">'+g.name+'</div>'+
     '<div class="gen-when">'+g.when+'</div></div><div>'+
     '<p class="gen-desc">'+g.desc+'</p><div class="meters">'+
-    meter("Mass each","≈"+fmt(g.mass)+" kg",g.mass/maxMass,i===GENS.length-1)+
+    meter("Mass each","≈"+fmt(g.mass)+" kg",g.mass/maxMass,hot)+
     meter("Per launch",g.per,g.per/maxPer,false)+
-    meter("Capacity / satellite",g.capLabel,g.cap/maxCap,i===GENS.length-1)+
+    meter("Capacity / satellite",g.capLabel,g.cap/maxCap,hot)+
     '</div></div></div>';
 }).join("");
 
