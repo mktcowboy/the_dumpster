@@ -1,20 +1,50 @@
 [
 [
-22,
+25,
+"Movies",
+"You Can See Everything",
+""
+],
+[
+24,
 "Albums",
 "Lost Weekend",
 ""
 ],
 [
-21,
+23,
 "Albums",
 "You Seem Pretty Sad for a Girl So in Love",
 ""
 ],
 [
-20,
+21,
 "Albums",
 "U",
+""
+],
+[
+20,
+"Movies",
+"The Odyssey",
+" (Christopher Nolan)"
+],
+[
+20,
+"Movies",
+"Blue Heron",
+" (Sophy Romvari)"
+],
+[
+20,
+"Albums",
+"Popstar",
+""
+],
+[
+19,
+"Books",
+"The Disappearers",
 ""
 ],
 [
@@ -24,16 +54,58 @@
 ""
 ],
 [
-17,
+19,
+"Albums",
+"Music, Fashion, Film",
+""
+],
+[
+18,
+"TV",
+"Widow’s Bay",
+" (Apple TV)"
+],
+[
+18,
+"TV",
+"The Pitt",
+" (HBO Max)"
+],
+[
+18,
+"TV",
+"Furious",
+" (Hulu)"
+],
+[
+18,
 "Books",
-"The Disappearers",
+"London Falling",
+" (Patrick Radden Keefe)"
+],
+[
+18,
+"Albums",
+"WOR$T GIRL IN AMERICA",
 ""
 ],
 [
 17,
-"Books",
-"London Falling",
-" (Patrick Radden Keefe)"
+"TV",
+"Industry",
+" (HBO)"
+],
+[
+17,
+"Movies",
+"The Invite",
+" (Olivia Wilde)"
+],
+[
+17,
+"Movies",
+"NAZA",
+""
 ],
 [
 17,
@@ -42,28 +114,64 @@
 " (Douglas Stuart)"
 ],
 [
-17,
-"Albums",
-"WOR$T GIRL IN AMERICA",
-""
-],
-[
-17,
-"Albums",
-"Popstar",
-""
+16,
+"Movies",
+"Possible Love",
+" (Lee Chang-dong)"
 ],
 [
 16,
 "Movies",
-"You Can See Everything",
+"Paper Tiger",
+" (James Gray)"
+],
+[
+16,
+"Albums",
+"new avatar",
 ""
 ],
 [
 16,
 "Albums",
-"Music, Fashion, Film",
+"URGH",
 ""
+],
+[
+16,
+"Albums",
+"It Goes On",
+" (Westside Cowboy)"
+],
+[
+16,
+"Albums",
+"Inferno",
+""
+],
+[
+15,
+"Movies",
+"Tender Loving Care",
+" (Mike Leigh)"
+],
+[
+15,
+"Movies",
+"Teenage Sex and Death at Camp Miasma",
+" (Jane Schoenbrun)"
+],
+[
+15,
+"Movies",
+"Once Upon a Time in Harlem",
+""
+],
+[
+15,
+"Movies",
+"All of a Sudden",
+" (Ryusuke Hamaguchi)"
 ],
 [
 15,
@@ -73,26 +181,32 @@
 ],
 [
 15,
-"Albums",
-"URGH",
-""
+"Books",
+"American Hagwon",
+" (Min Jin Lee)"
 ],
 [
 14,
 "TV",
-"Widow’s Bay",
-" (Apple TV)"
+"Beef",
+" (Netflix)"
 ],
 [
 14,
 "TV",
-"Industry",
+"A Knight of the Seven Kingdoms",
 " (HBO)"
 ],
 [
 14,
-"Albums",
-"new avatar",
+"Movies",
+"The Debut",
+" (Jesse Eisenberg)"
+],
+[
+14,
+"Books",
+"Cool Machine",
 ""
 ],
 [
@@ -104,139 +218,25 @@
 [
 14,
 "Albums",
-"Inferno",
-" (Boards of Canada)"
-],
-[
-13,
-"TV",
-"The Pitt",
-" (HBO Max)"
-],
-[
-13,
-"Movies",
-"The Odyssey",
-" (Christopher Nolan)"
-],
-[
-13,
-"Movies",
-"The Invite",
-" (Olivia Wilde)"
-],
-[
-13,
-"Books",
-"American Hagwon",
-" (Min Jin Lee)"
-],
-[
-13,
-"Albums",
-"It Goes On",
-" (Westside Cowboy)"
-],
-[
-13,
-"Albums",
-"Cry Baby",
-" (Vince Staples)"
-],
-[
-12,
-"TV",
-"A Knight of the Seven Kingdoms",
-" (HBO)"
-],
-[
-12,
-"Movies",
-"Blue Heron",
-" (Sophy Romvari)"
-],
-[
-12,
-"Books",
-"Kin",
-" (Tayari Jones)"
-],
-[
-12,
-"Books",
-"Cool Machine",
-""
-],
-[
-12,
-"Albums",
-"The Singer in My Band",
-" (This Is Lorelei)"
-],
-[
-12,
-"Albums",
 "My New Band Believe",
 " (My New Band Believe)"
 ],
 [
-12,
-"Albums",
-"An Undying Love for a Burning World",
-" (Neurosis)"
-],
-[
-11,
-"TV",
-"Furious",
-" (Hulu)"
-],
-[
-11,
-"TV",
-"Beef Season 2",
-" (Netflix)"
-],
-[
-11,
-"Movies",
-"Paper Tiger",
-" (James Gray)"
-],
-[
-11,
-"Albums",
-"Nothing's About to Happen to Me",
-" (Mitski)"
-],
-[
-11,
-"Albums",
-"Middle of Nowhere",
-" (Kacey Musgraves)"
-],
-[
-11,
+14,
 "Albums",
 "Dopamine Chamber",
 ""
 ],
 [
-11,
+14,
 "Albums",
-"Confessions II",
-" (Madonna)"
+"Cry Baby",
+" (Vince Staples)"
 ],
 [
-10,
-"TV",
-"The Other Bennet Sister",
-" (BritBox)"
-],
-[
-10,
-"TV",
-"The Fall and Rise of Reggie Dinkins",
-" (NBC)"
+14,
+"Albums",
+"An Undying Love for a Burning World",
+" (Neurosis)"
 ]
 ]
