@@ -10,7 +10,7 @@ Open `index.html` in a browser — it's a single self-contained page (charts, in
 - Scrubbable year explorer (2019–2026) wired into the charts
 - Launches-per-year and satellites-per-year bar charts (2025 peak: 122 launches, ~3,171 satellites)
 - Cumulative satellites launched vs. in orbit
-- 18-moment filterable milestone timeline, from the 2018 Tintin prototypes to the first orbital Starship V3 deployments in fall 2026
+- 18-moment filterable milestone timeline, newest first: from the latest Starship V3 deployments in fall 2026 back to the 2018 Tintin prototypes
 - Six-generation satellite comparison infographic (v0.9 → v1.0 → v1.5 laser → V2 Mini → Direct-to-Cell → V3)
 - Cadence infographic: 2020 vs. 2025
 

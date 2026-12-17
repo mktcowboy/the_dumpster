@@ -288,7 +288,7 @@ footer a{color:var(--navy);text-decoration-color:var(--rule);text-underline-offs
 <section>
   <div class="sec-head"><span class="sec-no">04</span><h2>The timeline</h2></div>
   <p class="sec-sub">Eighteen moments that changed what Starlink was — new hardware, new scale,
-  and the handful of setbacks in between. Filter by kind:</p>
+  and the handful of setbacks in between. Newest first. Filter by kind:</p>
   <div class="filters" role="group" aria-label="Filter timeline">
     <button data-f="all" aria-pressed="true">All moments</button>
     <button data-f="hardware" aria-pressed="false">New hardware</button>
@@ -513,10 +513,10 @@ var ERAS=[
    p:"Group 31-2 puts 26 more V3s up. As of 16 December 2026 this is the most recent Starlink launch; the next Falcon 9 and Starship Starlink flights are both pencilled in around 19–20 December."}]}
 ];
 var tl=$("timeline");
-ERAS.forEach(function(era){
+ERAS.slice().reverse().forEach(function(era){
   var div=document.createElement("div");div.className="era";
   var html='<div class="era-head"><h3>'+era.name+'</h3><span>'+era.span+'</span></div><div class="tl">';
-  era.events.forEach(function(e){
+  era.events.slice().reverse().forEach(function(e){
     html+='<article class="ev'+(e.major?" major":"")+'" data-k="'+e.k+'">'+
       '<div class="date">'+e.d+'</div><div><h4>'+e.t+
       '<span class="tag">'+({hardware:"Hardware",scale:"Scale",setback:"Setback"})[e.k]+'</span></h4>'+
