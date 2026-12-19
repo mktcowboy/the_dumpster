@@ -1,5 +1,20 @@
 [
  {
+  "slug": "2026-12-19",
+  "daterange": "December 12 \u2013 December 19, 2026",
+  "compiled": "Dec 19, 2026",
+  "total": 120,
+  "papers": {
+   "psychology": 20,
+   "sociology": 20,
+   "economics": 20,
+   "philosophy": 20,
+   "cryptography": 20,
+   "chemistry": 20
+  },
+  "page": "2026-12-19/beyond-arxiv-top-papers.html"
+ },
+ {
   "slug": "2026-12-16",
   "daterange": "December 9 \u2013 December 16, 2026",
   "compiled": "Dec 16, 2026",
