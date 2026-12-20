@@ -7,6 +7,7 @@ const num = n => String(n).padStart(2,'0');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const closeButton = '<button class="round close" aria-label="Close">'+icon('close')+'</button>';
 const root = $('#overview'), rail = $('#lineup'), viewer = $('#viewer'), comparison = $('#compare');
+let elapsed = 0, playing = !motion.matches;
 let index = 5, activePhoto = 0, filter = -1, photoSet = [], lightIndex = 0;
 const gallery = cars.flatMap((c,i)=>c.photos.map((caption,n)=>({c,i,n,caption})));
 rail.innerHTML = cars.map((c,i)=>`<button data-car="${i}" aria-label="${c.year} ${c.name}"><img src="${file(c,0,true)}" alt=""><span><small>${c.year}</small>${c.short}</span></button>`).join('');
@@ -15,6 +16,7 @@ function stats(c){
  $('#stats').innerHTML = `<span class="sr">${c.year} ${c.name}</span>` + values.map(([title,val,unit])=>`<div><strong><span>${val}</span> <small>${unit}</small></strong><span class="meta">${title}</span></div>`).join('');
 }
 function select(i,scroll=true){
+ elapsed=0;
  index=(i+cars.length)%cars.length;
  const c=cars[index];
  const first = [1,0,0,3,2,2][index];
@@ -28,11 +30,19 @@ function select(i,scroll=true){
    scene.innerHTML=`<img alt="${c.photos[0]}" src="${file(c)}">`;
    $('#scenes').append(scene);
    old.classList.remove('visible');
+   old.setAttribute('aria-hidden','true');
+   if(!motion.matches) {
+    const wipe=document.createElement('div');
+    wipe.className='wipe';
+    $('#scenes').append(wipe);
+    setTimeout(()=>wipe.remove(),950);
+   }
    scene.classList.add('visible');
    setTimeout(()=>old.remove(),900);
  }
  $('#explore').textContent='Explore '+c.short;
  stats(c);
+ paint(0);
  $('#model-name').textContent=c.name;
  $('.counter').textContent=num(index+1)+' / 06';
  const details=[['Engine',c.engine],['Displacement',c.cc.toLocaleString('en-US')+' cc'],['Power',c.ps+' PS'],['Torque',c.nm.toLocaleString('en-US')+' Nm'],['0–100 km/h',c.time+' s'],['Top speed',c.speed+' km/h'],['Transmission',c.gear],['Drive','Rear-wheel']];
@@ -44,7 +54,55 @@ function select(i,scroll=true){
  <div class="profile-foot">${external('Technical source',c.source)}<button class="outline compare">${icon('versus')}Compare models</button></div>`;
  activePhoto=first;
 }
+const playback=$('#playback'), needle=$('#needle'), rpm=$('#rpm'), ringProgress=$('#progress');
+const duration=10500;
+let last=0,frame=0;
+const sequence=[[0,.15],[.18,.98],[.205,.58],[.45,.99],[.475,.66],[.74,1],[.77,.68],[.86,.75],[1,.15]];
+function paint(t){
+ const n=sequence.findIndex(([at])=>at>t);
+ const [start,from]=sequence[n-1], [end,to]=sequence[n];
+ const ratio=(t-start)/(end-start);
+ const rev=from+(to-from)*(1-Math.pow(1-ratio,1.35));
+ // A visual shift sequence, independent of factory specifications.
+ const speed=Math.round(rev*[6200,7000,5600,7000,7900,7100][index]/10)*10;
+ rpm.textContent=speed.toLocaleString('en-US');
+ needle.style.transform='scaleX('+rev+')';
+ ringProgress.style.strokeDashoffset=100*(1-t);
+}
+function tick(now){
+ if(!playing)return;
+ if(last)elapsed+=Math.min(120,now-last);
+ last=now;
+ if(elapsed>=duration)select(index+1);
+ paint(elapsed/duration);
+ frame=requestAnimationFrame(tick);
+}
+function syncPlayback(){
+ cancelAnimationFrame(frame);
+ last=0;
+ const active=playing && !document.hidden && window.scrollY<root.offsetHeight*.24 &&
+   !$('dialog[open]') && !$('header.menu') && !$('.cta').matches(':hover,:focus-visible');
+ root.classList.toggle('running',active);
+ if(active)frame=requestAnimationFrame(tick);
+}
+function setPlayback(flag){
+ playing=flag;
+ playback.title=flag?'Pause showcase':'Play showcase';
+ playback.setAttribute('aria-label',playback.title);
+ $('#state').setAttribute('d',flag?'M18 16h4v16h-4zM26 16h4v16h-4z':'M19 15l14 9-14 9z');
+ $('#stats').setAttribute('aria-live',flag?'off':'polite');
+ syncPlayback();
+}
 select(index,false);
+setPlayback(playing);
+playback.onclick=()=>setPlayback(!playing);
+motion.addEventListener('change',()=>setPlayback(!motion.matches));
+for(const evt of ['pointerenter','pointerleave','focus','blur'])$('.cta').addEventListener(evt,syncPlayback);
+document.addEventListener('visibilitychange',syncPlayback);
+document.addEventListener('close',syncPlayback,true);
+document.addEventListener('click',syncPlayback);
+addEventListener('scroll',syncPlayback,{passive:true});
+for(const c of cars) { const next=new Image();next.fetchPriority='low';next.src=file(c); }
 function showModel(i){
  select(i);
  if(location.hash==='#models') $('#models').scrollIntoView();
