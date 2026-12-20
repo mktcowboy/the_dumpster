@@ -9,8 +9,8 @@
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" href="assets/font6.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="assets/gt0.webp" as="image">
-<link rel="stylesheet" href="style.css?v=2">
-<script defer src="cars.js"></script><script defer src="app.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="cars.js"></script><script defer src="app.js?v=3"></script><script defer src="drift.js"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -25,7 +25,7 @@
 <a class="skip" href="#models">Skip to models</a>
 <header>
 <a href="#overview" aria-label="AMG Black Series home"><img class="logo" src="assets/logo.svg" alt="AMG"></a>
-<nav id="nav" aria-label="Main"><a href="#overview" aria-current="location">Overview</a><a href="#models">Models</a><a href="#timeline">Timeline</a><a href="#gallery">Gallery</a></nav>
+<nav id="nav" aria-label="Main"><a href="#overview" aria-current="location">Overview</a><a href="#models">Models</a><a href="#drift">Drift</a><a href="#timeline">Timeline</a><a href="#gallery">Gallery</a></nav>
 <button class="outline compare"><svg><use href="#versus"/></svg>Compare</button>
 <button id="hamburger" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false"><svg><use href="#menu"/></svg></button>
 </header>
@@ -54,6 +54,18 @@
 <div class="section-head"><div><p class="eyebrow">Model archive</p><h2 id="model-name"></h2></div>
 <div class="controls"><span class="counter"></span><button class="round" data-step="-1" aria-label="Previous model"><svg><use href="#prev"/></svg></button><button class="round" data-step="1" aria-label="Next model"><svg><use href="#next"/></svg></button></div></div>
 <div id="profile"></div>
+</section>
+<section id="drift" class="section">
+<div class="section-head"><div><p class="eyebrow">Circuit animation</p><h2>Through the apex</h2></div>
+<div id="views" class="controls"><button aria-pressed="true">Chase</button><button aria-pressed="false">Overhead</button></div></div>
+<div id="circuit">
+<canvas id="asphalt" role="img" aria-label="A Black Series coupé drifting through a bend on a closed circuit"></canvas>
+<div class="hud"><span class="meta" id="driverYear"></span><h3 id="driver"></h3></div>
+<canvas id="map" aria-hidden="true" width="320" height="220"></canvas>
+<div class="racing-controls"><button class="round" id="run" aria-label="Pause drift"></button><button class="round" id="replay" aria-label="Replay corner" title="Replay corner"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1 5 M4 4v7h7"/></svg></button></div>
+<div class="lap-speed"><b id="pace"></b> km/h<span class="meta">Simulated speed</span></div>
+</div>
+<div id="garage" role="group" aria-label="Choose a car to drift"></div>
 </section>
 <section id="timeline" class="section">
 <p class="eyebrow">Timeline</p><h2>From track to road</h2>

@@ -51,7 +51,7 @@ function select(i,scroll=true){
  <article><div class="meta">${c.year} &nbsp; / &nbsp; ${c.code} &nbsp; / &nbsp; Black Series</div>
  <h3>${c.headline}</h3><p>${c.story}</p><p>${c.detail}</p></article>
  <dl>${details.map(([k,v])=>`<div><dt class="meta">${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
- <div class="profile-foot">${external('Technical source',c.source)}<button class="outline compare">${icon('versus')}Compare models</button></div>`;
+ <div class="profile-foot">${external('Technical source',c.source)}<div class="controls"><a class="outline" id="watch" href="#drift">Watch drift</a><button class="outline compare">${icon('versus')}Compare</button></div></div>`;
  activePhoto=first;
 }
 const playback=$('#playback'), needle=$('#needle'), rpm=$('#rpm'), ringProgress=$('#progress');
@@ -180,6 +180,7 @@ document.addEventListener('click',e=>{
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)b.close();
  }
  if(b.classList.contains('compare')) compare();
+ if(b.id==='watch')startDrift(index);
  if(b.id==='references')$('#credits').showModal();
  if('step' in d)select(index+Number(d.step));
  if('car' in d)select(+d.car);
