@@ -1,6 +1,6 @@
 [![Yes No GIF](https://media1.tenor.com/m/GQBgOkfrMZ8AAAAC/yes-no.gif)](https://tenor.com/view/yes-no-gif-23142380)
 
-*Last updated: December 19, 2026*
+*Last updated: December 20, 2026*
 
 # Project index
 
@@ -57,6 +57,7 @@
 
 | Project | What it is |
 | --- | --- |
+| [AMG Black Series](amg-black-series/index.html) | Compare all six AMG Black Series cars from the SLK 55 to the GT, with factory specifications, a timeline through the 2026 successor announcement, and 27 photographs |
 | [Car search tracker](boy-toy-pricer/Car-pricer.html) | For-sale AutoTempest listings and Bring a Trailer sold comps for cars, trucks, and SUVs, from the Audi RS6 and G63 to the SF90, Huracan STO, and RUF Porsches, plus gasoline Cadillac Escalade and Escalade ESV from 2025 and Lincoln Navigator and Navigator L for 2025–2027, refreshed weekly across all 17 searches |
 | [Aircraft for-sale tracker](boy-toy-pricer/airplane-pricer/output/report.html) | Cirrus SR22, Vision Jet, CubCrafters, and Piper PA-28-180/181 listings in one HTML report |
 | [CubCrafters tracker](boy-toy-pricer/airplane-pricer/output/cubcrafters.html) | Dedicated CubCrafters for-sale tracker across Carbon Cub SS, FX/EX, XCub, Sport Cub, Top Cub, and NXCub, organized tailwheel-first with OLS market pricing and gear/avionics chips |
@@ -75,5 +76,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 30 projects and 46 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 31 projects and 47 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.

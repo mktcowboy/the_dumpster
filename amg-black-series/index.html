@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0c">
+<title>AMG Black Series — The Archive</title>
+<meta name="description" content="Explore all six Mercedes-AMG Black Series cars in photographs, compare factory specs and trace the road from the SLK 55 to the GT.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/font6.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/gt0.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="cars.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="versus" viewBox="0 0 24 24"><path d="M10 4H3v16h7zM14 4h7v16h-7z"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"/></symbol>
+</defs></svg>
+<a class="skip" href="#models">Skip to models</a>
+<header>
+<a href="#overview" aria-label="AMG Black Series home"><img class="logo" src="assets/logo.svg" alt="AMG"></a>
+<nav id="nav" aria-label="Main"><a href="#overview" aria-current="location">Overview</a><a href="#models">Models</a><a href="#timeline">Timeline</a><a href="#gallery">Gallery</a></nav>
+<button class="outline compare"><svg><use href="#versus"/></svg>Compare</button>
+<button id="hamburger" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+</header>
+<main>
+<section id="overview" aria-label="Black Series showcase" aria-roledescription="carousel">
+<div id="scenes"><div class="scene gt visible"><img src="assets/gt0.webp" alt="Silver Mercedes-AMG GT Black Series accelerating out of a bend" fetchpriority="high"></div></div>
+<div class="main-stage">
+<div class="hero-copy">
+<p class="eyebrow">Mercedes-AMG</p>
+<h1>Black<br>Series</h1>
+<a class="cta" href="#models"><span id="explore">Explore GT</span><svg><use href="#plus"/></svg></a>
+</div>
+<div class="readout">
+<div id="stats" aria-live="polite" aria-atomic="true"></div>
+<div class="controls">
+<button class="round" data-step="-1" aria-label="Previous model"><svg><use href="#prev"/></svg></button>
+<button class="round" data-step="1" aria-label="Next model"><svg><use href="#next"/></svg></button>
+</div>
+</div>
+</div>
+<div id="lineup" role="group" aria-label="Select a Black Series model"></div>
+</section>
+<section id="models" class="section">
+<div class="section-head"><div><p class="eyebrow">Model archive</p><h2 id="model-name"></h2></div>
+<div class="controls"><span class="counter"></span><button class="round" data-step="-1" aria-label="Previous model"><svg><use href="#prev"/></svg></button><button class="round" data-step="1" aria-label="Next model"><svg><use href="#next"/></svg></button></div></div>
+<div id="profile"></div>
+</section>
+<section id="timeline" class="section">
+<p class="eyebrow">Timeline</p><h2>From track to road</h2>
+<div class="origin">
+<img loading="lazy" src="assets/lineup0.webp" alt="All six AMG Black Series generations gathered on a test track">
+<div><h3>Before the badge</h3><p>In 2004, a little silver roadster took the lead in Formula 1. The SLK 55 AMG was the safety car. Back in Affalterbach, a separate project for an Asian racing series gave the SLK a fixed roof. The engineers called that project Track Sport.</p><p>In 2006, AMG put the two ideas together in a road car. Over the next fourteen years, five more cars would carry the Black Series name.</p><a class="text-link" href="https://www.mercedes-amg.com/en/black-series-history" target="_blank" rel="noopener">Read the AMG team interview</a></div>
+</div>
+<div id="events"></div>
+</section>
+<section id="gallery" class="section">
+<div class="section-head"><div><p class="eyebrow">Photography</p><h2>Gallery</h2></div><span id="total" class="meta"></span></div>
+<div id="filters" role="group" aria-label="Filter photos"></div>
+<div id="photos"></div>
+</section>
+</main>
+<footer><a href="#overview"><img class="logo" src="assets/logo.svg" alt="Back to overview"></a><p>Independent Black Series archive</p><button class="text-link" id="references">Sources &amp; photo credits</button></footer>
+<dialog id="compare" aria-labelledby="comp-title"></dialog>
+<dialog id="viewer" aria-label="Photo viewer"></dialog>
+<dialog id="credits" aria-label="Sources and photo credits"></dialog>
+</body></html>
