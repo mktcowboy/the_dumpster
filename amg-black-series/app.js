@@ -57,16 +57,21 @@ function select(i,scroll=true){
 const playback=$('#playback'), needle=$('#needle'), rpm=$('#rpm'), ringProgress=$('#progress');
 const duration=10500;
 let last=0,frame=0;
-const sequence=[[0,.15],[.18,.98],[.205,.58],[.45,.99],[.475,.66],[.74,1],[.77,.68],[.86,.75],[1,.15]];
+// Simulate a brief ignition cut at the top of the dial, then recover.
+const gaugePeaks=[6200,7000,5600,7000,7900,7100];
+function limiter(ms){
+ const cycle=ms/380 + .075*Math.sin(ms/317);
+ const phase=cycle%1;
+ const depth=.046+.012*Math.sin(ms/460);
+ const cut=phase<.18 ? phase/.18 : Math.max(0,(.90-phase)/.72);
+ return 1-depth*cut*cut*(3-2*cut);
+}
 function paint(t){
- const n=sequence.findIndex(([at])=>at>t);
- const [start,from]=sequence[n-1], [end,to]=sequence[n];
- const ratio=(t-start)/(end-start);
- const rev=from+(to-from)*(1-Math.pow(1-ratio,1.35));
- // A visual shift sequence, independent of factory specifications.
- const speed=Math.round(rev*[6200,7000,5600,7000,7900,7100][index]/10)*10;
- rpm.textContent=speed.toLocaleString('en-US');
- needle.style.transform='scaleX('+rev+')';
+ const rev=limiter(t*duration);
+ const speed=Math.round(limiter(Math.floor(t*duration/60)*60)*gaugePeaks[index]/10)*10;
+ const label=speed.toLocaleString('en-US');
+ if(rpm.textContent!==label)rpm.textContent=label;
+ needle.style.clipPath='inset(0 '+((1-rev)*100)+'% 0 0)';
  ringProgress.style.strokeDashoffset=100*(1-t);
 }
 function tick(now){
