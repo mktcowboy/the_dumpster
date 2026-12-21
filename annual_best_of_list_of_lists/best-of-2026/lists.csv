@@ -24,7 +24,7 @@ Goodreads Choice Awards 2026 – Nominees (voting open),Books,Goodreads,,https:/
 New York Times: 10 Best Books of 2026,Books,New York Times,2026-12-01,https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html,HTTP 403 to bot; page content confirmed via web fetch/search
 The New Yorker: The Best Books of 2026,Books,The New Yorker,2026-12-02,https://www.newyorker.com/best-books-2026,HTTP 200 (curl)
 Esquire: 10 Best Books of 2026,Books,Esquire,2026-12-15,https://www.esquire.com/entertainment/books/a74696103/2026-best-books/,HTTP 200 (curl)
-BBC Culture: 14 of the Best Books of 2026 So Far,Books,BBC,2026-08-26,https://www.bbc.com/culture/article/20260522-the-best-books-of-2026,HTTP 200 (curl)
+BBC Culture: 20 of the Best Books of 2026,Books,BBC,2026-12-08,https://www.bbc.com/culture/article/20260522-the-best-books-of-2026,HTTP 200 (curl)
 Book Riot: Best Graphic Novels and Comics of 2026,Comics & Graphic Novels,Book Riot,,https://bookriot.com/best-graphic-novels-and-comics-of-2026/,HTTP 200 (curl)
 Rough Trade: Albums of the Year 2026,Albums,Rough Trade,2026-11-10,https://blog.roughtrade.com/albums-of-the-year-2026/,HTTP 200 (curl)
 Uncut: 80 Best Albums of 2026 (via Year-End Lists),Albums,Uncut,2026-11-06,https://www.yearendlists.com/2026/uncut-80-best-albums-of-2026,HTTP 200 (curl)
@@ -51,14 +51,14 @@ Variety: Best Movies of 2026,Movies,Variety,2026-12-04,https://variety.com/lists
 IndieWire: The 25 Best Movies of 2026,Movies,IndieWire,2026-12-01,https://www.indiewire.com/lists/best-movies-2026/,HTTP 200 (curl)
 Vulture: The Best Movies of 2026,Movies,Vulture,2026-12-01,https://www.vulture.com/article/best-movies-2026-new-films.html,HTTP 200 (curl)
 Rolling Stone: The 20 Best Movies of 2026,Movies,Rolling Stone,2026-12-01,https://www.rollingstone.com/tv-movies/tv-movie-lists/best-movies-of-2026-1235618807/,HTTP 200 (curl)
-BBC Culture: 12 of the Best Films of 2026 So Far,Movies,BBC,,https://www.bbc.com/culture/article/20260409-the-best-films-of-2026,HTTP 200 (curl)
+BBC Culture: The 26 Best Films of 2026,Movies,BBC,2026-12-11,https://www.bbc.com/culture/article/20260409-the-best-films-of-2026,HTTP 200 (curl)
 Time Out: 39 Best TV Shows of 2026 (So Far),TV,Time Out,,https://www.timeout.com/film/best-streaming-and-tv-shows-of-2026-so-far,HTTP 200 (curl)
 Empire: The Best TV Shows of 2026,TV,Empire,2026-12-14,https://www.empireonline.com/tv/features/best-tv-2026/,HTTP 200 (curl)
 Variety: The Best TV Shows of 2026,TV,Variety,2026-12-03,https://variety.com/lists/best-tv-shows-2026/,HTTP 200 (curl)
 "IndieWire: The Best Shows of 2026, Ranked",TV,IndieWire,2026-11-30,https://www.indiewire.com/lists/best-tv-shows-2026-ranked/,HTTP 200 (curl)
 Vulture: The Best TV Shows of 2026,TV,Vulture,2026-12-01,https://www.vulture.com/article/best-tv-shows-2026-series.html,HTTP 200 (curl)
 Rolling Stone: The Best TV Shows of 2026,TV,Rolling Stone,2026-12-04,https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-shows-of-2026-1235663404,HTTP 200 (curl)
-Esquire: Best TV Shows of 2026 So Far,TV,Esquire,,https://www.esquire.com/entertainment/tv/a73820242/best-new-tv-shows-of-2026/,HTTP 200 (curl)
+Esquire: The 10 Best TV Shows of 2026,TV,Esquire,2026-12-21,https://www.esquire.com/entertainment/tv/a74732358/best-tv-2026/,HTTP 200 (curl)
 The Guardian: The 50 Best TV Shows of 2026,TV,The Guardian,2026-12-08,https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
 BBC Culture: 19 of the Best TV Shows of 2026 So Far,TV,BBC,,https://www.bbc.com/culture/article/20260403-the-best-tv-shows-of-2026,HTTP 200 (curl)
 TV Guide: Best Reviewed TV Shows of 2026 (Metacritic),TV,TV Guide,,https://www.tvguide.com/galleries/the-best-reviewed-tv-shows-of-2026-according-to-metacritic/,HTTP 200 (curl)
@@ -68,9 +68,9 @@ Apple Podcasts: Best of 2026,Podcasts,Apple Podcasts,,https://podcasts.apple.com
 Spotify: Best Podcasts of the Year (So Far),Podcasts,Spotify,2026-06-23,https://newsroom.spotify.com/2026-06-23/best-podcasts-of-the-year-list/,HTTP 200 (curl)
 Vulture: Best New Podcasts of 2026 (So Far),Podcasts,Vulture,,https://www.vulture.com/article/best-new-podcasts-2026.html,HTTP 200 (curl)
 The Guardian: Best Podcasts of 2026 So Far,Podcasts,The Guardian,2026-06-12,https://www.theguardian.com/tv-and-radio/ng-interactive/2026/jun/12/the-best-podcasts-of-2026-so-far,HTTP 200 (curl)
-BBC Culture: 18 of the Best Podcasts of 2026 So Far,Podcasts,BBC,2026-09-30,https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026,HTTP 200 (curl)
+BBC Culture: The 26 Best Podcasts of 2026,Podcasts,BBC,2026-12-15,https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026,HTTP 200 (curl)
 The Game Awards 2026: Nominees,Video Games,The Game Awards,2026-11-17,https://thegameawards.com/news/nominees-announced-tuesday-november-17,HTTP 403 to bot; page content confirmed via web fetch/search
-Polygon: Best New Video Games of 2026 (So Far),Video Games,Polygon,,https://www.polygon.com/best-2026-games-so-far/,HTTP 200 (curl)
+Polygon: The 50 Best Video Games of 2026,Video Games,Polygon,2026-12-21,https://www.polygon.com/best-games-2026/,HTTP 200 (curl)
 GameSpot: Best Games of 2026,Video Games,GameSpot,2026-12-07,https://www.gamespot.com/articles/gamespots-10-best-games-of-2026/,HTTP 403 to bot; page content confirmed via web fetch/search
 IGN: Best Video Games of 2026 (So Far),Video Games,IGN,,https://sea.ign.com/cairn/240652/feature/the-best-video-games-of-2026-so-far,HTTP 200 (curl)
 Game Informer: Top Scoring Reviews of 2026,Video Games,Game Informer,,https://gameinformer.com/TopReviews2026,HTTP 200 (curl)
@@ -110,7 +110,7 @@ Booker Prize 2026 Winner,Books,The Booker Prizes,,https://thebookerprizes.com/me
 Kirkus Prize 2026 Winners,Books,Kirkus Reviews,,https://www.kirkusreviews.com/news-and-features/articles/winners-of-the-2026-kirkus-prize-revealed/,200 ×2
 Barnes & Noble: 2026 Children's & YA Book Awards Winners,Kids & YA Books,Barnes & Noble,,https://www.barnesandnoble.com/blog/the-2026-barnes-noble-childrens-ya-book-awards-winners/,200 ×2
 The Guardian: The 50 Best Albums of 2026,Albums,The Guardian,2026-12-07,https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
-NME: The Best Albums of 2026... So Far,Albums,NME,,https://www.nme.com/features/music-features/the-best-albums-2026-so-far-3951115,200 ×2
+NME: The 50 Best Albums of 2026,Albums,NME,2026-12-18,https://www.nme.com/lists/end-of-year/best-albums-2026-3979017,HTTP 200 (curl)
 Clash: Albums of the Year 2026,Albums,Clash,2026-12-16,https://www.clashmusic.com/features/albums-of-the-year-2026/,HTTP 403 to bot; page content confirmed via web fetch/search
 BrooklynVegan: Our 50 Favorite Albums of 2026 So Far,Albums,BrooklynVegan,,https://www.brooklynvegan.com/our-50-favorite-albums-of-2026-so-far/,200 ×2
 Mercury Prize 2026 Winner,Albums,Mercury Prize,,https://www.mercuryprize.com/news/2026/raye-announced-as-overall-winner-of-the-2026-mercury-prize-album-of-the-year,200 ×2
@@ -277,3 +277,90 @@ The A.V. Club: The Best Games of 2026,Video Games,The A.V. Club,2026-12-16,https
 Financial Times: The 11 Best Games of 2026,Video Games,Financial Times,2026-12-17,https://www.ft.com/content/f9b85374-7254-4143-a7f6-914ed3c6b50e,HTTP 403 to bot; page title confirmed via search excerpt
 ZDNET: Best Products of 2026,Tech & Gadgets,ZDNET,2026-11-30,https://www.zdnet.com/tech/zdnet-best-products-of-2026/,HTTP 200 (curl)
 Gizmodo: Readers' Choice Awards 2026,Tech & Gadgets,Gizmodo,2026-12-01,https://gizmodo.com/gizmodo-readers-choice-tech-awards-2026-winners-2000845511,HTTP 403 to bot; page content confirmed via web fetch/search
+Hot Press: The 50 Best Albums of 2026,Albums,Hot Press,2026-12-20,https://www.hotpress.com/music/the-50-best-albums-of-2026-23173275,HTTP 200 (curl)
+musicOMH: Top 50 Albums of 2026,Albums,musicOMH,2026-12-17,https://www.musicomh.com/features/lists/musicomhs-top-50-albums-of-2026,HTTP 200 (curl)
+"The Independent: The Best Albums of 2026, Ranked",Albums,The Independent,2026-12-19,https://www.the-independent.com/arts-entertainment/music/features/best-albums-2026-ranked-b3103148.html,HTTP 200 (curl)
+Spectrum Culture: Top 20 Albums of 2026,Albums,Spectrum Culture,2026-12-18,https://spectrumculture.com/2026/12/17/top-20-albums-of-2026/,HTTP 200 (curl)
+A Closer Listen: The Top 20 Albums of 2026,Albums,A Closer Listen,2026-12-18,https://acloserlisten.com/2026/12/18/acl-2026-the-top-20-albums-of-the-year/,HTTP 200 (curl)
+The Economist: The Best Albums of 2026,Albums,The Economist,2026-12-18,https://www.economist.com/culture/2026/12/18/the-best-albums-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+Across the Margin: The 50 Best Albums of 2026,Albums,Across the Margin,2026-12-17,https://acrossthemargin.com/the-50-best-albums-of-2026-across-the-margin/,HTTP 200 (curl)
+mxdwn: Top 40 Best Albums of 2026,Albums,mxdwn,2026-12-16,https://music.mxdwn.com/2026/12/16/features/top-40-best-albums-of-2026-album-of-the-year/,HTTP 200 (curl)
+DIY: Albums of the Year 2026,Albums,DIY,2026-12-16,https://diymag.com/feature/diy-albums-of-the-year-2026,HTTP 200 (curl)
+Far Out: The 50 Best Albums of 2026,Albums,Far Out,2026-12-16,https://faroutmagazine.co.uk/the-50-best-albums-of-2026/,HTTP 200 (curl)
+God Is In The TV: Top 50 Albums of the Year 2026 (poll),Albums,God Is In The TV,2026-12-16,https://www.godisinthetvzine.co.uk/2026/12/16/god-is-in-the-tv-top-50-albums-of-the-year-2026-poll-results-25-to-1/,HTTP 403 to bot; page content confirmed via web fetch/search
+Northern Transmissions: Best Albums of 2026,Albums,Northern Transmissions,2026-12-16,https://northerntransmissions.com/northern-transmissions-best-albums-of-2026/,HTTP 200 (curl)
+Coup De Main: The Best Albums of 2026,Albums,Coup De Main,2026-12-15,https://www.coupdemainmagazine.com/best-2026-albums/20452,HTTP 200 (curl)
+Aquarium Drunkard: 2026 Year in Review,Albums,Aquarium Drunkard,2026-12-14,https://aquariumdrunkard.com/2026/12/14/aquarium-drunkard-2026-year-in-review/,HTTP 200 (curl); the list is behind a membership wall
+Kerrang!: The 50 Best Albums of 2026,Albums,Kerrang!,2026-12-14,https://www.kerrang.com/a-year-in-noise-the-50-best-albums-of-2026-mastodon-evanescence-enter-shikari-green-lung-unpeople-lamb-of-god-loathe-converge-president,HTTP 403 to bot; page content confirmed via web fetch/search
+Obscure Sound: Best Albums of 2026,Albums,Obscure Sound,2026-12-08,https://www.obscuresound.com/2026/12/best-albums-of-2026/,HTTP 200 (curl)
+Albumism: The 50 Best Albums of 2026,Albums,Albumism,2026-12-07,https://albumism.com/lists/best-albums-of-2026-index,HTTP 200 (curl)
+Holler: The Best Country Albums of 2026,Albums,Holler,2026-12-08,https://holler.country/lists/essentials/the-best-country-albums-of-2026/,HTTP 200 (curl)
+BBC Radio 6 Music: Albums of the Year 2026,Albums,BBC Radio 6 Music,2026-11-23,https://www.bbc.co.uk/programmes/articles/1bC1ph22K4cjyF7gGgBSm3T/6-musics-albums-of-the-year-2026,HTTP 200 (curl)
+Resident Advisor: The Best Records of 2026,Albums,Resident Advisor,2026-12-01,https://ra.co/features/4535,HTTP 200 (curl); ranking confirmed via published coverage
+The New Yorker: The Thirteen Best Albums of 2026,Albums,The New Yorker,2026-12-07,https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026,HTTP 200 (curl)
+BBC News: Best Albums of 2026 (poll of polls),Albums,BBC News,2026-12-19,https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d,HTTP 200 (curl)
+BBC News: Best Songs of 2026 (poll of polls),Songs,BBC News,2026-12-19,https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d,HTTP 200 (curl)
+"Pitchfork: The 100 Best Albums of 2026, According to Pitchfork Readers",Albums,Pitchfork,2026-12-04,https://pitchfork.com/story/2026-readers-poll-results/,HTTP 200 (curl)
+"Pitchfork: The 100 Best Songs of 2026, According to Pitchfork Readers",Songs,Pitchfork,2026-12-04,https://pitchfork.com/story/2026-readers-poll-results/,HTTP 200 (curl)
+Rob Sheffield: 20 Top Albums of 2026 (Rolling Stone),Albums,Rolling Stone,2026-12-20,https://www.rollingstone.com/music/music-lists/rob-sheffields-top-albums-of-2026-1235677475/,HTTP 200 (curl)
+Rob Sheffield: 25 Top Songs of 2026 (Rolling Stone),Songs,Rolling Stone,2026-12-20,https://www.rollingstone.com/music/music-lists/rob-sheffield-best-songs-of-2026-1235678003/,HTTP 200 (curl)
+Rolling Stone: Best Metal Albums of 2026,Albums,Rolling Stone,2026-12-18,https://www.rollingstone.com/music/music-lists/best-metal-albums-2026-1235671029/,HTTP 200 (curl)
+Chicago Sun-Times: The Best Books of 2026,Books,Chicago Sun-Times,2026-12-17,https://chicago.suntimes.com/graphics/arts-and-culture/2026/best-books-2026-new-releases-wbez-sun-times-staff-reads-gifts/,HTTP 200 (curl)
+Washington Independent Review of Books: Our 51 Favorite Books of 2026,Books,Washington Independent Review of Books,2026-12-17,https://www.washingtonindependentreviewofbooks.com/features/our-51-favorite-books-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+Christian Science Monitor: Best Books of 2026,Books,Christian Science Monitor,2026-12-16,https://www.csmonitor.com/Arts-Culture/Books/2026/1216/csm-best-books-2026,HTTP 200 (curl)
+Dazed: The Best Books of 2026,Books,Dazed,2026-12-16,https://www.dazeddigital.com/life-culture/article/71454/1/best-books-2026-novels-fiction-memoir-famesick-london-falling-fruit-fly,HTTP 200 (curl)
+Shelf Awareness: 2026 Best Books of the Year,Books,Shelf Awareness,2026-12-13,https://www.shelf-awareness.com/sar3-issue.html?issue=1374,HTTP 200 (curl)
+The Independent: The 18 Best Books of 2026,Books,The Independent,2026-12-12,https://www.independent.co.uk/arts-entertainment/books/features/best-books-2026-gift-guide-b3100378.html,HTTP 200 (curl)
+USA Today: The 15 Best Books of 2026,Books,USA Today,2026-12-12,https://www.usatoday.com/story/entertainment/books/2026/12/12/best-books-of-2026/93190026007/,HTTP 402 to curl; page content confirmed via web fetch/search
+People: The 15 Best Books of 2026,Books,People,2026-12-11,https://people.com/15-best-books-of-2026-according-to-people-editors-exclusive-12294481,HTTP 402 to curl; page content confirmed via web fetch/search
+Wall Street Journal: The 10 Best Books of 2026,Books,Wall Street Journal,2026-12-11,https://www.wsj.com/arts-culture/books/the-10-best-books-of-2026-e82459b7,HTTP 401 to curl; titles confirmed via year-end list index
+Vanity Fair: The 23 Best Books of 2026,Books,Vanity Fair,2026-12-10,https://www.vanityfair.com/story/the-22-books-of-2026-you-need-to-read,HTTP 200 (curl)
+The A.V. Club: Favorite Books of 2026,Books,The A.V. Club,2026-12-10,https://www.avclub.com/best-books-2026-colson-whitehead-emily-st-john-mandel,HTTP 200 (curl)
+Harper's Bazaar: The Best Books of 2026,Books,Harper's Bazaar,2026-12-01,https://www.harpersbazaar.com/culture/art-books-music/a74567564/2026-best-books/,HTTP 200 (curl)
+Literary Hub: Lit Hub’s 42 Favorite Books of 2026,Books,Literary Hub,2026-12-09,https://lithub.com/lit-hubs-42-favorite-books-of-2026/,HTTP 200 (curl)
+Foreign Affairs: The Best of Books 2026,Books,Foreign Affairs,2026-12-08,https://www.foreignaffairs.com/lists/best-books-2026,HTTP 200 (curl)
+The Sunday Times: The Best Books of 2026,Books,The Sunday Times,2026-12-07,https://www.thetimes.com/culture/books/article/best-books-of-the-year-2026-96dj38wxj,HTTP 403 to bot; titles confirmed via year-end list index
+Rolling Stone: The 20 Best Books of 2026,Books,Rolling Stone,2026-12-20,https://www.rollingstone.com/culture/culture-lists/best-books-2026-1235672367/,HTTP 200 (curl)
+Vulture: The Best Books of 2026,Books,Vulture,2026-12-02,https://www.vulture.com/article/best-books-2026-new-fiction-nonfiction-must-read.html,HTTP 200 (curl)
+Associated Press: 10 Notable Books of 2026,Books,Associated Press,2026-12-03,https://apnews.com/article/notable-books-2026-18e82b8f61ab75c30a8bf68458d109fd,HTTP 403 to bot; page content confirmed via web fetch/search
+NME: The 20 Best Films of 2026,Movies,NME,2026-12-17,https://www.nme.com/lists/end-of-year/best-films-2026-3978856,HTTP 200 (curl)
+Spectrum Culture: Best Films of 2026,Movies,Spectrum Culture,2026-12-17,https://spectrumculture.com/2026/12/16/best-films-of-2026/,HTTP 200 (curl)
+Washington Post: 16 Favorite Movies of 2026,Movies,Washington Post,2026-12-15,https://www.washingtonpost.com/entertainment/movies/2026/12/15/our-favorite-movies-2026/,curl failed; titles confirmed via year-end list index
+GamesRadar+: The 25 Best Movies of 2026,Movies,GamesRadar+,2026-12-08,https://www.gamesradar.com/entertainment/movies/the-25-best-movies-of-2026/,HTTP 200 (curl)
+Entertainment Weekly: The 10 Best Movies of 2026,Movies,Entertainment Weekly,2026-12-12,https://ew.com/the-10-best-movies-of-2026-12007031,HTTP 402 to curl; page content confirmed via web fetch/search
+The Economist: The Best Films of 2026,Movies,The Economist,2026-12-10,https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist,HTTP 403 to bot; page content confirmed via web fetch/search
+Screen Slate: Best Movies of 2026,Movies,Screen Slate,2026-12-10,https://www.screenslate.com/articles/screen-slates-best-movies-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+The Film Stage: Top 50 Films of 2026,Movies,The Film Stage,2026-12-10,https://thefilmstage.com/the-film-stages-top-50-films-of-2026/,HTTP 200 (curl)
+Inverse: The 25 Best Movies of 2026,Movies,Inverse,2026-12-05,https://www.inverse.com/entertainment/best-movies-of-2026-ranked,HTTP 200 (curl)
+"ScreenRant: 15 Best Movies of 2026, Ranked",Movies,ScreenRant,2026-12-19,https://screenrant.com/best-movies-2026-ranked/,HTTP 200 (curl)
+Consequence: The 25 Best Movies of 2026,Movies,Consequence,2026-12-03,https://consequence.net/list/25-best-movies-of-2026/,HTTP 200 (curl)
+Screen Daily: Screen Critics' Top Films of 2026,Movies,Screen Daily,,https://www.screendaily.com/features/screen-critics-top-films-of-2026/5223510.article,HTTP 200 (curl)
+Slate: The 10 Best Movies of 2026,Movies,Slate,2026-12-07,https://slate.com/culture/2026/12/best-movies-2026-the-odyssey-you-can-see-everything.html,HTTP 200 (curl)
+Slant: The 25 Best Films of 2026,Movies,Slant,2026-12-09,https://www.slantmagazine.com/film/the-25-best-films-of-2026/,HTTP 403 to bot; page content confirmed via web fetch/search
+The Playlist: The 21 Best TV Shows of 2026,TV,The Playlist,2026-12-17,https://theplaylist.net/best-tv-shows-2026-21-series-20261217/,HTTP 403 to bot; page content confirmed via web fetch/search
+FLOOD: The Best TV of 2026,TV,FLOOD,2026-12-18,https://floodmagazine.com/238201/the-best-tv-of-2026/,HTTP 200 (curl)
+NME: The 20 Best TV Shows of 2026,TV,NME,2026-12-16,https://www.nme.com/lists/end-of-year/best-tv-2026-3978844,HTTP 200 (curl)
+Washington Post: Our Favorite TV Shows of 2026,TV,Washington Post,2026-12-14,https://www.washingtonpost.com/entertainment/tv/2026/12/14/our-favorite-tv-shows-2026/,curl failed; titles confirmed via year-end list index
+GamesRadar+: The 25 Best TV Shows of 2026,TV,GamesRadar+,2026-12-11,https://www.gamesradar.com/entertainment/tv/the-25-best-tv-shows-of-2026/,HTTP 200 (curl)
+The Independent: The 15 Best TV Shows of 2026,TV,The Independent,2026-12-13,https://www.independent.co.uk/arts-entertainment/tv/features/best-tv-shows-year-2026-bbc-netflix-b3100963.html,HTTP 200 (curl)
+Inverse: The 25 Best TV Shows of 2026,TV,Inverse,2026-12-06,https://www.inverse.com/entertainment/best-tv-shows-of-2026,HTTP 200 (curl)
+The Ringer: The Best TV Shows of 2026,TV,The Ringer,2026-12-08,https://www.theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt,HTTP 200 (curl)
+Consequence: The 20 Best TV Shows of 2026,TV,Consequence,2026-12-08,https://consequence.net/list/20-best-tv-shows-of-2026/,HTTP 200 (curl)
+Slant: The Best TV Shows of 2026,TV,Slant,2026-12-07,https://www.slantmagazine.com/tv/the-best-tv-shows-of-2026/,HTTP 403 to bot; page content confirmed via web fetch/search
+The Economist: The Best TV Series of 2026,TV,The Economist,2026-12-03,https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+Collider: Best TV Shows of 2026,TV,Collider,2026-12-18,https://collider.com/best-tv-shows-2026/,HTTP 200 (curl)
+Television Critics Association (via Parade): The Top 20 Best Shows of 2026,TV,Television Critics Association,2026-12-19,https://parade.com/news/the-top-20-best-shows-of-2026-television-critics-association-tca,HTTP 403 to bot; page content confirmed via web fetch/search
+New York Times: Best TV Shows of 2026,TV,New York Times,2026-12-03,https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html,HTTP 403 to bot; titles confirmed via year-end list index
+The Economist: The Best Podcasts of 2026,Podcasts,The Economist,2026-12-18,https://www.economist.com/culture/2026/12/18/the-best-podcasts-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+PC Gamer: Game of the Year Awards 2026,Video Games,PC Gamer,2026-12-16,https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/,HTTP 200 (curl)
+PCMag: The 22 Best Video Games of 2026,Video Games,PCMag,2026-12-09,https://www.pcmag.com/articles/best-video-games-2026,HTTP 200 (curl)
+Bloomberg: The Best Video Games of 2026,Video Games,Bloomberg,2026-12-18,https://www.bloomberg.com/news/newsletters/2026-12-18/the-best-video-games-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+Men's Journal: The 26 Best Video Games of 2026,Video Games,Men's Journal,2026-12-18,https://www.mensjournal.com/entertainment/the-26-best-video-games-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+Rolling Stone: The Best Documentaries of 2026,Documentaries,Rolling Stone,2026-12-19,https://www.rollingstone.com/tv-movies/tv-movie-lists/best-documentaries-2026-1235663910/,HTTP 200 (curl)
+Esquire UK: The 30 Best Documentaries of 2026,Documentaries,Esquire UK,2026-12-14,https://www.esquire.com/uk/culture/a74691310/best-documentaries-to-watch-2026/,HTTP 200 (curl)
+Nonfics: The Best Documentaries of 2026,Documentaries,Nonfics,2026-12-09,https://www.nonfics.com/p/the-best-documentaries-of-2026,HTTP 200 (curl)
+NYPL: Best New Comics of 2026 for Adults (top 50),Comics & Graphic Novels,New York Public Library,,https://www.nypl.org/books-more/recommendations/comics-2026/adults,HTTP 200 (curl)
+Esquire: The Best Anime of 2026,Anime,Esquire,2026-12-10,https://www.esquire.com/entertainment/tv/a74666776/best-anime-series-2026/,HTTP 200 (curl)
+GameSpot: Top 10 New Board Games of 2026,Board Games,GameSpot,2026-12-19,https://www.gamespot.com/articles/top-10-new-board-games-of-2026/,HTTP 403 to bot; page content confirmed via web fetch/search
+Vulture: The Best Board Games of 2026,Board Games,Vulture,2026-12-11,https://www.vulture.com/article/best-board-tabletop-games-2026.html,HTTP 200 (curl)
+Esquire: Best New Restaurants in America 2026,Restaurants & Food,Esquire,2026-11-30,https://www.esquire.com/food-drink/restaurants/a74442704/best-new-restaurants-america-2026/,HTTP 200 (curl)

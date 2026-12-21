@@ -65,11 +65,9 @@ PENDING_2026 = [
     ['Books', 'Washington Post 10 Best; Goodreads Choice winners (nominees only so far).'],
     ['Albums', 'Apple Music year-end.'],
     ['Movies', 'TIME year-end list.'],
-    ['TV', 'NYT year-end list.'],
     ['Podcasts', 'Vulture, Guardian and Esquire year-end lists.'],
-    ['Video Games', 'The Game Awards winners on Dec 10; IGN and Polygon year-end lists.'],
+    ['Video Games', 'The Game Awards winners on Dec 10; IGN year-end list.'],
     ['Tech & Gadgets', 'Popular Science Best of What\u2019s New (by Dec 10); Wired and CNET year-end picks.'],
-    ['Restaurants & Food', 'Esquire Best New Restaurants (early Dec).'],
     ['Theater', 'No full-year 2026 best-of lists yet; NYT and Guardian critics\u2019 picks usually land in December.'],
 ]
 

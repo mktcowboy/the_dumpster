@@ -188,7 +188,7 @@ def _(s,h,md):
 def _(s,h,md): return [(C(m.group(1)),'') for m in re.finditer(r'^## (?!\*\*Review)(.+)$',md,re.M)]
 @reg('Game Informer: Top Scoring Reviews of 2026')
 def _(s,h,md): return [(C(m.group(1)),'') for m in re.finditer(r'^## (?!Share)(.+)$',md,re.M)]
-@reg('Polygon: Best New Video Games of 2026 (So Far)')
+@reg('Polygon: The 50 Best Video Games of 2026')
 def _(s,h,md): return [(re.sub(r'^\d+\s+','',t),'') for t in hs(s,'h2')+hs(s,'h3') if re.match(r'^\d+\s',t)]
 @reg('Engadget: Best of 2026')
 def _(s,h,md):
@@ -283,7 +283,7 @@ def _(s,h,md):
     out=[]
     for m in re.finditer(r"winner is ([^’']+?)[’']s? \*(.+?)\*",md): out.append((C(m.group(2)),C(m.group(1))))
     return out
-@reg('Clash: The 60 Best Albums of 2026 (So Far)','The Guardian: The Best Albums of 2026 So Far','NME: The Best Albums of 2026... So Far')
+@reg('Clash: The 60 Best Albums of 2026 (So Far)','The Guardian: The Best Albums of 2026 So Far','NME: The 50 Best Albums of 2026')
 def _(s,h,md):
     c=[m.group(1) for m in re.finditer(r'^\*\*([^*\n]+? [–-] [^*\n]+?)\*\*\s*$',md,re.M)]
     if not c: c=[t for t in hs(s,'h2')+hs(s,'h3') if ' – ' in t or ' - ' in t]
@@ -437,7 +437,7 @@ def generic(s,md):
 def _(s,h,md): return []
 @reg('Goodreads Choice Awards 2026 – Nominees (voting open)')
 def _(s,h,md): return []
-@reg('BBC Culture: 14 of the Best Books of 2026 So Far')
+@reg('BBC Culture: 20 of the Best Books of 2026')
 def _(s,h,md): return [split_by(t) for t in hs(s,'h2') if ' by ' in t]
 @reg('Electric Lit: Top 10 Poetry Collections of 2026','Electric Lit: Top 10 Short Story Collections of 2026')
 def _(s,h,md): return [split_by(t) for t in hs(s,'h4')+hs(s,'h2') if ' by ' in t and not t.startswith('Books by')]
