@@ -27,7 +27,7 @@
 
 | Project | What it is |
 | --- | --- |
-| [Texas Triangle land](real-estate/texas-triangle/texas-triangle-land.html) | 15,453 parcels, 5+ acres, inside the Dallas–San Antonio–Houston triangle and its 50-mile ring (5,236 inside, 10,217 in the ring). Realtor.com snapshot, December 16, 2026 |
+| [Texas Triangle land](real-estate/texas-triangle/texas-triangle-land.html) | 15,422 parcels, 5+ acres, inside the Dallas–San Antonio–Houston triangle and its 50-mile ring (5,242 inside, 10,180 in the ring). Realtor.com snapshot, December 21, 2026 |
 | [Mirr Ranch Group property index](real-estate/mirr-ranch-group/) | Independent profiles of 44 advertised ranch and land listings, with source links and distribution charts. Reviewed December 1, 2026 |
 
 ## Research and reports
