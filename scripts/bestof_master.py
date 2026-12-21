@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from title_match import canon_topic, cluster_topic, is_non_creator, title_penalty
 from item_cleanup import clean_items
 from display_fix import display_title
+from bestof_links import md_title_link
 YEAR=int(sys.argv[1])
 OUT=sys.argv[2] if len(sys.argv)>2 else f'best_of_{YEAR}_master.md'
 RANK='master_rank.json'
@@ -122,7 +123,7 @@ def dedup_outlets(v, meta, list_size, list_order):
 topics=collections.OrderedDict()
 for x in d: topics.setdefault(canon_topic(x['topic']),[]).append(x)
 L=[f'# Best of {YEAR}: Master List of Items','',
-f'Every list in the Best of {YEAR} directory, grouped by topic, with the items each list names. Ranked lists keep their order (numbered); unranked lists are bulleted. Where a list could not be read, its heading stays with the reason. An overlap section at the end shows items that appear on two or more lists within the same topic.','']
+f'Every list in the Best of {YEAR} directory, grouped by topic, with the items each list names. Ranked lists keep their order (numbered); unranked lists are bulleted. Where a list could not be read, its heading stays with the reason. An overlap section at the end shows items that appear on two or more lists within the same topic. Each title links to a public info page for that work.','']
 n_ok=sum(1 for x in d if x['items']); n_bad=len(d)-n_ok
 L+=[f'Lists: {len(d)} total, {n_ok} with items extracted, {n_bad} not retrievable.','','## Contents','']
 for t in topics: L.append(f'- [{t}](#{re.sub(r"[^a-z0-9 -]","",t.lower()).replace(" ","-")}) ({len(topics[t])} list{"s" if len(topics[t])!=1 else ""})')
@@ -137,7 +138,7 @@ for t,lists in topics.items():
         if x['note']: L+=[f'*Note: {x["note"]}*','']
         ranked=bool(RANKED.search(x['list'])) and not x['list'].startswith(('Kirkus','Goodreads'))
         for i,(a,b) in enumerate(x['items'],1):
-            s=md_esc(a)+(f' — {md_esc(b)}' if b else '')
+            s=md_title_link(a, b, t)+(f' — {md_esc(b)}' if b else '')
             L.append(f'{i}. {s}' if ranked else f'- {s}')
         L.append('')
 L+=['## Overlap across lists','','Items on two or more lists within the same topic, most lists first. Each outlet counts at most once per title. Titles are matched within a category, ignoring case, punctuation, diacritics, a leading The/A/An, edition notes, and season labels. A bare title is merged with a subtitled or lightly misspelled variant when the creators do not conflict. The same title stays split when both creators are known and name different people.','']
@@ -167,7 +168,7 @@ for t,lists in topics.items():
     L+=[f'### {t}','']
     for title,creator,n,sources in ov:
         cr=f' ({md_esc(creator)})' if creator else ''
-        L.append(f'- **{md_esc(title)}**{cr} — {n} lists: '+'; '.join(md_esc(name) for name in sources))
+        L.append(f'- **{md_title_link(title, creator, t)}**{cr} — {n} lists: '+'; '.join(md_esc(name) for name in sources))
         summary.append((n,t,title,cr))
     L.append('')
 open(OUT,'w').write(scrub('\n'.join(L)+'\n'))

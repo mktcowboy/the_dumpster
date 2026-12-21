@@ -10,11 +10,14 @@ import csv
 import datetime
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ASSETS = HERE.parent / 'scripts' / 'bestof_assets'
+sys.path.insert(0, str(HERE.parent / 'scripts'))
+from bestof_links import info_url
 
 YEARS = ['2026', '2025', '2024']
 
@@ -146,6 +149,10 @@ def load_year(year):
     else:
         source_lists = []
         master = master_file
+    for cat in master:
+        topic = cat.get('topic') or ''
+        for item in cat.get('items') or []:
+            item['href'] = info_url(item.get('title') or '', item.get('creator') or '', topic)
 
     is_current = year == YEARS[0]
     built = datetime.date.today().strftime('%b %-d, %Y') if is_current else ''
@@ -169,6 +176,8 @@ EXTRA_CSS = """
 .card.pending { display:block; cursor:default; }
 .card.pending::before { content:none; }
 .card.pending .t { font-size:18px; }
+.mitem a.mti { color:var(--accent); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+.mitem a.mti:hover, .mitem a.mti:focus-visible { text-decoration-thickness:2px; }
 
 /* year + view navigation rail */
 .navrail { display:flex; justify-content:space-between; align-items:flex-end; gap:12px 24px; flex-wrap:wrap;
@@ -440,9 +449,13 @@ function mRow(cat, it, query) {
   }).join("");
   const who = it.creator ? mHl(it.creator, query) : "";
   const mention = `Mentioned by ${it.count} ${it.count === 1 ? "outlet" : "outlets"}. Show those lists`;
+  const title = mHl(it.title, query);
+  const titleHtml = it.href
+    ? `<a class="mti" href="${esc(it.href)}" target="_blank" rel="noopener noreferrer">${title}</a>`
+    : `<span class="mti">${title}</span>`;
   return `<article class="mitem">
     <span class="rank">${it.rank}</span>
-    <span class="mti">${mHl(it.title, query)}</span>
+    ${titleHtml}
     <span class="who">${who}</span>
     <button type="button" class="xbadge" aria-expanded="false" aria-controls="${cid}" aria-label="${esc(mention)}">×${it.count}</button>
     <div class="schips" id="${cid}" hidden>${chips}</div>
@@ -823,7 +836,7 @@ def build():
 </div>
 
 <div id="panel-master" role="tabpanel" aria-labelledby="tab-master" hidden>
-  <p class="file-path master-note">Each row is one work named inside the lists. The × badge is how many outlets mention it (each outlet counts at most once per work), and higher counts rank first. Open a badge for links to those lists. Titles are matched within a category. Case, punctuation, diacritics, a leading The, A, or An, edition notes, and season labels are ignored, and close spellings merge when the creators agree.</p>
+  <p class="file-path master-note">Each row is one work named inside the lists. The × badge is how many outlets mention it (each outlet counts at most once per work), and higher counts rank first. Open a badge for links to those lists. Click a title to open a public info page for that work. Titles are matched within a category. Case, punctuation, diacritics, a leading The, A, or An, edition notes, and season labels are ignored, and close spellings merge when the creators agree.</p>
   <div class="controls" id="m-controls">
     <div class="searchrow">
       <div class="search">
