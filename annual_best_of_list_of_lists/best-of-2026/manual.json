@@ -2335,601 +2335,601 @@
  "The Guardian: 2026 in culture (best films, albums, TV of 2026 series)": {
   "note": "items not retrievable: series index of critic roundups, not a list of individual works"
  },
-"GameSpot: Best Games of 2026": {
- "items": [
-  [
-   "Big Walk",
-   ""
-  ],
-  [
-   "The Blood of Dawnwalker",
-   ""
-  ],
-  [
-   "Esoteric Ebb",
-   ""
-  ],
-  [
-   "Grand Theft Auto 6",
-   ""
-  ],
-  [
-   "The Incident at Galley House",
-   ""
-  ],
-  [
-   "The Legend of Zelda: Ocarina of Time",
-   ""
-  ],
-  [
-   "Onimusha: Way of the Sword",
-   ""
-  ],
-  [
-   "Pragmata",
-   ""
-  ],
-  [
-   "Saros",
-   ""
-  ],
-  [
-   "Queen's Domain",
-   ""
-  ]
- ],
- "how": "page reader (site blocks curl)"
-},
-"Associated Press: Top Movies of 2026": {
- "items": [
-  [
-   "You Can See Everything",
-   ""
-  ],
-  [
-   "Fatherland",
-   ""
-  ],
-  [
-   "Once Upon a Time in Harlem",
-   ""
-  ],
-  [
-   "Mouse",
-   ""
-  ],
-  [
-   "La Gradiva",
-   ""
-  ],
-  [
-   "Clarissa",
-   ""
-  ],
-  [
-   "The History of Concrete",
-   ""
-  ],
-  [
-   "Miroirs No. 3",
-   ""
-  ],
-  [
-   "Behemoth!",
-   ""
-  ],
-  [
-   "Rose of Nevada",
-   ""
-  ],
-  [
-   "Tender Loving Care",
-   ""
-  ],
-  [
-   "Paper Tiger",
-   ""
-  ],
-  [
-   "All of a Sudden",
-   ""
-  ],
-  [
-   "Everytime",
-   ""
-  ],
-  [
-   "The Invite",
-   ""
-  ],
-  [
-   "Artificial",
-   ""
-  ],
-  [
-   "A Long Winter",
-   ""
-  ],
-  [
-   "Disclosure Day",
-   ""
-  ],
-  [
-   "Digger",
-   ""
-  ],
-  [
-   "The Love That Remains",
-   ""
-  ],
-  [
-   "The Odyssey",
-   ""
-  ],
-  [
-   "NAZA",
-   ""
-  ],
-  [
-   "Blue Heron",
-   ""
-  ],
-  [
-   "Wild Horse Nine",
-   ""
-  ],
-  [
-   "Is God Is",
-   ""
-  ],
-  [
-   "Making Marie Antoinette",
-   ""
-  ],
-  [
-   "Elsinore",
-   ""
-  ],
-  [
-   "Nirvanna the Band the Show the Movie",
-   ""
-  ],
-  [
-   "Rose",
-   ""
-  ],
-  [
-   "My Undesirable Friends: Part II — Exile",
-   ""
-  ],
-  [
-   "Maddie's Secret",
-   ""
-  ],
-  [
-   "The Debut",
-   ""
-  ],
-  [
-   "The Sheep Detectives",
-   ""
-  ]
- ],
- "how": "page reader (AP blocks curl); same article read on The Seattle Times"
-},
-"Gizmodo: Best Tech of 2026 Awards": {
- "items": [
-  [
-   "iPhone 17e",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "Samsung Galaxy S26 Ultra",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "iPhone 18 Pro",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "Samsung Galaxy Z Flip 8",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "iPhone Duo",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "M4 iPad Air",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "Samsung Galaxy Tab S12 Ultra",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "Kindle Colorsoft (2026)",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "Boox Picco",
-   "Phones, Tablets, and E-Readers"
-  ],
-  [
-   "M5 MacBook Air",
-   "Laptops and Desktops"
-  ],
-  [
-   "MacBook Neo",
-   "Laptops and Desktops"
-  ],
-  [
-   "Asus Zenbook Duo",
-   "Laptops and Desktops"
-  ],
-  [
-   "Microsoft Surface Laptop Ultra",
-   "Laptops and Desktops"
-  ],
-  [
-   "Razer Blade 16",
-   "Laptops and Desktops"
-  ],
-  [
-   "M6 Mac mini",
-   "Laptops and Desktops"
-  ],
-  [
-   "Lenovo Googlebook 15",
-   "Laptops and Desktops"
-  ],
-  [
-   "MacBook Pro with PROLED XDR Display",
-   "Laptops and Desktops"
-  ],
-  [
-   "Asus ROG Xbox Ally X20",
-   "Gaming"
-  ],
-  [
-   "Sony H6 Air",
-   "Gaming"
-  ],
-  [
-   "iBuyPower Element Pulse X",
-   "Gaming"
-  ],
-  [
-   "Maingear Zero",
-   "Gaming"
-  ],
-  [
-   "Alienware 16 Area-51",
-   "Gaming"
-  ],
-  [
-   "Steam Controller",
-   "Gaming"
-  ],
-  [
-   "Steam Machine",
-   "Gaming"
-  ],
-  [
-   "Sony WF-1000XM6",
-   "Audio"
-  ],
-  [
-   "AirPods 5",
-   "Audio"
-  ],
-  [
-   "Bose Ultra Open Earbuds (2nd Gen)",
-   "Audio"
-  ],
-  [
-   "Sony WH-CH530",
-   "Audio"
-  ],
-  [
-   "Nothing Headphone 1 Pro",
-   "Audio"
-  ],
-  [
-   "AirPods Max 2",
-   "Audio"
-  ],
-  [
-   "Sonos Play",
-   "Audio"
-  ],
-  [
-   "Bose Lifestyle Ultra",
-   "Audio"
-  ],
-  [
-   "Nothing Ear 3a",
-   "Audio"
-  ],
-  [
-   "Bose Noise-Canceling Wired Earbuds",
-   "Audio"
-  ],
-  [
-   "CMF Speaker M",
-   "Audio"
-  ],
-  [
-   "Insta360 Luna Ultra",
-   "Cameras"
-  ],
-  [
-   "Insta360 X6",
-   "Cameras"
-  ],
-  [
-   "Fujifilm Instax Mini Evo Cinema",
-   "Cameras"
-  ],
-  [
-   "Apple Watch Ultra 4",
-   "Wearables"
-  ],
-  [
-   "Google Pixel Watch 5",
-   "Wearables"
-  ],
-  [
-   "Pebble Time 2",
-   "Wearables"
-  ],
-  [
-   "Oura Ring 5",
-   "Wearables"
-  ],
-  [
-   "Google Fitbit Air",
-   "Wearables"
-  ],
-  [
-   "TP-Link Deco BE77",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Eufy Omni E35",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Philips Hue Liane 360° Rope Light",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Aqara Smart Lock U400",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Segway Navimow X4",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Sonos Beam Ultra",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Amazon Fire TV Stick 4K",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Google Home Speaker",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Apple HomeView",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Awol Vision LuxVision",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Nintendo Talking Flower",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Apple TV 4K (4th generation)",
-   "Smart Home and Home Entertainment"
-  ],
-  [
-   "Ray-Ban Meta (Gen 3)",
-   "Smart Glasses and VR"
-  ],
-  [
-   "Viture 2 Pro",
-   "Smart Glasses and VR"
-  ],
-  [
-   "Steam Frame",
-   "Smart Glasses and VR"
-  ],
-  [
-   "Xreal Aura",
-   "Smart Glasses and VR"
-  ],
-  [
-   "Logitech G Pro X3 Superstrike",
-   "Accessories and Printers"
-  ],
-  [
-   "Virtual Boy for Nintendo Switch 2",
-   "Accessories and Printers"
-  ],
-  [
-   "Anker EufyMake E1 UV Printer",
-   "Accessories and Printers"
-  ],
-  [
-   "Keychron Q3 Ultra 8K",
-   "Accessories and Printers"
-  ],
-  [
-   "Belkin UltraCharge Pro Slim Power Bank",
-   "Accessories and Printers"
-  ],
-  [
-   "AMD Radeon RX 9070 GRE",
-   "PC Components"
-  ],
-  [
-   "AMD Ryzen 7 9850X3D",
-   "PC Components"
-  ],
-  [
-   "Razer Prio",
-   "PC Components"
-  ],
-  [
-   "Hark Pro",
-   "AI"
-  ],
-  [
-   "Soundcore Liberty 5 Pro Max",
-   "AI"
-  ],
-  [
-   "Sony Bravia 9 II",
-   "Monitors and TVs"
-  ],
-  [
-   "Lenovo Legion Pro 27UD-10",
-   "Monitors and TVs"
-  ],
-  [
-   "Alienware AW3926QW 5K2K 39-inch",
-   "Monitors and TVs"
-  ]
- ],
- "how": "page reader (site blocks curl)"
-},
-"The Guardian: The Best Books of 2026": {
- "note": "items not retrievable: series index of critic roundups, not a list of individual works"
-},
-"The Guardian: The Best Fiction of 2026": {
- "items": [
-  [
-   "Transcription",
-   "Ben Lerner"
-  ],
-  [
-   "Departure(s)",
-   "Julian Barnes"
-  ],
-  [
-   "Switzy",
-   "Emma Cline"
-  ],
-  [
-   "The End of Everything",
-   "M John Harrison"
-  ],
-  [
-   "Black Bag",
-   "Luke Kennard"
-  ],
-  [
-   "Glyph",
-   "Ali Smith"
-  ],
-  [
-   "The Things We Never Say",
-   "Elizabeth Strout"
-  ],
-  [
-   "The Disappearers",
-   "Marlon James"
-  ],
-  [
-   "John of John",
-   "Douglas Stuart"
-  ],
-  [
-   "This Is Where the Serpent Lives",
-   "Daniyal Mueenuddin"
-  ],
-  [
-   "Stations",
-   "Louise Kennedy"
-  ],
-  [
-   "The Palm House",
-   "Gwendoline Riley"
-  ],
-  [
-   "Nonesuch",
-   "Francis Spufford"
-  ],
-  [
-   "The Golden Hours",
-   "Louisa Young"
-  ],
-  [
-   "Cast Away: or, the Surprising Adventures of Alexander Selkirk",
-   "Francesca de Tores"
-  ],
-  [
-   "May We Feed the King",
-   "Rebecca Perry"
-  ],
-  [
-   "The Daffodil Days",
-   "Helen Bain"
-  ],
-  [
-   "The Infamous Gilberts",
-   "Angela Tomaski"
-  ],
-  [
-   "Wimmy Road Boyz",
-   "Sufiyaan Salam"
-  ],
-  [
-   "The Hill",
-   "Harriet Clark"
-  ],
-  [
-   "Dominion",
-   "Addie E Citchens"
-  ],
-  [
-   "Lost Lambs",
-   "Madeline Cash"
-  ],
-  [
-   "Gaining Ground",
-   "Joan Barfoot"
-  ],
-  [
-   "Cool Machine",
-   "Colson Whitehead"
-  ],
-  [
-   "The Newer World",
-   "Sebastian Barry"
-  ],
-  [
-   "Music Against the Night",
-   "Yiyun Li"
-  ],
-  [
-   "A Thought Without Collision",
-   "Adrian Duncan"
-  ],
-  [
-   "Doom Painting",
-   "AK Blakemore"
-  ]
- ],
- "how": "page reader (site blocks curl)"
-},
+ "GameSpot: Best Games of 2026": {
+  "items": [
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "The Blood of Dawnwalker",
+    ""
+   ],
+   [
+    "Esoteric Ebb",
+    ""
+   ],
+   [
+    "Grand Theft Auto 6",
+    ""
+   ],
+   [
+    "The Incident at Galley House",
+    ""
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time",
+    ""
+   ],
+   [
+    "Onimusha: Way of the Sword",
+    ""
+   ],
+   [
+    "Pragmata",
+    ""
+   ],
+   [
+    "Saros",
+    ""
+   ],
+   [
+    "Queen's Domain",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Associated Press: Top Movies of 2026": {
+  "items": [
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Fatherland",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "Mouse",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "Clarissa",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "Miroirs No. 3",
+    ""
+   ],
+   [
+    "Behemoth!",
+    ""
+   ],
+   [
+    "Rose of Nevada",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "All of a Sudden",
+    ""
+   ],
+   [
+    "Everytime",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Artificial",
+    ""
+   ],
+   [
+    "A Long Winter",
+    ""
+   ],
+   [
+    "Disclosure Day",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "The Love That Remains",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "Is God Is",
+    ""
+   ],
+   [
+    "Making Marie Antoinette",
+    ""
+   ],
+   [
+    "Elsinore",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "Rose",
+    ""
+   ],
+   [
+    "My Undesirable Friends: Part II — Exile",
+    ""
+   ],
+   [
+    "Maddie's Secret",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ]
+  ],
+  "how": "page reader (AP blocks curl); same article read on The Seattle Times"
+ },
+ "Gizmodo: Best Tech of 2026 Awards": {
+  "items": [
+   [
+    "iPhone 17e",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "Samsung Galaxy S26 Ultra",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "iPhone 18 Pro",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "Samsung Galaxy Z Flip 8",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "iPhone Duo",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "M4 iPad Air",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "Samsung Galaxy Tab S12 Ultra",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "Kindle Colorsoft (2026)",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "Boox Picco",
+    "Phones, Tablets, and E-Readers"
+   ],
+   [
+    "M5 MacBook Air",
+    "Laptops and Desktops"
+   ],
+   [
+    "MacBook Neo",
+    "Laptops and Desktops"
+   ],
+   [
+    "Asus Zenbook Duo",
+    "Laptops and Desktops"
+   ],
+   [
+    "Microsoft Surface Laptop Ultra",
+    "Laptops and Desktops"
+   ],
+   [
+    "Razer Blade 16",
+    "Laptops and Desktops"
+   ],
+   [
+    "M6 Mac mini",
+    "Laptops and Desktops"
+   ],
+   [
+    "Lenovo Googlebook 15",
+    "Laptops and Desktops"
+   ],
+   [
+    "MacBook Pro with PROLED XDR Display",
+    "Laptops and Desktops"
+   ],
+   [
+    "Asus ROG Xbox Ally X20",
+    "Gaming"
+   ],
+   [
+    "Sony H6 Air",
+    "Gaming"
+   ],
+   [
+    "iBuyPower Element Pulse X",
+    "Gaming"
+   ],
+   [
+    "Maingear Zero",
+    "Gaming"
+   ],
+   [
+    "Alienware 16 Area-51",
+    "Gaming"
+   ],
+   [
+    "Steam Controller",
+    "Gaming"
+   ],
+   [
+    "Steam Machine",
+    "Gaming"
+   ],
+   [
+    "Sony WF-1000XM6",
+    "Audio"
+   ],
+   [
+    "AirPods 5",
+    "Audio"
+   ],
+   [
+    "Bose Ultra Open Earbuds (2nd Gen)",
+    "Audio"
+   ],
+   [
+    "Sony WH-CH530",
+    "Audio"
+   ],
+   [
+    "Nothing Headphone 1 Pro",
+    "Audio"
+   ],
+   [
+    "AirPods Max 2",
+    "Audio"
+   ],
+   [
+    "Sonos Play",
+    "Audio"
+   ],
+   [
+    "Bose Lifestyle Ultra",
+    "Audio"
+   ],
+   [
+    "Nothing Ear 3a",
+    "Audio"
+   ],
+   [
+    "Bose Noise-Canceling Wired Earbuds",
+    "Audio"
+   ],
+   [
+    "CMF Speaker M",
+    "Audio"
+   ],
+   [
+    "Insta360 Luna Ultra",
+    "Cameras"
+   ],
+   [
+    "Insta360 X6",
+    "Cameras"
+   ],
+   [
+    "Fujifilm Instax Mini Evo Cinema",
+    "Cameras"
+   ],
+   [
+    "Apple Watch Ultra 4",
+    "Wearables"
+   ],
+   [
+    "Google Pixel Watch 5",
+    "Wearables"
+   ],
+   [
+    "Pebble Time 2",
+    "Wearables"
+   ],
+   [
+    "Oura Ring 5",
+    "Wearables"
+   ],
+   [
+    "Google Fitbit Air",
+    "Wearables"
+   ],
+   [
+    "TP-Link Deco BE77",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Eufy Omni E35",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Philips Hue Liane 360° Rope Light",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Aqara Smart Lock U400",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Segway Navimow X4",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Sonos Beam Ultra",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Amazon Fire TV Stick 4K",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Google Home Speaker",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Apple HomeView",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Awol Vision LuxVision",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Nintendo Talking Flower",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Apple TV 4K (4th generation)",
+    "Smart Home and Home Entertainment"
+   ],
+   [
+    "Ray-Ban Meta (Gen 3)",
+    "Smart Glasses and VR"
+   ],
+   [
+    "Viture 2 Pro",
+    "Smart Glasses and VR"
+   ],
+   [
+    "Steam Frame",
+    "Smart Glasses and VR"
+   ],
+   [
+    "Xreal Aura",
+    "Smart Glasses and VR"
+   ],
+   [
+    "Logitech G Pro X3 Superstrike",
+    "Accessories and Printers"
+   ],
+   [
+    "Virtual Boy for Nintendo Switch 2",
+    "Accessories and Printers"
+   ],
+   [
+    "Anker EufyMake E1 UV Printer",
+    "Accessories and Printers"
+   ],
+   [
+    "Keychron Q3 Ultra 8K",
+    "Accessories and Printers"
+   ],
+   [
+    "Belkin UltraCharge Pro Slim Power Bank",
+    "Accessories and Printers"
+   ],
+   [
+    "AMD Radeon RX 9070 GRE",
+    "PC Components"
+   ],
+   [
+    "AMD Ryzen 7 9850X3D",
+    "PC Components"
+   ],
+   [
+    "Razer Prio",
+    "PC Components"
+   ],
+   [
+    "Hark Pro",
+    "AI"
+   ],
+   [
+    "Soundcore Liberty 5 Pro Max",
+    "AI"
+   ],
+   [
+    "Sony Bravia 9 II",
+    "Monitors and TVs"
+   ],
+   [
+    "Lenovo Legion Pro 27UD-10",
+    "Monitors and TVs"
+   ],
+   [
+    "Alienware AW3926QW 5K2K 39-inch",
+    "Monitors and TVs"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "The Guardian: The Best Books of 2026": {
+  "note": "items not retrievable: series index of critic roundups, not a list of individual works"
+ },
+ "The Guardian: The Best Fiction of 2026": {
+  "items": [
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "Departure(s)",
+    "Julian Barnes"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "The End of Everything",
+    "M John Harrison"
+   ],
+   [
+    "Black Bag",
+    "Luke Kennard"
+   ],
+   [
+    "Glyph",
+    "Ali Smith"
+   ],
+   [
+    "The Things We Never Say",
+    "Elizabeth Strout"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "This Is Where the Serpent Lives",
+    "Daniyal Mueenuddin"
+   ],
+   [
+    "Stations",
+    "Louise Kennedy"
+   ],
+   [
+    "The Palm House",
+    "Gwendoline Riley"
+   ],
+   [
+    "Nonesuch",
+    "Francis Spufford"
+   ],
+   [
+    "The Golden Hours",
+    "Louisa Young"
+   ],
+   [
+    "Cast Away: or, the Surprising Adventures of Alexander Selkirk",
+    "Francesca de Tores"
+   ],
+   [
+    "May We Feed the King",
+    "Rebecca Perry"
+   ],
+   [
+    "The Daffodil Days",
+    "Helen Bain"
+   ],
+   [
+    "The Infamous Gilberts",
+    "Angela Tomaski"
+   ],
+   [
+    "Wimmy Road Boyz",
+    "Sufiyaan Salam"
+   ],
+   [
+    "The Hill",
+    "Harriet Clark"
+   ],
+   [
+    "Dominion",
+    "Addie E Citchens"
+   ],
+   [
+    "Lost Lambs",
+    "Madeline Cash"
+   ],
+   [
+    "Gaining Ground",
+    "Joan Barfoot"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ],
+   [
+    "The Newer World",
+    "Sebastian Barry"
+   ],
+   [
+    "Music Against the Night",
+    "Yiyun Li"
+   ],
+   [
+    "A Thought Without Collision",
+    "Adrian Duncan"
+   ],
+   [
+    "Doom Painting",
+    "AK Blakemore"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
  "Esquire: 10 Best Books of 2026": {
   "items": [
    [
@@ -3063,6 +3063,14 @@
  },
  "The Guardian: The 50 Best TV Shows of 2026": {
   "items": [
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
    [
     "Waiting for the Out",
     ""
@@ -3257,10 +3265,14 @@
    ]
   ],
   "how": "page reader (site blocks curl)",
-  "partial": "partial: the published countdown runs 50–3; numbers 1 and 2 were not on the page. Rank 33 is Legends; its heading did not come through and the review names the show"
+  "partial": "partial: rank 33 is Legends; its heading did not come through and the review names the show"
  },
  "The Guardian: The 50 Best Albums of 2026": {
   "items": [
+   [
+    "Popstar",
+    "Tinashe"
+   ],
    [
     "You Seem Pretty Sad for a Girl So in Love",
     "Olivia Rodrigo"
@@ -3459,7 +3471,7 @@
    ]
   ],
   "how": "page reader (site blocks curl)",
-  "partial": "partial: the published countdown runs 50–2; no. 1 was still pending (the page says the countdown concludes the next day). Rank 21 is My Skyscraper by Nirosta Steel; the heading did not come through and the review names the album"
+  "partial": "partial: rank 21 is My Skyscraper by Nirosta Steel; the heading did not come through and the review names the album"
  },
  "Clash: Albums of the Year 2026": {
   "items": [
@@ -3709,6 +3721,10 @@
  "The Guardian: The 50 Best Movies of 2026 in the US": {
   "items": [
    [
+    "Minotaur",
+    ""
+   ],
+   [
     "Artificial",
     ""
    ],
@@ -3905,8 +3921,7 @@
     ""
    ]
   ],
-  "how": "page reader (site blocks curl)",
-  "partial": "partial: the published countdown runs 50–2; no. 1 was not on the page"
+  "how": "page reader (site blocks curl)"
  },
  "The A.V. Club: The Best Films of 2026": {
   "items": [
@@ -9048,6 +9063,9726 @@
    [
     "Robosen Soundwave G1",
     "Best of the Rest"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "NME: The 50 Best Albums of 2026": {
+  "items": [
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "You Seem Pretty Sad For A Girl So In Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "U",
+    "Underscores"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "The Singer In My Band",
+    "This Is Lorelei"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli XCX"
+   ],
+   [
+    "Emotional Junglist",
+    "Nia Archives"
+   ],
+   [
+    "Wor$t Girl In America",
+    "Slayyyter"
+   ],
+   [
+    "You Made Me / Skin On Linen",
+    "Piss"
+   ],
+   [
+    "Live At Carnegie Hall",
+    "Cameron Winter"
+   ],
+   [
+    "Starrgirl",
+    "Ayra Starr"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "New Avatar",
+    "Kelela"
+   ],
+   [
+    "URGH!",
+    "Mandy, Indiana"
+   ],
+   [
+    "Bloccstar",
+    "Ceebo"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "This Is Spa Town!",
+    "300SkullsAndCounting and Jenny Sparks"
+   ],
+   [
+    "This Music May Contain Hope",
+    "Raye"
+   ],
+   [
+    "Big Disgrace",
+    "Haute & Freddy"
+   ],
+   [
+    "Sounds For Someone",
+    "Elmiene"
+   ],
+   [
+    "Ö",
+    "Fcukers"
+   ],
+   [
+    "Maybe Not Tonight",
+    "Lime Garden"
+   ],
+   [
+    "Adult DVD",
+    "Adult DVD"
+   ],
+   [
+    "I Think I Spoke Too Soon",
+    "Rachel Chinouriri"
+   ],
+   [
+    "Girlfriend",
+    "Grace Ives"
+   ],
+   [
+    "Pugnello",
+    "Gilla Band"
+   ],
+   [
+    "Cannonball",
+    "Man/Woman/Chainsaw"
+   ],
+   [
+    "Your Day Will Come",
+    "Chanel Beads"
+   ],
+   [
+    "Blue Island",
+    "Ravyn Lenae"
+   ],
+   [
+    "U, Me & My Ego",
+    "Chxrry"
+   ],
+   [
+    "Arirang",
+    "BTS"
+   ],
+   [
+    "Nobody",
+    "Gurriers"
+   ],
+   [
+    "You",
+    "Yard Act"
+   ],
+   [
+    "Hum",
+    "Swim Deep"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "A Sunflower Garden In Harlem Is Hard To Find",
+    "Liim"
+   ],
+   [
+    "Ultra",
+    "Six Sex"
+   ],
+   [
+    "Injury Episode",
+    "Static Dress"
+   ],
+   [
+    "Reality Awaits",
+    "The Strokes"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "Train On The Island",
+    "Aldous Harding"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "Xavier",
+    "Xaviersobased"
+   ],
+   [
+    "Ballad Of You",
+    "Silica Gel"
+   ],
+   [
+    "Crystalpunk",
+    "Chalk"
+   ],
+   [
+    "Ricochet",
+    "Snail Mail"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Esquire: The 10 Best TV Shows of 2026": {
+  "items": [
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Beef",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "Rooster",
+    ""
+   ],
+   [
+    "Maximum Pleasure Guaranteed",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Polygon: The 50 Best Video Games of 2026": {
+  "items": [
+   [
+    "Grand Theft Auto 6",
+    ""
+   ],
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "Fire Emblem: Fortune’s Weave",
+    ""
+   ],
+   [
+    "Zero Parades: For Dead Spies",
+    ""
+   ],
+   [
+    "Mina the Hollower",
+    ""
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time",
+    ""
+   ],
+   [
+    "Star Wars Zero Company",
+    ""
+   ],
+   [
+    "Pragmata",
+    ""
+   ],
+   [
+    "Cairn",
+    ""
+   ],
+   [
+    "Queen’s Domain",
+    ""
+   ],
+   [
+    "Pokémon Pokopia",
+    ""
+   ],
+   [
+    "Final Fantasy Resonance",
+    ""
+   ],
+   [
+    "Resident Evil Requiem",
+    ""
+   ],
+   [
+    "Blood of Dawnwalker",
+    ""
+   ],
+   [
+    "Tomodachi Life: Living the Dream",
+    ""
+   ],
+   [
+    "Monomoon",
+    ""
+   ],
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "World of Warcraft: Forever",
+    ""
+   ],
+   [
+    "Star Wars Galactic Racer",
+    ""
+   ],
+   [
+    "Dressmaker",
+    ""
+   ],
+   [
+    "Mewgenics",
+    ""
+   ],
+   [
+    "Splatoon Raiders",
+    ""
+   ],
+   [
+    "Virtue and a Sledgehammer",
+    ""
+   ],
+   [
+    "The Incident At Galley House",
+    ""
+   ],
+   [
+    "Perfect Tides: Station to Station",
+    ""
+   ],
+   [
+    "Sol Cesto",
+    ""
+   ],
+   [
+    "Nintendo Switch Sports Resort",
+    ""
+   ],
+   [
+    "Forza Horizon 6",
+    ""
+   ],
+   [
+    "Denshattack!",
+    ""
+   ],
+   [
+    "Meccha Chameleon",
+    ""
+   ],
+   [
+    "Mixtape",
+    ""
+   ],
+   [
+    "Reanimal",
+    ""
+   ],
+   [
+    "Ace Combat 8: Wings of Theve",
+    ""
+   ],
+   [
+    "Mio: Memories in Orbit",
+    ""
+   ],
+   [
+    "Onimusha: Way of the Sword",
+    ""
+   ],
+   [
+    "Paranormasight: The Mermaid’s Curse",
+    ""
+   ],
+   [
+    "Fields of Mistria",
+    ""
+   ],
+   [
+    "Toem 2",
+    ""
+   ],
+   [
+    "Arknights: Endfield",
+    ""
+   ],
+   [
+    "Rhythm Heaven Groove",
+    ""
+   ],
+   [
+    "The Adventures of Elliot: The Millennium Tales",
+    ""
+   ],
+   [
+    "Marathon",
+    ""
+   ],
+   [
+    "Over the Hill",
+    ""
+   ],
+   [
+    "Esoteric Ebb",
+    ""
+   ],
+   [
+    "Sovereign Tower",
+    ""
+   ],
+   [
+    "Resonance: A Plague Tale Legacy",
+    ""
+   ],
+   [
+    "Mouse: P.I. for Hire",
+    ""
+   ],
+   [
+    "The Legend of Heroes: Trails Beyond the Horizon",
+    ""
+   ],
+   [
+    "Village in the Shade",
+    ""
+   ],
+   [
+    "Gears of War: E-Day",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "BBC Culture: 20 of the Best Books of 2026": {
+  "items": [
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "Black Bag",
+    "Luke Kennard"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "Partita",
+    "Barbara Kingsolver"
+   ],
+   [
+    "Stations",
+    "Louise Kennedy"
+   ],
+   [
+    "The End of Everything",
+    "M John Harrison"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "Land",
+    "Maggie O 'Farrell"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ],
+   [
+    "Country People",
+    "Daniel Mason"
+   ],
+   [
+    "Yesteryear",
+    "Caro Claire Burke"
+   ],
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "Look What You Made Me Do",
+    "John Lanchester"
+   ],
+   [
+    "The Keeper",
+    "Tana French"
+   ],
+   [
+    "Departure(s)",
+    "Julian Barnes"
+   ],
+   [
+    "Questions 27 & 28",
+    "Karen Tei Yamashita"
+   ],
+   [
+    "This is Where the Serpent Lives",
+    "Daniyal Mueenuddin"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "The Things We Never Say",
+    "Elizabeth Strout"
+   ],
+   [
+    "The Palm House",
+    "Gwendoline Riley"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "BBC Culture: The 26 Best Films of 2026": {
+  "items": [
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Primetime",
+    ""
+   ],
+   [
+    "Artificial",
+    ""
+   ],
+   [
+    "Elsinore",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "La Bola Negra",
+    ""
+   ],
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "Fatherland",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Minotaur",
+    ""
+   ],
+   [
+    "Josephine",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "My Father's Shadow",
+    ""
+   ],
+   [
+    "Wuthering Heights",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "Dead Man's Wire",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "BBC Culture: The 26 Best Podcasts of 2026": {
+  "items": [
+   [
+    "Reaching Out",
+    ""
+   ],
+   [
+    "Metro",
+    ""
+   ],
+   [
+    "Unruly History",
+    ""
+   ],
+   [
+    "World of Secrets: Dr Skin",
+    ""
+   ],
+   [
+    "The Story of the Biker Gangs",
+    ""
+   ],
+   [
+    "Stories of Art",
+    ""
+   ],
+   [
+    "The Playground Murder",
+    ""
+   ],
+   [
+    "Not from a Nice Family",
+    ""
+   ],
+   [
+    "A Great Book with Barack Obama",
+    ""
+   ],
+   [
+    "Where Is Austin Tice?",
+    ""
+   ],
+   [
+    "Intimacy",
+    ""
+   ],
+   [
+    "The Mindhunter",
+    ""
+   ],
+   [
+    "Legend: The Miles Davis Story",
+    ""
+   ],
+   [
+    "Death of an Artist",
+    ""
+   ],
+   [
+    "What To Carry On, What to Burn",
+    ""
+   ],
+   [
+    "Manifesto",
+    ""
+   ],
+   [
+    "Intrigue: To Catch a King",
+    ""
+   ],
+   [
+    "The Idiot",
+    ""
+   ],
+   [
+    "Hit That Perfect Beat: The London Records Story",
+    ""
+   ],
+   [
+    "The Girlfriends: Trust Me Babe",
+    ""
+   ],
+   [
+    "A History of the United States in 100 Objects",
+    ""
+   ],
+   [
+    "Get Birding with Sean Bean",
+    ""
+   ],
+   [
+    "Shadow World: Impulsive",
+    ""
+   ],
+   [
+    "Blood Memory",
+    ""
+   ],
+   [
+    "Creation Myth",
+    ""
+   ],
+   [
+    "City of Lights",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Hot Press: The 50 Best Albums of 2026": {
+  "items": [
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "You Seem Pretty Sad For A Girl So In Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Live At Carnegie Hall",
+    "Cameron Winter"
+   ],
+   [
+    "FENIAN",
+    "Kneecap"
+   ],
+   [
+    "Nobody’s Coming To Save You",
+    "Gurriers"
+   ],
+   [
+    "This Music May Contain Hope",
+    "Raye"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Carnaval De Luz",
+    "U2"
+   ],
+   [
+    "Pugnello",
+    "Gilla Band"
+   ],
+   [
+    "The Great Divide",
+    "Noah Kahan"
+   ],
+   [
+    "Nothing’s About To Happen To Me",
+    "Mitski"
+   ],
+   [
+    "Prima",
+    "Adéla"
+   ],
+   [
+    "Reality Awaits",
+    "The Strokes"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli XCX"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Good Bones",
+    "Bell X1"
+   ],
+   [
+    "Wor$t Girl in America",
+    "Slayyyter"
+   ],
+   [
+    "It’s Not Going To Be OK",
+    "Joshua Burnside"
+   ],
+   [
+    "Kiss All The Time. Disco, Occasionally.",
+    "Harry Styles"
+   ],
+   [
+    "Holywell",
+    "Damien Dempsey"
+   ],
+   [
+    "Paddywhackery",
+    "The Mary Wallopers"
+   ],
+   [
+    "The Stone Man",
+    "The Wran"
+   ],
+   [
+    "Pull Like A Dog",
+    "The Scratch"
+   ],
+   [
+    "Ambiguous Desire",
+    "Arlo Parks"
+   ],
+   [
+    "No Human Tongue Can Tell",
+    "Radie Peat"
+   ],
+   [
+    "Cannonball",
+    "Man/Woman/Chainsaw"
+   ],
+   [
+    "Foreign Tongues",
+    "The Rolling Stones"
+   ],
+   [
+    "The Weight Of the Woods",
+    "Dermot Kennedy"
+   ],
+   [
+    "Oh Yeah?",
+    "Steve Lacy"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "Put A Smile On For Me",
+    "Keo"
+   ],
+   [
+    "Visitor",
+    "Sienna Spiro"
+   ],
+   [
+    "Poor Advice",
+    "Basht."
+   ],
+   [
+    "All Tied Together",
+    "Ye Vagabonds"
+   ],
+   [
+    "Crystalpunk",
+    "Chalk"
+   ],
+   [
+    "U",
+    "Underscores"
+   ],
+   [
+    "Pylon",
+    "beabadoobee"
+   ],
+   [
+    "Inferno",
+    "Boards Of Canada"
+   ],
+   [
+    "She’s The Best",
+    "Troye Sivan"
+   ],
+   [
+    "Cruel World",
+    "Holly Humberstone"
+   ],
+   [
+    "Decembers",
+    "SOAK"
+   ],
+   [
+    "The Mirror",
+    "Buck Meek"
+   ],
+   [
+    "Draw The Outline",
+    "Sorcha Richardson"
+   ],
+   [
+    "Jenkem",
+    "The Dwarves"
+   ],
+   [
+    "Kiss Big",
+    "Ailbhe Reddy"
+   ],
+   [
+    "Wuthering Heights (Soundtrack)",
+    "Charli XCX"
+   ],
+   [
+    "Just For Today",
+    "David Keenan"
+   ],
+   [
+    "Bully",
+    "Kanye West"
+   ],
+   [
+    "Masquerade",
+    "Cardinals"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "musicOMH: Top 50 Albums of 2026": {
+  "items": [
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "Inferno",
+    "Boards Of Canada"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines DC"
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Loud Bloom",
+    "Olof Dreijer"
+   ],
+   [
+    "Superbloom",
+    "Jessie Ware"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "This Music May Contain Hope",
+    "RAYE"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "She’s The Best",
+    "Troye Sivan"
+   ],
+   [
+    "Gentling The Horse At The Walt Whitman Mall",
+    "Caroline Rose"
+   ],
+   [
+    "No Bad Memories",
+    "The Avalanches"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Pugnello",
+    "Gilla Band"
+   ],
+   [
+    "Dawn Chorus",
+    "Erland Cooper"
+   ],
+   [
+    "Ride Lonesome",
+    "Beck"
+   ],
+   [
+    "Vespers",
+    "Liz Lawrence"
+   ],
+   [
+    "Nothing’s About To Happen To Me",
+    "Mitski"
+   ],
+   [
+    "A Man From The Future",
+    "Pet Shop Boys"
+   ],
+   [
+    "Been Thinking Bout Confession",
+    "Frances Chang"
+   ],
+   [
+    "You Made Me / Skin On Linen",
+    "PISS"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli XCX"
+   ],
+   [
+    "URGH",
+    "Mandy, Indiana"
+   ],
+   [
+    "No Human Tongue Can Tell",
+    "Radie Peat"
+   ],
+   [
+    "For Love Of Grace & The Hereafter",
+    "Iceage"
+   ],
+   [
+    "Garip",
+    "Altın Gün"
+   ],
+   [
+    "Saints In The Wethouse",
+    "Blackhaine"
+   ],
+   [
+    "Sunn O)))",
+    "Sunn O)))"
+   ],
+   [
+    "Role Model Hermit",
+    "Mary In The Junkyard"
+   ],
+   [
+    "You’re Gonna Need A Little Music",
+    "Yard Act"
+   ],
+   [
+    "Wild In The Streets",
+    "Clinic"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Renascent",
+    "The Durutti Column"
+   ],
+   [
+    "Second Song",
+    "Neil Young & The Chrome Hearts"
+   ],
+   [
+    "Half-Told Tales",
+    "Arab Strap"
+   ],
+   [
+    "Birding",
+    "Deary"
+   ],
+   [
+    "XXXXX",
+    "Arca"
+   ],
+   [
+    "Day And Night",
+    "Carly Rae Jepsen"
+   ],
+   [
+    "Hotlife",
+    "Tiga"
+   ],
+   [
+    "Ma Waraa Al-Shaabi",
+    "Rizan Said"
+   ],
+   [
+    "The Thread",
+    "Family Stereo"
+   ],
+   [
+    "A Great Day In Newcastle",
+    "Knats"
+   ],
+   [
+    "Train On The Island",
+    "Aldous Harding"
+   ],
+   [
+    "The Demise Of Planet X",
+    "Sleaford Mods"
+   ],
+   [
+    "Cannonball",
+    "Man/Woman/Chainsaw"
+   ],
+   [
+    "Give Me A Dream",
+    "Strawberry Guy"
+   ],
+   [
+    "No Lube So Rude",
+    "Peaches"
+   ],
+   [
+    "My Ghosts Go Ghost",
+    "By Storm"
+   ],
+   [
+    "Hillbilly Erotica",
+    "Sir Richard Bishop"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "The Independent: The Best Albums of 2026, Ranked": {
+  "items": [
+   [
+    "Dopamine Chamber",
+    "Fontaines DC"
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Middle of Nowhere",
+    "Kacey Musgraves"
+   ],
+   [
+    "Wor$t Girl in America / Wor$t Man in America",
+    "Slayyyyter"
+   ],
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "New Model Hermit",
+    "Mary in the Junkyard"
+   ],
+   [
+    "Wuthering Heights",
+    "Charli XCX"
+   ],
+   [
+    "To Whom This May Concern",
+    "Jill Scott"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ]
+  ],
+  "how": "site parser",
+  "partial": "partial: the page ranks a top 10"
+ },
+ "Spectrum Culture: Top 20 Albums of 2026": {
+  "items": [
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "It’s the Long Goodbye",
+    "The Twilight Sad"
+   ],
+   [
+    "My Days of 58",
+    "Bill Callahan"
+   ],
+   [
+    "Hotel Usona",
+    "Protomartyr"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "URGH",
+    "Mandy, Indiana"
+   ],
+   [
+    "Deface the Currency",
+    "The Messthetics and James Brandon Lewis"
+   ],
+   [
+    "Singin’ to an Empty Chair",
+    "Ratboys"
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "WOR$T GIRL IN AMERICA",
+    "Slayyyter"
+   ],
+   [
+    "An Undying Love for a Burning World",
+    "Neurosis"
+   ],
+   [
+    "Snakes & Ladders",
+    "Armand Hammer"
+   ],
+   [
+    "LP4",
+    "American Football"
+   ],
+   [
+    "The Same Place",
+    "The Olivia Tremor Control"
+   ],
+   [
+    "Days",
+    "Mountain Goats"
+   ],
+   [
+    "The Boys of Dungeon Lane",
+    "Paul McCartney"
+   ],
+   [
+    "Who Loves the Sun",
+    "Chat Pile"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "A Closer Listen: The Top 20 Albums of 2026": {
+  "items": [
+   [
+    "Tectonic Particles",
+    "Kayla Painter"
+   ],
+   [
+    "Vil’na",
+    "Natalia Tsupryk"
+   ],
+   [
+    "Tragic Magic",
+    "Mary Lattimore & Juliana Barwick"
+   ],
+   [
+    "Music for Tombak & Synth",
+    "Cinna Peyghamy"
+   ],
+   [
+    "The Will of Tongues",
+    "Sarah Davachi"
+   ],
+   [
+    "Vertical London (New Year’s Day)",
+    "Kate Carr"
+   ],
+   [
+    "Dja Dja",
+    "Marina Herlop"
+   ],
+   [
+    "broadcast",
+    "kyïvite"
+   ],
+   [
+    "Grand Reopening",
+    "Nero’s Day at Disneyland"
+   ],
+   [
+    "Dim Grow",
+    "abentis"
+   ],
+   [
+    "Memoria",
+    "Carmen Villain"
+   ],
+   [
+    "The Endless Dance",
+    "Hannah Peel & Beibei Wang"
+   ],
+   [
+    "Heptaméron 七日譚",
+    "Acid Brain 酸腦"
+   ],
+   [
+    "Autechre Guitar",
+    "Shane Parish"
+   ],
+   [
+    "Particularly Dangerous Situation",
+    "Ian Wellman"
+   ],
+   [
+    "Clausura",
+    "Jeune Oji"
+   ],
+   [
+    "The Sun Turned Black",
+    "Aho Ssan"
+   ],
+   [
+    "Depth Map",
+    "Firas Shehadeh"
+   ],
+   [
+    "Kozmické louky",
+    "Magdaléna Manderlová"
+   ],
+   [
+    "Cantus for Winter in Six Parts",
+    "zakè"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "The Economist: The Best Albums of 2026": {
+  "items": [
+   [
+    "Blue Morpho",
+    "Ed O’Brien"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "Doctrine of Love",
+    "Jalen Ngonda"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "Everything in Readiness",
+    "Shovel Dance Collective"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli XCX"
+   ],
+   [
+    "So Much for Goodbyes",
+    "Billy Strings"
+   ],
+   [
+    "You Seem Pretty Sad for a Girl So in Love",
+    "Olivia Rodrigo"
+   ]
+  ],
+  "how": "page reader (site blocks curl); titles confirmed via year-end list index"
+ },
+ "Across the Margin: The 50 Best Albums of 2026": {
+  "items": [
+   [
+    "To Whom This May Concern",
+    "Jill Scott"
+   ],
+   [
+    "Mutiny After Midnight",
+    "Johnny Blue Skies"
+   ],
+   [
+    "God Gotta Afro & Gold Hoops",
+    "Rapsody"
+   ],
+   [
+    "No Bad Memories",
+    "The Avalanches"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboys"
+   ],
+   [
+    "Cannonball",
+    "Man/Woman/Chainsaw"
+   ],
+   [
+    "Little Wide Open",
+    "Kevin Morby"
+   ],
+   [
+    "One Hundred Years Today",
+    "Jenny Scheinman"
+   ],
+   [
+    "Ambiguous Desire",
+    "Arlo Parks"
+   ],
+   [
+    "Valentine",
+    "Courtney Marie Andrews"
+   ],
+   [
+    "Before The World Blows",
+    "Erykah Badu & The Alchemist"
+   ],
+   [
+    "ii",
+    "Denzel Curry / Kenny Beats"
+   ],
+   [
+    "e.t.d.s (Even The Devil Smiles)",
+    "IDK"
+   ],
+   [
+    "Doom Country",
+    "Hudson Freeman"
+   ],
+   [
+    "Exploding In Slow Motion",
+    "The Comet is Coming"
+   ],
+   [
+    "A Sign In The Weather",
+    "Bella White"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "Chapter 1",
+    "Sault"
+   ],
+   [
+    "The Fall Off",
+    "J. Cole"
+   ],
+   [
+    "So Much For Goodbyes",
+    "Billy Strings"
+   ],
+   [
+    "Abalone",
+    "Upstate"
+   ],
+   [
+    "Heaven 2",
+    "Lala Lala"
+   ],
+   [
+    "Hook",
+    "Pat Kelly"
+   ],
+   [
+    "Solved By Walking",
+    "Object Hours"
+   ],
+   [
+    "Highway To Hell",
+    "Star Moles"
+   ],
+   [
+    "in this body",
+    "Sparklmami"
+   ],
+   [
+    "Black Boy",
+    "Dahi"
+   ],
+   [
+    "Chrome",
+    "Ty Segall"
+   ],
+   [
+    "Czarface Meets Frankie Pulitzer",
+    "Czarface"
+   ],
+   [
+    "Gotta Get Out",
+    "The Linda Lindas"
+   ],
+   [
+    "I Must Be Dreaming",
+    "Alabama Shakes"
+   ],
+   [
+    "Live!",
+    "Pulp"
+   ],
+   [
+    "Marrow Deep",
+    "Mastodon"
+   ],
+   [
+    "Nine",
+    "Russian Circles"
+   ],
+   [
+    "Take Leave",
+    "The Bird Calls"
+   ],
+   [
+    "Thank You",
+    "Mike D"
+   ],
+   [
+    "There Near",
+    "Dinosaur Jr"
+   ],
+   [
+    "This Mirror Weighs a Ton",
+    "Interpol"
+   ],
+   [
+    "Wowed Out",
+    "Jim James"
+   ],
+   [
+    "You Seem Pretty Sad for a Girl So in Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "iTMRW",
+    "Arc Iris"
+   ],
+   [
+    "Punching The Clown",
+    "Lambchop"
+   ],
+   [
+    "My Days of 58",
+    "Bill Callahan"
+   ],
+   [
+    "Vol.II",
+    "Angine de Poitrine"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Trying Times",
+    "James"
+   ],
+   [
+    "It’s Been Awful",
+    "Isaiah Rashad"
+   ],
+   [
+    "Heavy is the Crown",
+    "Anderson .Paak & Cordae"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "Sunshine",
+    "Jungle"
+   ],
+   [
+    "Ride Lonesome",
+    "Beck"
+   ],
+   [
+    "Guns Out",
+    "Iguana Death Cult"
+   ],
+   [
+    "Gentlewoman",
+    "Cleo Sol"
+   ],
+   [
+    "Wendy Eisenber",
+    "Wendy Eisenberg"
+   ],
+   [
+    "Trouble Mountain",
+    "Aesop Rock & Blockhead"
+   ],
+   [
+    "Don’t Be Dumb",
+    "ASAP Rocky"
+   ],
+   [
+    "Distracted",
+    "Thundercat"
+   ],
+   [
+    "Nine Inch Noize",
+    "Nine Inch Noize"
+   ],
+   [
+    "Look Who’s Back",
+    "The Nude Party"
+   ]
+  ],
+  "how": "page reader",
+  "partial": "partial: rank 28 is a same-day album drop; the albums named in that entry are included"
+ },
+ "mxdwn: Top 40 Best Albums of 2026": {
+  "items": [
+   [
+    "Inferno",
+    "Boards Of Canada"
+   ],
+   [
+    "These Killing Times",
+    "Emma Ruth Rundle"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Vol. II",
+    "Angine De Poitrine"
+   ],
+   [
+    "You Seem Pretty Sad For A Girl So In Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "The Moth",
+    "Devin Townsend"
+   ],
+   [
+    "You Made Me/Skin On Linen",
+    "Piss"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "An Undying Love For A Burning World",
+    "Neurosis"
+   ],
+   [
+    "This Music May Contain Hope",
+    "Raye"
+   ],
+   [
+    "Masks Off",
+    "Jesse Welles"
+   ],
+   [
+    "Love is Not Enough",
+    "Converge"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli XCX"
+   ],
+   [
+    "Marrow Deep",
+    "Mastodon"
+   ],
+   [
+    "Pylon",
+    "Beabadoobee"
+   ],
+   [
+    "In The Shadow Of Your Shadow",
+    "Cult Of Luna"
+   ],
+   [
+    "Perfecth",
+    "Queens Of The Stone Age"
+   ],
+   [
+    "Middle Of Nowhere",
+    "Kacey Musgraves"
+   ],
+   [
+    "Nine",
+    "Russian Circles"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "Decay",
+    "Godflesh"
+   ],
+   [
+    "The Ghost Of A Future Dead",
+    "At The Gates"
+   ],
+   [
+    "Dear God",
+    "The Pretty Reckless"
+   ],
+   [
+    "Sunn O)))",
+    "Sunn O)))"
+   ],
+   [
+    "Normal Isn’t",
+    "Puscifer"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "Mutiny After Midnight",
+    "Johnny Blue Skies & The Dark Clouds"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "Little Wide Open",
+    "Kevin Morby"
+   ],
+   [
+    "Nothing’s About To Happen To Me",
+    "Mitski"
+   ],
+   [
+    "Be Sweet To Me",
+    "Violet Grohl"
+   ],
+   [
+    "Doomed Lovers",
+    "Twin Temple"
+   ],
+   [
+    "New Avatar",
+    "Kelela"
+   ],
+   [
+    "Frozen Charlotte",
+    "Jack White"
+   ],
+   [
+    "Fenian",
+    "Kneecap"
+   ],
+   [
+    "The Allfather Awakens",
+    "Amon Amarth"
+   ],
+   [
+    "Reality Awaits",
+    "The Strokes"
+   ],
+   [
+    "O",
+    "Fcukers"
+   ],
+   [
+    "Grand Theft Auto VI: The Album (Deluxe Edition)",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "DIY: Albums of the Year 2026": {
+  "items": [
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Mud",
+    "Remi Wolf"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Emotional Junglist",
+    "Nia Archives"
+   ],
+   [
+    "Maybe Not Tonight",
+    "Lime Garden"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli xcx"
+   ],
+   [
+    "Here Because Of Hope",
+    "Ezra Collective"
+   ],
+   [
+    "URGH",
+    "Mandy, Indiana"
+   ],
+   [
+    "U",
+    "Underscores"
+   ],
+   [
+    "Dancing On The Wall",
+    "MUNA"
+   ],
+   [
+    "THIS MUSIC MAY CONTAIN HOPE.",
+    "RAYE"
+   ],
+   [
+    "Pugnello",
+    "Gilla Band"
+   ],
+   [
+    "Nothing’s About To Happen To Me",
+    "Mitski"
+   ],
+   [
+    "WOR$T GIRL IN AMERICA",
+    "Slayyyter"
+   ],
+   [
+    "You’re Gonna Need A Little Music",
+    "Yard Act"
+   ],
+   [
+    "I think I spoke too soon",
+    "Rachel Chinouriri"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Far Out: The 50 Best Albums of 2026": {
+  "items": [
+   [
+    "No More Like This",
+    "PVA"
+   ],
+   [
+    "Los Bitchos and Friends Vol 1",
+    "Los Bitchos"
+   ],
+   [
+    "Embraced for a Second as we Die",
+    "Amanda Bergman"
+   ],
+   [
+    "Devagar Que a Vida é Curta",
+    "Ana Lua Caiano"
+   ],
+   [
+    "Divine Schism",
+    "Deerhoof"
+   ],
+   [
+    "Take Me Back to Nowhere",
+    "AS Fanning"
+   ],
+   [
+    "You’re Gonna Need a Little Music",
+    "Yard Act"
+   ],
+   [
+    "Dream Life",
+    "Marta Del Grandi"
+   ],
+   [
+    "Wild Troutflies",
+    "Troutflies"
+   ],
+   [
+    "Maybe Not Tonight",
+    "Lime Garden"
+   ],
+   [
+    "Creature of Habit",
+    "Courtney Barnett"
+   ],
+   [
+    "Vespers",
+    "Liz Lawrence"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "Massive Champion",
+    "Getdown Services"
+   ],
+   [
+    "Philadelphia’s Been Good to Me",
+    "Kurt Vile"
+   ],
+   [
+    "Maramfa Musik Pro",
+    "Serokolo 7"
+   ],
+   [
+    "Train on the Island",
+    "Aldous Harding"
+   ],
+   [
+    "New Season",
+    "Sylvie"
+   ],
+   [
+    "Losey",
+    "Gnoomes"
+   ],
+   [
+    "Nothing Space Music",
+    "Maya Ongaku"
+   ],
+   [
+    "A Great Day in Newcastle",
+    "Knats"
+   ],
+   [
+    "Sunshine",
+    "Jungle"
+   ],
+   [
+    "Vol II",
+    "Angine de Poitrine"
+   ],
+   [
+    "Super Deluxe",
+    "The Family Battenberg"
+   ],
+   [
+    "URGH",
+    "Mandy, Indiana"
+   ],
+   [
+    "Popfly",
+    "Michael Nau"
+   ],
+   [
+    "Role Model Hermit",
+    "Mary in the Junkyard"
+   ],
+   [
+    "Yatta",
+    "YĪN YĪN"
+   ],
+   [
+    "This Music May Contain Hope",
+    "Raye"
+   ],
+   [
+    "Adult DVD",
+    "Adult DVD"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "ZIRP",
+    "DIIV"
+   ],
+   [
+    "Hotel Usona",
+    "Protomartyr"
+   ],
+   [
+    "Essam",
+    "Imarhan"
+   ],
+   [
+    "Thanatos",
+    "Atlas Sound"
+   ],
+   [
+    "Magazine",
+    "YHWH Nailgun"
+   ],
+   [
+    "The Other Side",
+    "Seu Jorge"
+   ],
+   [
+    "Join Hands",
+    "Congratulations"
+   ],
+   [
+    "Flame Folclòre",
+    "Cocanha"
+   ],
+   [
+    "Beauty Land",
+    "Greg Mendez"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines DC"
+   ],
+   [
+    "Massa",
+    "Fatoumata Diawara"
+   ],
+   [
+    "Sojourn",
+    "Cavs"
+   ],
+   [
+    "You Made Me / Skin on Linen",
+    "Piss"
+   ],
+   [
+    "For the First Time, Again",
+    "Tyler Ballgame"
+   ],
+   [
+    "Azucrim",
+    "Marina Mole"
+   ],
+   [
+    "Cannonball",
+    "Man / Woman / Chainsaw"
+   ],
+   [
+    "All Set the Bone",
+    "Greg Freeman"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Second Song",
+    "Neil Young"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Northern Transmissions: Best Albums of 2026": {
+  "items": [
+   [
+    "Hotel Usona",
+    "Protomartyr"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "I Used to Go to This Bar",
+    "Joyce Manor"
+   ],
+   [
+    "Who Loves the Sun",
+    "Chat Pile"
+   ],
+   [
+    "For Love of Grace & The Hereafter",
+    "Iceage"
+   ],
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "Thanatos",
+    "Atlas Sound"
+   ],
+   [
+    "My Skyscraper",
+    "Nirosta Steel"
+   ],
+   [
+    "Your Day Will Come",
+    "Chanel Beads"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Singin’ To An Empty Chair",
+    "Ratboys"
+   ],
+   [
+    "Nothing’s About to Happen to Me",
+    "Mitski"
+   ],
+   [
+    "Alone Together",
+    "Show Me the Body"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "U",
+    "underscores"
+   ],
+   [
+    "The Singer in My Band",
+    "This Is Lorelei"
+   ],
+   [
+    "bitknot",
+    "feeble little horse"
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Something Worth Waiting For",
+    "Friko"
+   ],
+   [
+    "Snakes & Ladders",
+    "Armand Hammer"
+   ],
+   [
+    "Train on the Island",
+    "Aldous Harding"
+   ],
+   [
+    "Pugnello",
+    "Gilla Band"
+   ],
+   [
+    "No Bad Memories",
+    "The Avalanches"
+   ],
+   [
+    "Role Model Hermit",
+    "mary in the junkyard"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "new avatar",
+    "Kelela"
+   ],
+   [
+    "URGH",
+    "Mandy, Indiana"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "Jazz dreams",
+    "Fine"
+   ],
+   [
+    "Florida Water Blues",
+    "Twisted Teens"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "Creature of Habit",
+    "Courtney Barnett"
+   ],
+   [
+    "My Days of 58",
+    "Bill Callahan"
+   ],
+   [
+    "fata morgana",
+    "L’Rain"
+   ],
+   [
+    "ii",
+    "Denzel Curry & Kenneth Blume"
+   ],
+   [
+    "Vol.II",
+    "Angine de Poitrine"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "My Ghosts Go Ghost",
+    "By Storm"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "REDSTAR WU & THE WORLDWIDE SCOURGE",
+    "Genesis Owusu"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "It Is Going to Get Dark",
+    "No Cure"
+   ],
+   [
+    "Nobody’s Coming To Save You",
+    "Gurriers"
+   ],
+   [
+    "Future Nausea",
+    "Spanish Love Songs"
+   ],
+   [
+    "Dungeon Vision",
+    "Earth Tongue"
+   ],
+   [
+    "Ascent Effort",
+    "Rhododendron"
+   ],
+   [
+    "Theft World",
+    "Lip Critic"
+   ],
+   [
+    "This Mirror Weighs a Ton",
+    "Interpol"
+   ],
+   [
+    "Love Is Not Enough",
+    "Converge"
+   ],
+   [
+    "Highway to Hell",
+    "Star Moles"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Coup De Main: The Best Albums of 2026": {
+  "items": [
+   [
+    "LOST WEEKEND",
+    "PHOEBE BRIDGERS**"
+   ],
+   [
+    "THE GREATEST ALBUM OF ALL TIME",
+    "SOPHIA STEL**"
+   ],
+   [
+    "YOU SEEM PRETTY SAD FOR A GIRL SO IN LOVE",
+    "OLIVIA RODRIGO**"
+   ],
+   [
+    "WOR$T GIRL IN AMERICA",
+    "SLAYYYTER**"
+   ],
+   [
+    "MELODIE",
+    "SLOW PULP**"
+   ],
+   [
+    "A RUSH TO NOWHERE",
+    "ARIMA EDERRA**"
+   ],
+   [
+    "MUSIC, FASHION, FILM",
+    "CHARLI XCX**"
+   ],
+   [
+    "U",
+    "UNDERSCORES**"
+   ],
+   [
+    "F.I.G",
+    "NAOMI SCOTT**"
+   ],
+   [
+    "LOVE IS THE LAW",
+    "LOVE SPELLS**"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Aquarium Drunkard: 2026 Year in Review": {
+  "items": [],
+  "how": "page reader",
+  "note": "items not retrievable: the year-in-review list is behind a membership wall"
+ },
+ "Kerrang!: The 50 Best Albums of 2026": {
+  "items": [
+   [
+    "Lose Your Self",
+    "Enter Shikari"
+   ],
+   [
+    "Necropolitan",
+    "Green Lung"
+   ],
+   [
+    "we are unpeople",
+    "unpeople"
+   ],
+   [
+    "Marrow Deep",
+    "Mastodon"
+   ],
+   [
+    "Love Is Not Enough / Hum Of Hurt",
+    "Converge"
+   ],
+   [
+    "Blood Of Your Empire",
+    "PRESIDENT"
+   ],
+   [
+    "UNWANTED",
+    "thrown"
+   ],
+   [
+    "Sanctuary",
+    "Evanescence"
+   ],
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "A Stranger To You",
+    "Loathe"
+   ],
+   [
+    "Into Oblivion",
+    "Lamb Of God"
+   ],
+   [
+    "You Got This",
+    "Skindred"
+   ],
+   [
+    "GODBREATH",
+    "Stand Atlantic"
+   ],
+   [
+    "Axis Mundi",
+    "Imminence"
+   ],
+   [
+    "Wasted On Youth",
+    "The Molotovs"
+   ],
+   [
+    "I DON’TWANNA SAY GOODBYE",
+    "Haywire"
+   ],
+   [
+    "Nightmare Tripping",
+    "Don Broco"
+   ],
+   [
+    "The Dark",
+    "Chelsea Wolfe"
+   ],
+   [
+    "Vol. II",
+    "Angine de Poitrine"
+   ],
+   [
+    "Listen Up!",
+    "New Found Glory"
+   ],
+   [
+    "Put A Smile On For Me",
+    "Keo"
+   ],
+   [
+    "Decades",
+    "Motionless In White"
+   ],
+   [
+    "TANZNEID",
+    "Electric Callboy"
+   ],
+   [
+    "Your Favorite Toy",
+    "Foo Fighters"
+   ],
+   [
+    "An Undying Love For A Burning World",
+    "Neurosis"
+   ],
+   [
+    "Armour Of Angels",
+    "Guilt Trip"
+   ],
+   [
+    "Injury Episode",
+    "Static Dress"
+   ],
+   [
+    "Crown In The Grave",
+    "Trivium"
+   ],
+   [
+    "BLOODLETTING",
+    "RØRY"
+   ],
+   [
+    "Pain Of Truth",
+    "Pain Of Truth"
+   ],
+   [
+    "Slept With Cannula",
+    "Crowquill"
+   ],
+   [
+    "Modern Life Is Lonely",
+    "Holding Absence"
+   ],
+   [
+    "Till Death & Back",
+    "Against The Current"
+   ],
+   [
+    "Pure Ecstasy",
+    "Beartooth"
+   ],
+   [
+    "Solstice",
+    "A.A. Williams"
+   ],
+   [
+    "The Ghost Of A Future Dead",
+    "At The Gates"
+   ],
+   [
+    "JINX",
+    "Waterparks"
+   ],
+   [
+    "Vindicate",
+    "Black Veil Brides"
+   ],
+   [
+    "CO.WAR.DICE",
+    "Marmozets"
+   ],
+   [
+    "Dead Company",
+    "Royal Blood"
+   ],
+   [
+    "Exuvia",
+    "Cage Fight"
+   ],
+   [
+    "Fatal Paradox",
+    "Hatebreed"
+   ],
+   [
+    "Rituals Of Shame",
+    "Warning"
+   ],
+   [
+    "DID YOU ASK TO BE SET FREE?",
+    "As Everything Unfolds"
+   ],
+   [
+    "Perfecth",
+    "Queens Of The Stone Age"
+   ],
+   [
+    "Shadow Work / Light Work",
+    "Holy Wars"
+   ],
+   [
+    "Everything’s Falling",
+    "The Warning"
+   ],
+   [
+    "I Used To Go To This Bar",
+    "Joyce Manor"
+   ],
+   [
+    "Still Suffer",
+    "Terror"
+   ],
+   [
+    "From The Dark",
+    "Iommi"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Obscure Sound: Best Albums of 2026": {
+  "items": [
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Morir saltando",
+    "Hesse Kassel"
+   ],
+   [
+    "CRUD",
+    "Aaron Joseph Russo"
+   ],
+   [
+    "You Made Me / Skin on Linen",
+    "Piss"
+   ],
+   [
+    "U",
+    "underscores"
+   ],
+   [
+    "Q: From Where Do Our Primal Instincts Originate? A: MTV!",
+    "Portraits of Tracy"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Snakes & Ladders",
+    "Armand Hammer"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "The Same Place",
+    "The Olivia Tremor Control"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Albumism: The 50 Best Albums of 2026": {
+  "items": [
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "This Mirror Weighs a Ton",
+    "Interpol"
+   ],
+   [
+    "In Times of Dragons",
+    "Tori Amos"
+   ],
+   [
+    "Superbloom",
+    "Jessie Ware"
+   ],
+   [
+    "CONFESSIONS II",
+    "Madonna"
+   ],
+   [
+    "To Whom This May Concern",
+    "Jill Scott"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Middle of Nowhere",
+    "Kacey Musgraves"
+   ],
+   [
+    "Synonym",
+    "Meshell Ndegeocello"
+   ],
+   [
+    "Kiss All the Time. Disco, Occasionally.",
+    "Harry Styles"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Ride Lonesome",
+    "Beck"
+   ],
+   [
+    "Day and Night",
+    "Carly Rae Jepsen"
+   ],
+   [
+    "Expansions",
+    "Zo! & Tall Black Guy"
+   ],
+   [
+    "PLAY ME",
+    "Kim Gordon"
+   ],
+   [
+    "Little Wide Open",
+    "Kevin Morby"
+   ],
+   [
+    "Made in Chicago",
+    "Lalah Hathaway"
+   ],
+   [
+    "The Great Divide",
+    "Noah Kahan"
+   ],
+   [
+    "Gentlewoman",
+    "Cleo Sol"
+   ],
+   [
+    "Jean",
+    "Yebba"
+   ],
+   [
+    "God Gotta Afro & Gold Hoops",
+    "Rapsody"
+   ],
+   [
+    "Full Circle",
+    "Tom Misch"
+   ],
+   [
+    "No Love Lost to Kindness",
+    "Yumi Zouma"
+   ],
+   [
+    "Good Intentions",
+    "Ego Ella May"
+   ],
+   [
+    "For Love of Grace & The Hereafter",
+    "Iceage"
+   ],
+   [
+    "Before the World Blows",
+    "Erykah Badu & The Alchemist"
+   ],
+   [
+    "Gentling the Horse at the Walt Whitman Mall",
+    "Caroline Rose"
+   ],
+   [
+    "Fly 1111",
+    "Emma Ogier"
+   ],
+   [
+    "THIS MUSIC MAY CONTAIN HOPE.",
+    "RAYE"
+   ],
+   [
+    "Distracted",
+    "Thundercat"
+   ],
+   [
+    "Frozen Charlotte",
+    "Jack White"
+   ],
+   [
+    "Heavy Is the Crown",
+    "Anderson .Paak & Cordae"
+   ],
+   [
+    "All the Beauty",
+    "Pete Yorn"
+   ],
+   [
+    "No Bad Memories",
+    "The Avalanches"
+   ],
+   [
+    "All Said and Done",
+    "Hieroglyphics"
+   ],
+   [
+    "Dandelion",
+    "Ella Langley"
+   ],
+   [
+    "O My Beloved",
+    "Kings of Leon"
+   ],
+   [
+    "Here Because of Hope",
+    "Ezra Collective"
+   ],
+   [
+    "It's a Dying Art",
+    "Little Big Town"
+   ],
+   [
+    "F.I.G",
+    "Naomi Scott"
+   ],
+   [
+    "Daughter from Hell",
+    "Gracie Abrams"
+   ],
+   [
+    "FUDGE",
+    "Michael Kiwanuka"
+   ],
+   [
+    "Your Favorite Toy",
+    "Foo Fighters"
+   ],
+   [
+    "Ambiguous Desire",
+    "Arlo Parks"
+   ],
+   [
+    "Little Miss Twain",
+    "Shania Twain"
+   ],
+   [
+    "Algorithm",
+    "Natalie Imbruglia"
+   ],
+   [
+    "Reality Awaits",
+    "The Strokes"
+   ],
+   [
+    "Sweat",
+    "Melanie C"
+   ],
+   [
+    "With Heaven on Top",
+    "Zach Bryan"
+   ]
+  ],
+  "how": "page reader",
+  "partial": "partial: the Albumism index page shows ranks 1–10; ranks 11–50 match the same published ranking as transcribed by Album of the Year"
+ },
+ "Holler: The Best Country Albums of 2026": {
+  "items": [
+   [
+    "Dandelion",
+    "Ella Langley"
+   ],
+   [
+    "Magnolia Sage",
+    "Jackson Dean"
+   ],
+   [
+    "ashley cooke",
+    "Ashley Cooke"
+   ],
+   [
+    "Signs of Life",
+    "Trey Pendley"
+   ],
+   [
+    "Middle of Nowhere",
+    "Kacey Musgraves"
+   ],
+   [
+    "Cloud 9",
+    "Megan Moroney"
+   ],
+   [
+    "Crisco",
+    "Miranda Lambert"
+   ],
+   [
+    "Christian Name",
+    "Charles Wesley Godwin"
+   ],
+   [
+    "Heartland Rock and Roll",
+    "Corey Kent"
+   ],
+   [
+    "Wild",
+    "Ashley McBryde"
+   ],
+   [
+    "Deep Blue",
+    "ERNEST"
+   ],
+   [
+    "The Way I Am",
+    "Luke Combs"
+   ],
+   [
+    "With Heaven On Top",
+    "Zach Bryan"
+   ],
+   [
+    "I'm What You Get",
+    "Zach John King"
+   ],
+   [
+    "Honest Woman",
+    "Carly Pearce"
+   ],
+   [
+    "Love Ain't For The Faint Of Heart",
+    "Laci Kaye Booth"
+   ],
+   [
+    "Songs About You",
+    "Solon Holt"
+   ],
+   [
+    "A Safe Place To Land",
+    "Robyn Ottolini"
+   ],
+   [
+    "The Outlaw Cherie Lee & Other Western Tales",
+    "Shaboozey"
+   ],
+   [
+    "Clovis",
+    "Charley Crockett"
+   ],
+   [
+    "Dustpiles",
+    "Waylon Wyatt"
+   ],
+   [
+    "Heavy On The Soul",
+    "Ty Myers"
+   ],
+   [
+    "Hello, Honky Tonk",
+    "Kaitlin Butts"
+   ],
+   [
+    "The Day I Hang It Up",
+    "Gavin Adcock"
+   ],
+   [
+    "Lakelin Lemmings",
+    "Lakelin Lemmings"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "BBC Radio 6 Music: Albums of the Year 2026": {
+  "items": [
+   [
+    "Vol.II",
+    "Angine de Poitrine"
+   ],
+   [
+    "Saints in the Wethouse",
+    "Blackhaine"
+   ],
+   [
+    "Dala What We Must",
+    "Esa Williams"
+   ],
+   [
+    "Cancel Me (I'm Tired)",
+    "Fat Dog"
+   ],
+   [
+    "Mere Mortals",
+    "Floating Points"
+   ],
+   [
+    "Long Wave Home",
+    "Jesca Hoop"
+   ],
+   [
+    "To Whom This May Concern",
+    "Jill Scott"
+   ],
+   [
+    "Theft World",
+    "Lip Critic"
+   ],
+   [
+    "Thank You",
+    "Mike D"
+   ],
+   [
+    "Momoko",
+    "Momoko Gill"
+   ],
+   [
+    "Songs For Sinners",
+    "Moses Boyd"
+   ],
+   [
+    "Panarama",
+    "Pan Amsterdam"
+   ],
+   [
+    "A man from the future",
+    "Pet Shop Boys"
+   ],
+   [
+    "You Better Get Used To It",
+    "Pina Palau"
+   ],
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "The New World",
+    "Shearwater"
+   ],
+   [
+    "Mali",
+    "Shy One"
+   ],
+   [
+    "in this body",
+    "Sparklmami"
+   ],
+   [
+    "Somewhere Good",
+    "Tara Clerkin Trio"
+   ],
+   [
+    "After The Rain, Strange Seeds",
+    "The Leaf Library"
+   ],
+   [
+    "Everybody Talks About the Weather",
+    "The Yummy Fur"
+   ],
+   [
+    "The Singer In My Band",
+    "This Is Lorelei"
+   ],
+   [
+    "COME CLOSER",
+    "TOMORA"
+   ],
+   [
+    "Cloch’s Claí",
+    "Trá Pháidín"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Resident Advisor: The Best Records of 2026": {
+  "items": [
+   [
+    "The Collected Works of Dek Bass",
+    "Various Artists"
+   ],
+   [
+    "Eeeeeeee / Uuuuuuuu",
+    "Picture"
+   ],
+   [
+    "3OK",
+    "Zoë Mc Pherson feat. Jay Mitta"
+   ],
+   [
+    "Breathstep",
+    "Devon Rexi meets John T. Gast"
+   ],
+   [
+    "U",
+    "underscores"
+   ],
+   [
+    "9",
+    "Priori"
+   ],
+   [
+    "New Avatar",
+    "Kelela"
+   ],
+   [
+    "Mzansi Bass",
+    "Various Artists"
+   ],
+   [
+    "Balança e Paixão",
+    "xavisphone"
+   ],
+   [
+    "Wingdings",
+    "Four Tet"
+   ],
+   [
+    "Microliths and Momentary Drifts",
+    "zakè, Ossa & ASC"
+   ],
+   [
+    "Consumação",
+    "PT Musik"
+   ],
+   [
+    "B0YG1RL",
+    "B0YG1RL"
+   ],
+   [
+    "Give U Space",
+    "K Wata"
+   ],
+   [
+    "Potpourri",
+    "Debit"
+   ],
+   [
+    "Please",
+    "DJ Plead"
+   ],
+   [
+    "Music for Two Films About Water",
+    "Liz Harris"
+   ],
+   [
+    "Sinking",
+    "Beatrice M."
+   ],
+   [
+    "Mara Gram",
+    "Azzi On The Beat"
+   ],
+   [
+    "American Dub Electronics",
+    "Various Artists"
+   ],
+   [
+    "Seismo",
+    "upsammy & Valentina Magaletti"
+   ],
+   [
+    "Nothing Remains Hidden",
+    "Brendon Moeller"
+   ],
+   [
+    "From the Toolkit of Lovers",
+    "Loidis"
+   ],
+   [
+    "Magazine",
+    "YHWH Nailgun"
+   ],
+   [
+    "Memoria",
+    "Carmen Villain"
+   ]
+  ],
+  "how": "page reader",
+  "partial": "partial: the RA page HTML did not include the ranking; titles confirmed via Album of the Year and published coverage of the same list. No. 1 is the dek bass scene rather than a single record"
+ },
+ "The New Yorker: The Thirteen Best Albums of 2026": {
+  "items": [
+   [
+    "The Fall-Off",
+    "J. Cole"
+   ],
+   [
+    "The Singer in My Band",
+    "This Is Lorelei"
+   ],
+   [
+    "My Skyscraper",
+    "Nirosta Steel"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "Love Is Not Enough",
+    "Converge"
+   ],
+   [
+    "To Whom This May Concern",
+    "Jill Scott"
+   ],
+   [
+    "The Holy Cross Tigers",
+    "Twisted Teens"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "U",
+    "underscores"
+   ],
+   [
+    "Oh Yeah?",
+    "Steve Lacy"
+   ],
+   [
+    "III",
+    "Animal Piss"
+   ],
+   [
+    "Little Wide Open",
+    "Kevin Morby"
+   ],
+   [
+    "Reality Awaits",
+    "The Strokes"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "BBC News: Best Albums of 2026 (poll of polls)": {
+  "items": [
+   [
+    "You Seem Pretty Sad",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Music Fashion Film",
+    "Charli XCX"
+   ],
+   [
+    "Wor$t Girl In America",
+    "Slayyyter"
+   ],
+   [
+    "U",
+    "Underscores"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines DC"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "Train on the Island",
+    "Aldous Harding"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "BBC News: Best Songs of 2026 (poll of polls)": {
+  "items": [
+   [
+    "Melatonin",
+    "Tinashe"
+   ],
+   [
+    "Brand New Chanel$",
+    "Slayyyter"
+   ],
+   [
+    "The Cure",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Nicole Kidman",
+    "Adéla"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "Choosin’ Texas",
+    "Ella Langley"
+   ],
+   [
+    "Marianne",
+    "Fontaines DC"
+   ],
+   [
+    "The Peace",
+    "Underscores"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "The Ballad of St Nick’s Park",
+    "300SkullsAndCounting"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Pitchfork: The 100 Best Songs of 2026, According to Pitchfork Readers": {
+  "items": [
+   [
+    "Melatonin",
+    "Tinashe"
+   ],
+   [
+    "the cure",
+    "Olivia Rodrigo"
+   ],
+   [
+    "brand new chanel$",
+    "Slayyyter"
+   ],
+   [
+    "DANCE...",
+    "Slayyyter"
+   ],
+   [
+    "stupid song",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Camera",
+    "Charli xcx"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "Lost Boys",
+    "Phoebe Bridgers"
+   ],
+   [
+    "The Peace",
+    "underscores"
+   ],
+   [
+    "Bobby",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Where Is Gone?",
+    "Fontaines D.C. / Rosalía"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "maggots for brains",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Tell Me (U Want It)",
+    "underscores"
+   ],
+   [
+    "Stupid Bitches",
+    "Grace Ives"
+   ],
+   [
+    "drop dead",
+    "Olivia Rodrigo"
+   ],
+   [
+    "I Can’t Wait",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Kick Stones (The Boys)",
+    "Westside Cowboy"
+   ],
+   [
+    "One Stop",
+    "Aldous Harding"
+   ],
+   [
+    "Kill Me",
+    "Phoebe Bridgers"
+   ],
+   [
+    "SS26",
+    "Charli xcx"
+   ],
+   [
+    "expectations",
+    "Olivia Rodrigo / Chappell Roan"
+   ],
+   [
+    "I Feel So Free",
+    "Madonna"
+   ],
+   [
+    "Talk to Me",
+    "Robyn"
+   ],
+   [
+    "Fabienk",
+    "Angine de Poitrine"
+   ],
+   [
+    "hate that i made you love me",
+    "Ariana Grande"
+   ],
+   [
+    "White Feather Hawk Tail Deer Hunter",
+    "Lana Del Rey"
+   ],
+   [
+    "Brutalist",
+    "Kim Petras"
+   ],
+   [
+    "Everything in the shade",
+    "Fine"
+   ],
+   [
+    "Crash Out",
+    "Tinashe"
+   ],
+   [
+    "No One Lasts Forever",
+    "Charli xcx"
+   ],
+   [
+    "idea 1",
+    "Kelela"
+   ],
+   [
+    "Innuendo (I Get U)",
+    "underscores"
+   ],
+   [
+    "expectations",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Javelin",
+    "Kevin Morby"
+   ],
+   [
+    "Who’s That",
+    "The War on Drugs"
+   ],
+   [
+    "House",
+    "Charli xcx / John Cale"
+   ],
+   [
+    "Chance to Bleed",
+    "Kurt Vile"
+   ],
+   [
+    "Star",
+    "Iceage"
+   ],
+   [
+    "School",
+    "Madonna"
+   ],
+   [
+    "Ain’t in LA",
+    "ADÉLA"
+   ],
+   [
+    "BOSS TRIX (BENNY’S SONG)",
+    "Nirosta Steel"
+   ],
+   [
+    "Wink Wink",
+    "Charli xcx"
+   ],
+   [
+    "Florida Water Blues",
+    "Twisted Teens"
+   ],
+   [
+    "Japan",
+    "Fontaines D.C."
+   ],
+   [
+    "If You Turn Back Now (Live at Carnegie Hall)",
+    "Cameron Winter"
+   ],
+   [
+    "Governor’s Waltz",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Rock Music",
+    "Charli xcx"
+   ],
+   [
+    "It All Fell in the River (Live at Carnegie Hall)",
+    "Cameron Winter"
+   ],
+   [
+    "Nobody Wanna Dance Anymore",
+    "Tinashe"
+   ],
+   [
+    "Together",
+    "The Avalanches"
+   ],
+   [
+    "Billy Came Back",
+    "This Is Lorelei"
+   ],
+   [
+    "Aperture",
+    "Harry Styles"
+   ],
+   [
+    "Going Shopping",
+    "The Strokes"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Prophecy at 1420 MHz",
+    "Boards of Canada"
+   ],
+   [
+    "You Retreat in Time and Space",
+    "Boards of Canada"
+   ],
+   [
+    "blocking a scene you can’t remember",
+    "PISS"
+   ],
+   [
+    "I’ll Change for You",
+    "Mitski"
+   ],
+   [
+    "Nicole Kidman",
+    "ADÉLA"
+   ],
+   [
+    "Is It Real?",
+    "Twisted Teens"
+   ],
+   [
+    "Cursive",
+    "Mandy, Indiana"
+   ],
+   [
+    "petal",
+    "Ariana Grande"
+   ],
+   [
+    "Jeep",
+    "Kim Petras"
+   ],
+   [
+    "Love Sensation",
+    "Madonna"
+   ],
+   [
+    "Love Story",
+    "My New Band Believe"
+   ],
+   [
+    "the feeling",
+    "Steve Lacy"
+   ],
+   [
+    "Empreror XIII in Shades (Live at Carnegie Hall)",
+    "Cameron Winter"
+   ],
+   [
+    "Six Shot Morning",
+    "Fontaines D.C."
+   ],
+   [
+    "Card Declined",
+    "Charli xcx"
+   ],
+   [
+    "purple",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Light Night Mountains All That",
+    "Ratboys"
+   ],
+   [
+    "Tongue",
+    "Fontaines D.C."
+   ],
+   [
+    "Fire 2",
+    "Grace Ives"
+   ],
+   [
+    "Dry Spell",
+    "Kacey Musgraves"
+   ],
+   [
+    "Mantis",
+    "Courtney Barnett"
+   ],
+   [
+    "I Ate the Most",
+    "Aldous Harding"
+   ],
+   [
+    "Falling Out of Love",
+    "The Strokes"
+   ],
+   [
+    "NOT TODAY",
+    "Kim Gordon"
+   ],
+   [
+    "On Wires",
+    "Carly Rae Jepsen"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "crystalize",
+    "Kelela"
+   ],
+   [
+    "CRANK",
+    "Slayyyter"
+   ],
+   [
+    "Molly in the Club",
+    "Sophia Stel"
+   ],
+   [
+    "Born Again",
+    "Star Moles"
+   ],
+   [
+    "Indu",
+    "Greg Freeman"
+   ],
+   [
+    "Goodbye brain",
+    "Fine"
+   ],
+   [
+    "Open Up",
+    "Ratboys"
+   ],
+   [
+    "The Word Becomes Flesh",
+    "Boards of Canada"
+   ],
+   [
+    "Cloud 9",
+    "Tinashe"
+   ],
+   [
+    "After All",
+    "Carly Rae Jepsen"
+   ],
+   [
+    "Placeholder",
+    "Gilla Band"
+   ],
+   [
+    "Venus in the Zinnia",
+    "Aldous Harding"
+   ],
+   [
+    "Song for the Messenger",
+    "Chanel Beads"
+   ],
+   [
+    "Midnight Sun (Girls Trip)",
+    "Zara Larsson / PinkPantheress"
+   ],
+   [
+    "Party",
+    "Troye Sivan"
+   ],
+   [
+    "Sauna",
+    "Jessie Ware"
+   ],
+   [
+    "Dior",
+    "Feeble Little Horse"
+   ],
+   [
+    "the bridge",
+    "Kelela"
+   ],
+   [
+    "Mexico Honey",
+    "Kacey Musgraves"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Pitchfork: The 100 Best Albums of 2026, According to Pitchfork Readers": {
+  "items": [
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "WOR$T GIRL IN AMERICA",
+    "Slayyyter"
+   ],
+   [
+    "U",
+    "underscores"
+   ],
+   [
+    "Music, Fashion, Film",
+    "Charli xcx"
+   ],
+   [
+    "CONFESSIONS II",
+    "Madonna"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "Live at Carnegie Hall",
+    "Cameron Winter"
+   ],
+   [
+    "Inferno",
+    "Boards of Canada"
+   ],
+   [
+    "Detour",
+    "Kim Petras"
+   ],
+   [
+    "new avatar",
+    "Kelela"
+   ],
+   [
+    "Jazz dreams",
+    "Fine"
+   ],
+   [
+    "Train on the Island",
+    "Aldous Harding"
+   ],
+   [
+    "My Skyscraper",
+    "Nirosta Steel"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Singin’ to an Empty Chair",
+    "Ratboys"
+   ],
+   [
+    "Girlfriend",
+    "Grace Ives"
+   ],
+   [
+    "THIS MUSIC MAY CONTAIN HOPE.",
+    "RAYE"
+   ],
+   [
+    "No Bad Memories",
+    "The Avalanches"
+   ],
+   [
+    "Sexistential",
+    "Robyn"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "petal",
+    "Ariana Grande"
+   ],
+   [
+    "Day and Night",
+    "Carly Rae Jepsen"
+   ],
+   [
+    "The Singer in My Band",
+    "This Is Lorelei"
+   ],
+   [
+    "Pugnello",
+    "Gilla Band"
+   ],
+   [
+    "Vol. II",
+    "Angine de Poitrine"
+   ],
+   [
+    "Little Wide Open",
+    "Kevin Morby"
+   ],
+   [
+    "Wuthering Heights",
+    "Charli xcx"
+   ],
+   [
+    "URGH",
+    "Mandy, Indiana"
+   ],
+   [
+    "Florida Water Blues",
+    "Twisted Teens"
+   ],
+   [
+    "For Love of Grace & the Hereafter",
+    "Iceage"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "Reality Awaits",
+    "The Strokes"
+   ],
+   [
+    "This Mirror Weighs a Ton",
+    "Interpol"
+   ],
+   [
+    "Blame the Clown",
+    "Twisted Teens"
+   ],
+   [
+    "Nothing’s About to Happen to Me",
+    "Mitski"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "All Set the Bone",
+    "Greg Freeman"
+   ],
+   [
+    "Philadelphia’s Been Good to Me",
+    "Kurt Vile"
+   ],
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "Middle of Nowhere",
+    "Kacey Musgraves"
+   ],
+   [
+    "Who Loves the Sun",
+    "Chat Pile"
+   ],
+   [
+    "She’s the Best",
+    "Troye Sivan"
+   ],
+   [
+    "Age of the Exhibitionist",
+    "Rebecca Black"
+   ],
+   [
+    "Hotel Usona",
+    "Protomartyr"
+   ],
+   [
+    "bitknot",
+    "Feeble Little Horse"
+   ],
+   [
+    "PRIMA",
+    "ADÉLA"
+   ],
+   [
+    "Superbloom",
+    "Jessie Ware"
+   ],
+   [
+    "the greatest album of all time",
+    "Sophia Stel"
+   ],
+   [
+    "The Great Divide",
+    "Noah Kahan"
+   ],
+   [
+    "Trying Times",
+    "James"
+   ],
+   [
+    "Punching the Clown",
+    "Lambchop"
+   ],
+   [
+    "REDSTAR WU & THE WORLDWIDE SCOURGE",
+    "Genesis Owusu"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "Wendy Eisenberg",
+    "Wendy Eisenberg"
+   ],
+   [
+    "Snakes & Ladders",
+    "Armand Hammer"
+   ],
+   [
+    "Creature of Habit",
+    "Courtney Barnett"
+   ],
+   [
+    "Mud",
+    "Remi Wolf"
+   ],
+   [
+    "An Undying Love for a Burning World",
+    "Neurosis"
+   ],
+   [
+    "Role Model Hermit",
+    "mary in the junkyard"
+   ],
+   [
+    "SWALLOW!",
+    "Shygirl"
+   ],
+   [
+    "Still Coming Down",
+    "Wild Pink"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "The Same Place",
+    "The Olivia Tremor Control"
+   ],
+   [
+    "Ö",
+    "Fcukers"
+   ],
+   [
+    "ZIRP!",
+    "DIIV"
+   ],
+   [
+    "Kiss All the Time. Disco, Occasionally.",
+    "Harry Styles"
+   ],
+   [
+    "Highway to Hell",
+    "Star Moles"
+   ],
+   [
+    "fata morgana",
+    "L’Rain"
+   ],
+   [
+    "Nine Inch Noize",
+    "Nine Inch Nails / Boys Noize"
+   ],
+   [
+    "Spontaneous",
+    "SML"
+   ],
+   [
+    "My Ghosts Go Ghost",
+    "By Storm"
+   ],
+   [
+    "Dja Dja",
+    "Marina Herlop"
+   ],
+   [
+    "Your Day Will Come",
+    "Chanel Beads"
+   ],
+   [
+    "HALO",
+    "Tiffany Day"
+   ],
+   [
+    "Mutiny After Midnight",
+    "Johnny Blue Skies / Sturgill Simpson"
+   ],
+   [
+    "Remember the Humans",
+    "Broken Social Scene"
+   ],
+   [
+    "Ultimate Love Forever",
+    "Lex Walton"
+   ],
+   [
+    "A Mile South of Heaven",
+    "Jess Williamson"
+   ],
+   [
+    "My Days of 58",
+    "Bill Callahan"
+   ],
+   [
+    "The Gem",
+    "Julia Jacklin"
+   ],
+   [
+    "Something Worth Waiting For",
+    "Friko"
+   ],
+   [
+    "The Holy Cross Tigers",
+    "Twisted Teens"
+   ],
+   [
+    "Pirouette",
+    "2hollis"
+   ],
+   [
+    "I Built You a Tower",
+    "Death Cab for Cutie"
+   ],
+   [
+    "PLAY ME",
+    "Kim Gordon"
+   ],
+   [
+    "Written Into Changes",
+    "Avalon Emerson"
+   ],
+   [
+    "Oh yeah?",
+    "Steve Lacy"
+   ],
+   [
+    "So Help Me God",
+    "Kelsey Lu"
+   ],
+   [
+    "Poem 1",
+    "Ana Roxanne"
+   ],
+   [
+    "Nature’s Pill",
+    "Wishy"
+   ],
+   [
+    "Dancing on the Wall",
+    "MUNA"
+   ],
+   [
+    "XXXXX",
+    "Arca"
+   ],
+   [
+    "Theft World",
+    "Lip Critic"
+   ],
+   [
+    "Heavenly Body: If I’m the Bottle You’re the Message",
+    "Eartheater"
+   ],
+   [
+    "Before the World Blows: The Abi and Alan Experiment",
+    "Erykah Badu / The Alchemist"
+   ],
+   [
+    "A ? of When",
+    "Panda Bear / Sonic Boom"
+   ],
+   [
+    "Frozen Charlotte",
+    "Jack White"
+   ],
+   [
+    "There Near",
+    "Dinosaur Jr."
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Rob Sheffield: 20 Top Albums of 2026 (Rolling Stone)": {
+  "items": [
+   [
+    "Every Single Muscle",
+    "The Bug Club"
+   ],
+   [
+    "New Avatar",
+    "Kelela"
+   ],
+   [
+    "Furthermore",
+    "Team Dresch"
+   ],
+   [
+    "Prima",
+    "Adela"
+   ],
+   [
+    "The Holy Cross Tigers",
+    "Twisted Teens"
+   ],
+   [
+    "Cost of Living Adjustment",
+    "Cola"
+   ],
+   [
+    "Hard Life",
+    "The Tubs"
+   ],
+   [
+    "Live at Carnegie Hall",
+    "Cameron Winter"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Snakes & Ladders",
+    "Armand Hammer"
+   ],
+   [
+    "Confessions II",
+    "Madonna"
+   ],
+   [
+    "The Boys of Dungeon Lane",
+    "Paul McCartney"
+   ],
+   [
+    "Worst Girl in America",
+    "Slayyyter"
+   ],
+   [
+    "Burnout/Boys",
+    "Ski Team"
+   ],
+   [
+    "Graceful",
+    "Touch Girl Apple Blossom"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "Kiss All The Time. Disco, Occasionally",
+    "Harry Styles"
+   ],
+   [
+    "You Seem Pretty Sad For A Girl So In Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Rob Sheffield: 25 Top Songs of 2026 (Rolling Stone)": {
+  "items": [
+   [
+    "First Star of the Night",
+    "Paul McCartney"
+   ],
+   [
+    "E85",
+    "Don Tolliver"
+   ],
+   [
+    "Boston",
+    "Stella Lefty"
+   ],
+   [
+    "True Bestie",
+    "Drake feat. Iconic Savvy"
+   ],
+   [
+    "Separate Ways",
+    "MJ Lenderman"
+   ],
+   [
+    "Play Me",
+    "Kim Gordon"
+   ],
+   [
+    "Serving Drinks",
+    "Greg Mendez"
+   ],
+   [
+    "Klouds Will Carry Me to Sleep",
+    "Gelli Haha"
+   ],
+   [
+    "Streets of Minneapolis",
+    "Bruce Springsteen"
+   ],
+   [
+    "Star",
+    "Iceage"
+   ],
+   [
+    "I Knew It, I Knew You",
+    "Taylor Swift"
+   ],
+   [
+    "The Peace",
+    "Underscores"
+   ],
+   [
+    "Bby Wow",
+    "Karol G feat. Judeline and Rusowsky"
+   ],
+   [
+    "Dry Spell",
+    "Kacey Musgraves"
+   ],
+   [
+    "Emperor XIII In Shades",
+    "Cameron Winter"
+   ],
+   [
+    "Brand New Chanel$",
+    "Slayyyter"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "Morrissey",
+    "Robbie Williams"
+   ],
+   [
+    "Nicole Kidman",
+    "Adela"
+   ],
+   [
+    "2007",
+    "Charli XCX"
+   ],
+   [
+    "Spend Dat",
+    "Yung Miami"
+   ],
+   [
+    "Growing Underground",
+    "Team Dresch"
+   ],
+   [
+    "Sunglasses",
+    "Tinashe"
+   ],
+   [
+    "Coming Up Roses",
+    "Harry Styles"
+   ],
+   [
+    "U + Me = <3",
+    "Olivia Rodrigo"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Rolling Stone: Best Metal Albums of 2026": {
+  "items": [
+   [
+    "Into Oblivion",
+    "Lamb of God"
+   ],
+   [
+    "Cassandra, Prophet of Doom",
+    "Stinking Lizaveta"
+   ],
+   [
+    "Outerstellar",
+    "Michael Monroe"
+   ],
+   [
+    "You Made Me / Skin on Linen",
+    "Piss"
+   ],
+   [
+    "Riders of the Setting Sun",
+    "Wayfarer"
+   ],
+   [
+    "Megadeth",
+    "Megadeth"
+   ],
+   [
+    "Decrepitizing Din of the Cerebral Psyopticon",
+    "Fake Dust"
+   ],
+   [
+    "Savage Imperial Death March",
+    "The Melvins With Napalm Death"
+   ],
+   [
+    "Cursum Perficio",
+    "Anthrax"
+   ],
+   [
+    "The Last Nail",
+    "Disfear"
+   ],
+   [
+    "Sanctuary",
+    "Evanescence"
+   ],
+   [
+    "Back to the Beginning",
+    "Ozzy Osbourne and Black Sabbath"
+   ],
+   [
+    "Rituals of Shame",
+    "Warning"
+   ],
+   [
+    "Love Is Not Enough",
+    "Converge"
+   ],
+   [
+    "Who Loves the Sun",
+    "Chat Pile"
+   ],
+   [
+    "Sunn O)))",
+    "Sunn O)))"
+   ],
+   [
+    "From the Dark",
+    "Tony Iommi"
+   ],
+   [
+    "Decay",
+    "Godflesh"
+   ],
+   [
+    "Marrow Deep",
+    "Mastodon"
+   ],
+   [
+    "An Undying Love for a Burning World",
+    "Neurosis"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Chicago Sun-Times: The Best Books of 2026": {
+  "items": [
+   [
+    "The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers",
+    ""
+   ],
+   [
+    "Under Story",
+    ""
+   ],
+   [
+    "Strangers",
+    ""
+   ],
+   [
+    "A Parade of Horribles (Book 8 of Dungeon Crawler Carl series)",
+    ""
+   ],
+   [
+    "Famesick",
+    ""
+   ],
+   [
+    "Eva and the Island: Life at the Loneliest Farmhouse in the World",
+    ""
+   ],
+   [
+    "Everybody Loses",
+    ""
+   ],
+   [
+    "Found Time",
+    ""
+   ],
+   [
+    "One & Only",
+    ""
+   ],
+   [
+    "A Violent Masterpiece",
+    ""
+   ],
+   [
+    "The Final Solution to the Jewish Question: A Love Story for the Living",
+    ""
+   ],
+   [
+    "Kin",
+    ""
+   ],
+   [
+    "London Falling",
+    ""
+   ],
+   [
+    "Meet Me in the Garden",
+    ""
+   ],
+   [
+    "In Trees: An Exploration",
+    ""
+   ],
+   [
+    "Shut Up, I Love You, I’ll Call You Tomorrow",
+    ""
+   ],
+   [
+    "Major Taylor",
+    ""
+   ],
+   [
+    "Where the Girls Were",
+    ""
+   ],
+   [
+    "Fruit Fly",
+    ""
+   ],
+   [
+    "Exit Party",
+    ""
+   ],
+   [
+    "The Things We Never Say",
+    ""
+   ],
+   [
+    "John of John",
+    ""
+   ],
+   [
+    "Etna",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Washington Independent Review of Books: Our 51 Favorite Books of 2026": {
+  "items": [
+   [
+    "Storm at the Capitol: An Oral History of January 6th",
+    "Mary Clare Jalonick"
+   ],
+   [
+    "Being Thomas Jefferson: An Intimate History",
+    "Andrew Burstein"
+   ],
+   [
+    "Winter: The Story of a Season",
+    "Val McDermid"
+   ],
+   [
+    "Cromwell’s Spy: From the American Colonies to the English Civil War: The Life of George Downing",
+    "Dennis Sewell"
+   ],
+   [
+    "Kings and Pawns: Jackie Robinson and Paul Robeson in America",
+    "Howard Bryant"
+   ],
+   [
+    "One Aladdin Two Lamps",
+    "Jeanette Winterson"
+   ],
+   [
+    "The Oak and the Larch: A Forest History of Russia and Its Empires",
+    "Sophie Pinkham"
+   ],
+   [
+    "The Boundless Deep: Young Tennyson, Science and the Crisis of Belief",
+    "Richard Holmes"
+   ],
+   [
+    "Kin: A Novel",
+    "Tayari Jones"
+   ],
+   [
+    "A Beast Slinks Towards Beijing: A Novel",
+    "Alice Evelyn Yang"
+   ],
+   [
+    "Scale Boy: An African Childhood",
+    "Patrice Nganang"
+   ],
+   [
+    "The Valley of Vengeful Ghosts: A Novel",
+    "Kim Fu"
+   ],
+   [
+    "Mule Boy: A Novel",
+    "Andrew Krivak"
+   ],
+   [
+    "Western Star: The Life and Legends of Larry McMurtry",
+    "David Streitfeld"
+   ],
+   [
+    "Sweet Home Feliciana: Family, Slavery, and the Hauntings of History",
+    "Rashauna Johnson"
+   ],
+   [
+    "The Winter Warriors: A Novel",
+    "Olivier Norek"
+   ],
+   [
+    "Paradiso 17: A Novel",
+    "Hannah Lillith Assadi"
+   ],
+   [
+    "London Falling: A Mysterious Death in a Gilded City and a Family’s Search for Truth",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Alaska Literary Field Guide: Art, Ecology, Poetry, edited",
+    "Marybeth Holleman, Nancy Lord, and Shaelene Grace Moler"
+   ],
+   [
+    "The Shock of the Light: A Novel",
+    "Lori Inglis Hall"
+   ],
+   [
+    "The Subtle Art of Folding Space",
+    "John Chu"
+   ],
+   [
+    "Small Town Girls: a writer’s memoir",
+    "Jayne Anne Phillips"
+   ],
+   [
+    "Black Summers: Growing Up in the Urban Outdoors, edited",
+    "Desiree Cooper"
+   ],
+   [
+    "The Gospel According to Hobby Lobby: Inside a Billionaire Family’s Quest to Craft a Christian Nation",
+    "Michael Blanding"
+   ],
+   [
+    "Ten Clear Days",
+    "Eric Beck Rubin"
+   ],
+   [
+    "Tiodora’s Letters: An Enslaved Woman’s Fight for Family and Freedom",
+    "Marcelo D’Salete; translated by Andrea Rosenberg"
+   ],
+   [
+    "Questions 27 & 28: A Novel",
+    "Karen Tei Yamashita"
+   ],
+   [
+    "An Inconvenient Widow: The Torment, Trial, and Triumph of Mary Todd Lincoln",
+    "Lois Romano"
+   ],
+   [
+    "Talking Classics: The Shock of the Old",
+    "Mary Beard"
+   ],
+   [
+    "Mare: A Novel",
+    "Emily Haworth-Booth"
+   ],
+   [
+    "Pure Men: A Novel",
+    "Mohamed Mbougar Sarr; translated by Lara Vergnaud"
+   ],
+   [
+    "Cool Machine: A Novel",
+    "Colson Whitehead"
+   ],
+   [
+    "This Past Was Waiting for Me: A Chronicle at Quarter Century",
+    "Sarah Trembath"
+   ],
+   [
+    "Carryout: Stories",
+    "Hasan Dudar"
+   ],
+   [
+    "Black Bag: A Novel",
+    "Luke Kennard"
+   ],
+   [
+    "Hope House: A Novel",
+    "Joe Bond"
+   ],
+   [
+    "Triage",
+    "Claudia Rankine"
+   ],
+   [
+    "Changing Gender",
+    "Susan Stryker"
+   ],
+   [
+    "Kobuk the Destroyer: And Other Tales from the Wild, Unseen World of Test Engineering",
+    "Alex Davies"
+   ],
+   [
+    "Swell: Stories",
+    "Son Bo-mi; translated by Janet Hong"
+   ],
+   [
+    "Holy F*ck",
+    "Joseph Incardona; translated by Sam Taylor"
+   ],
+   [
+    "Simple Stories",
+    "Lyonel Trouillot; translated by Willard Wood"
+   ],
+   [
+    "The Pirate Queen: A Novel",
+    "Ariel Lawhon"
+   ],
+   [
+    "The Midnight Special: The Secret Prison History of American Music",
+    "Colin Asher"
+   ],
+   [
+    "Medea: A Life",
+    "Edith Hall"
+   ],
+   [
+    "Partita: A Novel",
+    "Barbara Kingsolver"
+   ],
+   [
+    "A Glorious Fate: The Life and Legacy of Colonel Robert Gould Shaw",
+    "Kevin M. Levin"
+   ],
+   [
+    "Our Noble Selves: A Novel",
+    "Kate Atkinson"
+   ],
+   [
+    "Redemption: Faith, Justice, and Sisterhood on Death Row",
+    "Lawrence Wright"
+   ],
+   [
+    "Dear Future Occupants: A Novel",
+    "Keith Stahl"
+   ],
+   [
+    "Murmurs from the Hills: Rwandan Tales",
+    "Scholastique Mukasonga; translated by Mark Polizzotti"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Christian Science Monitor: Best Books of 2026": {
+  "items": [
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ],
+   [
+    "Astronaut!",
+    "Oana Aristide"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ],
+   [
+    "Country People",
+    "Daniel Mason"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "Land",
+    "Maggie O’Farrell"
+   ],
+   [
+    "The Pirate Queen",
+    "Ariel Lawhon"
+   ],
+   [
+    "Mule Boy",
+    "Andrew Krivak"
+   ],
+   [
+    "Queen of Lombard Street",
+    "Lisa Kleypas"
+   ],
+   [
+    "Whale Harbor",
+    "Mary Beth Keane"
+   ],
+   [
+    "Cosmic Music",
+    "Andy Beta"
+   ],
+   [
+    "Fear and Fury: The Reagan Eighties, the Bernie Goetz Shootings, and the Rebirth of White Rage",
+    "Heather Ann Thompson"
+   ],
+   [
+    "The Escapes of David George: An Odyssey of Slavery, Freedom, and the American Revolution",
+    "Gregory E. O’Malley"
+   ],
+   [
+    "A Perfect Coincidence: The Extraordinary Friendship and Astonishing Deaths of John Adams and Thomas Jefferson",
+    "Jim Rasenberger"
+   ],
+   [
+    "The Rush: California Gold, the Civil War, and the Making of the Modern World",
+    "Nathaniel Philbrick"
+   ],
+   [
+    "Small Town Girls",
+    "Jayne Anne Phillips"
+   ],
+   [
+    "This Cursed Beautiful Land: A Russian-American Story",
+    "Evan Gershkovich"
+   ],
+   [
+    "Voice of a Century: The Life and Artistry of Marian Anderson",
+    "Anthony Tommasini"
+   ],
+   [
+    "The Yahoo Boys",
+    "Carlos Barragán"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Dazed: The Best Books of 2026": {
+  "items": [
+   [
+    "WIMMY ROAD BOYZ",
+    "SUFIYAAN SALAM"
+   ],
+   [
+    "LONDON FALLING",
+    "PATRICK RADDEN KEEFE"
+   ],
+   [
+    "THE PROJECT",
+    "ANNIE LORD"
+   ],
+   [
+    "FRUIT FLY",
+    "JOSH SILVER"
+   ],
+   [
+    "CARRYING",
+    "SAMANTHA JOSEPHS"
+   ],
+   [
+    "I WANT YOU TO BE HAPPY",
+    "JEM CALDER"
+   ],
+   [
+    "FAMESICK",
+    "LENA DUNHAM"
+   ],
+   [
+    "DROOL",
+    "CHARLIE FOX"
+   ],
+   [
+    "THE CASTLE",
+    "JON RONSON"
+   ],
+   [
+    "LIFE OF M",
+    "RACHEL CUSK"
+   ],
+   [
+    "THE DISAPPEARERS",
+    "MARLON JAMES"
+   ],
+   [
+    "SWITZY",
+    "EMMA CLINE"
+   ],
+   [
+    "PUBLIC ACCESS AFTERWORLD",
+    "JANE SCHOENBRUN"
+   ],
+   [
+    "YOU WON’T GET FREE OF IT: STORIES OF MOTHERS AND DAUGHTERS",
+    "RACHEL AVIV"
+   ],
+   [
+    "LOVERS XXX",
+    "ALLIE ROWBOTTOM"
+   ],
+   [
+    "PERMANENCE",
+    "SOPHIE MACKINTOSH"
+   ],
+   [
+    "LOST LAMBS",
+    "MADELINE CASH"
+   ],
+   [
+    "THE POLYESTER BOOK OF (BAD) TASTE",
+    "EDITED BY IONE GAMBLE"
+   ],
+   [
+    "ATROCITY EXHIBITIONS: GRIEVING IN THE TIKTOK UNDERWORLD",
+    "OWEN WILLIAMS"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Shelf Awareness: 2026 Best Books of the Year": {
+  "items": [
+   [
+    "Bad Words",
+    ""
+   ],
+   [
+    "Dolly All the Time",
+    ""
+   ],
+   [
+    "Etna",
+    ""
+   ],
+   [
+    "Everything Was Beautiful and Nothing Hurt",
+    ""
+   ],
+   [
+    "John of John",
+    ""
+   ],
+   [
+    "Luna, Phoenix, Queen",
+    ""
+   ],
+   [
+    "Palaces of the Crow",
+    ""
+   ],
+   [
+    "Pretend You're Dead and I Carry You",
+    ""
+   ],
+   [
+    "Villa Coco",
+    ""
+   ],
+   [
+    "Whistler",
+    ""
+   ],
+   [
+    "Desire Lines: A Memoir",
+    ""
+   ],
+   [
+    "The Ghost of the Mountains: Unraveling the Secrets of the Snow Leopard",
+    ""
+   ],
+   [
+    "How to Kill a Language: Power, Resistance, and the Race to Save Our Words",
+    ""
+   ],
+   [
+    "London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth",
+    ""
+   ],
+   [
+    "Opioids and Organs",
+    ""
+   ],
+   [
+    "Plastic Shaman: The True Story of a Deadly Self-Help Retreat and America's Misguided Quest for Wellness",
+    ""
+   ],
+   [
+    "Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore",
+    ""
+   ],
+   [
+    "We (the People of the United States)",
+    ""
+   ],
+   [
+    "When Trees Testify: Science, Wisdom, History, and America's Black Botanical Legacy",
+    ""
+   ],
+   [
+    "Will and Attention",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "The Independent: The 18 Best Books of 2026": {
+  "items": [
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ],
+   [
+    "May We Feed the King",
+    "Rebecca Perry"
+   ],
+   [
+    "Dad Had a Bad Day",
+    "Ashton Politanoff"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "The Castle",
+    "Jon Ronson"
+   ],
+   [
+    "Little Vanities",
+    "Sarah Gilmartin"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "Alone with a Book",
+    "Tess Hadley"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Brawler",
+    "Lauren Groff"
+   ],
+   [
+    "Hooked",
+    "Asako Yuzuki"
+   ],
+   [
+    "The End of Everything",
+    "M John Harrison"
+   ],
+   [
+    "The Good Time",
+    "Nell Stevens"
+   ],
+   [
+    "I Want You To Be Happy",
+    "Jem Calder"
+   ],
+   [
+    "Lost Lambs",
+    "Madeline Cash"
+   ],
+   [
+    "A Bigger Life",
+    "Louise O’Neill"
+   ],
+   [
+    "Natural Disaster",
+    "Lisa Owens"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "USA Today: The 15 Best Books of 2026": {
+  "items": [
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ],
+   [
+    "Fruit Fly",
+    "Josh Silver"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "Land",
+    "Maggie O’Farrell"
+   ],
+   [
+    "Into the Blue",
+    "Emma Brodie"
+   ],
+   [
+    "Whidbey",
+    "T Kira Madden"
+   ],
+   [
+    "Whistler",
+    "Ann Patchett"
+   ],
+   [
+    "Lost Lambs",
+    "Madeline Cash"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "Bad Words",
+    "Rioghnach Robinson"
+   ],
+   [
+    "The Children",
+    "Melissa Albert"
+   ],
+   [
+    "Partita",
+    "Barbara Kingsolver"
+   ],
+   [
+    "Good People",
+    "Patmeena Sabit"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "People: The 15 Best Books of 2026": {
+  "items": [
+   [
+    "Yesteryear",
+    "Caro Claire Burke"
+   ],
+   [
+    "Strangers: A Memoir of Marriage",
+    "Belle Burden"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "Music Against the Night",
+    "Yiyun Li"
+   ],
+   [
+    "Into the Blue",
+    "Emma Brodie"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "The Great Wherever",
+    "Shannon Sanders"
+   ],
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ],
+   [
+    "Public Access Afterworld",
+    "Jane Schoenbrun"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Exit Party",
+    "Emily St. John Mandel"
+   ],
+   [
+    "Kiss, Slay, Replay",
+    "Rachel Harrison"
+   ],
+   [
+    "Everything Was Beautiful and Nothing Hurt",
+    "Ben Reeves"
+   ]
+  ],
+  "how": "page reader",
+  "partial": "partial: the page also names Dungeon Crawler Carl as an honorable mention; only the 15 best are included"
+ },
+ "Wall Street Journal: The 10 Best Books of 2026": {
+  "items": [
+   [
+    "Radical Duke",
+    "Danielle S. Allen"
+   ],
+   [
+    "The Song of Stork and Dromedary",
+    "Anjet Daanje"
+   ],
+   [
+    "The Proof in the Code",
+    "Kevin Hartnett"
+   ],
+   [
+    "Mule Boy",
+    "Andrew Krivak"
+   ],
+   [
+    "Transported",
+    "Elizabeth Margulis"
+   ],
+   [
+    "This Is Where the Serpent Lives",
+    "Daniyal Mueenuddin"
+   ],
+   [
+    "Death of an Ordinary Man",
+    "Sarah Perry"
+   ],
+   [
+    "The Rush",
+    "Nathaniel Philbrick"
+   ],
+   [
+    "Homer-Haunted",
+    "Henry Power"
+   ],
+   [
+    "Peace Through Strength",
+    "Roger Zakheim"
+   ]
+  ],
+  "how": "page reader (site blocks curl); titles confirmed via year-end list index"
+ },
+ "Vanity Fair: The 23 Best Books of 2026": {
+  "items": [
+   [
+    "Waiting on a Friend",
+    "Natalie Adler"
+   ],
+   [
+    "The Children",
+    "Melissa Albert"
+   ],
+   [
+    "Brice Marden: Catalogue Raisonné of Paintings",
+    "Tiffany Bell"
+   ],
+   [
+    "Under Story",
+    "Chloe Benjamin"
+   ],
+   [
+    "Lázár",
+    "Nelio Biedermann"
+   ],
+   [
+    "Strangers: A Memoir of Marriage",
+    "Belle Burden"
+   ],
+   [
+    "Marina Yee: Form, Memory, Archive",
+    "Kaat Debo, Rafael Adriaensens, Sofie Van de Velde, and Geert Bruloot"
+   ],
+   [
+    "The Reverse Centaur’s Guide to Life After AI",
+    "Cory Doctorow"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "Our Greatest Work: A Novel By Twins",
+    "Sam and Joe Eichner"
+   ],
+   [
+    "Ugly: A Letter to My Daughter",
+    "Stephanie Fairyington"
+   ],
+   [
+    "High Waters: An Oral History of the Venice Biennale",
+    "Massimiliano Gioni"
+   ],
+   [
+    "Regime Change: Inside the Imperial Presidency of Donald Trump",
+    "Maggie Haberman and Jonathan Swan"
+   ],
+   [
+    "Requiem for Gaza",
+    "Chris Hedges and Joe Sacco"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "Kin",
+    "Tayari Jones"
+   ],
+   [
+    "Returning: A Search for Home Across Three Centuries",
+    "Nicholas Lemann"
+   ],
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "The Danger to Be Sane: Creativity and the Eccentric Mind",
+    "Rosa Montero"
+   ],
+   [
+    "Enter the Villa",
+    "Anna Peele"
+   ],
+   [
+    "Secrets of My Power",
+    "Nancy Rexroth"
+   ],
+   [
+    "The AGI Chronicles",
+    "Kevin Roose"
+   ],
+   [
+    "Etna",
+    "Paul Yoon"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "The A.V. Club: Favorite Books of 2026": {
+  "items": [
+   [
+    "Exit Party",
+    "Emily St. John Mandel"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ],
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ],
+   [
+    "The Simp",
+    "Roshan Sethi"
+   ],
+   [
+    "Fruit Fly",
+    "Josh Silver"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "The Poet Empress",
+    "Shen Tao"
+   ],
+   [
+    "Carrying",
+    "Samantha Josephs"
+   ],
+   [
+    "Is It Too Late To Make A Run For It?",
+    "Judi Dench"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Harper's Bazaar: The Best Books of 2026": {
+  "items": [
+   [
+    "Paradiso 17: A Novel",
+    "Hannah Lillith Assadi"
+   ],
+   [
+    "This Is Not About Us",
+    "Allegra Goodman"
+   ],
+   [
+    "Strangers: A Memoir of Marriage",
+    "Belle Burden"
+   ],
+   [
+    "The Disappearers: A Novel",
+    "Marlon James"
+   ],
+   [
+    "200 Monas: A Novel",
+    "Jan Saenz"
+   ],
+   [
+    "Girl’s Girl: A Novel",
+    "Sonia Feldman"
+   ],
+   [
+    "Famesick: A Memoir",
+    "Lena Dunham"
+   ],
+   [
+    "Fruit Fly: A Novel",
+    "Josh Silver"
+   ],
+   [
+    "Dèy: A Novel",
+    "Edwidge Danticat"
+   ],
+   [
+    "Mother Mary Comes to Me",
+    "Arundhati Roy"
+   ],
+   [
+    "Dominion: A Novel",
+    "Addie E. Citchens"
+   ],
+   [
+    "The Things We Never Say: A Novel",
+    "Elizabeth Strout"
+   ],
+   [
+    "May We Feed the King",
+    "Rebecca Perry"
+   ],
+   [
+    "Python’s Kiss: Stories",
+    "Louise Erdrich"
+   ],
+   [
+    "Beginning Middle End",
+    "Valeria Luiselli"
+   ],
+   [
+    "Let the Poets Govern: A Declaration of Freedom",
+    "Camonghne Felix"
+   ],
+   [
+    "American Hagwon",
+    "Min Jin Lee"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Literary Hub: Lit Hub’s 42 Favorite Books of 2026": {
+  "items": [
+   [
+    "Lost Lambs",
+    "Madeline Cash"
+   ],
+   [
+    "The End of Romance",
+    "Lily Meyer"
+   ],
+   [
+    "A Hymn to Life",
+    "Gisèle Pelicot"
+   ],
+   [
+    "Floodlines",
+    "Saleem Haddad"
+   ],
+   [
+    "Konfidenz",
+    "Ariel Dorfman"
+   ],
+   [
+    "Night Night Fawn",
+    "Jordy Rosenberg"
+   ],
+   [
+    "Whidbey",
+    "T Kira Madden"
+   ],
+   [
+    "Paradiso 17",
+    "Hannah Lillith Assadi"
+   ],
+   [
+    "The Fountain",
+    "Casey Scieszka"
+   ],
+   [
+    "Hexes of the Deadwood Forest",
+    "Agnieszka Szpila"
+   ],
+   [
+    "Here Where We Live is Our Country",
+    "Molly Crabapple"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "Permanence",
+    "Sophie Mackintosh"
+   ],
+   [
+    "Superliquid Water",
+    "Cécile Mainardi"
+   ],
+   [
+    "Honey",
+    "Imani Thompson"
+   ],
+   [
+    "A Little Bit Bad",
+    "Cassandra Neyenesch"
+   ],
+   [
+    "Canon",
+    "Paige Lewis"
+   ],
+   [
+    "Waiting on a Friend",
+    "Natalie Adler"
+   ],
+   [
+    "What Came West",
+    "Josh Weil"
+   ],
+   [
+    "Land",
+    "Maggie O’Farrell"
+   ],
+   [
+    "Waist Deep",
+    "Linea Maja Ernst"
+   ],
+   [
+    "Fires in the Night: The Earth Liberation Front, the FBI, and a Secret History of Eco-Sabotage",
+    "Matthew Wolfe"
+   ],
+   [
+    "Learning",
+    "Courtney Bush"
+   ],
+   [
+    "An Attempted Bibliography of the Works of Barbara Livesey",
+    "Stephen George Wallis"
+   ],
+   [
+    "Famous Men",
+    "Julie Buntin"
+   ],
+   [
+    "Sex and Dissent: Stories of Feminist Resistance in Argentina, Chile, Mexico, and Spain",
+    "Meaghan Beatley"
+   ],
+   [
+    "Sunrise",
+    "Téa Obreht"
+   ],
+   [
+    "The Anniversary",
+    "Andrea Bajani"
+   ],
+   [
+    "Like Swimmers",
+    "Dash Shaw"
+   ],
+   [
+    "Seasons of Fury",
+    "Rozina Ali"
+   ],
+   [
+    "Saving The Fire",
+    "Itamar Vieira Junior"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "Under Story",
+    "Chloe Benjamin"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "Wickhills",
+    "Premee Mohamed"
+   ],
+   [
+    "May We Feed the King",
+    "Rebecca Perry"
+   ],
+   [
+    "The True Confessions of First Lady Freeman",
+    "Deesha Philyaw"
+   ],
+   [
+    "Will and Attention",
+    "Meghan O’Gieblyn"
+   ],
+   [
+    "Morel’s Invention",
+    "Adolfo Bioy Casares"
+   ],
+   [
+    "Music Against the Night",
+    "Yiyun Li"
+   ],
+   [
+    "Public Access Afterworld",
+    "Jane Schoenbrun"
+   ],
+   [
+    "Venus, Vanishing",
+    "Rebecca Birrell"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Foreign Affairs: The Best of Books 2026": {
+  "items": [
+   [
+    "First Among Equals: U.S. Foreign Policy in a Multipolar World",
+    ""
+   ],
+   [
+    "The Coming Storm: Power, Conflict, and Warnings From History",
+    ""
+   ],
+   [
+    "McNamara at War: A New History",
+    ""
+   ],
+   [
+    "The Backsliders: Why Leaders Undermine Their Own Democracies",
+    ""
+   ],
+   [
+    "Polarization and International Politics: How Extreme Partisanship Threatens Global Stability",
+    ""
+   ],
+   [
+    "The Criminal State: War, Atrocity, and the Dream of International Justice",
+    ""
+   ],
+   [
+    "The Means of Prediction: How AI Really Works (and Who Benefits)",
+    ""
+   ],
+   [
+    "The Great Global Transformation: The United States, China, and the Remaking of the World Economic Order",
+    ""
+   ],
+   [
+    "Why Immigration Policy Is Hard: And How to Make It Better",
+    ""
+   ],
+   [
+    "The Most Awful Responsibility: Truman and the Secret Struggle for Control of the Atomic Age",
+    ""
+   ],
+   [
+    "Wolfpack: Inside Hitler’s U-Boat War",
+    ""
+   ],
+   [
+    "The Nord Stream Conspiracy: The Inside Story of the Explosions That Shook the World",
+    ""
+   ],
+   [
+    "Backlash: China’s Struggle for Influence in Central Asia",
+    ""
+   ],
+   [
+    "China’s Weaponization of Trade: Resistance Through Collective Resilience",
+    ""
+   ],
+   [
+    "The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet",
+    ""
+   ],
+   [
+    "Waning Crescent: The Rise and Fall of Global Islam",
+    ""
+   ],
+   [
+    "Computing in the Age of Decolonization: India’s Lost Technological Revolution",
+    ""
+   ],
+   [
+    "Running Behind Lakshmi: The Search for Wealth in India’s Stock Market",
+    ""
+   ],
+   [
+    "King of Kings: The Iranian Revolution—A Story of Hubris, Delusion, and Catastrophic Miscalculation",
+    ""
+   ],
+   [
+    "America’s Middle East: The Ruination of a Region",
+    ""
+   ],
+   [
+    "Israel: What Went Wrong?",
+    ""
+   ],
+   [
+    "Shifting Sands: A Human History of the Sahara",
+    ""
+   ],
+   [
+    "Writing Timbuktu: The Book in West African History",
+    ""
+   ],
+   [
+    "War-Making as Worldmaking: Kenya, the United States, and the War on Terror",
+    ""
+   ],
+   [
+    "The Rise of the Russian Hawks: Ideology and Politics From the Late Soviet Union to Putin’s Russia",
+    ""
+   ],
+   [
+    "Borders in Red: Managing Diversity in the Early Soviet Union",
+    ""
+   ],
+   [
+    "We Shall Outlast Them: Putin’s Global Campaign to Defeat the West",
+    ""
+   ],
+   [
+    "Stay Alive: Berlin, 1939–1945",
+    ""
+   ],
+   [
+    "Ungovernable: The Political Diaries of a Chief Whip",
+    ""
+   ],
+   [
+    "For and Against a United Ireland",
+    ""
+   ],
+   [
+    "The Eternal Forest: A Memoir of the Cuban Diaspora",
+    ""
+   ],
+   [
+    "Popular Politics and Protest Event Analysis in Latin America",
+    ""
+   ],
+   [
+    "Chile’s Struggles for International Status and Domestic Legitimacy: Standing at the Liberal Order’s Edge",
+    ""
+   ],
+   [
+    "Gilded Rage: Elon Musk and the Radicalization of Silicon Valley",
+    ""
+   ],
+   [
+    "Law and Order Leviathan: America’s Extraordinary Regime of Policing and Punishment",
+    ""
+   ],
+   [
+    "Gerontocracy in America: How the Old Are Hoarding Power and Wealth—and What to Do About It",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "The Sunday Times: The Best Books of 2026": {
+  "items": [
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "Rat Race",
+    "Callum McSorley"
+   ],
+   [
+    "Chain Reaction",
+    "Lee Child and Andrew Child"
+   ],
+   [
+    "Doom Painting",
+    "A.K. Blakemore"
+   ],
+   [
+    "The Rouse",
+    "China Miéville"
+   ],
+   [
+    "A Dangerous Game",
+    "Peter Moore"
+   ],
+   [
+    "The Great Dictator",
+    "Matthew Sweet"
+   ],
+   [
+    "Ottolenghi Simple Too",
+    "Yotam Ottolenghi"
+   ],
+   [
+    "The Impossible Job",
+    "William Ralston"
+   ],
+   [
+    "The Vanishing Family",
+    "Robert Kolker"
+   ],
+   [
+    "Stay Alive",
+    "Scott Rowley"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "The Book of Birds",
+    "Robert Macfarlane and Jackie Morris"
+   ],
+   [
+    "Hyperpolitics",
+    "Anton Jäger"
+   ],
+   [
+    "A World Appears",
+    "Michael Pollan"
+   ],
+   [
+    "The Story of the Bayeux Tapestry",
+    "David Musgrove and Michael Lewis"
+   ],
+   [
+    "The Traveler",
+    "Andrea Wulf"
+   ],
+   [
+    "Money to Burn",
+    "William D. Cohan"
+   ],
+   [
+    "The Poems of Sylvia Plath",
+    "Sylvia Plath"
+   ],
+   [
+    "Star Breakers",
+    "Ed Caruana and Chris Hazeldine"
+   ],
+   [
+    "The History of Mankind in Its Entirety (Abridged)",
+    "Fin Taylor"
+   ]
+  ],
+  "how": "page reader (site blocks curl); titles confirmed via year-end list index"
+ },
+ "Rolling Stone: The 20 Best Books of 2026": {
+  "items": [
+   [
+    "Agrippa",
+    "Robert Harris"
+   ],
+   [
+    "Biological War: A Scenario",
+    "Annie Jacobsen"
+   ],
+   [
+    "The Boundless Deep",
+    "Richard Holmes"
+   ],
+   [
+    "Catch the Devil",
+    "Pamela Colloff"
+   ],
+   [
+    "Department of Fate",
+    "Rachel Maddow"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "The Inheritance",
+    "Janet Reitman"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "Last Branch Standing",
+    "Sarah Isgur"
+   ],
+   [
+    "Like, Follow, Subscribe",
+    "Fortesa Latifi"
+   ],
+   [
+    "Just a Shot Away",
+    "Mark Binelli"
+   ],
+   [
+    "May We Feed the King",
+    "Rebecca Perry"
+   ],
+   [
+    "Murder Bimbo",
+    "Rebecca Novack"
+   ],
+   [
+    "Nanny Nanny",
+    "K. Chiucarello"
+   ],
+   [
+    "One Bad Mother",
+    "EJ Dickson"
+   ],
+   [
+    "One Helluva Ride",
+    "Michael Douglas"
+   ],
+   [
+    "Paradiso 17",
+    "Hannah Lilith Assadi"
+   ],
+   [
+    "Under Story",
+    "Chloe Benjamin"
+   ],
+   [
+    "This Cursed Beautiful Land",
+    "Evan Gershkovich"
+   ],
+   [
+    "Yesteryear",
+    "Caro Claire Burke"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Vulture: The Best Books of 2026": {
+  "items": [
+   [
+    "I Regret I Am Able to Attend",
+    "Jessica Craig-Martin"
+   ],
+   [
+    "A Tender Age",
+    "Chang-rae Lee"
+   ],
+   [
+    "Trash!: A Garbageman’s Story",
+    "Simon Paré-Poupart"
+   ],
+   [
+    "Acid Green Velvet",
+    "Grace Krilanovich"
+   ],
+   [
+    "Sisters in Yellow",
+    "Mieko Kawakami"
+   ],
+   [
+    "Stations",
+    "Louise Kennedy"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Nebraska",
+    "Monica Datta"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "The Vivisectors",
+    "Missouri Williams"
+   ],
+   [
+    "Will and Attention",
+    "Meghan O’Gieblyn"
+   ],
+   [
+    "The School of Night",
+    "Karl Ove Knausgaard"
+   ],
+   [
+    "Seasons of Fury",
+    "Rozina Ali"
+   ],
+   [
+    "Brother of the More Famous Jack",
+    "Barbara Trapido"
+   ],
+   [
+    "Repetition",
+    "Vigdis Hjorth"
+   ],
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "Cool Machine",
+    "Colson Whitehead"
+   ],
+   [
+    "It Will Come Back to You",
+    "Sigrid Nunez"
+   ],
+   [
+    "The Frenzy",
+    "Joyce Carol Oates"
+   ],
+   [
+    "The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers",
+    "Carlos Barragán"
+   ],
+   [
+    "The Hill",
+    "Harriet Clark"
+   ],
+   [
+    "John of John",
+    "Douglas Stuart"
+   ],
+   [
+    "Famesick",
+    "Lena Dunham"
+   ],
+   [
+    "The Palm House",
+    "Gwendoline Riley"
+   ],
+   [
+    "In the Days of My Youth I Was Told What It Means to Be a Man",
+    "Tom Junod"
+   ],
+   [
+    "On Morrison",
+    "Namwali Serpell"
+   ],
+   [
+    "The Renovation",
+    "Kenan Orhan"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Associated Press: 10 Notable Books of 2026": {
+  "items": [
+   [
+    "Regime Change",
+    "Maggie Haberman and Jonathan Swan"
+   ],
+   [
+    "The Odyssey",
+    "Homer"
+   ],
+   [
+    "Yesteryear",
+    "Caro Claire Burke"
+   ],
+   [
+    "Promise Me, America",
+    "Joe Biden"
+   ],
+   [
+    "Whistler",
+    "Ann Patchett"
+   ],
+   [
+    "Theo of Golden",
+    "Allen Levi"
+   ],
+   [
+    "Swan Song",
+    "Charles Spencer"
+   ],
+   [
+    "Heated Rivalry",
+    "Rachel Reid"
+   ],
+   [
+    "Strangers",
+    "Belle Burden"
+   ],
+   [
+    "A Hymn to Life",
+    "Gisèle Pelicot"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "NME: The 20 Best Films of 2026": {
+  "items": [
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "Oasis: Don’t Look Back In Anger",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "La Bola Negra",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Hamnet",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ],
+   [
+    "No Other Choice",
+    ""
+   ],
+   [
+    "Teenage Sex And Death At Camp Miasma",
+    ""
+   ],
+   [
+    "Primetime",
+    ""
+   ],
+   [
+    "Nirvanna The Band The Show The Movie",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "I See Buildings Fall Like Lightning",
+    ""
+   ],
+   [
+    "Paul McCartney: Man On The Run",
+    ""
+   ],
+   [
+    "Pulp: What Do You Do For An Encore?",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Spectrum Culture: Best Films of 2026": {
+  "items": [
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "Chronovisor",
+    ""
+   ],
+   [
+    "Fjord",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Washington Post: 16 Favorite Movies of 2026": {
+  "items": [
+   [
+    "Club Kid",
+    ""
+   ],
+   [
+    "Chronovisor",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "The Devils",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "I Love Boosters",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "La bola negra",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "Resident Evil",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Your Mother Your Mother Your Mother",
+    ""
+   ]
+  ],
+  "how": "page reader; titles confirmed via year-end list index"
+ },
+ "GamesRadar+: The 25 Best Movies of 2026": {
+  "items": [
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Resident Evil",
+    ""
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "Godzilla Minus Zero",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "Avatar: Fire & Ash",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ],
+   [
+    "Disclosure Day",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Clayface",
+    ""
+   ],
+   [
+    "Star Wars: The Mandalorian and Grogu",
+    ""
+   ],
+   [
+    "Masters of the Universe",
+    ""
+   ],
+   [
+    "Toy Story 5",
+    ""
+   ],
+   [
+    "Coyote Vs. Acme",
+    ""
+   ],
+   [
+    "Hoppers",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Behemoth!",
+    ""
+   ],
+   [
+    "Hokum",
+    ""
+   ],
+   [
+    "Send Help",
+    ""
+   ],
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "Supergirl",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Entertainment Weekly: The 10 Best Movies of 2026": {
+  "items": [
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "Club Kid",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Wicker",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "The Economist: The Best Films of 2026": {
+  "items": [
+   [
+    "The Christophers",
+    ""
+   ],
+   [
+    "De Gaulle",
+    ""
+   ],
+   [
+    "Dreams",
+    ""
+   ],
+   [
+    "Fjord",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Knife",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "No Other Choice",
+    ""
+   ],
+   [
+    "Primetime",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ],
+   [
+    "Tony",
+    ""
+   ],
+   [
+    "Toy Story 5",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Screen Slate: Best Movies of 2026": {
+  "items": [
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Chronovisor",
+    ""
+   ],
+   [
+    "All of a Sudden",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "Maddie's Secret",
+    ""
+   ],
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "Dry Leaf",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "Revelations of Divine Love",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "Everytime",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "Drinking and Driving",
+    ""
+   ],
+   [
+    "Remake",
+    ""
+   ],
+   [
+    "The Misconceived",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "Crocodile Dose",
+    ""
+   ],
+   [
+    "A. Rimbaud",
+    ""
+   ],
+   [
+    "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Miroirs No. 3",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "The Film Stage: Top 50 Films of 2026": {
+  "items": [
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "All of A Sudden",
+    ""
+   ],
+   [
+    "Everytime",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Chronovisor",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Mouse",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "The Dreamed Adventure",
+    ""
+   ],
+   [
+    "Dry Leaf",
+    ""
+   ],
+   [
+    "Miroirs No. 3",
+    ""
+   ],
+   [
+    "Disclosure Day",
+    ""
+   ],
+   [
+    "Fatherland",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "The Samurai and the Prisoner",
+    ""
+   ],
+   [
+    "Remake",
+    ""
+   ],
+   [
+    "The Weight",
+    ""
+   ],
+   [
+    "Our Land",
+    ""
+   ],
+   [
+    "The Unknown",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "Josephine",
+    ""
+   ],
+   [
+    "Dreams in Nightmares",
+    ""
+   ],
+   [
+    "Life of Jorge Luis Borges",
+    ""
+   ],
+   [
+    "Coyote vs. Acme",
+    ""
+   ],
+   [
+    "Filipiñana",
+    ""
+   ],
+   [
+    "Queen at Sea",
+    ""
+   ],
+   [
+    "Her Private Hell",
+    ""
+   ],
+   [
+    "Behemoth!",
+    ""
+   ],
+   [
+    "Blue Film",
+    ""
+   ],
+   [
+    "The End of Oak Street",
+    ""
+   ],
+   [
+    "Barrio Triste",
+    ""
+   ],
+   [
+    "Ray Gunn",
+    ""
+   ],
+   [
+    "Silent Friend",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Serpent’s Path",
+    ""
+   ],
+   [
+    "Castration Movie Chapter iii. Junior Ghosts — Premorphic Drift; a fragmentary passage",
+    ""
+   ],
+   [
+    "With Hasan in Gaza",
+    ""
+   ],
+   [
+    "Maddie’s Secret",
+    ""
+   ],
+   [
+    "Rose of Nevada",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ],
+   [
+    "My Undesirable Friends: Part II – Exile",
+    ""
+   ],
+   [
+    "The Intertwining",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Inverse: The 25 Best Movies of 2026": {
+  "items": [
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Dune: Part Three",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "The Samurai and the Prisoner",
+    ""
+   ],
+   [
+    "Primetime",
+    ""
+   ],
+   [
+    "Coyote vs. Acme",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "I Love Boosters",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Mother Mary",
+    ""
+   ],
+   [
+    "Godzilla Minus Zero",
+    ""
+   ],
+   [
+    "Your Mother Your Mother Your Mother",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ],
+   [
+    "Chronovisor",
+    ""
+   ],
+   [
+    "Artificial",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "Wicker",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "Disclosure Day",
+    ""
+   ],
+   [
+    "Masters of the Universe",
+    ""
+   ],
+   [
+    "Resident Evil",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "ScreenRant: 15 Best Movies of 2026, Ranked": {
+  "items": [
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "Club Kid",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "Dune: Part Three",
+    ""
+   ],
+   [
+    "La Bola Negra",
+    ""
+   ],
+   [
+    "Godzilla Minus Zero",
+    ""
+   ],
+   [
+    "Resident Evil",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Consequence: The 25 Best Movies of 2026": {
+  "items": [
+   [
+    "The Rivals of Amziah King",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "Tony",
+    ""
+   ],
+   [
+    "Elsinore",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "Resident Evil",
+    ""
+   ],
+   [
+    "Is God Is",
+    ""
+   ],
+   [
+    "Dune: Part Three",
+    ""
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    ""
+   ],
+   [
+    "Behemoth!",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Coyote vs. Acme",
+    ""
+   ],
+   [
+    "I Love Boosters",
+    ""
+   ],
+   [
+    "Godzilla Minus Zero",
+    ""
+   ],
+   [
+    "Club Kid",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "Cameron Winter at Carnegie Hall",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Screen Daily: Screen Critics' Top Films of 2026": {
+  "items": [
+   [
+    "I See Buildings Fall Like Lightning",
+    ""
+   ],
+   [
+    "All Of A Sudden",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "La Bola Negra",
+    ""
+   ],
+   [
+    "Fatherland",
+    ""
+   ],
+   [
+    "Filipiñana",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "The Dreamed Adventure",
+    ""
+   ],
+   [
+    "Frank & Louis",
+    ""
+   ],
+   [
+    "Josephine",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "A Day In The Life Of Jo: Chapter Phaedra",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Everytime",
+    ""
+   ],
+   [
+    "Minotaur",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Hope",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "Once Upon A Time In Harlem",
+    ""
+   ],
+   [
+    "Two Seasons, Two Strangers",
+    ""
+   ],
+   [
+    "Remake",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Slate: The 10 Best Movies of 2026": {
+  "items": [
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "Filipiñana",
+    ""
+   ],
+   [
+    "My Undesirable Friends: Part II—Exile",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Slant: The 25 Best Films of 2026": {
+  "items": [
+   [
+    "The Samurai and the Prisoner",
+    ""
+   ],
+   [
+    "Everytime",
+    ""
+   ],
+   [
+    "Mouse",
+    ""
+   ],
+   [
+    "Remake",
+    ""
+   ],
+   [
+    "Rose of Nevada",
+    ""
+   ],
+   [
+    "Disclosure Day",
+    ""
+   ],
+   [
+    "The Currents",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "Queen at Sea",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "The Further Mis-Adventures of Cliff Booth",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "A. Rimbaud",
+    ""
+   ],
+   [
+    "Possible Love",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "Tender Loving Care",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "Dry Leaf",
+    ""
+   ],
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "Chronovisor",
+    ""
+   ],
+   [
+    "All of a Sudden",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "The Playlist: The 21 Best TV Shows of 2026": {
+  "items": [
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Bear",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "Black Doves",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Beef",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "Margo's Got Money Troubles",
+    ""
+   ],
+   [
+    "The Gentlemen",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "Star Wars: Maul – Shadow Lord",
+    ""
+   ],
+   [
+    "DTF St. Louis",
+    ""
+   ],
+   [
+    "Lucky",
+    ""
+   ],
+   [
+    "Dark Matter",
+    ""
+   ],
+   [
+    "MobLand",
+    ""
+   ],
+   [
+    "Cape Fear",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "FLOOD: The Best TV of 2026": {
+  "items": [
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "DTF St. Louis",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "Last Week Tonight with John Oliver",
+    ""
+   ],
+   [
+    "Star City",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "NME: The 20 Best TV Shows of 2026": {
+  "items": [
+   [
+    "Saturday Night Live UK",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Tip Toe",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Boys",
+    ""
+   ],
+   [
+    "The Bear",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "Last One Laughing UK",
+    ""
+   ],
+   [
+    "The Traitors’/‘The Celebrity Traitors",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "Beef",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ],
+   [
+    "It Gets Worse",
+    ""
+   ],
+   [
+    "Bait",
+    ""
+   ],
+   [
+    "A Knight Of The Seven Kingdoms",
+    ""
+   ],
+   [
+    "Maximum Pleasure Guaranteed",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "Scrubs",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Washington Post: Our Favorite TV Shows of 2026": {
+  "items": [
+   [
+    "Abbott Elementary",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "The Altruists",
+    ""
+   ],
+   [
+    "The Bear",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "DTF St. Louis",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ]
+  ],
+  "how": "page reader; titles confirmed via year-end list index"
+ },
+ "GamesRadar+: The 25 Best TV Shows of 2026": {
+  "items": [
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "House of the Dragon season 3",
+    ""
+   ],
+   [
+    "Wonder Man",
+    ""
+   ],
+   [
+    "Cyberpunk: Edgerunners 2",
+    ""
+   ],
+   [
+    "The Lord of the Rings: The Rings of Power season 3",
+    ""
+   ],
+   [
+    "Fallout season 2",
+    ""
+   ],
+   [
+    "VisionQuest",
+    ""
+   ],
+   [
+    "The Pitt season 2",
+    ""
+   ],
+   [
+    "Stranger Things season 5",
+    ""
+   ],
+   [
+    "The Boys season 5",
+    ""
+   ],
+   [
+    "Avatar: Seven Havens",
+    ""
+   ],
+   [
+    "Colin From Accounts season 3",
+    ""
+   ],
+   [
+    "Invincible season 4",
+    ""
+   ],
+   [
+    "Daredevil: Born Again season 2",
+    ""
+   ],
+   [
+    "Star Wars: Maul – Shadow Lord",
+    ""
+   ],
+   [
+    "Spider-Noir",
+    ""
+   ],
+   [
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "Silo season 3",
+    ""
+   ],
+   [
+    "Avatar: The Last Airbender season 2",
+    ""
+   ],
+   [
+    "The Bear season 5",
+    ""
+   ],
+   [
+    "Blade Runner 2099",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "The Independent: The 15 Best TV Shows of 2026": {
+  "items": [
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Margo’s Got Money Troubles",
+    ""
+   ],
+   [
+    "The Traitors",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Rivals",
+    ""
+   ],
+   [
+    "Jon Snow: A Last Big Story",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "SNL UK",
+    ""
+   ],
+   [
+    "Blue Planet III",
+    ""
+   ],
+   [
+    "Bait",
+    ""
+   ],
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "Black Doves",
+    ""
+   ],
+   [
+    "Louis Theroux: Inside the Manosphere",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Inverse: The 25 Best TV Shows of 2026": {
+  "items": [
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Wonder Man",
+    ""
+   ],
+   [
+    "The Testaments",
+    ""
+   ],
+   [
+    "The Pitt Season 2",
+    ""
+   ],
+   [
+    "The Agency Season 2",
+    ""
+   ],
+   [
+    "The Ninth Jedi",
+    ""
+   ],
+   [
+    "Silo Season 3",
+    ""
+   ],
+   [
+    "Slow Horses Season 6",
+    ""
+   ],
+   [
+    "Star City",
+    ""
+   ],
+   [
+    "Witch Hat Atelier",
+    ""
+   ],
+   [
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "The Rings of Power Season 3",
+    ""
+   ],
+   [
+    "Yellowjackets Season 4",
+    ""
+   ],
+   [
+    "Lucky",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "The Lowdown Season 2",
+    ""
+   ],
+   [
+    "Young Sherlock",
+    ""
+   ],
+   [
+    "Blade Runner 2099",
+    ""
+   ],
+   [
+    "Batman: Caped Crusader Season 2",
+    ""
+   ],
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "Strange New Worlds Season 4",
+    ""
+   ],
+   [
+    "Cyberpunk Edgerunners Season 2",
+    ""
+   ],
+   [
+    "For All Mankind Season 5",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "The Ringer: The Best TV Shows of 2026": {
+  "items": [
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Consequence: The 20 Best TV Shows of 2026": {
+  "items": [
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "The Diplomat",
+    ""
+   ],
+   [
+    "X-Men ’97",
+    ""
+   ],
+   [
+    "Shoresy",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "VisionQuest",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "Tip Toe",
+    ""
+   ],
+   [
+    "The Comeback",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Margo’s Got Money Troubles",
+    ""
+   ],
+   [
+    "The Bear",
+    ""
+   ],
+   [
+    "Spider-Noir",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "Wonder Man",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Slant: The Best TV Shows of 2026": {
+  "items": [
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "Small Prophets",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "The Bear",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ],
+   [
+    "One Piece",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "It Gets Worse",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Diplomat",
+    ""
+   ],
+   [
+    "Blade Runner 2099",
+    ""
+   ],
+   [
+    "DTF St. Louis",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "The Economist: The Best TV Series of 2026": {
+  "items": [
+   [
+    "Ann Droid",
+    ""
+   ],
+   [
+    "Colin from Accounts",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Gentlemen",
+    ""
+   ],
+   [
+    "Half Man",
+    ""
+   ],
+   [
+    "Henry David Thoreau",
+    ""
+   ],
+   [
+    "Legends",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Ponies",
+    ""
+   ],
+   [
+    "Rivals",
+    ""
+   ],
+   [
+    "Saturday Night Live UK",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "World War II with Tom Hanks",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl); titles confirmed via year-end list index"
+ },
+ "Collider: Best TV Shows of 2026": {
+  "items": [
+   [
+    "Black Doves",
+    ""
+   ],
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "The Diplomat",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Hacks",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "The Lord of the Rings: The Rings of Power",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "Margo’s Got Money Troubles",
+    ""
+   ],
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Ponies",
+    ""
+   ],
+   [
+    "Pride and Prejudice",
+    ""
+   ],
+   [
+    "Rivals",
+    ""
+   ],
+   [
+    "Shrinking",
+    ""
+   ],
+   [
+    "Silo",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "Spider-Noir",
+    ""
+   ],
+   [
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "VisionQuest",
+    ""
+   ],
+   [
+    "Widow’s Bay",
+    ""
+   ],
+   [
+    "Wonder Man",
+    ""
+   ],
+   [
+    "Young Sherlock",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Television Critics Association (via Parade): The Top 20 Best Shows of 2026": {
+  "items": [
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "The Diplomat",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Gilded Age",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "Margo's Got Money Troubles",
+    ""
+   ],
+   [
+    "Maximum Pleasure Guaranteed",
+    ""
+   ],
+   [
+    "The Other Bennet Sister",
+    ""
+   ],
+   [
+    "Paradise",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Shrinking",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "New York Times: Best TV Shows of 2026": {
+  "items": [
+   [
+    "The Comeback",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "DTF St. Louis",
+    ""
+   ],
+   [
+    "Lord of the Flies",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Riot Women",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "The World Cup",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Kornacki Cam",
+    ""
+   ],
+   [
+    "People & Food",
+    ""
+   ],
+   [
+    "Saturday Night Live UK",
+    ""
+   ],
+   [
+    "The Traitors UK",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl); titles confirmed via year-end list index",
+  "partial": "partial: one row for the James Poniewozik and Caroline Framke lists; honorable mentions are not included"
+ },
+ "The Economist: The Best Podcasts of 2026": {
+  "items": [
+   [
+    "Death of an Artist",
+    ""
+   ],
+   [
+    "Foul Play",
+    ""
+   ],
+   [
+    "Get Birding",
+    ""
+   ],
+   [
+    "A History of the United States in 100 Objects",
+    ""
+   ],
+   [
+    "The Idiot",
+    ""
+   ],
+   [
+    "In the Dark: The Journey",
+    ""
+   ],
+   [
+    "Reaching Out",
+    ""
+   ],
+   [
+    "Reconstruction: The Unfinished Promise",
+    ""
+   ],
+   [
+    "Top Comment",
+    ""
+   ],
+   [
+    "Unmissables: Explosive Lies",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl); titles confirmed via year-end list index"
+ },
+ "PC Gamer: Game of the Year Awards 2026": {
+  "items": [
+   [
+    "Deadlock",
+    "Best Ongoing Game 2026"
+   ],
+   [
+    "Thief: The Dark Project Remastered",
+    "Best Remaster 2026"
+   ],
+   [
+    "Slay the Spire 2",
+    "Best Early Access 2026"
+   ],
+   [
+    "Fields of Mistria",
+    "Best Farm Sim 2026"
+   ],
+   [
+    "Queen's Domain",
+    "Best Metroidvania 2026"
+   ],
+   [
+    "Onimusha: Way of the Sword",
+    "Best Action 2026"
+   ],
+   [
+    "Star Wars: Zero Company",
+    "Best Tactics 2026"
+   ],
+   [
+    "Mina the Hollower",
+    "Best Adventure 2026"
+   ],
+   [
+    "Endless Legend 2",
+    "Best 4X 2026"
+   ],
+   [
+    "Esoteric Ebb",
+    "Best RPG 2026"
+   ],
+   [
+    "Resident Evil Requiem",
+    "Best Horror 2026"
+   ],
+   [
+    "Dressmaker",
+    "Best Cozy Game 2026"
+   ],
+   [
+    "Sovereign Tower",
+    "Best Design 2026"
+   ],
+   [
+    "Enshrouded",
+    "Best Survival 2026"
+   ],
+   [
+    "Warhammer 40,000: Dawn of War 4",
+    "Best RTS 2026"
+   ],
+   [
+    "Big Walk",
+    "Game of the Year 2026"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "PCMag: The 22 Best Video Games of 2026": {
+  "items": [
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "Cairn",
+    ""
+   ],
+   [
+    "Control Resonant",
+    ""
+   ],
+   [
+    "Crimson Desert",
+    ""
+   ],
+   [
+    "Denshattack!",
+    ""
+   ],
+   [
+    "Dressmaker",
+    ""
+   ],
+   [
+    "Forza Horizon 6",
+    ""
+   ],
+   [
+    "Grand Theft Auto VI",
+    ""
+   ],
+   [
+    "Mario Tennis Fever",
+    ""
+   ],
+   [
+    "Mina the Hollower",
+    ""
+   ],
+   [
+    "Nioh 3",
+    ""
+   ],
+   [
+    "Onimusha: Way of the Sword",
+    ""
+   ],
+   [
+    "Path of Exile 2",
+    ""
+   ],
+   [
+    "Pokémon Pokopia",
+    ""
+   ],
+   [
+    "Pragmata",
+    ""
+   ],
+   [
+    "Resident Evil Requiem",
+    ""
+   ],
+   [
+    "Splatoon Raiders",
+    ""
+   ],
+   [
+    "Star Wars: Galactic Racer",
+    ""
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time Remake",
+    ""
+   ],
+   [
+    "Tomodachi Life",
+    ""
+   ],
+   [
+    "Valheim",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Bloomberg: The Best Video Games of 2026": {
+  "items": [
+   [
+    "Mewgenics",
+    ""
+   ],
+   [
+    "Mina the Hollower",
+    ""
+   ],
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "Grand Theft Auto VI",
+    ""
+   ],
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "Funeral for the Sun",
+    ""
+   ],
+   [
+    "Monomoon",
+    ""
+   ],
+   [
+    "Queen's Domain",
+    ""
+   ],
+   [
+    "Titanium Court",
+    ""
+   ],
+   [
+    "Esoteric Ebb",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Men's Journal: The 26 Best Video Games of 2026": {
+  "items": [
+   [
+    "Grand Theft Auto VI",
+    ""
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time",
+    ""
+   ],
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "Resident Evil Requiem",
+    ""
+   ],
+   [
+    "Gears of War: E-Day",
+    ""
+   ],
+   [
+    "FINAL FANTASY RESONANCE",
+    ""
+   ],
+   [
+    "Mina the Hollower",
+    ""
+   ],
+   [
+    "Marathon",
+    ""
+   ],
+   [
+    "Onimusha: Way of the Sword",
+    ""
+   ],
+   [
+    "Forza Horizon 6",
+    ""
+   ],
+   [
+    "Phantom Blade Zero",
+    ""
+   ],
+   [
+    "The Blood of Dawnwalker",
+    ""
+   ],
+   [
+    "Fire Emblem: Fortune's Weave",
+    ""
+   ],
+   [
+    "PRAGMATA",
+    ""
+   ],
+   [
+    "Star Wars: Zero Company",
+    ""
+   ],
+   [
+    "Pokémon Pokopia",
+    ""
+   ],
+   [
+    "CONTROL Resonant",
+    ""
+   ],
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "SAROS",
+    ""
+   ],
+   [
+    "Crimson Desert",
+    ""
+   ],
+   [
+    "Castlevania: Belmont's Curse",
+    ""
+   ],
+   [
+    "LEGO Batman: Legacy of the Dark Knight",
+    ""
+   ],
+   [
+    "Call of Duty: Modern Warfare 4",
+    ""
+   ],
+   [
+    "Ace Combat 8: Wings of Theve",
+    ""
+   ],
+   [
+    "Mortal Shell II",
+    ""
+   ],
+   [
+    "Planet of Lana II",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Rolling Stone: The Best Documentaries of 2026": {
+  "items": [
+   [
+    "Cameron Winter at Carnegie Hall",
+    ""
+   ],
+   [
+    "Closure",
+    ""
+   ],
+   [
+    "EPiC: Elvis Presley in Concert",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "Musk",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Nuestra Tierra (Our Land)",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "Seeds",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Esquire UK: The 30 Best Documentaries of 2026": {
+  "items": [
+   [
+    "When a Witness Recants",
+    ""
+   ],
+   [
+    "Nuisance Bear",
+    ""
+   ],
+   [
+    "Rehearsals for a Revolution",
+    ""
+   ],
+   [
+    "To Hold a Mountain",
+    ""
+   ],
+   [
+    "Earth, Wind & Fire (To Be Celestial vs. That’s the Weight of the World)",
+    ""
+   ],
+   [
+    "American Doctor",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "Ghost Elephants",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "Musk",
+    ""
+   ],
+   [
+    "Cookie Queens",
+    ""
+   ],
+   [
+    "Mel Brooks: The 99 Year Old Man!",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Oasis: Don’t Look Back in Anger",
+    ""
+   ],
+   [
+    "Once Upon a Time in Harlem",
+    ""
+   ],
+   [
+    "Rafa",
+    ""
+   ],
+   [
+    "The Alabama Solution",
+    ""
+   ],
+   [
+    "Marty, Life Is Short",
+    ""
+   ],
+   [
+    "I’m Chevy Chase and You’re Not",
+    ""
+   ],
+   [
+    "Mr. Nobody Against Putin",
+    ""
+   ],
+   [
+    "Queen of Chess",
+    ""
+   ],
+   [
+    "Matter of Time",
+    ""
+   ],
+   [
+    "World War II with Tom Hanks",
+    ""
+   ],
+   [
+    "Miracle: The Boys of ’80",
+    ""
+   ],
+   [
+    "Louis Theroux: Inside the Manosphere",
+    ""
+   ],
+   [
+    "Fukushima: A Nuclear Nightmare",
+    ""
+   ],
+   [
+    "Man on the Run",
+    ""
+   ],
+   [
+    "Disneyland Handcrafted",
+    ""
+   ],
+   [
+    "Lorne",
+    ""
+   ],
+   [
+    "André Is an Idiot",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Nonfics: The Best Documentaries of 2026": {
+  "items": [
+   [
+    "Conbody Vs. Everybody",
+    ""
+   ],
+   [
+    "Lumière, Le Cinéma!",
+    ""
+   ],
+   [
+    "Our Land",
+    ""
+   ],
+   [
+    "André Is An Idiot",
+    ""
+   ],
+   [
+    "Norm: The Tale Of Norm Macdonald",
+    ""
+   ]
+  ],
+  "how": "page reader",
+  "partial": "partial: the essay is paywalled after rank 21; ranks 25–21 were readable"
+ },
+ "NYPL: Best New Comics of 2026 for Adults (top 50)": {
+  "items": [
+   [
+    "All the Living",
+    "Roman Muradov"
+   ],
+   [
+    "Alva in the Dark, Vol. 1",
+    "Aksel Studsgarth"
+   ],
+   [
+    "Animan",
+    "Anouk Ricard"
+   ],
+   [
+    "Armaveni",
+    "Nadine Takvorian"
+   ],
+   [
+    "Bedford Street",
+    "Ross Murray"
+   ],
+   [
+    "Beware Her Fury",
+    "Mirion Malle"
+   ],
+   [
+    "Billy Bat Vol. 1",
+    "Naoki Urasawa and Takashi Nagasaki"
+   ],
+   [
+    "Bimbo Agitprop",
+    "Raquelle Jac"
+   ],
+   [
+    "Bury Me Already",
+    "Julia Wertz"
+   ],
+   [
+    "Can You Kiss Me First? Vol. 1",
+    "Yamayade"
+   ],
+   [
+    "Charity and Sylvia",
+    "Tillie Walden"
+   ],
+   [
+    "Closing Act",
+    "Chris W. Kim"
+   ],
+   [
+    "The Credits Roll into the Sea, Vol. 1",
+    "John Tarachine"
+   ],
+   [
+    "Death Metal Duck",
+    "Justin Heggs"
+   ],
+   [
+    "The Demon of Beausoleil",
+    "Mari Costa"
+   ],
+   [
+    "The Dissidents",
+    "Derf Backderf"
+   ],
+   [
+    "Everything Dead & Dying",
+    "Tate Brombal"
+   ],
+   [
+    "Forevr",
+    "Brian Box Brown"
+   ],
+   [
+    "Fungae",
+    "Wojtek Wawszczyk & Tomasz Lew Leśniak"
+   ],
+   [
+    "Fustuk",
+    "Robert Mgrdich Apelian"
+   ],
+   [
+    "Hand in Hand with Mu-chan: Lessons from My Autistic Daughter",
+    "Rin Minato"
+   ],
+   [
+    "I Can't Stop Thinking About Horses And Sex",
+    "Lisa Hanawalt"
+   ],
+   [
+    "If Destruction Be Our Lot, Vol. 1",
+    "Matthew Rosenberg"
+   ],
+   [
+    "Infantoms",
+    "Jim Bishop"
+   ],
+   [
+    "The Jellyfish King",
+    "Brecht Evens"
+   ],
+   [
+    "Lantern Pass",
+    "Serge Lehman"
+   ],
+   [
+    "Leo Rising",
+    "Archie Bongiovanni"
+   ],
+   [
+    "Luna Express",
+    "Campbell Whyte"
+   ],
+   [
+    "Major Taylor: The World's Fastest Man",
+    "Frederick Noland"
+   ],
+   [
+    "Metadoggoz",
+    "Bérénice Motais de Narbonne"
+   ],
+   [
+    "Mobu's Diary: Earning Your Pate",
+    "Kathy Lam"
+   ],
+   [
+    "My Friend Kim-Jong Un",
+    "Keum Suk Gendry-Kim"
+   ],
+   [
+    "My Journey to Her",
+    "Yuna Hirasawa"
+   ],
+   [
+    "Names and Faces",
+    "Leise Hook"
+   ],
+   [
+    "Narrow Rooms",
+    "Choi Sungmin"
+   ],
+   [
+    "The Nightingales",
+    "Emil Wilson"
+   ],
+   [
+    "Nirvana is Here",
+    "Mikael Ross"
+   ],
+   [
+    "On Their Frontlines: The Lives of Japanese War Brides, Vol. 1",
+    "Marina Lisa Komiya"
+   ],
+   [
+    "Orla!",
+    "John Lees"
+   ],
+   [
+    "The Roots of My Hair",
+    "Lou Lubie"
+   ],
+   [
+    "Sayuri",
+    "Rensuke Oshikiri"
+   ],
+   [
+    "Silent Jenny",
+    "Mathieu Bablet"
+   ],
+   [
+    "Soviet Land: A Tragicomic Thriller Graphic Novel",
+    "Pierre-Henry Gomont"
+   ],
+   [
+    "Spoke",
+    "Kat Leyh"
+   ],
+   [
+    "The Tin Can Society",
+    "Peter Warren"
+   ],
+   [
+    "Tiodora's Letters",
+    "Marcelo D'Salete"
+   ],
+   [
+    "Twin Lotuses",
+    "Zhang Xiaoyu"
+   ],
+   [
+    "Welcome to Hell",
+    "Mohammad Sabaaneh"
+   ],
+   [
+    "Witching Hour, Vol. 1",
+    "Paru Itagaki"
+   ],
+   [
+    "The Yves Saint Laurent Revolution : The Story of 'Le smoking",
+    "Loo Hui Phang"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Esquire: The Best Anime of 2026": {
+  "items": [
+   [
+    "Jujutsu Kaisen (season 3)",
+    ""
+   ],
+   [
+    "Akane-Banashi",
+    ""
+   ],
+   [
+    "Hell’s Paradise (season 2)",
+    ""
+   ],
+   [
+    "Frieren: Beyond Journey’s End (season 2)",
+    ""
+   ],
+   [
+    "Nippon Sangoku",
+    ""
+   ],
+   [
+    "Mao",
+    ""
+   ],
+   [
+    "JoJo’s Bizarre Adventure: Steel Ball Run",
+    ""
+   ],
+   [
+    "One Piece (season 22) and One Piece: Heroines",
+    ""
+   ],
+   [
+    "Daemons of the Shadow Realm",
+    ""
+   ],
+   [
+    "Witch Hat Atelier",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "GameSpot: Top 10 New Board Games of 2026": {
+  "items": [
+   [
+    "Dungeon Crawler Carl: Unstoppable",
+    ""
+   ],
+   [
+    "Falling",
+    ""
+   ],
+   [
+    "Gunsen: Battle for Toshi Ranbo",
+    ""
+   ],
+   [
+    "Wingspan Pocket",
+    ""
+   ],
+   [
+    "Catan: On the Road",
+    ""
+   ],
+   [
+    "Lands of Evershade",
+    ""
+   ],
+   [
+    "Avalon: The Riven Veil",
+    ""
+   ],
+   [
+    "Kingdom Come: Deliverance – The Board Game",
+    ""
+   ],
+   [
+    "World Order",
+    ""
+   ],
+   [
+    "Lairs",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Vulture: The Best Board Games of 2026": {
+  "items": [
+   [
+    "Abroad",
+    ""
+   ],
+   [
+    "Drillers",
+    ""
+   ],
+   [
+    "dnup",
+    ""
+   ],
+   [
+    "Mountain Goats Legacy",
+    ""
+   ],
+   [
+    "Cascadia Alpine Lakes",
+    ""
+   ],
+   [
+    "Enchanted Ivy",
+    ""
+   ],
+   [
+    "Wingspan Pocket",
+    ""
+   ],
+   [
+    "Six Sided Seas",
+    ""
+   ],
+   [
+    "Tea and Rum",
+    ""
+   ],
+   [
+    "The Hunt for Blackbeard",
+    ""
+   ]
+  ],
+  "how": "site parser"
+ },
+ "Esquire: Best New Restaurants in America 2026": {
+  "items": [
+   [
+    "Passage",
+    "Whidbey Island, Washington"
+   ],
+   [
+    "Anjin",
+    "Kansas City, Missouri"
+   ],
+   [
+    "Baldi",
+    "Beverly Hills, California"
+   ],
+   [
+    "Bar Nouveau",
+    "Portland, Oregon"
+   ],
+   [
+    "Bartolo",
+    "New York"
+   ],
+   [
+    "Broken Spanish Comedor",
+    "Los Angeles"
+   ],
+   [
+    "Canter Inn",
+    "New Glarus, Wisconsin"
+   ],
+   [
+    "Cantina Contramar",
+    "Las Vegas"
+   ],
+   [
+    "Cynthia",
+    "New York"
+   ],
+   [
+    "The Driskill Grill",
+    "Austin"
+   ],
+   [
+    "Emelina",
+    "West Palm Beach, Florida"
+   ],
+   [
+    "Fleurette",
+    "La Jolla, California"
+   ],
+   [
+    "Gingie",
+    "Chicago"
+   ],
+   [
+    "Graciela",
+    "New York"
+   ],
+   [
+    "Honeysuckle",
+    "Philadelphia"
+   ],
+   [
+    "I Cavallini",
+    "Brooklyn"
+   ],
+   [
+    "Indibar",
+    "Scottsdale, Arizona"
+   ],
+   [
+    "Jacaranda",
+    "Los Angeles"
+   ],
+   [
+    "Junior",
+    "Nashville"
+   ],
+   [
+    "Lielle",
+    "Los Angeles"
+   ],
+   [
+    "Little Bird",
+    "Fairhope, Alabama"
+   ],
+   [
+    "Little Mountain",
+    "Montecito, California"
+   ],
+   [
+    "Luncheonette",
+    "Portland, Maine"
+   ],
+   [
+    "Maroon",
+    "Las Vegas"
+   ],
+   [
+    "Massi Co.",
+    "Westport, Connecticut"
+   ],
+   [
+    "Maydan Market",
+    "Los Angeles"
+   ],
+   [
+    "Mesa Agrícola",
+    "Escondido, California"
+   ],
+   [
+    "Milpero",
+    "Denver"
+   ],
+   [
+    "Naides",
+    "San Francisco"
+   ],
+   [
+    "Oyatte",
+    "New York"
+   ],
+   [
+    "Peregrine",
+    "Raleigh"
+   ],
+   [
+    "Riot BBQ",
+    "Denver"
+   ],
+   [
+    "RT Bistro",
+    "San Francisco"
+   ],
+   [
+    "Rye Bunny",
+    "Washington, D.C."
+   ],
+   [
+    "Saint Claire",
+    "New Orleans"
+   ],
+   [
+    "Sao",
+    "Philadelphia"
+   ],
+   [
+    "Sloane Supper & Social",
+    "Peoria Heights, Illinois"
+   ],
+   [
+    "Theodosia",
+    "Duck, North Carolina"
+   ],
+   [
+    "Ursa",
+    "Tucson, Arizona"
+   ],
+   [
+    "Via Aurelia",
+    "San Francisco"
+   ],
+   [
+    "Yerord Mas",
+    "Glendale, California"
+   ],
+   [
+    "Yūgin",
+    "New York"
+   ],
+   [
+    "Zoli",
+    "Brooklyn"
+   ]
+  ],
+  "how": "site parser"
+ },
+ "God Is In The TV: Top 50 Albums of the Year 2026 (poll)": {
+  "items": [
+   [
+    "Happy, Broken",
+    "chest."
+   ],
+   [
+    "Hard Life",
+    "The Tubs"
+   ],
+   [
+    "Sugar On Blackstone",
+    "Kristin Hersh"
+   ],
+   [
+    "A Man From The Future",
+    "Pet Shop Boys"
+   ],
+   [
+    "Izzy Wizzy Let's Get Bizzy",
+    "Luke Haines"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "UMA",
+    "Gwen"
+   ],
+   [
+    "Bloom",
+    "Eyre Llew"
+   ],
+   [
+    "Little Miss Sunshine",
+    "Eaves Wilder"
+   ],
+   [
+    "Spiral Bound",
+    "Diary"
+   ],
+   [
+    "Frozen Charlotte",
+    "Jack White"
+   ],
+   [
+    "There Near",
+    "Dinosaur Jr."
+   ],
+   [
+    "Shaking Hand",
+    "Shaking Hand"
+   ],
+   [
+    "All Clouds Bring Not Rain",
+    "Memorials"
+   ],
+   [
+    "My Days Of 58",
+    "Bill Callahan"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Songs For The Swung",
+    "Kenton Hall and the Necessary Measures"
+   ],
+   [
+    "New Avatar",
+    "Kelela"
+   ],
+   [
+    "Role Model Hermit",
+    "Mary In The Junkyard"
+   ],
+   [
+    "Iggy Swaggering",
+    "Kabeaushe"
+   ],
+   [
+    "I Am Both",
+    "Margaret Glaspy"
+   ],
+   [
+    "Peeling An Orange In Just One Go",
+    "Library Card"
+   ],
+   [
+    "No Bad Memories",
+    "The Avalanches"
+   ],
+   [
+    "The Gem",
+    "Julia Jacklin"
+   ],
+   [
+    "The Singer In My Band",
+    "This Is Lorelei"
+   ],
+   [
+    "Slippers",
+    "Slippers"
+   ],
+   [
+    "Nobody's Coming To Save You",
+    "Gurriers"
+   ],
+   [
+    "Girlfriend",
+    "Grace Ives"
+   ],
+   [
+    "Carnival",
+    "Vona Vella"
+   ],
+   [
+    "Dan y Dderwen",
+    "Dewin"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "The Ground Above",
+    "Beth Orton"
+   ],
+   [
+    "Abstract/Natural",
+    "LIFE"
+   ],
+   [
+    "SLOTHS",
+    "Rural France"
+   ],
+   [
+    "Fudge",
+    "Michael Kiwanuka"
+   ],
+   [
+    "I Think I Want To Go Home Now",
+    "The Xcerts"
+   ],
+   [
+    "Melody Boy",
+    "Andy Crofts"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "Johnny's Dreamworld",
+    "Modern Woman"
+   ],
+   [
+    "Birding",
+    "Deary"
+   ],
+   [
+    "Day And Night",
+    "Carly Rae Jepsen"
+   ],
+   [
+    "Dopamine Chamber",
+    "Fontaines D.C."
+   ],
+   [
+    "Lightspheres On Their Way",
+    "Lily Seabird"
+   ],
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Sanctuary Park",
+    "The Jayhawks"
+   ],
+   [
+    "Gilding The Lily",
+    "Desperate Journalist"
+   ],
+   [
+    "Wasteland Country",
+    "Moon Walker"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Inferno",
+    "Boards Of Canada"
    ]
   ],
   "how": "page reader (site blocks curl)"
