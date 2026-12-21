@@ -51,7 +51,7 @@ function select(i,scroll=true){
  <article><div class="meta">${c.year} &nbsp; / &nbsp; ${c.code} &nbsp; / &nbsp; Black Series</div>
  <h3>${c.headline}</h3><p>${c.story}</p><p>${c.detail}</p></article>
  <dl>${details.map(([k,v])=>`<div><dt class="meta">${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
- <div class="profile-foot">${external('Technical source',c.source)}<div class="controls"><a class="outline" id="watch" href="#drift">Watch drift</a><button class="outline compare">${icon('versus')}Compare</button></div></div>`;
+ <div class="profile-foot">${external('Technical source',c.source)}<div class="controls">${c.id==='gt'?'<a class="outline" href="#drift">Track films</a>':''}<button class="outline compare">${icon('versus')}Compare</button></div></div>`;
  activePhoto=first;
 }
 const playback=$('#playback'), needle=$('#needle'), rpm=$('#rpm'), ringProgress=$('#progress');
@@ -162,7 +162,7 @@ function compare(){
  pickers.forEach(el=>el.onchange=()=>update(el));
  update();comparison.showModal();
 }
-$('#credits').innerHTML=closeButton+'<h2>Sources</h2><p>Years refer to the first reveal. Figures use European specifications and metric horsepower (PS). Acceleration is measured from rest. Some top speeds are electronically limited.</p>'+sources.map(a=>external(...a)).join('')+'<h3>Photography &amp; credits</h3><p>Mercedes-Benz and Mercedes-AMG photography, including period press images collected from the galleries below. Images and trademarks belong to their respective owners. This independent archive is unaffiliated with Mercedes-Benz.</p>'+pictures.map(a=>external(...a)).join('')+'<p>Barlow and Barlow Condensed by Jeremy Tribby, SIL Open Font License.</p>';
+$('#credits').innerHTML=closeButton+'<h2>Sources</h2><p>Years refer to the first reveal. Figures use European specifications and metric horsepower (PS). Acceleration is measured from rest. Some top speeds are electronically limited.</p>'+sources.map(a=>external(...a)).join('')+'<h3>Films &amp; photography</h3><p>Mercedes-Benz and Mercedes-AMG photography, including period press images collected from the galleries below. Images and trademarks belong to their respective owners. This independent archive is unaffiliated with Mercedes-Benz.</p>'+external('Mercedes-Benz Media · Lausitzring and Nürburgring footage',launch)+pictures.map(a=>external(...a)).join('')+'<p>Barlow and Barlow Condensed by Jeremy Tribby, SIL Open Font License.</p>';
 function menu(open){
  $('header').classList.toggle('menu',open);
  $('#hamburger').setAttribute('aria-expanded',open);
@@ -180,7 +180,6 @@ document.addEventListener('click',e=>{
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)b.close();
  }
  if(b.classList.contains('compare')) compare();
- if(b.id==='watch')startDrift(index);
  if(b.id==='references')$('#credits').showModal();
  if('step' in d)select(index+Number(d.step));
  if('car' in d)select(+d.car);
@@ -222,3 +221,41 @@ function mark(){
 mark();addEventListener('scroll',mark,{passive:true});
 const reveal=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{if(isIntersecting){target.classList.add('in');reveal.unobserve(target)}}),{threshold:.05});
 $$('.section-head,.origin,#events details,#timeline h2').forEach(el=>{el.classList.add('reveal');reveal.observe(el)});
+
+// Short, silent excerpts from the 2020 Mercedes-Benz Media press films.
+const films=[
+ ['gt','Lausitzring','GT Black Series sweeping through a corner at the Lausitzring'],
+ ['gt3','GT3','GT Black Series and a Mercedes-AMG GT3 taking a bend together'],
+ ['ring','Nordschleife','GT Black Series on the tree-lined Nürburgring Nordschleife']
+];
+const film=$('#film'),control=$('#film-control'),save=$('#save-clip');
+let onScreen=false,playFilms=!motion.matches;
+function updateFilmButton(){
+ const paused=film.paused;
+ control.title=paused?'Play clip':'Pause clip';
+ control.setAttribute('aria-label',control.title);
+ control.innerHTML='<svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="'+(paused?'M6 3v18l15-9z':'M6 4h4v16H6zM14 4h4v16h-4z')+'"/></svg>';
+}
+function screenFilm(){
+ if(playFilms&&onScreen&&!document.hidden&&!$('dialog[open]'))film.play().catch(updateFilmButton);
+ else film.pause();
+}
+film.onplaying=film.onpause=updateFilmButton;
+control.onclick=film.onclick=()=>{playFilms=film.paused;screenFilm()};
+$$('#reels button').forEach((button,i)=>button.onclick=()=>{
+ const [key,name,caption]=films[i];
+ $$('#reels button').forEach(b=>b.setAttribute('aria-pressed',button===b));
+ film.poster='film/'+key+'.jpg';
+ film.src='film/'+key+'.mp4';
+ film.setAttribute('aria-label',caption);
+ save.href='film/'+key+'.gif';save.download='AMG-GT-'+name+'.gif';
+ playFilms=true;screenFilm();
+});
+new IntersectionObserver(entries=>{
+ onScreen=entries[0].intersectionRatio>=.2;screenFilm();
+},{threshold:[0,.2]}).observe(film);
+document.addEventListener('visibilitychange',screenFilm);
+document.addEventListener('close',screenFilm,true);
+document.addEventListener('click',e=>{if(e.target.closest('.compare'))screenFilm()});
+motion.addEventListener('change',()=>{playFilms=!motion.matches;screenFilm()});
+updateFilmButton();
