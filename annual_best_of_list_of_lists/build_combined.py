@@ -155,7 +155,8 @@ def load_year(year):
             item['href'] = info_url(item.get('title') or '', item.get('creator') or '', topic)
 
     is_current = year == YEARS[0]
-    built = datetime.date.today().strftime('%b %-d, %Y') if is_current else ''
+    today = datetime.date.today()
+    built = f'{today:%b} {today.day}, {today.year}' if is_current else ''
     sub = (
         f'Every published best-of-{year} list found so far, with a checked link to each. Pick a topic to open its lists, or search.'
         if is_current else
@@ -176,8 +177,14 @@ EXTRA_CSS = """
 .card.pending { display:block; cursor:default; }
 .card.pending::before { content:none; }
 .card.pending .t { font-size:18px; }
-.mitem a.mti { color:var(--accent); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
-.mitem a.mti:hover, .mitem a.mti:focus-visible { text-decoration-thickness:2px; }
+.mitem { cursor:pointer; }
+.mitem:hover .xbadge { border-color:var(--accent); }
+.mitem .mti-link { color:inherit; text-decoration:none; }
+.mitem .mti-link:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.mitem.open .mti-link { color:var(--accent); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+.mitem.open .mti-link:hover, .mitem.open .mti-link:focus-visible { text-decoration-thickness:2px; }
+.mitem .schips { cursor:default; }
+.mitem .schip { cursor:pointer; }
 
 /* year + view navigation rail */
 .navrail { display:flex; justify-content:space-between; align-items:flex-end; gap:12px 24px; flex-wrap:wrap;
@@ -275,7 +282,7 @@ for (const y of YEARS) {
     .map(([n, l]) => `<div class="stat"><b>${n.toLocaleString("en-US")}</b><span>${l}</span></div>`).join("");
 }
 
-const masterSub = "Every work those lists name, merged by category. More mentions rank higher, counting each outlet once per work. Open a × count for the lists that name it.";
+const masterSub = "Every work those lists name, merged by category. More mentions rank higher, counting each outlet once per work. Click a row for the lists that name it, then click its title for more info.";
 
 let currentYear = YEARS[0];
 let currentView = "lists";
@@ -451,7 +458,7 @@ function mRow(cat, it, query) {
   const mention = `Mentioned by ${it.count} ${it.count === 1 ? "outlet" : "outlets"}. Show those lists`;
   const title = mHl(it.title, query);
   const titleHtml = it.href
-    ? `<a class="mti" href="${esc(it.href)}" target="_blank" rel="noopener noreferrer">${title}</a>`
+    ? `<span class="mti"><a class="mti-link" href="${esc(it.href)}" target="_blank" rel="noopener noreferrer">${title}</a></span>`
     : `<span class="mti">${title}</span>`;
   return `<article class="mitem">
     <span class="rank">${it.rank}</span>
@@ -686,14 +693,36 @@ $("m-clear").addEventListener("click", () => {
   renderMaster(false);
   $("mq").focus({ preventScroll: true });
 });
-$("panel-master").addEventListener("click", e => {
-  if (e.target.closest("#m-reset")) { resetMaster(); return; }
-  const badge = e.target.closest(".xbadge");
+function setMasterRowOpen(row, open) {
+  const badge = row.querySelector(".xbadge");
   if (!badge) return;
   const box = document.getElementById(badge.getAttribute("aria-controls"));
-  const open = badge.getAttribute("aria-expanded") !== "true";
   badge.setAttribute("aria-expanded", String(open));
+  row.classList.toggle("open", open);
   if (box) box.hidden = !open;
+}
+$("panel-master").addEventListener("click", e => {
+  if (e.target.closest("#m-reset")) { resetMaster(); return; }
+  const row = e.target.closest(".mitem");
+  if (!row) return;
+  const badge = row.querySelector(".xbadge");
+  if (!badge) return;
+  const isOpen = badge.getAttribute("aria-expanded") === "true";
+  if (e.target.closest(".schips")) return;
+  const titleLink = e.target.closest("a.mti-link");
+  if (titleLink) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (!isOpen) {
+      e.preventDefault();
+      setMasterRowOpen(row, true);
+    }
+    return;
+  }
+  if (!e.target.closest(".xbadge")) {
+    const sel = window.getSelection ? window.getSelection() : null;
+    if (sel && sel.type === "Range" && sel.toString().trim()) return;
+  }
+  setMasterRowOpen(row, !isOpen);
 });
 
 document.addEventListener("keydown", e => {
@@ -836,7 +865,7 @@ def build():
 </div>
 
 <div id="panel-master" role="tabpanel" aria-labelledby="tab-master" hidden>
-  <p class="file-path master-note">Each row is one work named inside the lists. The × badge is how many outlets mention it (each outlet counts at most once per work), and higher counts rank first. Open a badge for links to those lists. Click a title to open a public info page for that work. Titles are matched within a category. Case, punctuation, diacritics, a leading The, A, or An, edition notes, and season labels are ignored, and close spellings merge when the creators agree.</p>
+  <p class="file-path master-note">Each row is one work named inside the lists. The × badge is how many outlets mention it (each outlet counts at most once per work), and higher counts rank first. Click a row to open links to those lists; once open, click directly on the title to open a public info page for that work. Titles are matched within a category. Case, punctuation, diacritics, a leading The, A, or An, edition notes, and season labels are ignored, and close spellings merge when the creators agree.</p>
   <div class="controls" id="m-controls">
     <div class="searchrow">
       <div class="search">
