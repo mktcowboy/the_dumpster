@@ -797,6 +797,7 @@
 29.9650481,
 -95.0634727
 ],
+"19900 Highway 105, Cleveland, Texas 77301": null,
 "19910 Stuebner Airline Rd, Spring, TX 77379": null,
 "19910 Stuebner Airline Rd, Spring, Texas": null,
 "19998 FM 2093, Fredericksburg, Texas 78624": [
@@ -1659,6 +1660,10 @@
 "7132 Serenity Ranch Rd, Somerville, TX 77879": null,
 "7132 Serenity Ranch Rd, Somerville, Texas": null,
 "718 Ranch to Market, Comfort, Texas 78013": null,
+"721 County Road 381, Gonzales, Texas 78629": [
+29.5385515,
+-97.2260144
+],
 "7229 FM 1690, Izoro, Texas 76528": [
 31.2985732,
 -98.072512
@@ -1890,6 +1895,10 @@
 33.434962,
 -96.1645581
 ],
+"75414, Texas": [
+33.6240336,
+-96.4196572
+],
 "75418, Texas": [
 33.5889063,
 -96.1812896
@@ -1925,6 +1934,10 @@
 "75453, Texas": [
 32.9649236,
 -95.9521481
+],
+"75459, Texas": [
+33.5142307,
+-96.6202768
 ],
 "75472, Texas": [
 32.9127072,
@@ -3429,6 +3442,10 @@
 29.3513987,
 -98.4346232
 ],
+"78230, Texas": [
+29.5487239,
+-98.568179
+],
 "78242, Texas": [
 29.3603138,
 -98.6171935
@@ -3763,6 +3780,10 @@
 32.3265264,
 -96.6297393
 ],
+"8461 FM 1796, D Hanis, Texas 78850": [
+29.3312302,
+-99.2799896
+],
 "8472 FM 1702, Energy, Texas 76452": [
 31.7692262,
 -98.366862
@@ -3925,6 +3946,7 @@
 "9C Quesenberry Rd Lot P9, Von Ormy, Texas": null,
 "9C Quesenberry Rd, Von Ormy, Texas 78073": null,
 "A00930 County Road 331, Jourdanton, Texas 78026": null,
+"A350 Wilburn, Cedar Creek, Texas 78602": null,
 "Adcock Ln, Somerset, Texas 78069": null,
 "Addax Ct, Lampasas, Texas 76550": null,
 "Adkins, Texas": [
@@ -4026,6 +4048,7 @@
 29.8874741,
 -95.0237361
 ],
+"Bost Rd, Van Alstyne, Texas 75459": null,
 "Bowling Rd, Oakhurst, Texas 77359": null,
 "Bradford Dr Lot 18, Copperas Cove, TX 76522": [
 31.1433341,
@@ -4035,6 +4058,7 @@
 29.8857475,
 -97.6695751
 ],
+"Brewster Creek Rd, Moody, Texas 76557": null,
 "Bridget Ct, Briggs, Texas 78608": null,
 "Briggs Blvd, Victoria, Texas 77904": [
 28.8627065,
@@ -4279,6 +4303,10 @@
 28.8027844,
 -97.8575843
 ],
+"County Road 15, Hallettsville, Texas 77964": [
+29.4664114,
+-96.941507
+],
 "County Road 1514, Van, Texas 79510": [
 32.5647609,
 -95.6211469
@@ -4519,6 +4547,7 @@
 31.1242945,
 -95.4317904
 ],
+"County Road 337 S, Charlotte, Texas 78026": null,
 "County Road 340 County Rd Lot 6, Caldwell, TX 77836": null,
 "County Road 340 County Rd Lot 6, Caldwell, Texas": null,
 "County Road 341, Hondo, Texas 78861": [
@@ -4664,6 +4693,10 @@
 ],
 "County Road 465 Texaco, Blessing, Texas 77419": null,
 "County Road 465 W Texaco Rd, Blessing, Texas 77419": null,
+"County Road 467, Thrall, Texas 76578": [
+30.5870422,
+-97.2952482
+],
 "County Road 4841, Leonard, Texas 75542": [
 33.4272051,
 -96.2581248
@@ -5689,6 +5722,10 @@
 "Rolling Hills Dr, Lampasas, Texas 76550": null,
 "Rolling Hl, Spring Branch, Texas 78070": null,
 "Romberg Rd, Bartlett, Texas 76116": null,
+"Rosenwall Rd, Huntsville, Texas 77340": [
+30.7555367,
+-95.5735045
+],
 "Rrivate Rd, Elkhart, Texas 75839": null,
 "Rustler Rdg, Mountain Home, Texas 78058": null,
 "S Creekside at Camp Verde-Nina Dr, Center Point, Texas 78010": null,
@@ -6017,6 +6054,7 @@
 "Track 4 Hudson Farms Rd, Franklin, Texas 77856": null,
 "Tract 1 Elm Pass, Bandera, Texas 78003": null,
 "Tract 1 Hall Ranch Rd, Huntsville, Texas 77340": null,
+"Tract 1 Highway 36, Rogers, Texas 76569": null,
 "Tract 1 Regan Ln, Victoria, Texas 77905": null,
 "Tract 11 Schultz Rd, Elmendorf, Texas 78112": null,
 "Tract 136 Gdn, Conroe, Texas 77302": null,
@@ -6027,15 +6065,18 @@
 "Tract 142 Morgan Spgs, Hondo, Texas 78861": null,
 "Tract 2 Elm Pass, Bandera, Texas 78003": null,
 "Tract 2 Hall Ranch Rd, Huntsville, Texas 77340": null,
+"Tract 2 Highway 36, Rogers, Texas 76569": null,
 "Tract 2 Regan Ln, Victoria, Texas 77905": null,
 "Tract 21 Indian Spg, Hamilton, Texas 76531": null,
 "Tract 27 Fox Hollow Ct, Kennard, Texas 75847": null,
 "Tract 3 Elm Pass, Bandera, Texas 78003": null,
+"Tract 3 Highway 36, Rogers, Texas 76569": null,
 "Tract 3 Jungfrau Hill Rd, Comfort, Texas 78013": null,
 "Tract 3 Regan Ln, Victoria, Texas 77905": null,
 "Tract 3 Tbd Vilas Rd, Holland, Texas 76534": null,
 "Tract 3D Highway 95, Smithville, Texas 78957": null,
 "Tract 4 Elm Creek Rd, Seguin, Texas 78155": null,
+"Tract 4 Highway 36, Rogers, Texas 76569": null,
 "Tract 4 Jungfrau Hill Rd, Comfort, Texas 78013": null,
 "Tract 4 Mount Olive School Rd, Wimberley, Texas 78676": null,
 "Tract 4 N Abbott Rd Lot 61, Saint Hedwig, TX 78152": null,
@@ -6043,8 +6084,10 @@
 "Tract 51 Reeh Rd, Fredericksburg, Texas 78631": null,
 "Tract 6 George Wachel Rd, Bremond, Texas 76629": null,
 "Tract 6 Holm Ranch Rd, Fischer, Texas 78623": null,
+"Tract 7 Highway 36, Rogers, Texas 76569": null,
 "Tract 7 Holm Ranch Rd, Fischer, Texas 78623": null,
 "Tract 8 Gin Rd, Inez, Texas 77968": null,
+"Tract 8 Highway 36, Rogers, Texas 76569": null,
 "Tract 8 Shellyholm Ranch Rd, Fischer, Texas 78623": null,
 "Tract 8 Shellyholm Rd, Fischer, Texas 78623": null,
 "Tract 88 Robertson Rd, Lovelady, Texas 77851": null,
