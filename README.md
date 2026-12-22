@@ -57,7 +57,7 @@
 
 | Project | What it is |
 | --- | --- |
-| [AMG Black Series](amg-black-series/index.html) | Compare all six AMG Black Series cars from the SLK 55 to the GT, with factory specifications, a timeline through the 2026 successor announcement, and 27 photographs |
+| [AMG Black Series](amg-black-series/index.html) | Compare all six AMG Black Series cars from the SLK 55 to the GT, with factory specifications, a timeline through the 2026 successor announcement, 27 photographs, and three silent track films of the GT at the Lausitzring and Nürburgring Nordschleife |
 | [Car search tracker](boy-toy-pricer/Car-pricer.html) | For-sale AutoTempest listings and Bring a Trailer sold comps for cars, trucks, and SUVs, from the Audi RS6 and G63 to the SF90, Huracan STO, and RUF Porsches, plus gasoline Cadillac Escalade and Escalade ESV from 2025 and Lincoln Navigator and Navigator L for 2025–2027, refreshed weekly across all 17 searches |
 | [Aircraft for-sale tracker](boy-toy-pricer/airplane-pricer/output/report.html) | Cirrus SR22, Vision Jet, CubCrafters, and Piper PA-28-180/181 listings in one HTML report |
 | [CubCrafters tracker](boy-toy-pricer/airplane-pricer/output/cubcrafters.html) | Dedicated CubCrafters for-sale tracker across Carbon Cub SS, FX/EX, XCub, Sport Cub, Top Cub, and NXCub, organized tailwheel-first with OLS market pricing and gear/avionics chips |
