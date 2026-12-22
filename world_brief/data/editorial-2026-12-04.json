@@ -1,0 +1,303 @@
+{
+ "glance": [
+  {
+   "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "summary": "Economists had expected the economy to add 90,000 in the month.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+   "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29"
+  },
+  {
+   "headline": "Indonesia: Over 60 killed in Papua region riots, thousands displaced",
+   "summary": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+   "summary": "The now three-country ⁠group consists of the US, Saudi Arabia and Egypt.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+   "date": "2026-12-02"
+  },
+  {
+   "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01"
+  },
+  {
+   "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+   "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+   "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "date": "2026-12-04"
+  }
+ ],
+ "watch": {
+  "us": {
+   "text": "The Fed's rate decision after November's surprise loss of 6,000 jobs, and whether AI worries keep weighing on Nvidia and US markets.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "cn": {
+   "text": "Follow-through from Kim Jong Un's first state visit, and how Beijing answers Washington's business-risk warning and tougher Pentagon mineral rules.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+    ],
+    [
+     "SCMP",
+     "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+    ]
+   ]
+  },
+  "ru": {
+   "text": "Whether Putin skips the Trump-hosted G20 summit in Florida, and how the row over the alleged Burnham–Macron call transcript plays out.",
+   "links": [
+    [
+     "SCMP",
+     "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "in": {
+   "text": "Modi's Dec 11–12 visit to Canada to seal a trade deal, and the fight over the bill to expand and redraw parliament.",
+   "links": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+    ]
+   ]
+  },
+  "jp": {
+   "text": "Whether the Bank of Japan raises rates in December, as Ueda's speech suggested, with the yen under pressure.",
+   "links": [
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/"
+    ]
+   ]
+  },
+  "de": {
+   "text": "Berlin's speeded-up IRIS-T deliveries to Ukraine after the drone strike near its Kyiv embassy, and the debate over a possible AfD state premier.",
+   "links": [
+    [
+     "Meduza",
+     "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-ger-1023-rdf"
+    ]
+   ]
+  },
+  "fr": {
+   "text": "How France's election race shapes up as the economy slips into recession, after Le Pen's pledge on Palestine and Macron's warning to Trump.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/frances-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-eu-2092-rdf"
+    ]
+   ]
+  },
+  "gb": {
+   "text": "The looming licence fee decision for the BBC, the Rosebank oil delay, and the response to AI-enabled cyberattacks.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.com/news/articles/cm0evxd9x850o"
+    ]
+   ]
+  },
+  "br": {
+   "text": "Fallout from Lula's threat to revise Mercosur rules, and the Supreme Court's review of a law that would cut Bolsonaro's sentence.",
+   "links": [
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/en/politica/noticia/2026-12/lula-accuses-mercosur-nations-breach-threatens-revise-rules"
+    ],
+    [
+     "myMotherLode.com",
+     "https://mymotherlode.com/news/national/us-government/11364079/brazils-supreme-court-reviews-law-that-would-reduce-ex-president-bolsonaros-27-year-sentence.html/amp"
+    ]
+   ]
+  },
+  "sa": {
+   "text": "More Houthi missile and drone attacks on the kingdom, and Senate action on Trump's Saudi nuclear deal before MBS's visit.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    ],
+    [
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/11/trumps-saudi-nuclear-deal-faces-senate-challenge-ahead-mbs-visit"
+    ]
+   ]
+  },
+  "il": {
+   "text": "Whether Eisenkot's camp can form a government without Netanyahu, and the first deployment of the stabilisation force in Gaza.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+    ]
+   ]
+  },
+  "ua": {
+   "text": "Zelensky's push for more interceptors as Russian strikes on Kyiv continue, and whether his front-line ceasefire offer gains traction.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
+    ],
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+    ]
+   ]
+  },
+  "mx": {
+   "text": "Further arrests in the corruption probe that netted a resort-town mayor, and Washington's answer to Mexico's DEA tip-line complaint.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Anadolu Ajansı",
+     "https://www.aa.com.tr/en/americas/mexico-files-complaint-with-us-over-dea-tip-line-rules-out-easing-tariffs-on-chinese-goods/4140789"
+    ]
+   ]
+  },
+  "id": {
+   "text": "Whether Prabowo can contain the deadly unrest in Papua, where riots have killed more than 60 people.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/"
+    ]
+   ]
+  },
+  "es": {
+   "text": "Whether Feijóo's conservatives can reach a deal to govern with Vox.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.com/news/videos/c65y190jx9gqo"
+    ]
+   ]
+  },
+  "sd": {
+   "text": "Whether the US ceasefire push survives the UAE's exit from the Quad peace group.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+    ]
+   ]
+  }
+ }
+}

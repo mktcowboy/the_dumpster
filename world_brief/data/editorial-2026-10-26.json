@@ -1,0 +1,292 @@
+{
+ "glance": [
+  {
+   "headline": "Lula wins a fourth term in Brazil's runoff",
+   "summary": "With all votes counted, Brazil's electoral court said Luiz Inácio Lula da Silva led Flávio Bolsonaro by nearly 4.4 million votes. Bolsonaro is seeking to annul the result, and Lula faces a hostile Congress.",
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/brazil-votes-in-a-tense-lula-vs-bolsonaro-runoff-with-u-s-influence-over-latin-america-at-stake",
+   "date": "2026-10-25"
+  },
+  {
+   "headline": "Serbia's Vučić concedes defeat to the student-led movement",
+   "summary": "After 12 years in power, the populist leader said it was \"clear\" his party had lost the snap parliamentary election, which was billed as a referendum on the country's future.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yn3xlprpmo",
+   "date": "2026-10-26"
+  },
+  {
+   "headline": "Iran says seven ships were hit in the Strait of Hormuz",
+   "summary": "Iran's Revolutionary Guards claimed the strikes and warned the US of a wider response. Washington dismissed the claims as an attempt to push up oil prices before the US elections.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/10/22/iran-says-seven-ships-hit-in-hormuz-strait-warns-us-of-wider-response",
+   "date": "2026-10-22"
+  },
+  {
+   "headline": "Houthi attacks on Saudi Arabia prompt US diplomats to leave",
+   "summary": "The US ordered some diplomats and families out of Saudi Arabia as the kingdom faced near-daily Houthi attacks on airports and oil sites. Similar withdrawals were reported from the UAE, Jordan, Qatar and Bahrain.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/22/us-diplomats-told-to-leave-saudi-arabia-amid-houthi-attacks",
+   "date": "2026-10-22"
+  },
+  {
+   "headline": "Putin and Zelenskyy back new US-mediated peace talks",
+   "summary": "Both leaders support three-way negotiations targeted for next month, possibly in Abu Dhabi, after US envoy Steve Witkoff met Putin in St Petersburg.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/10/21/witkoff-in-russia-for-putin-meeting-after-positive-talks-with-zelenskyy",
+   "date": "2026-10-21"
+  },
+  {
+   "headline": "Russia bombards Kyiv hours after agreeing to talks",
+   "summary": "Russia hit Kyiv with ballistic missiles just hours after Putin said he would resume trilateral negotiations. Experts said Moscow is trying to destroy Ukraine's energy grid before winter.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/22/russia-missile-attack-kyiv-hours-after-agreeing-to-talks-ukraine",
+   "date": "2026-10-22"
+  },
+  {
+   "headline": "Drone strike on an Abyei market kills more than 150",
+   "summary": "The strike on a market in the area disputed by Sudan and South Sudan killed at least 153 people, a local official said. It pushed the toll from attacks in recent days above 250.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/21/abyei-drone-strike-market-south-sudan-war-death-toll",
+   "date": "2026-10-20"
+  },
+  {
+   "headline": "More than 400,000 march across France as Le Pen launches her bid",
+   "summary": "Saturday's protests were mostly peaceful, with sporadic clashes in Paris. A day later, Marine Le Pen opened her presidential campaign, vowing to \"restore the rule of law\".",
+   "source": "SCMP; AFP",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3372031/france-high-alert-paris-march-begins-uneasy-calm",
+   "date": "2026-10-24",
+   "also": [
+    [
+     "AFP: Le Pen kicks off presidency tilt",
+     "https://www.afp.com/en/far-right-leader-le-pen-kicks-presidency-tilt-wake-france-protests"
+    ]
+   ]
+  },
+  {
+   "headline": "Israel votes on Tuesday amid a West Bank crackdown",
+   "summary": "Israel is preparing a full lockdown of the occupied West Bank after a gunfight near Hebron killed two soldiers. Netanyahu has vowed a major military operation ahead of the vote.",
+   "source": "Al Jazeera; NPR",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/10/24/could-israels-military-crackdown-influence-tuesdays-election",
+   "date": "2026-10-24",
+   "also": [
+    [
+     "NPR: Netanyahu pledges major operation",
+     "https://www.npr.org/2026/10/23/nx-s1-6013613/israeli-pm-pledges-massive-military-operation-after-west-bank-checkpoint-attack"
+    ]
+   ]
+  },
+  {
+   "headline": "Magnitude-7 earthquake in Tibet kills 16",
+   "summary": "The quake struck a mountainous, sparsely populated part of what China calls the Tibet Autonomous Region.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck5ynd1z6e83o",
+   "date": "2026-10-23"
+  },
+  {
+   "headline": "Ebola cases in Kenya and Nigeria spark new scrutiny",
+   "summary": "Health officials are investigating whether Ebola patients in Kenya and Nigeria crossed paths at Uganda's main airport. Uganda says it has no active cases.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/uganda-says-it-has-no-active-ebola-cases-but-infections-in-kenya-and-nigeria-are-prompting-fresh-scrutiny/a-79741580",
+   "date": "2026-10-25"
+  },
+  {
+   "headline": "US midterms are a week away",
+   "summary": "Campaigning is intensifying ahead of the 3 November midterms. A new NPR poll shows record support for Democratic congressional candidates.",
+   "source": "BBC News; NPR",
+   "url": "https://www.bbc.co.uk/news/articles/cqrmyl1mljppo",
+   "date": "2026-10-25",
+   "also": [
+    [
+     "NPR poll",
+     "https://www.npr.org/2026/10/21/nx-s1-6011179/poll-democrats-republicans-trump-approval"
+    ]
+   ]
+  }
+ ],
+ "watch": {
+  "us": {
+   "text": "The Fed's FOMC meets Oct 27-28, and the midterm elections are on Nov 3.",
+   "links": [
+    [
+     "Federal Reserve calendar",
+     "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqrmyl1mljppo"
+    ]
+   ]
+  },
+  "cn": {
+   "text": "The Communist Party's four-day plenum on party discipline opened Oct 26. It is being watched for clues about future leadership.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/26/chinas-political-elite-gather-for-talks-on-communist-party-discipline"
+    ]
+   ]
+  },
+  "ru": {
+   "text": "Whether the trilateral US-Russia-Ukraine talks targeted for next month take shape. Putin says they must cover security for Russia, Ukraine and Europe overall.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/21/witkoff-in-russia-for-putin-meeting-after-positive-talks-with-zelenskyy"
+    ],
+    [
+     "The Moscow Times",
+     "https://www.themoscowtimes.com/2026/10/23/putin-says-renewed-peace-talks-must-focus-on-security-for-russia-ukraine-and-europe-overall-a94061"
+    ]
+   ]
+  },
+  "in": {
+   "text": "The India-US trade deal, which Trump calls \"pretty close\" and Piyush Goyal says is being fine-tuned. Also watch the continuing youth-led protests.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/india-news-india-us-trade-deal-pretty-close-says-trump/live-79719383"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/india-us-fine-tuning-trade-agreement-most-discussions-over-piyush-goyal/article71627296.ece"
+    ]
+   ]
+  },
+  "jp": {
+   "text": "The Bank of Japan's policy meeting on Oct 29-30, after core inflation rose to 2.1% in September.",
+   "links": [
+    [
+     "Bank of Japan schedule",
+     "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/10/23/japan-inflation-september-highest-in-2026.html"
+    ]
+   ]
+  },
+  "de": {
+   "text": "Chancellor Merz's trip to Singapore, Japan and South Korea, and the ECB's monetary policy meeting on Oct 28-29.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/germanys-merz-heads-to-asia-as-security-issues-loom-large/a-79764065"
+    ],
+    [
+     "ECB calendar",
+     "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    ]
+   ]
+  },
+  "fr": {
+   "text": "The ECB's Oct 29 decision and press conference, with French borrowing costs now above US levels. Also Le Pen's newly launched campaign.",
+   "links": [
+    [
+     "ECB calendar",
+     "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/oct/22/french-borrowing-costs-overtake-us-amid-budget-turmoil"
+    ]
+   ]
+  },
+  "gb": {
+   "text": "This week's Budget: Chancellor John Healey may need to raise money to boost his fiscal headroom.",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c65yn9p55np2o"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/society/2026/oct/25/homelessness-rough-sleeping-double-spending-burnham"
+    ]
+   ]
+  },
+  "br": {
+   "text": "The Bolsonaro camp's bid to annul the result, and how Lula handles a hostile Congress.",
+   "links": [
+    [
+     "KEYE/CBS Austin",
+     "https://cbsaustin.com/news/nation-world/lula-wins-brazil-reelection-as-flavio-bolsonaro-seeks-to-annul-results-polling-votes-us-influence-latin-america-trump-critic-security-cost-of-living"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmvg7p001qj9o"
+    ]
+   ]
+  },
+  "sa": {
+   "text": "Whether the coalition's Oct 26 strikes on Houthi missile launchers, tunnels and depots slow the attacks on Saudi airports and oil sites.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/26/saudi-led-coalition-says-it-struck-houthi-missile-facilities"
+    ]
+   ]
+  },
+  "il": {
+   "text": "Election day is Tuesday, Oct 27, as the government prepares a full lockdown of the occupied West Bank.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/inside-story/2026/10/24/could-israels-military-crackdown-influence-tuesdays-election"
+    ]
+   ]
+  },
+  "ua": {
+   "text": "Whether the US-brokered truce in Russian-occupied Oleshky holds, and the preparations for next month's three-way talks.",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6vgxkvl4w5eo"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/21/witkoff-in-russia-for-putin-meeting-after-positive-talks-with-zelenskyy"
+    ]
+   ]
+  },
+  "ir": {
+   "text": "Trump says he is weighing a deal with Tehran against action to \"finish them off\". Reports say the Pentagon has strike plans for after the midterms.",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/iran-war-trump-us-oil-gas-prices-strait-of-hormuz-midterms/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/25/centcom-reportedly-has-plans-for-iran-strikes-will-trump-approve-them"
+    ]
+   ]
+  },
+  "ye": {
+   "text": "Aid access to besieged Taiz: the UN says time is \"running out\", with more than 800,000 people cut off since early October.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/23/time-running-out-to-reach-yemens-taiz-amid-deepening-crisis-un-says"
+    ]
+   ]
+  },
+  "sd": {
+   "text": "The famine response, after the UK and 31 partners warned that 19.5 million people face acute hunger.",
+   "links": [
+    [
+     "Radio Dabanga",
+     "https://www.dabangasudan.org/en/all-news/article/uk-led-warning-famine-risk-is-rising-in-sudan-as-19-5-million-face-acute-hunger"
+    ]
+   ]
+  },
+  "rs": {
+   "text": "Formation of the new student-led government. Moscow says it hopes Belgrade will work \"constructively\" to keep ties.",
+   "links": [
+    [
+     "The Moscow Times",
+     "https://www.themoscowtimes.com/2026/10/26/kremlin-signals-desire-to-maintain-serbia-ties-after-vui-ousted-by-student-movement-a94083"
+    ]
+   ]
+  }
+ }
+}

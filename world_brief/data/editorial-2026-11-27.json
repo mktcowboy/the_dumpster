@@ -1,0 +1,335 @@
+{
+ "glance": [
+  {
+   "headline": "World reacts to Trump’s new tariffs as US stocks tumble",
+   "summary": "The new levies come after an eight-month investigation launched by the United States Trade Representative.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble",
+   "date": "2026-11-25"
+  },
+  {
+   "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
+   "summary": "Trump says he urged Putin to 'pull back' military aggression in Europe amid escalating Russian and Ukrainian attacks.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back",
+   "date": "2026-11-26"
+  },
+  {
+   "headline": "Yemen’s Houthi rebels attack Saudi Arabia’s largest oil refinery",
+   "summary": "Satellite imagery from both NASA and Planet Labs showed thick black smoke over the installation.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319",
+   "date": "2026-11-25"
+  },
+  {
+   "headline": "EU leaders struggle to agree on long-term budget, $49bn Ukraine loan",
+   "summary": "The bloc is holding an extraordinary summit in Brussels to discuss its budget proposal for 2028 to 2034.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
+   "date": "2026-11-26"
+  },
+  {
+   "headline": "Israeli judges recommend dropping most serious charges against Netanyahu",
+   "summary": "The Israeli PM says his trial should end after judges said there was little chance of conviction in one of three cases.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-25"
+  },
+  {
+   "headline": "Bangladesh garment workers win 36% pay rise after weeks of protest",
+   "summary": "The protests have cost Bangladesh hundreds of millions, but workers are yet to accept the offer.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest",
+   "date": "2026-11-25"
+  },
+  {
+   "headline": "Trump calls GDP data released before midterms ‘fake’, demands investigation",
+   "summary": "President says it was a deliberate decision to release 'fake' growth numbers before US midterm elections.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation",
+   "date": "2026-11-26"
+  },
+  {
+   "headline": "Xi's anti-corruption campaign ensnares rising star in Chinese Communist Party",
+   "summary": "Chen Jining's fall is part of the widest purge in the party's Politburo in several decades.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80kk4zmdno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-24"
+  },
+  {
+   "headline": "Colombia: Car bomb attack injures at least 23",
+   "summary": "The explosion in Villavicencio coincides with the tenth anniversary of a peace accord with FARC guerrillas, casting doubt on Colombia's peace process.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/colombia-car-bomb-attack-injures-at-least-23/a-80033956",
+   "date": "2026-11-24"
+  },
+  {
+   "headline": "New UK-EU treaty has 10-year termination clause",
+   "summary": "Text of the treaties was published this afternoon, alongside legislation designed to enact the bulk of the deal.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-26"
+  },
+  {
+   "headline": "Can Trump continue with Iran war despite funding restrictions?",
+   "summary": "A Congress budget bill could serve as a pressure tactic on Trump to end the war but could also trigger a shutdown.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/26/can-trump-continue-with-iran-war-despite-funding-restrictions",
+   "date": "2026-11-26"
+  }
+ ],
+ "watch": {
+  "us": {
+   "text": "Whether Congress uses the budget to constrain the Iran war, at the risk of a government shutdown, and how trading partners answer the new U.S. tariff proposals.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/26/can-trump-continue-with-iran-war-despite-funding-restrictions"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble"
+    ]
+   ]
+  },
+  "cn": {
+   "text": "How Beijing responds to new U.S. tariffs that target China hardest ahead of the next Trump–Xi meeting in Miami, and whether the Politburo purge widens after Chen Jining.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c6y80kk4zmdno?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/25/who-is-chen-jining-chinas-latest-politburo-member-under-investigation"
+    ]
+   ]
+  },
+  "ru": {
+   "text": "Whether Russia carries out the retaliation Putin called inevitable over Ukraine's refinery strikes, and whether Kyiv's Black Sea ceasefire offer gets an answer.",
+   "links": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy"
+    ],
+    [
+     "The Moscow Times",
+     "https://www.themoscowtimes.com/2026/11/24/putin-says-ukraine-hits-russian-oil-plants-despite-trumps-requests-promises-retaliation-a94367"
+    ]
+   ]
+  },
+  "in": {
+   "text": "Whether India and the U.S. close the trade deal Piyush Goyal says is nearing completion before the proposed new tariffs land, and the brief special sitting of parliament.",
+   "links": [
+    [
+     "Mezha.net",
+     "https://mezha.net/eng/news/mezha-5a74ce8dca1f2a7d75bea6e1_india-us_trade_deal/"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/incoming/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/indias-modi-government-calls-special-sitting-of-parliament/live-80070511"
+    ]
+   ]
+  },
+  "jp": {
+   "text": "Whether faster Tokyo inflation pushes the BOJ to raise rates in December, Japan's pushback on the proposed 15% U.S. tariff, and a possible Hegseth visit on Dec. 8.",
+   "links": [
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/business/2026/11/26/economy/japan-protests-trump-new-tariff/"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/11/26/japan/hegseth-possible-japan-visit/"
+    ]
+   ]
+  },
+  "de": {
+   "text": "Whether the strains exposed by the record 2027 budget hold Merz's coalition together, and what investigators find on the pro-Iranian group accused of plotting synagogue attacks.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/561-billion-and-still-not-enough-germanys-2027-budget-exposes-a-coalition-on-the-brink/a-80052664"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/germany-news-we-can-no-longer-afford-everything-merz-says/live-80042795"
+    ],
+    [
+     "Iran International",
+     "https://www.iranintl.com/en/202611263377"
+    ]
+   ]
+  },
+  "fr": {
+   "text": "Whether the street protests, already into a sixth weekend, continue, and how Macron's EU budget clash with Le Pen feeds next year's presidential race.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/11/22/clashes-erupt-across-france-in-another-night-of-protest"
+    ],
+    [
+     "Euronews.com",
+     "https://www.euronews.com/2026/11/27/eu-budget-row-macron-accuses-le-pen-of-strange-arrogance"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cq772vedgepro?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "gb": {
+   "text": "The Energy Secretary's pending decision on the Rosebank oil field, opposed by nearly 100 Labour MPs, and scrutiny of the newly published UK-EU treaty texts.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "br": {
+   "text": "Lula's new economic and security team, with Bradesco's Luiz Carlos Trabuco tapped for finance and Geraldo Alckmin for a new public security ministry, and Brazil's response to the U.S. tariff proposals.",
+   "links": [
+    [
+     "ThePrint",
+     "https://theprint.in/world/who-is-luiz-carlos-trabuco-the-banker-lula-tapped-to-steer-brazils-economy/3111361/"
+    ],
+    [
+     "The Straits Times",
+     "https://www.straitstimes.com/world/brazils-lula-to-tap-vp-alckmin-as-public-security-minister-sources-say"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/26/brazil-blasts-unacceptable-new-us-tariff-proposals"
+    ]
+   ]
+  },
+  "sa": {
+   "text": "Whether Houthi strikes on Saudi oil infrastructure continue as Riyadh intensifies attacks on Yemen, and the second meeting of the Mecca pact committee with Pakistan and Türkiye.",
+   "links": [
+    [
+     "CNN",
+     "https://www.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl"
+    ],
+    [
+     "Anadolu Ajansı",
+     "https://www.aa.com.tr/en/world/turkiye-pakistan-saudi-arabia-to-hold-2nd-meeting-of-mecca-pact-committee/4140411"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss"
+    ]
+   ]
+  },
+  "il": {
+   "text": "Whether the most serious charges against Netanyahu are dropped after the judges' recommendation, and how far Eisenkot's power-sharing test goes.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu"
+    ]
+   ]
+  },
+  "ua": {
+   "text": "EU leaders' next attempt to agree the long-term budget and the $49bn Ukraine loan, and whether the major Russian attack Zelenskyy warned of materialises.",
+   "links": [
+    [
+     "PBS",
+     "https://www.pbs.org/newshour/world/a-ukraine-loan-is-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
+    ]
+   ]
+  },
+  "bd": {
+   "text": "Sheikh Hasina's planned Dec. 16 return from exile under tightened border security, and whether garment workers accept the 36% wage rise.",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+    ],
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-ahead-of-hasinas-planned-return-deploys-108-bgb-platoons/article71742554.ece"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest"
+    ]
+   ]
+  },
+  "ye": {
+   "text": "Whether the Saudi coalition and the Houthis carry out their threats to bomb key ports as cross-border strikes escalate.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/20/saudi-coalition-and-houthis-exchange-threats-to-bomb-key-ports"
+    ],
+    [
+     "CNN",
+     "https://www.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl"
+    ]
+   ]
+  },
+  "co": {
+   "text": "Whether violence escalates further after the Villavicencio car bomb, and how the de la Espriella government's security crackdown affects the 2016 peace deal.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/colombia-car-bomb-attack-injures-at-least-23/a-80033956"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/longform/2026/11/24/ten-years-after-its-2016-peace-deal-colombia-faces-a-return-to-conflict"
+    ]
+   ]
+  },
+  "ng": {
+   "text": "Lawmakers' response to Tinubu's request to cut the 2026 budget, and whether operations in the northeast deliver the security he has pledged.",
+   "links": [
+    [
+     "Real Broadcasting Network",
+     "https://therealmediang.com/news/tinubu-seeks-to-cut-2026-budget-to-n65-18tn-retains-n31-46tn-deficit"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region"
+    ]
+   ]
+  }
+ }
+}

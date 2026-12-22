@@ -1,0 +1,296 @@
+{
+ "glance": [
+  {
+   "headline": "US denies Iran’s claim it hit two radar sites in Bahrain",
+   "summary": "The US military says it successfully intercepted two Iranian drones.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/13/iran-says-it-struck-us-radar-site-in-bahrain",
+   "date": "2026-11-13"
+  },
+  {
+   "headline": "Kushner Says U.S. Working Toward 'Largest Prisoner Exchange' of Russia's War in Ukraine",
+   "summary": "The deal would potentially reunite \"thousands of people with their families,\" the White House special envoy wrote on X, without giving details.",
+   "source": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/11/13/kushner-says-us-working-toward-largest-prisoner-exchange-of-russias-war-in-ukraine-a94249",
+   "date": "2026-11-13"
+  },
+  {
+   "headline": "Ex-Nvidia CEO Jensen Huang summoned to testify before Congress about affair with alleged Chinese spy",
+   "summary": "Huang abruptly quit on Thursday as head of one of the world's most valuable companies after revelations of alleged extramarital affairs.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-12"
+  },
+  {
+   "headline": "Indonesia's VP resigns as his eligibility and academic credentials are questioned",
+   "summary": "Raka is the son of former President Joko Widodo. The Constitutional Court and the Supreme Court ruled last month that the documents that Raka submitted regarding his overseas education didn't meet election requirements.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/12/g-s1-153190/indonesias-vp-resigns-as-his-eligibility-and-academic-credentials-are-questioned",
+   "date": "2026-11-12"
+  },
+  {
+   "headline": "Paraguay’s ex-president Pena faces new charge over Ueno bank collapse",
+   "summary": "The criminal association charge over his alleged role in the collapse of the bank comes a week after his removal.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/13/paraguays-ex-president-pena-faces-new-charge-over-ueno-bank-collapse?traffic_source=rss",
+   "date": "2026-11-13"
+  },
+  {
+   "headline": "Haiti, Salvadoran forces retake Sylvio Cator Stadium from gangs, Bukele says | Breaking News",
+   "summary": "Bukele says Haitian and Salvadoran forces retook Sylvio Cator Stadium, where human remains were discovered",
+   "source": "The Haitian Times",
+   "url": "https://haitiantimes.com/2026/11/12/haiti-el-salvador-forces-retake-sylvio-cator-stadium/",
+   "date": "2026-11-12"
+  },
+  {
+   "headline": "Israel’s president picks Yashar leader Gadi Eisenkot to form government",
+   "summary": "Knesset has been deadlocked since the election last month when Benjamin Netanyahu’s coalition lost its majority Israel’s president has ⁠chosen Gadi Eisenkot, the prime minister Benjamin Netanyahu’s ⁠strongest rival, to ⁠try to ​form a new government, after a deadlocked election that left neither man ⁠with a clear path to power.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government",
+   "date": "2026-11-08"
+  },
+  {
+   "headline": "Germany news: Parliament agrees on debt-laden 2027 budget",
+   "summary": "The budget committee in the Bundestag worked into the night to sign off on next year's spending plans. These include levels of new debt only eclipsed once, at the height of the COVID pandemic.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/germany-news-parliament-agrees-on-debt-laden-2027-budget/live-79936897?maca=en-rss-en-ger-1023-rdf",
+   "date": "2026-11-13"
+  },
+  {
+   "headline": "AI helps UK economy grow at fastest pace for more than two years | Economic growth (GDP)",
+   "summary": "GDP ‘grew robustly’ by 0.7% in third quarter and by 0.2% month on month in September despite high oil prices",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/nov/12/uk-economy-grows-third-quarter-oil-price-ons-gdp",
+   "date": "2026-11-12"
+  },
+  {
+   "headline": "Global oil supply returns to surplus for first time since start of Iran war, says IEA",
+   "summary": "Supplies outstripped demand by almost 2m barrels a day in October as market shows ‘tentative signs of rebalancing’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/nov/13/global-oil-supply-returns-to-surplus-for-first-time-since-start-of-iran-war-says-iea",
+   "date": "2026-11-13"
+  }
+ ],
+ "watch": {
+  "us": {
+   "text": "Trump's trip to China for the APEC summit in Shenzhen, and whether the Iran 'status quo' holds as the Treasury warns against rate hikes before the Fed's December call.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/12/trump-heads-to-china-amid-nvidia-scandal-will-he-get-tougher-on-beijing"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/11/13/us-treasury-warns-against-rate-hikes-during-us-iran-war-energy-shock?traffic_source=rss"
+    ]
+   ]
+  },
+  "cn": {
+   "text": "Whether Beijing hosts a Xi-Trump-Putin meeting at the Shenzhen summit, and how the Nvidia spy affair shapes chip curbs in Congress.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/beijing-faces-its-russia-dilemma-amid-talk-of-xi-trump-putin-summit/a-79942427?maca=en-rss-en-world-4025-rdf"
+    ],
+    [
+     "The Moscow Times",
+     "https://www.themoscowtimes.com/2026/11/11/russia-china-and-us-in-talks-to-curb-ai-use-in-nuclear-arsenals-report-says-a94228"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/11/13/world/china-access-nvidia-chips-doubt/"
+    ]
+   ]
+  },
+  "ru": {
+   "text": "The Kremlin says Putin and Trump will discuss a Ukraine settlement at the APEC summit in Shenzhen, while Washington pushes a large prisoner exchange.",
+   "links": [
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/trump-putin-to-discuss-ukraine-peace-settlement-during-meeting-in-china-kremlin-says/"
+    ],
+    [
+     "The Moscow Times",
+     "https://www.themoscowtimes.com/2026/11/13/kushner-says-us-working-toward-largest-prisoner-exchange-of-russias-war-in-ukraine-a94249"
+    ]
+   ]
+  },
+  "in": {
+   "text": "Talks toward an interim India-US trade deal by year-end after Washington promised a comparative tariff advantage.",
+   "links": [
+    [
+     "The Hindu",
+     "https://www.thehindu.com/news/national/in-major-breakthrough-us-assures-india-of-comparative-tariff-advantage-over-its-competitors/article71697805.ece"
+    ]
+   ]
+  },
+  "jp": {
+   "text": "How Tokyo handles a possible Xi snub of Takaichi at the China summit, and its answer to a US demand to triple spending on American troops.",
+   "links": [
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/11/09/japan/politics/japan-takaichi-xi-china-summit/"
+    ],
+    [
+     "Anadolu Ajansı",
+     "https://www.aa.com.tr/en/americas/us-demands-japan-triple-spending-on-american-troops-to-19b-starting-next-year-report/4123832"
+    ]
+   ]
+  },
+  "de": {
+   "text": "The debt-heavy 2027 budget after the Bundestag budget committee signed off, Ilse Aigner's presidential bid, and a possible France-Germany deal on the next ECB chief.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/germany-news-parliament-agrees-on-debt-laden-2027-budget/live-79936897?maca=en-rss-en-ger-1023-rdf"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/germany-chancellor-merz-to-nominate-aigner-for-president/live-79883533"
+    ],
+    [
+     "Euronews.com",
+     "https://www.euronews.com/2026/11/13/france-and-germany-near-deal-on-de-cos-for-ecb-top-job-as-eu-confirms-two-candidates"
+    ]
+   ]
+  },
+  "fr": {
+   "text": "The Israel-France row after Israel barred Jean-Luc Mélenchon in reply to France's entry ban on a settler leader, and the probe into the Iran-blamed fridge hacks.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/13/france-slams-israels-demagogic-ban-on-left-wing-leader-melenchon"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/technology/2026/nov/09/cyber-attack-french-supermarket-freezers-iran-europe"
+    ]
+   ]
+  },
+  "gb": {
+   "text": "The UK-EU deal on food, plant and animal trade is due to be signed next week, and questions over who pays for Nigel Farage's security.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/business/2026/nov/13/uk-eu-deal-plant-trade-angela-eagle"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/politics/2026/nov/13/nigel-farage-personal-security-costs-reform-uk"
+    ]
+   ]
+  },
+  "br": {
+   "text": "Lula's state visit to the Philippines ahead of the ASEAN summit, and the Supreme Court's handling of Jair Bolsonaro's bid to review his conviction.",
+   "links": [
+    [
+     "Anadolu Ajansı",
+     "https://www.aa.com.tr/en/americas/brazils-lula-arrives-in-philippines-for-historic-state-visit-ahead-of-asean-summit/4124346"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/en/justica/noticia/2026-11/prosecutor-general-opposes-review-jair-bolsonaros-conviction"
+    ]
+   ]
+  },
+  "sa": {
+   "text": "Whether Houthi drone and missile strikes on Saudi oil sites keep going after the UN Security Council extended sanctions, and the strain on Saudi bank liquidity.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/12/yemens-houthis-renew-strikes-on-saudi-arabia-as-unsc-extends-sanctions"
+    ],
+    [
+     "Middle East Eye",
+     "https://www.middleeasteye.net/news/saudi-arabia-feels-liquidity-crunch-even-oil-exports-rebound"
+    ]
+   ]
+  },
+  "il": {
+   "text": "Gadi Eisenkot's bid to form a government, and his clash with caretaker PM Netanyahu over whether Israel should strike Iran again.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/11/13/world/politics/netanyahu-eisenkot-iran-strike/"
+    ]
+   ]
+  },
+  "ua": {
+   "text": "Whether European delegates join the next round of US-brokered talks, and whether Starshield limits keep weakening Kyiv's air defence.",
+   "links": [
+    [
+     "CNN",
+     "https://www.cnn.com/2026/11/12/politics/ukraine-witkoff-kushner-putin-peace-talks-intl"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/nov/13/russia-strikes-hospital-central-kyiv-spacex-starshield-system-fails"
+    ]
+   ]
+  },
+  "ir": {
+   "text": "Whether Hormuz stays shut as Tehran demands, after tit-for-tat claims over US radar sites in Bahrain and mined tankers.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/13/iran-says-it-struck-us-radar-site-in-bahrain"
+    ]
+   ]
+  },
+  "id": {
+   "text": "Who replaces Vice President Gibran Rakabuming Raka, and where the police wiretap scandal around President Prabowo goes next.",
+   "links": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/11/12/g-s1-153190/indonesias-vp-resigns-as-his-eligibility-and-academic-credentials-are-questioned"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/indonesias-wiretapping-scandal-opens-a-political-fault-line/a-79939753?maca=en-rss-en-world-4025-rdf"
+    ]
+   ]
+  },
+  "ht": {
+   "text": "Next steps for the joint Haitian-Salvadoran operations after the Sylvio Cator stadium was retaken, as the UN counts over 1,000 killed in July-September.",
+   "links": [
+    [
+     "The Haitian Times",
+     "https://haitiantimes.com/2026/11/12/haiti-el-salvador-forces-retake-sylvio-cator-stadium/"
+    ],
+    [
+     "UN News",
+     "https://news.un.org/en/story/2026/11/1168789"
+    ]
+   ]
+  },
+  "py": {
+   "text": "The widening Ueno Bank prosecutions of ex-president Santiago Peña and the arrested bank superintendent, under new President Pedro Alliana.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/13/paraguays-ex-president-pena-faces-new-charge-over-ueno-bank-collapse?traffic_source=rss"
+    ],
+    [
+     "Latin Times",
+     "https://www.latintimes.com/paraguay-banks-superintendent-arrested-ueno-bank-probe-601253"
+    ],
+    [
+     "ASHARQ AL-AWSAT English",
+     "https://english.aawsat.com/world/5339403-paraguay%E2%80%99s-new-president-asks-all-ministers-resign-amid-bank-crisis"
+    ]
+   ]
+  }
+ }
+}

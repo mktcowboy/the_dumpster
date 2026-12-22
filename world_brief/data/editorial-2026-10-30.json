@@ -1,0 +1,298 @@
+{
+ "glance": [
+  {
+   "headline": "At least 68 killed in Spain's high-speed train collision near Toledo",
+   "summary": "A high-speed service from Madrid to Seville ran into the back of another train near Toledo, knocking two carriages off the track. Prime Minister Pedro Sánchez declared three days of mourning.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/28/spain-train-crash-high-speed-toledo",
+   "date": "2026-10-28"
+  },
+  {
+   "headline": "Israel's election ends in deadlock",
+   "summary": "Netanyahu's bloc finished ahead but well short of a majority, setting the stage for tough coalition talks or potentially another vote.",
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/10/30/world/politics/netanyahu-no-majority-israel-election/",
+   "date": "2026-10-29"
+  },
+  {
+   "headline": "Flávio Bolsonaro flees to the US and calls himself Brazil's leader",
+   "summary": "After losing Sunday's runoff to Lula, the far-right senator crossed into Argentina and flew to the US via Ecuador, then declared himself the \"true president\" of Brazil.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/28/flavio-bolsonaro-miami-us-fleeing-brazilian-election-defeat",
+   "date": "2026-10-28"
+  },
+  {
+   "headline": "Drone strikes on a Darfur market kill more than 100 in Sudan",
+   "summary": "A rights group said strikes on a market in Darfur killed more than 100 people, with witnesses saying women and children were among the dead.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/10/29/strikes-on-darfur-market-in-sudan-kill-more-than-100-rights-group-says",
+   "date": "2026-10-28"
+  },
+  {
+   "headline": "Iran says four tankers hit mines in the Strait of Hormuz",
+   "summary": "Iran said four tankers struck mines in the Strait of Hormuz and disputed a US claim that key shipping lanes had been cleared, as fears grow of US strikes after the midterms.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/10/30/iran-trump-hormuz-oil-middle-east-.html",
+   "date": "2026-10-30"
+  },
+  {
+   "headline": "Houthis claim six attacks on Saudi airports and oil sites",
+   "summary": "The Houthis claimed six attacks on Saudi airports and oil facilities, despite talks between Iran and the Mecca pact countries in Tehran earlier in the week.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/10/30/houthi-forces-claim-six-attacks-on-saudi-airports-oil-facilities",
+   "date": "2026-10-29"
+  },
+  {
+   "headline": "Russian drone kills 14 at a Dnipro rail station",
+   "summary": "The EU council president called the strike \"cruel and devastating\", while a fragile local ceasefire held in Oleshky.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/30/ukraine-war-briefing-russian-drone-attack-dnipro-rail-platform",
+   "date": "2026-10-29"
+  },
+  {
+   "headline": "China expels a record number of party officials at its plenum",
+   "summary": "The Communist Party expelled a record number of officials as its fifth plenum concluded, a sign of the scale of Xi Jinping's purges.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/oct/30/china-expels-record-number-communist-party-xi-jinping-purges-officials-fifth-plenum",
+   "date": "2026-10-29"
+  },
+  {
+   "headline": "Bank of Japan holds rates and says its inflation target has been reached",
+   "summary": "The BOJ kept rates on hold and said consumer prices are now rising more than 2% a year in a way that looks stable and sustainable.",
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/business/2026/10/30/economy/boj-rates-steady-inflation/",
+   "date": "2026-10-29"
+  },
+  {
+   "headline": "France's economy contracts as budget doubts grow",
+   "summary": "French GDP fell 0.1% between July and September, and the government is urging parties to pass the 2027 budget as its ability to reassure markets is in doubt.",
+   "source": "Euronews.com",
+   "url": "https://www.euronews.com/2026/10/30/french-gdp-shrinks-01-as-economy-nears-recession-and-budget-doubts-grow",
+   "date": "2026-10-30"
+  },
+  {
+   "headline": "The Fed holds rates as the US economy grows",
+   "summary": "The Federal Reserve kept interest rates on hold as the US economy grew; the BBC explains what it means for mortgages and loans.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-10-29"
+  },
+  {
+   "headline": "Russia's Novaya Gazeta announces it will close",
+   "summary": "Russia's oldest independent newspaper said it could no longer operate under mounting pressure from law enforcement, after more than 30 years.",
+   "source": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/10/30/russias-oldest-independent-newspaper-novaya-gazeta-announces-closure-a94130",
+   "date": "2026-10-30"
+  }
+ ],
+ "watch": {
+  "us": {
+   "text": "The midterm elections next week will decide control of Congress, and the Pentagon is weighing new strikes on Iran.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/30/georgia-midterm-elections-why-this-is-a-key-us-battleground"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/30/us-weighs-new-iran-strikes-as-vance-reaches-out-is-war-or-a-deal-closer"
+    ]
+   ]
+  },
+  "cn": {
+   "text": "Follow-through from the fifth plenum's personnel moves, and the probable US-China-Russia leaders' meeting that Zelenskyy said is expected next month.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/oct/30/china-expels-record-number-communist-party-xi-jinping-purges-officials-fifth-plenum"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/ukraines-zelenskyy-irked-by-us-russia-china-summit/a-79788616"
+    ]
+   ]
+  },
+  "ru": {
+   "text": "Whether the US-brokered talks with Ukraine planned for November in the UAE take shape; the Kremlin says European countries are not included.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/23/russia-ukraine-talks-planned-for-november-in-uae-kremlin"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/28/kremlin-says-european-countries-not-included-in-next-ukraine-talks"
+    ]
+   ]
+  },
+  "in": {
+   "text": "The opposition campaign against Chief Election Commissioner Gyanesh Kumar over the voter-roll revision, and the cleanup from Cyclone Arnab in Andhra Pradesh.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/india-news-cockroaches-back-gandhis-rally-against-election-chief/live-79791890"
+    ],
+    [
+     "Global News",
+     "https://globalnews.ca/video/12124533/three-killed-thousands-evacuated-as-cyclone-arnab-hits-eastern-india"
+    ]
+   ]
+  },
+  "jp": {
+   "text": "The BOJ held this week; markets see a December rate rise as a real possibility. Also watch Japan-US plans for more realistic joint military exercises.",
+   "links": [
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/business/2026/10/28/economy/boj-meeting-preview/"
+    ],
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/10/30/japan/us-japan-joint-military-exercise/"
+    ]
+   ]
+  },
+  "de": {
+   "text": "Cost-of-living protests are expected to spread to Germany on Saturday, and lower October inflation (2.8%) feeds the ECB rate debate.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/oct/30/cost-of-living-protests-to-spread-to-germany-and-reignite-in-france-on-halloween"
+    ],
+    [
+     "ing think",
+     "https://think.ing.com/snaps/german-inflation-oct26/"
+    ]
+   ]
+  },
+  "fr": {
+   "text": "Halloween-weekend protests, with about 70,000 police deployed, and the 2027 budget fight after GDP shrank 0.1% in the third quarter.",
+   "links": [
+    [
+     "SCMP",
+     "https://www.scmp.com/news/world/europe/article/3372682/france-alert-70000-police-mobilised-halloween-protests"
+    ],
+    [
+     "Euronews.com",
+     "https://www.euronews.com/2026/10/30/french-gdp-shrinks-01-as-economy-nears-recession-and-budget-doubts-grow"
+    ]
+   ]
+  },
+  "gb": {
+   "text": "Fallout from this week's budget, including defence-driven cuts to green heating, and the Police Scotland inquiry into Epstein's Balmoral visits.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/environment/2026/oct/30/john-healey-budget-cuts-miss-green-heating-targets"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/30/police-in-scotland-launch-andrew-and-epstein-royal-castle-investigation?traffic_source=rss"
+    ]
+   ]
+  },
+  "br": {
+   "text": "Whether Flávio Bolsonaro stays in the US to lead the opposition \"in exile\", and how Lula handles a hostile Congress; the real fell sharply this week.",
+   "links": [
+    [
+     "CNN",
+     "https://www.cnn.com/2026/10/27/americas/flavio-bolsonaro-brazil-passports-latam-intl"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cmvg7p001qj9o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "sa": {
+   "text": "More Houthi strikes on airports and oil sites, and whether the Mecca-pact talks with Iran continue; Riyadh has asked Trump to give negotiations a chance.",
+   "links": [
+    [
+     "The Jerusalem Post",
+     "https://www.jpost.com/middle-east/iran-news/article-913309"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/26/officials-from-mecca-pact-states-to-hold-talks-in-iran-amid-regional-tensions"
+    ]
+   ]
+  },
+  "il": {
+   "text": "Coalition talks after the deadlocked election, with new elections a likely outcome according to the BBC.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/10/30/g-s1-150761/israel-election-politics-deadlock-arabs"
+    ]
+   ]
+  },
+  "ua": {
+   "text": "Whether the Oleshky truce holds and the trilateral talks planned for November in the UAE go ahead; parliament also passed the 2027 budget in first reading.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/30/aid-convoy-enters-besieged-ukrainian-town-oleshky"
+    ],
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/zelensky-details-expectations-for-upcoming-trilateral-peace-talks-with-russia-us/"
+    ]
+   ]
+  },
+  "ir": {
+   "text": "Whether Vance and Rezaei meet and Qatar's mediation produces a deal, or the US restarts strikes; Iran says tankers struck mines in Hormuz.",
+   "links": [
+    [
+     "Iran International",
+     "https://www.iranintl.com/en/202610307228"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/10/30/iran-trump-hormuz-oil-middle-east-.html"
+    ]
+   ]
+  },
+  "ye": {
+   "text": "The siege of Taiz, where the governor says oxygen, food and water are running low, and a Gulf peace plan that would have the Houthis withdraw.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/oct/30/houthis-taiz-stone-age-yemen-city-siege"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/oct/28/gulf-states-multipart-peace-deal-avert-renewal-us-iran-war"
+    ]
+   ]
+  },
+  "sd": {
+   "text": "The famine warning from the US, EU and 30 countries, and further drone strikes in Darfur after the Nyala market attack.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/27/us-eu-and-30-countries-warn-of-famine-risk-in-sudan-call-for-aid"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/29/strikes-on-darfur-market-in-sudan-kill-more-than-100-rights-group-says"
+    ]
+   ]
+  },
+  "es": {
+   "text": "The investigation into the Toledo crash and its effect on the November 29 election campaign.",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/oct/30/spain-trust-high-speed-rail-broken-after-second-deadly-crash-this-year-says-pedro-sanchez"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/30/spains-train-crash-redraws-the-electoral-battle-ahead-of-the-elections"
+    ]
+   ]
+  }
+ }
+}

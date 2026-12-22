@@ -52,6 +52,7 @@
 | --- | --- |
 | [Beyond arXiv digest](research/reading/beyond-arxiv-digest/beyond-arxiv-top-papers.html) | Weekly top papers from six preprint servers beyond arXiv, one tab per server. Latest edition is December 12–19, 2026 (120 papers), with the [2026-12-19](research/reading/beyond-arxiv-digest/editions/2026-12-19/beyond-arxiv-top-papers.html), [2026-12-16](research/reading/beyond-arxiv-digest/editions/2026-12-16/beyond-arxiv-top-papers.html), and [2026-10-18](research/reading/beyond-arxiv-digest/editions/2026-10-18/beyond-arxiv-top-papers.html) weeks saved. [All saved weeks](research/reading/beyond-arxiv-digest/beyond-arxiv-top-papers.html?edition=all) |
 | [Public weekly research briefs](research/reading/public-brief/public-brief-2026-11-06.html) | Public weekly briefs of new papers from arXiv and other preprint sites, one tab per source, for the weeks ending [October 23](research/reading/public-brief/public-brief-2026-10-23.html), [October 30](research/reading/public-brief/public-brief-2026-10-30.html), and November 6, 2026 |
+| [The World Brief](world_brief/) | Searchable country-by-country world news brief covering every stored weekly edition from October 16 through December 18, 2026 (9 editions), with source links |
 
 ## Boy toys
 
@@ -76,5 +77,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 31 projects and 47 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 32 projects and 48 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.

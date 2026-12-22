@@ -1,0 +1,2569 @@
+{
+ "end": "2026-12-04",
+ "start": "2026-11-27",
+ "days": 7,
+ "built": "Fri Dec 4, 2026 3:15 PM CT",
+ "glance": [
+  {
+   "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "summary": "Economists had expected the economy to add 90,000 in the month.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+   "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29"
+  },
+  {
+   "headline": "Indonesia: Over 60 killed in Papua region riots, thousands displaced",
+   "summary": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+   "summary": "The now three-country ⁠group consists of the US, Saudi Arabia and Egypt.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+   "date": "2026-12-02"
+  },
+  {
+   "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01"
+  },
+  {
+   "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+   "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+   "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "date": "2026-12-04"
+  }
+ ],
+ "countries": [
+  {
+   "key": "us",
+   "name": "United States",
+   "flag": "🇺🇸",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "Dollar vs euro: €1 = $1.0801 on 2026-12-04, vs $1.0957 on 2026-11-27 (-1.4% for the euro)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "The Fed's rate decision after November's surprise loss of 6,000 jobs, and whether AI worries keep weighing on Nvidia and US markets.",
+    "links": [
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+     ],
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+    },
+    {
+     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June."
+    },
+    {
+     "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth."
+    },
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+    },
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Economists had expected the economy to add 90,000 in the month."
+    },
+    {
+     "title": "Second US judge blocks Trump's plan to build giant arch",
+     "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
+    },
+    {
+     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times."
+    },
+    {
+     "title": "Trump condemns decision to strip John Wayne's name from California airport",
+     "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport."
+    },
+    {
+     "title": "France's Macron warns US President Trump not to interfere in election",
+     "url": "https://www.dw.com/en/frances-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-eu-2092-rdf",
+     "source": "DW",
+     "date": "2026-12-01",
+     "cat": "pol",
+     "summary": "Emmanuel Macron has said the US president should not get involved in campaigning for April presidential elections. Trump has previously praised far-right candidate Marine Le Pen."
+    },
+    {
+     "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
+     "source": "NPR",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process."
+    },
+    {
+     "title": "Trump Deepens US Ties With Azerbaijan, Raising Regional Stakes",
+     "url": "https://www.rferl.org/a/trump-deepens-us-ties-with-azerbaijan-raising-regional-stakes/33908948.html",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "2026-12-01",
+     "cat": "pol",
+     "summary": "US President Donald Trump is preparing to substantially upgrade relations with Azerbaijan, ending the need for annual waivers of a decades-old restriction on US assistance to Baku and paving the way for long-term defense and strategic cooperation, the White House says."
+    },
+    {
+     "title": "US oil reserve hits lowest level in more than four decades",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years."
+    },
+    {
+     "title": "Can Iran break the US economic blockade using the regional ECO group?",
+     "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions."
+    },
+    {
+     "title": "Trump declares Syria eligible to receive US military aid",
+     "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance",
+     "source": "Al Jazeera",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad."
+    },
+    {
+     "title": "US says 500 international troops to deploy to Gaza ‘within two months’",
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "The UN-mandated 'stabilisation' force will include troops from several countries."
+    },
+    {
+     "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+     "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea",
+     "source": "Al Jazeera",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Attack brings the number of people killed in such boat strikes since September last year to at least 246."
+    },
+    {
+     "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+     "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny."
+    },
+    {
+     "title": "Trump’s tariffs have become America’s new normal",
+     "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal",
+     "source": "Al Jazeera",
+     "date": "2026-11-28",
+     "cat": "eco",
+     "summary": "Even a Democratic administration may struggle to reverse tariffs that help finance Trump's tax cuts."
+    },
+    {
+     "title": "Democrats want to end Trump’s Iran war. But how different are they?",
+     "url": "https://www.aljazeera.com/news/2026/11/27/democrats-want-to-end-trumps-iran-war-but-how-different-are-they",
+     "source": "Al Jazeera",
+     "date": "2026-11-27",
+     "cat": "sec",
+     "summary": "Decades of bipartisan pressure on Tehran raises questions about how far Democrats are willing to change US policy."
+    },
+    {
+     "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+    }
+   ]
+  },
+  {
+   "key": "cn",
+   "name": "China",
+   "flag": "🇨🇳",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 6.671 yuan (CNY) on 2026-12-04, vs 6.654 on 2026-11-27 (+0.2%; a rise means a weaker CNY)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "Follow-through from Kim Jong Un's first state visit, and how Beijing answers Washington's business-risk warning and tougher Pentagon mineral rules.",
+    "links": [
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+     ],
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+     ],
+     [
+      "SCMP",
+      "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "What Kim Jong-un’s China visit tells us about North Korea’s strategic goals",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376728/what-kim-jong-uns-china-visit-tells-us-about-north-koreas-strategic-goals",
+     "source": "SCMP",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "During his state visit to China this week, North Korean leader Kim Jong-un described relations with Beijing as his “top strategic priority”, prompting questions about whether Pyongyang was pivoting away from Moscow or merely hedging its bets."
+    },
+    {
+     "title": "North Korea and China pledged closer ties in Kim's first state visit",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-01",
+     "cat": "pol",
+     "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+    },
+    {
+     "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
+     "source": "NPR",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority."
+    },
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+    },
+    {
+     "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+     "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic."
+    },
+    {
+     "title": "EU and US revive China talks with roles reversed under Trump",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump",
+     "source": "SCMP",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Officials from the United States and European Union will meet in Brussels on Thursday for their first official talks on China for more than two years, against a geopolitical backdrop that could hardly be more different from when they last convened."
+    },
+    {
+     "title": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
+     "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+     "source": "SCMP",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The Chinese military conducted aircraft combat-readiness patrols over the East China Sea, sending a message to Japan about “provocations”, the People’s Liberation Army said on Wednesday."
+    },
+    {
+     "title": "China tested a new space-based weapon, Pentagon says",
+     "url": "https://www.bbc.com/news/articles/cqzjr0mk9g1do",
+     "source": "BBC",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+    },
+    {
+     "title": "China seeks to regulate relationships between humans and robots",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+    },
+    {
+     "title": "North Korean leader Kim Jong-un departs for China visit, Pyongyang says",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china",
+     "source": "South China Morning Post",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "It will be the second time Kim has crossed the border this year after a one-day trip in October over new bridge linking the countries."
+    },
+    {
+     "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
+     "url": "https://www.bbc.com/news/articles/cme3d4y094x7o",
+     "source": "BBC",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out."
+    },
+    {
+     "title": "US warns of ‘significant deterioration in China’s investment climate’",
+     "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate",
+     "source": "Al Jazeera",
+     "date": "2026-11-30",
+     "cat": "eco",
+     "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing"
+    },
+    {
+     "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan?",
+     "url": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
+     "source": "Al Jazeera",
+     "date": "2026-11-27",
+     "cat": "eco",
+     "summary": "US president's new tariff regime targets China hardest, just weeks before Trump and Xi meet again in Miami."
+    },
+    {
+     "title": "Why a former US Air Force chief is reassessing America’s edge over China’s sixth-gen jets",
+     "url": "https://www.scmp.com/news/china/military/article/3376866/why-former-us-air-force-chief-reassessing-americas-edge-over-chinas-sixth-gen-jets",
+     "source": "SCMP",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Nearly two years after China stunned the world with two next-generation combat aircraft, the US Air Force chief at the time has offered a more guarded assessment of America’s technological edge over its fast-advancing rival."
+    },
+    {
+     "title": "China’s revised military glossary gives troops language to prepare for new-era warfare",
+     "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
+     "source": "SCMP",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The People’s Liberation Army has made major changes to its terminology as the Chinese military doubles down on efforts to strengthen combat readiness in modern warfare, which is increasingly dominated by information, intelligence and integrated operations."
+    },
+    {
+     "title": "China develops light stealth fighter for both crewed and uncrewed missions",
+     "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
+     "source": "SCMP",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "China is developing a new light stealth fighter designed to operate in both crewed and uncrewed configurations, with scale models of the aircraft revealed this week ahead of the Zhuhai air show."
+    },
+    {
+     "title": "Pentagon’s tougher China mineral rules risk disrupting US weapons supply",
+     "url": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply",
+     "source": "SCMP",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "The Pentagon is weeks away from tightening restrictions on Chinese-origin critical minerals used in US military equipment, risking disruptions to weapons production even as Beijing’s own export controls already strain American supply chains."
+    },
+    {
+     "title": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+     "url": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
+     "source": "SCMP",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging between government rhetoric and businesses’ on-the-ground experiences, according to experts."
+    },
+    {
+     "title": "Young Africans increasingly keen to study and work in China, report shows",
+     "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Economic and educational opportunities remain key drivers of migration in several African countries."
+    },
+    {
+     "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+     "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods."
+    }
+   ]
+  },
+  {
+   "key": "ru",
+   "name": "Russia",
+   "flag": "🇷🇺",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "Bank of Russia official rate: $1 = 82.84 rubles (04.12.2026), vs 82.13 (27.11.2026), +0.9%",
+    "source": "Bank of Russia",
+    "url": "https://www.cbr.ru/eng/currency_base/daily/"
+   },
+   "watch": {
+    "text": "Whether Putin skips the Trump-hosted G20 summit in Florida, and how the row over the alleged Burnham–Macron call transcript plays out.",
+    "links": [
+     [
+      "SCMP",
+      "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida"
+     ],
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Trump says he doesn't expect Putin to attend Florida G-20 summit but Russia will send a top official",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-04/trump-says-he-doesnt-expect-putin-to-attend-florida-g20-summit-but-russia-will-send-top-official",
+     "source": "Los Angeles Times",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Vladimir Putin last attended a G-20 summit in 2019, and Russia has been largely shunned by the West since he started his war in Ukraine nearly five years ago."
+    },
+    {
+     "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+     "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers."
+    },
+    {
+     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron."
+    },
+    {
+     "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+     "source": "NPR",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine."
+    },
+    {
+     "title": "Putin set to skip Trump-hosted G20 summit in Florida",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
+     "source": "SCMP",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "US President Donald Trump said on Friday that Russian leader Vladimir Putin was not expected to attend the G20 summit in Florida this month, with Moscow announcing its foreign minister would lead the Russian delegation instead."
+    },
+    {
+     "title": "Russian attacks across Ukraine kill at least 24",
+     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+     "source": "Al Jazeera",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Russia also shot down 852 Ukrainian drones overnight in one of Kyiv's biggest assaults of the nearly five-year war."
+    },
+    {
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+    },
+    {
+     "title": "Estonia vows to close Baltic Sea if Russia attacks EU or NATO",
+     "url": "https://aa.com.tr/en/europe/estonia-vows-to-close-baltic-sea-if-russia-attacks-eu-or-nato/4147902",
+     "source": "Anadolu Ajansı",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Foreign minister warns Europe would shut key shipping route if Moscow attacks any alliance member | Anadolu"
+    },
+    {
+     "title": "Russia helping Iran toward missiles that could reach US and Europe - WSJ",
+     "url": "https://www.iranintl.com/en/202612024006",
+     "source": "Iran International",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Russian missile experts are helping Iran build key components of intercontinental ballistic missiles that could one day put the United States and all of Europe within range, The Wall Street Journal reported on Wednesday, citing Western officials."
+    },
+    {
+     "title": "Pakistan-Russia Rapprochement: Strategic Realignment Or Transactional Diplomacy?",
+     "url": "https://www.rferl.org/a/pakistan-russia-strategic-realignment/33909282.html",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "Pakistani Prime Minister Shehbaz Sharif’s visit to Russia offers Moscow and Islamabad an opportunity to deepen economic and security ties, but analysts caution that their diverging interests over Afghanistan and India limit the prospects for a strategic realignment."
+    },
+    {
+     "title": "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy",
+     "url": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045",
+     "source": "DW",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Germany has summoned Russia's ambassador after the German embassy in Kyiv was damaged in a Russian drone strike. At least four people were killed after fresh Russian attacks hit a Kyiv shipping mall."
+    },
+    {
+     "title": "As peace talks continue, Putin signs budget locking in record military spending",
+     "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-01",
+     "cat": "eco",
+     "summary": "Russia will allocate 17.1 trillion rubles (around $206 billion) to national defense in 2027, more than in any previous year since the start of the full-scale invasion in 2022."
+    },
+    {
+     "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence."
+    },
+    {
+     "title": "Putin Says Heart Disease Is Russia’s Leading Cause of Death",
+     "url": "https://www.themoscowtimes.com/2026/12/02/putin-says-heart-disease-is-russia-s-leading-cause-of-death-a812435",
+     "source": "The Moscow Times",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "A Bloomberg analysis based on leaked Rosstat records found that the war in Ukraine was the leading cause of death among men aged 18 to 39 in nearly every Russian region."
+    },
+    {
+     "title": "Washington 'Soul-Searches' Over Ukraine Peace As Rubio Questions Putin And Congress Presses For Action",
+     "url": "https://www.rferl.org/a/washington-putin-commitment-ukraine-peace-rubio/33913103.html",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Diplomatic efforts to end Russia's war against Ukraine are intensifying in Washington, but doubts are growing among US officials and lawmakers over whether Russian President Vladimir Putin is genuinely prepared to negotiate an end to the conflict."
+    },
+    {
+     "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties",
+     "source": "Al Jazeera",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions."
+    },
+    {
+     "title": "Ukraine strikes major Russian oil refinery in Tatarstan, General Staff says",
+     "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "The plant, located 1,000 kilometers (621 miles) from the front, is one of the largest oil refineries in Russia. Its processing capacity tops 16 million metric tons of oil per year, the General Staff said."
+    },
+    {
+     "title": "Russia’s Housing Market Faces a Painful Slowdown – But No Crash Yet",
+     "url": "https://www.themoscowtimes.com/2026/12/03/russia-s-housing-market-faces-a-painful-slowdown-but-no-crash-yet-a812437",
+     "source": "The Moscow Times",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "Subsidized mortgages once made apartments an attractive investment. Rising borrowing costs are unraveling that calculation, with uncomfortable repercussions."
+    },
+    {
+     "title": "Trump's diesel deal with Moscow falters as tankers with Russian fuel sail away from US",
+     "url": "https://kyivindependent.com/trumps-diesel-deal-with-moscow-falters-as-tankers-with-russian-fuel-sail-away-from-us/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-02",
+     "cat": "eco",
+     "summary": "Experts told Reuters that U.S. companies are trying to avoid Russian diesel, as banks would be reluctant to finance deals and as legal questions remain over ​whether Trump's waiver is enough to overrule the law banning U.S. imports of Russian ​oil since 2022."
+    },
+    {
+     "title": "Russia’s Economy Can Withstand Standoff With NATO, Kremlin Says",
+     "url": "https://www.themoscowtimes.com/2026/12/02/russia-s-economy-can-withstand-standoff-with-nato-kremlin-says-a812436",
+     "source": "The Moscow Times",
+     "date": "2026-12-02",
+     "cat": "eco",
+     "summary": "The Economic Development Ministry has estimated growth at 0.8% for the first nine months of the year."
+    }
+   ]
+  },
+  {
+   "key": "in",
+   "name": "India",
+   "flag": "🇮🇳",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 92.98 rupees (INR) on 2026-12-04, vs 93 on 2026-11-27 (-0.0%; a rise means a weaker INR)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "Modi's Dec 11–12 visit to Canada to seal a trade deal, and the fight over the bill to expand and redraw parliament.",
+    "links": [
+     [
+      "The Hindu",
+      "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece"
+     ],
+     [
+      "NPR",
+      "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Starlink says it has cleared security requirements for India launch",
+     "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation."
+    },
+    {
+     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+     "source": "NPR",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness."
+    },
+    {
+     "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+     "url": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
+     "source": "The Hindu",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "PMs Modi, Carney to seal India-Canada Comprehensive Economic Partnership Agreement (CEPA), deals on defence and energy, attend Indian diaspora rally in Toronto first; Mr. Modi’s first bilateral visit to Canada since 2015;"
+    },
+    {
+     "title": "India, Philippines explore joint defence research, development and production",
+     "url": "https://timesofindia.indiatimes.com/defence/news/india-philippines-explore-joint-defence-research-development-and-production/articleshow/136307484.cms",
+     "source": "The Times of India",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "India and Philippines on Monday explored ways to expand avenues for “joint research, co-development and co-production of defence equipment”."
+    },
+    {
+     "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+     "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+     "source": "The Hindu",
+     "date": "2026-11-28",
+     "cat": "eco",
+     "summary": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away"
+    },
+    {
+     "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims."
+    },
+    {
+     "title": "Delimitation bill: Narendra Modi revives bill to expand parliament and redraw India's electoral map",
+     "url": "https://www.bbc.com/news/articles/c3y0xk5488v9o",
+     "source": "BBC",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map."
+    },
+    {
+     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+     "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+     "source": "CNBC",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027."
+    },
+    {
+     "title": "Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep political cost",
+     "url": "https://www.scmp.com/week-asia/economics/article/3376888/why-trumps-tariff-pressure-tactic-offers-india-slim-gains-steep-political-cost",
+     "source": "SCMP",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "India is facing fresh pressure from US President Donald Trump to conclude a long-pending trade deal, but analysts say giving more concessions to secure lower tariffs could be politically and economically costly."
+    },
+    {
+     "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
+     "url": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road",
+     "source": "Al Jazeera",
+     "date": "2026-12-01",
+     "cat": "pol",
+     "summary": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects."
+    },
+    {
+     "title": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
+     "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Modi government is expanding parliamentary seats and redrawing electoral maps. How will it impact marginalised groups?"
+    },
+    {
+     "title": "Indian's parliament to reconvene briefly after over 100-day gap",
+     "url": "https://www.dw.com/en/indias-modi-government-calls-special-sitting-of-parliament/live-80070511",
+     "source": "DW",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "The sitting of the Indian parliament comes after its monsoon session was adjourned indefinitely in August."
+    },
+    {
+     "title": "India news: Parliament to debate introducing a quota for female members",
+     "url": "https://www.dw.com/en/india-news-parliament-to-debate-introducing-a-quota-for-female-members/live-80094419",
+     "source": "DW",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "The opposition has accused the Modi government of using a proposed women's quota as a pretext to redraw the electoral map of India."
+    },
+    {
+     "title": "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+     "url": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
+     "source": "The Hindu",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues"
+    },
+    {
+     "title": "Aero India 2027 seeks to shift focus to defence collaboration: Rajnath Singh",
+     "url": "https://www.thehindu.com/news/national/aero-india-2027-seeks-to-shift-focus-to-defence-collaboration-rajnath-singh/article71778451.ece",
+     "source": "The Hindu",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "India’s pursuit of self-reliance was not a retreat from the global defence ecosystem but an effort to emerge as a stronger international partner, the minister said"
+    },
+    {
+     "title": "Canadians see India’s economic potential, but trust deficit lingers",
+     "url": "https://www.thehindu.com/news/international/canadians-see-indias-economic-potential-but-trust-deficit-lingers/article71778266.ece",
+     "source": "The Hindu",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Canadians favor stronger economic ties with India but distrust remains on AI and security cooperation ahead of Modi’s visit."
+    },
+    {
+     "title": "Indian workers fill Germany's labor gaps but face hurdles and risks",
+     "url": "https://www.dw.com/en/indian-workers-fill-germanys-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-bus-2091-rdf",
+     "source": "DW",
+     "date": "2026-11-28",
+     "cat": "eco",
+     "summary": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market."
+    },
+    {
+     "title": "Elephant tramples French woman to death, injures Israeli tourist near temple in India",
+     "url": "https://www.cbsnews.com/news/elephant-kills-woman-injures-tourist-india/",
+     "source": "CBS News",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "The attack took place near a temple on the Deepor Beel lake, where elephant herds descending from nearby hills often come to drink water."
+    },
+    {
+     "title": "Denmark explores defence cooperation with India",
+     "url": "https://timesofindia.indiatimes.com/defence/news/denmark-explores-defence-cooperation-with-india/articleshow/136257291.cms",
+     "source": "The Times of India",
+     "date": "2026-11-28",
+     "cat": "sec",
+     "summary": "India and Denmark adopted a Joint Action Plan for 2027-31 to guide the next phase of bilateral cooperation and looked forward to the formal announcement of an elevated Comprehensive Green Strategic Partnership at the PM level at a later stage, as EAM S Jaishankar held bilateral talks with his counterpart Lars Rasmussen."
+    },
+    {
+     "title": "Meet Jagannath Nayak, the missile scientist who built India's light-guided compass and now leads DRDO int",
+     "url": "https://timesofindia.indiatimes.com/life-style/people/meet-jagannath-nayak-the-missile-scientist-who-built-indias-light-guided-compass-and-now-leads-drdo-into-its-next-big-chapter/articleshow/136460166.cms",
+     "source": "The Times of India",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Some appointments make headlines for a day and fade. This one may not."
+    }
+   ]
+  },
+  {
+   "key": "jp",
+   "name": "Japan",
+   "flag": "🇯🇵",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 161.1 yen (JPY) on 2026-12-04, vs 159.5 on 2026-11-27 (+0.9%; a rise means a weaker JPY)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "Whether the Bank of Japan raises rates in December, as Ueda's speech suggested, with the yen under pressure.",
+    "links": [
+     [
+      "The Japan Times",
+      "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/"
+     ],
+     [
+      "The Japan Times",
+      "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Inflation is latest buzzkill for Japan’s year-end party season",
+     "url": "https://www.asahi.com/ajw/articles/17102322",
+     "source": "朝日新聞",
+     "date": "2026-12-02",
+     "cat": "eco",
+     "summary": "The rising cost of living is encouraging consumers to drink less alcohol, hitting spending during the busiest season for the struggling Japanese pub sector when coworkers and friends traditionally gather for “bonenkai” forget-the-year parties."
+    },
+    {
+     "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+     "url": "https://www.bbc.com/news/articles/c5n4edjzjx7jo",
+     "source": "BBC",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The man said he targeted the woman so that he would receive the death penalty."
+    },
+    {
+     "title": "15 years sought for attacker of LDP HQ and Prime Minister’s Office in Tokyo",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/ldp-attack-prosecutors/",
+     "source": "The Japan Times",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "The prosecution said at a hearing that the act of the defendant, Atsunobu Usuda, was “extremely dangerous, premeditated and vicious.”"
+    },
+    {
+     "title": "Uber Eats Japan under scrutiny over possible violation of antimonopoly law",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/uber-eats-japan-antimonopoloy-law/",
+     "source": "The Japan Times",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Delivery service is believed to have asked restaurants to refrain from offering delivered products at in-store prices in arrangements with rivals."
+    },
+    {
+     "title": "Japan aims for ‘swift dissolution’ of loss-making Cool Japan Fund",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
+     "source": "The Japan Times",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "The move follows a report by an expert panel a day earlier calling on the fund to halt new investments and consider selling its existing holdings."
+    },
+    {
+     "title": "Japan court ruling recognises an overseas same-sex marriage in landmark ruling",
+     "url": "https://www.nbcnews.com/world/japan/japan-court-ruling-recognises-overseas-sex-marriage-landmark-ruling-rcna612795",
+     "source": "NBC News",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "A court ruled that Japanese national Rei Watanabe-Prosper and her French partner Coralie Watanabe-Prosper, who married in France in 2018, were in a legally valid marriage."
+    },
+    {
+     "title": "Shinjiro Koizumi is the defense whisperer Japan needs",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/01/japan/koizumi-japans-defense-whisperer/",
+     "source": "The Japan Times",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Koizumi’s efforts to explain defense policy to the public could help Japan navigate an increasingly challenging regional security environment."
+    },
+    {
+     "title": "U.S. military sets new off-base rules in Japan after Marine accused of killing woman",
+     "url": "https://www.cbsnews.com/news/us-military-new-off-base-rules-japan-marine-accused-murder/",
+     "source": "CBS News",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The new \"liberty\" policy governing off-base activities of U.S. military personnel will come into force on Monday, officials said."
+    },
+    {
+     "title": "Ukraine-founded drone maker plans Japan production hub in 2027",
+     "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/",
+     "source": "The Japan Times",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Uforce already has local investors and is speaking with Japanese companies about partnerships."
+    },
+    {
+     "title": "Bessent and Katayama discuss markets in call after yen decline",
+     "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+     "source": "The Japan Times",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "Investors have been on alert after the yen retreated past ¥160, despite warnings from Japanese authorities about their readiness to act in the market."
+    },
+    {
+     "title": "UAE agrees to help Japan replenish depleted crude stockpiles",
+     "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/uae-help-japan-crude-stockpile/",
+     "source": "The Japan Times",
+     "date": "2026-11-30",
+     "cat": "eco",
+     "summary": "Japan sourced about 90% of its crude from the Middle East before the U.S.-Iran war, leaving it exposed when exports from the region were disrupted."
+    },
+    {
+     "title": "Speech by BOJ’s Ueda reinforces December rate hike bets",
+     "url": "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/",
+     "source": "The Japan Times",
+     "date": "2026-11-29",
+     "cat": "eco",
+     "summary": "The Bank of Japan governor was speaking to local business leaders in Nagoya ahead of the central bank’s Dec. 17-18 meeting."
+    },
+    {
+     "title": "Japan’s firms boost spending as Takaichi pushes investment",
+     "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/",
+     "source": "The Japan Times",
+     "date": "2026-11-30",
+     "cat": "eco",
+     "summary": "Capital expenditure excluding software rose 2.2% from the previous quarter in the three months through September."
+    },
+    {
+     "title": "What to do with the Bank of Japan’s ¥100 trillion windfall?",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/03/japan/boj-100-trillion-windfall/",
+     "source": "The Japan Times",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "The BOJ’s exchange-traded fund holdings recently surpassed ¥100 trillion in value, generating roughly $10 billion in annual dividends."
+    },
+    {
+     "title": "Japan's nuclear sub plans open divisive defense debate",
+     "url": "https://www.dw.com/en/japans-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Japan now believes it needs a greater military capability to keep its rivals at bay. Anti-nuclear campaigners say submarines are risky, expensive and breach existing constitutional doctrine."
+    },
+    {
+     "title": "Former top Japanese security official says U.S. ‘nuclear umbrella’ credibility waning",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/us-japan-nuclear-umbrella-trump/",
+     "source": "The Japan Times",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The remarks come as Tokyo weighs allowing U.S. nuclear weapons into the country in certain cases under changes to its “three nonnuclear principles.”"
+    },
+    {
+     "title": "China holds combat readiness patrols in East China Sea in response to Japan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/",
+     "source": "The Japan Times",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "China’s military didn’t specify which Japanese activities prompted the patrols."
+    },
+    {
+     "title": "Number of births in Japan rises for the first time in 11 years",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/society/japan-births-rise/",
+     "source": "The Japan Times",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "The rise may have reflected an increase in the number of marriages in 2024 after years of decline during the COVID-19 pandemic."
+    },
+    {
+     "title": "Japan to revise AI law to introduce penalties",
+     "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
+     "source": "The Japan Times",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "The government aims to finalize the bill early based on the strategy panel’s outline and submit it to parliament."
+    },
+    {
+     "title": "South Koreans flock to Japan to buy Mounjaro with easing of import ban",
+     "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
+     "source": "The Japan Times",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "The move has fueled a surge in what South Korean media are calling “medical shopping trips” to Japan, where the drug is reportedly available at lower prices."
+    }
+   ]
+  },
+  {
+   "key": "de",
+   "name": "Germany",
+   "flag": "🇩🇪",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 0.9258 euros (EUR) on 2026-12-04, vs 0.9127 on 2026-11-27 (+1.4%; a rise means a weaker EUR)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "Berlin's speeded-up IRIS-T deliveries to Ukraine after the drone strike near its Kyiv embassy, and the debate over a possible AfD state premier.",
+    "links": [
+     [
+      "Meduza",
+      "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv"
+     ],
+     [
+      "DW",
+      "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-ger-1023-rdf"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Germany news: Parliament approves €556 billion 2027 budget",
+     "url": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074",
+     "source": "DW",
+     "date": "2026-11-27",
+     "cat": "eco",
+     "summary": "German lawmakers voted on a federal budget which foresees €556 billion in spending. Elsewhere, the Left Party is hosting a summit on femicide and the BSW party conference starts in Dresden."
+    },
+    {
+     "title": "Germany will send Ukraine more IRIS-T air defense missiles after a Russian drone came down near its embassy in Kyiv",
+     "url": "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv",
+     "source": "Meduza",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Germany will draw on its military stockpiles to send Ukraine more missiles for the IRIS-T SLM air defense system, the German Defense Ministry said."
+    },
+    {
+     "title": "Germany warns Ukraine against widening its war with Russia",
+     "url": "https://www.dw.com/en/germany-warns-ukraine-against-widening-its-war-with-russia/video-80104454",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Two recent Ukrainian attacks on Russian vessels have signified the Russia-Ukraine War is broadening in scope. Amid Germany's public warning about a wider conflict, is tension growing between Ukraine and its backers?"
+    },
+    {
+     "title": "Germany: Ford to end vehicle production in Cologne",
+     "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector."
+    },
+    {
+     "title": "Germany news: Few retailers expect strong Christmas sales",
+     "url": "https://www.dw.com/en/germany-news-few-retailers-expect-strong-christmas-sales/live-80138929?maca=en-rss-en-ger-1023-rdf",
+     "source": "DW",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "German retailers are gloomy at the prospect of Christmas business, with electronics and clothing sellers especially despondent. Booksellers, however, are more upbeat."
+    },
+    {
+     "title": "Germany news: Merkel issues warning about likely AfD state premier",
+     "url": "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-ger-1023-rdf",
+     "source": "DW",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "The ex-chancellor called on members of her CDU not to support the far right in Saxony-Anhalt. Meanwhile, Berlin has summoned the Russian ambassador after the German embassy in Kyiv was strike by a drone."
+    },
+    {
+     "title": "Germany Plans $7.3B Military Space Package With Offensive Capabilities",
+     "url": "https://thedefensepost.com/2026/12/04/germany-military-space-package/",
+     "source": "The Defense Post",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Confidential papers show Germany's defense ministry wants lawmakers to back a 6.7-billion-euro space package with ground-based anti-satellite arms."
+    },
+    {
+     "title": "Germany news: Interior Minister Dobrindt hesitant on fireworks ban",
+     "url": "https://www.dw.com/en/germany-news-interior-minister-dobrindt-hesitant-on-fireworks-ban/live-80113372",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "Despite a survey saying most Germans want restrictions, a top government official is skeptical of a ban. State interior ministers also debating a bill to make it easier to deport homeless EU nationals."
+    },
+    {
+     "title": "Germany to Deploy Air Defenses to Lithuania in First Half of 2027",
+     "url": "https://thedefensepost.com/2026/12/02/germany-deploy-air-defenses-lithuania-2027/",
+     "source": "The Defense Post",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Germany will send air defense capabilities to Lithuania in early 2027, its defense minister said, as the German brigade there reaches 83 percent staffing."
+    },
+    {
+     "title": "This small, left-wing populist party is set to play a major role in German politcs",
+     "url": "https://www.dw.com/en/bsw-set-to-play-major-role-in-german-politics-once-more/a-80074417",
+     "source": "DW",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "Sahra Wagenknecht's BSW party is set to disrupt German politics yet again. Espousing a mix of left-wing economic policy and populist far-right anti-migration rhetoric, it now stands to play kingmaker to the far right AfD"
+    },
+    {
+     "title": "Germany news: Majority opposes ban on selling sex",
+     "url": "https://www.dw.com/en/germany-news-majority-opposes-ban-on-selling-sex/live-80103584",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "Amid debate on prostitution law reform, a poll shows most oppose the Nordic model banning the purchase of sex services. But a clear majority wants private fireworks forbidden."
+    },
+    {
+     "title": "Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it",
+     "url": "https://www.dw.com/en/germany-pension-system-under-pressure-as-baby-boomers-retire/a-80096866",
+     "source": "DW",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "Millions of baby boomers are retiring while fewer and fewer workers are replacing them. DW examines why Germany's pension system is under growing pressure and what can be done to fix it."
+    },
+    {
+     "title": "Germany's energy transition boosted by first electricity highway",
+     "url": "https://www.dw.com/en/germanys-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-ger-1023-rdf",
+     "source": "DW",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition."
+    },
+    {
+     "title": "France complicates Berlin and London’s missile plans",
+     "url": "https://www.politico.eu/article/france-complicates-berlin-and-londons-missile-plans/",
+     "source": "POLITICO.eu",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Talks over French involvement in a flagship U.K.-Germany missile program are causing delays, internal government notes reveal."
+    },
+    {
+     "title": "German intelligence links Starlink sabotage attacks across Europe to Russia, media reports",
+     "url": "https://kyivindependent.com/german-intelligence-links-starlink-sabotage-attacks-across-europe-to-russia-media-reports/",
+     "source": "The Kyiv Independent",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "According to Bild, Germany's domestic intelligence agency, the Federal Office for the Protection of the Constitution (BfV), determined that the sabotage operations were carried out on behalf of Russian intelligence services by individuals associated with the Turkish criminal group known as the Daltons."
+    },
+    {
+     "title": "Germany news: Christmas tree fires prompt safety warning",
+     "url": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280",
+     "source": "DW",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions."
+    },
+    {
+     "title": "Germany: Trier suspect allegedly plotted suicide attack, prosecutors say",
+     "url": "https://www.dw.com/en/germany-trier-suspect-allegedly-plotted-suicide-attack/a-80108077",
+     "source": "DW",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Police have said they believe the 22-year-old suspect was a \"significant risk to the public\" and had a terrorist motive a day after local Christmas markets closed due to safety concerns."
+    },
+    {
+     "title": "Germany charges 2 with spying on drone executive for Russia, preparing for assassination",
+     "url": "https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Germany's Federal Prosecutor's Office has announced a case against two people arrested earlier this year, accused of spying on a businessman and laying the groundwork for an assassination attempt by Russian intelligence."
+    },
+    {
+     "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
+     "source": "Al Jazeera",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia."
+    },
+    {
+     "title": "Why more Sri Lankans choose Germany for vocational training",
+     "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-rdf",
+     "source": "DW",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Germany's shortage of skilled workers is creating new opportunities for young Sri Lankans through vocational training programs that combine education with paid work."
+    }
+   ]
+  },
+  {
+   "key": "fr",
+   "name": "France",
+   "flag": "🇫🇷",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 0.9258 euros (EUR) on 2026-12-04, vs 0.9127 on 2026-11-27 (+1.4%; a rise means a weaker EUR)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "How France's election race shapes up as the economy slips into recession, after Le Pen's pledge on Palestine and Macron's warning to Trump.",
+    "links": [
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom"
+     ],
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected"
+     ],
+     [
+      "DW",
+      "https://www.dw.com/en/frances-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-eu-2092-rdf"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
+     "source": "SCMP",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain’s ambassador in Moscow saying it was a “fake”, while France summoned a senior Russian diplomat in Paris to protest against Moscow’s complaints."
+    },
+    {
+     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+    },
+    {
+     "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozys-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-eu-2092-rdf",
+     "source": "DW",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi."
+    },
+    {
+     "title": "Brazil pushes back on Macron calling its meat 'doped'",
+     "url": "https://www.bbc.com/news/articles/c6rrg28npvzeo",
+     "source": "BBC",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products."
+    },
+    {
+     "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
+     "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election."
+    },
+    {
+     "title": "Clashes mar European games as Macron condemns violence",
+     "url": "https://www.bbc.com/sport/football/articles/c69q8y5x03ywo",
+     "source": "BBC",
+     "date": "2026-11-27",
+     "cat": "sec",
+     "summary": "Violent clashes mar a number of European football matches on Thursday night, with French president Emmanuel Macron condemning trouble at Marseille's home game against Levski Sofia."
+    },
+    {
+     "title": "Syria general, Assad adviser extradited to France on war crime charges",
+     "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-eu-2092-rdf",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack."
+    },
+    {
+     "title": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine",
+     "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
+     "source": "Meduza",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "President Donald Trump’s special envoys Steve Witkoff and Jared Kushner met in Washington with the national security advisers from the United Kingdom, Germany, and France."
+    },
+    {
+     "title": "France deports 2 Russians after drone flight over Paris’ Les Invalides",
+     "url": "https://www.aa.com.tr/en/europe/france-deports-2-russians-after-drone-flight-over-paris-les-invalides/4146866",
+     "source": "Anadolu Ajansı",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Police seize drone flown over complex housing key French security agencies, motive remains unclear | Anadolu"
+    },
+    {
+     "title": "EU budget row: Macron accuses Le Pen of 'strange arrogance'",
+     "url": "https://www.euronews.com/2026/11/27/eu-budget-row-macron-accuses-le-pen-of-strange-arrogance",
+     "source": "Euronews.com",
+     "date": "2026-11-27",
+     "cat": "eco",
+     "summary": "The RN presidential candidate accuses the European Commission of seeking to \"rush\" adoption of the next EU budget before the 2027 French election. #EuropeNews"
+    },
+    {
+     "title": "France: Sluggish economic activity and political uncertainty cloud the fiscal and financial outlook",
+     "url": "https://credendo.com/en/knowledge-hub/france-sluggish-economic-activity-and-political-uncertainty-cloud-fiscal-and",
+     "source": "Credendo",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "JavaScript is disabled in your browser. Please enable JavaScript to proceed."
+    },
+    {
+     "title": "Migrant deaths in the English Channel: France seeks German boat maker for 'involuntary manslaughter'",
+     "url": "https://www.dw.com/en/france-seeks-german-man-in-channel-migrant-boat-probe/a-80078069",
+     "source": "DW",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "A German businessman is accused of supplying equipment to smugglers organizing migrant crossings from France to the United Kingdom. However, he can't face formal charges until he is extradited to France."
+    },
+    {
+     "title": "France slips into recession: What next for ailing economy as elections loom",
+     "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom",
+     "source": "Al Jazeera",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent."
+    },
+    {
+     "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+     "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert."
+    },
+    {
+     "title": "‘Human zoos’: How France took 134 years to return Indigenous people",
+     "url": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Victims of Paris's 'human zoos' were displayed as 'savages', their remains later stored in museum vaults."
+    },
+    {
+     "title": "Ahead of French Elections, Emmanuel Macron Defends His Legacy",
+     "url": "https://time.com/article/2026/12/02/emmanuel-macron-interview/",
+     "source": "Time Magazine",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "As his country struggles and the end of his term looms, the French President talks to TIME about what he has achieved—and what he sees ahead"
+    },
+    {
+     "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
+     "source": "NPR",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts."
+    }
+   ]
+  },
+  {
+   "key": "gb",
+   "name": "United Kingdom",
+   "flag": "🇬🇧",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 0.7723 pounds (GBP) on 2026-12-04, vs 0.7621 on 2026-11-27 (+1.3%; a rise means a weaker GBP)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "The looming licence fee decision for the BBC, the Rosebank oil delay, and the response to AI-enabled cyberattacks.",
+    "links": [
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+     ],
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss"
+     ],
+     [
+      "BBC",
+      "https://www.bbc.com/news/articles/cm0evxd9x850o"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "There has been a backlash against extending the TV licence to cover streaming services."
+    },
+    {
+     "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
+    },
+    {
+     "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue."
+    },
+    {
+     "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "The scheme will allow 100,000 young Britons to work, study or travel in the EU for up to three years, and vice versa."
+    },
+    {
+     "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+     "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "There are splits in the Labour ranks over whether to give the green light to the project."
+    },
+    {
+     "title": "Why Britain’s stepping up war readiness, and what that means",
+     "url": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means",
+     "source": "Al Jazeera",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The UK has a new Defence Finance and Investment Strategy which includes establishing a new Defence Investment Unit."
+    },
+    {
+     "title": "UK arrests two on suspicion of aiding Iranian intelligence",
+     "url": "https://www.iranintl.com/en/202612026150",
+     "source": "Iran International",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "British counterterrorism police arrested two people on Tuesday on suspicion of assisting Iranian intelligence, the latest in a series of national security investigations amid growing concern in Britain over Tehran's suspected intelligence operations."
+    },
+    {
+     "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+     "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
+     "source": "Al Jazeera",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region."
+    },
+    {
+     "title": "Potential delays to space radar project worry UK minister",
+     "url": "https://www.bbc.com/news/articles/cm5y12enr2v6o",
+     "source": "BBC",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "The Ministry of Defence wants to put 27 radar dishes in Pembrokeshire to track objects in space."
+    },
+    {
+     "title": "China rejects criticism over London embassy row, accuses Britain of failing on security",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376608/china-rejects-criticism-over-london-embassy-row-accuses-britain-failing-security",
+     "source": "SCMP",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "China has rejected criticism over claims that its London embassy guards threatened protesters with electroshock weapons, accusing the United Kingdom of failing to protect its diplomatic premises."
+    },
+    {
+     "title": "UK ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+     "url": "https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
+     "source": "PBS",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Russia's drone and missile attacks on Kyiv and other Ukrainian cities on Tuesday killed six people and wounded dozens of others, and damaged the residence of the U.K. ambassador, officials said."
+    },
+    {
+     "title": "Highland hydro power stations approved by UK government",
+     "url": "https://www.bbc.com/news/articles/ck9d7v2p9w79o",
+     "source": "BBC",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Ministers and Ofgem approve schemes at Coire Glas in Invergarry, Loch Kemp and Earba - the first pumped hydro power projects to be given the go-ahead in more than 40 years."
+    },
+    {
+     "title": "DWP cyber attack likely carried out using AI, says Burnham",
+     "url": "https://www.bbc.com/news/articles/cm0evxd9x850o",
+     "source": "BBC",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday."
+    },
+    {
+     "title": "D-Day veteran fears UK is 'walking into another war'",
+     "url": "https://www.bbc.com/news/articles/ck792e95e9d5o",
+     "source": "BBC",
+     "date": "2026-11-28",
+     "cat": "sec",
+     "summary": "Les Budding, 101, says he is concerned Britain may be \"walking into another war\"."
+    },
+    {
+     "title": "No threat after UK emergency crews respond to package alert at air base used by US and NATO intelligence",
+     "url": "https://www.dw.com/en/uk-no-threat-after-suspicious-package-found-at-us-run-air-base/a-80112064",
+     "source": "DW",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "British emergency services responded to reports of a suspicious package at RAF Molesworth. The base houses US and NATO intelligence teams and was the site of a separate police investigation in October."
+    },
+    {
+     "title": "UK helicopters chosen by Norway's navy to deter Russia",
+     "url": "https://www.bbc.com/news/articles/cwvg2je0d23ko",
+     "source": "BBC",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Thousands of Somerset jobs get a boost after Norway selects British-built helicopters to \"bolster\" its fleet."
+    },
+    {
+     "title": "Edinburgh's tourist tax raises £14.3m in first three months",
+     "url": "https://www.bbc.co.uk/news/articles/cm702ldkn8ngo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "The UK's first city-wide visitor levy charges people who stay overnight an additional 5% on top of their original booking cost."
+    },
+    {
+     "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+     "url": "https://www.bbc.com/news/articles/cmx28pdqp3r3o",
+     "source": "BBC",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP."
+    },
+    {
+     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.com/news/articles/cq2d9z7z4j81o",
+     "source": "BBC",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries."
+    },
+    {
+     "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+     "url": "https://www.bbc.com/news/articles/cqz0kxx24zrro",
+     "source": "BBC",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "The government is overhauling what is taught in England's schools and how it is assessed."
+    }
+   ]
+  },
+  {
+   "key": "br",
+   "name": "Brazil",
+   "flag": "🇧🇷",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 5.704 reais (BRL) on 2026-12-04, vs 5.498 on 2026-11-27 (+3.7%; a rise means a weaker BRL)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "Fallout from Lula's threat to revise Mercosur rules, and the Supreme Court's review of a law that would cut Bolsonaro's sentence.",
+    "links": [
+     [
+      "Agência Brasil",
+      "https://agenciabrasil.ebc.com.br/en/politica/noticia/2026-12/lula-accuses-mercosur-nations-breach-threatens-revise-rules"
+     ],
+     [
+      "myMotherLode.com",
+      "https://mymotherlode.com/news/national/us-government/11364079/brazils-supreme-court-reviews-law-that-would-reduce-ex-president-bolsonaros-27-year-sentence.html/amp"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Brazil’s Supreme Court reviews law that would reduce ex-president Bolsonaro’s 27-year sentence",
+     "url": "https://mymotherlode.com/news/national/us-government/11364079/brazils-supreme-court-reviews-law-that-would-reduce-ex-president-bolsonaros-27-year-sentence.html/amp",
+     "source": "myMotherLode.com",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "SAO PAULO (AP) — Brazil’s Supreme Court on Friday began examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup. The 71-year-old far-right leader is currently subject to home imprisonment due to his poor health."
+    },
+    {
+     "title": "Brazil's Lula taps VP Alckmin as public security minister",
+     "url": "https://www.straitstimes.com/world/brazils-lula-taps-vp-alckmin-as-public-security-minister",
+     "source": "The Straits Times",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "BRASILIA, Nov 30 - Brazilian President Luiz Inacio Lula da Silva has chosen Vice President Geraldo Alckmin to head a new Public Security Ministry, the Presidential Palace said in a statement on Monday. Read more at straitstimes.com."
+    },
+    {
+     "title": "Brazil police arrest ex-Banco Master CEO",
+     "url": "https://www.thestar.com.my/business/business-news/2026/11/30/brazil-police-arrest-ex-banco-master-ceo",
+     "source": "The Star",
+     "date": "2026-11-29",
+     "cat": "sec",
+     "summary": "BRASILIA: Brazil's Federal Police on Saturday arrested a former chief executive officer (CEO) of the bank at the centre of a massive fraud investigation that has implicated a growing number of Brazilian elites and politicians, sources within the Federal Police told Reuters."
+    },
+    {
+     "title": "Lula accuses Mercosur nations of breach, threatens to revise rules",
+     "url": "https://agenciabrasil.ebc.com.br/en/politica/noticia/2026-12/lula-accuses-mercosur-nations-breach-threatens-revise-rules",
+     "source": "Agência Brasil",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "At the Mercosur Summit on Friday (Dec. 4) in Montevideo, Brazilian President Luiz Inácio Lula da Silva said that a “red line is being crossed,” criticizing bloc members who allegedly violated the customs union’s rules by negotiating trade agreements with third parties on an individual basis."
+    },
+    {
+     "title": "Cybercrime costs Brazil’s economy up to BRL 57.8B",
+     "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/cybercrime-costs-brazils-economy-brl-578b",
+     "source": "Agência Brasil",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "The misuse of technology causes considerable damage to the real economy. Over a 12-month period, digital crimes cost the Brazilian economy up to BRL 57.8 billion, including losses incurred by businesses and consumers."
+    },
+    {
+     "title": "Poverty in Brazil hits all-time low, report shows",
+     "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/poverty-brazil-hits-all-time-low-report-shows",
+     "source": "Agência Brasil",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "The percentage of people considered poor in Brazil fell to 24.8 percent in 2025, the lowest rate in the historical series, which began in 2012. Last year, there were 52.8 million poor people in Brazil, 3.4 million fewer than in 2024."
+    },
+    {
+     "title": "In 10 years, Brazil’s population became more female, urban, and older",
+     "url": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2026-12/10-years-brazils-population-became-more-female-urban-and-older",
+     "source": "Agência Brasil",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Over the past 10 years, from 2015 to 2025, Brazilian society has become more female, urban, more often self-identified as black, and older. The findings are included in a 2026 summary of social indicators, released Friday (Dec. 4) by the statistics bureau IBGE."
+    },
+    {
+     "title": "International operation targets digital piracy in 11 countries",
+     "url": "https://agenciabrasil.ebc.com.br/en/justica/noticia/2026-12/international-operation-targets-digital-piracy-11-countries",
+     "source": "Agência Brasil",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The ninth phase of Operation 404, which combats digital piracy, has so far resulted in the blocking of more than 2,700 websites and domains, 34 social media profiles, and 17 apps, in addition to the dismantling of 4,209 Telegram groups, channels, and bots."
+    },
+    {
+     "title": "President Lula attends 69th Mercosur Summit in Uruguay",
+     "url": "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-12/president-lula-attends-69th-mercosur-summit-montevideo",
+     "source": "Agência Brasil",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "President Luiz Inácio Lula da Silva is in Montevideo, Uruguay, to attend the 69th Summit of Mercosur and Associated States. On Thursday (Dec. 3), the Common Market Council and the Mercosur-European Union Trade Council held meetings."
+    },
+    {
+     "title": "Brazil’s Yaokwa indigenous ritual named Cultural Heritage",
+     "url": "https://agenciabrasil.ebc.com.br/en/cultura/noticia/2026-12/brazils-yaokwa-indigenous-ritual-named-cultural-heritage",
+     "source": "Agência Brasil",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "The Yaokwa ritual of the Enawenê Nawê people of Mato Grosso, in Brazil’s Central-West, has been designated as Intangible Cultural Heritage of Humanity by UNESCO, the United Nations Educational, Scientific, and Cultural Organization. The committee’s decision was made in the early hours of the morning in Xiamen, China."
+    },
+    {
+     "title": "Brazil, France announce partnership to combat human trafficking",
+     "url": "https://agenciabrasil.ebc.com.br/en/direitos-humanos/noticia/2026-12/brazil-france-announce-partnership-combat-human-trafficking",
+     "source": "Agência Brasil",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "On Wednesday (Dec. 2), the governments of Brazil and France officially launched a partnership to combat international human trafficking. The initiative was announced at the National Meeting of the Network to Combat Human Trafficking in Brasília."
+    },
+    {
+     "title": "Brazil bans economic use of burned areas in the Amazon",
+     "url": "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-12/brazil-bans-economic-use-burned-areas-amazon",
+     "source": "Agência Brasil",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "Areas affected by fires in the Amazon region will be placed under a land-use ban to ensure the restoration of degraded forests and prevent areas that have been criminally devastated from being exploited for economic gain."
+    },
+    {
+     "title": "8 Killed, 2 Injured in Shooting in Northeastern Brazil",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/02/3763246/8-killed-2-injured-in-shooting-in-northeastern-brazil",
+     "source": "Tasnim",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "TEHRAN (Tasnim) – Eight people were killed and two others injured in a shooting early Tuesday in Natal, the capital of Brazil's northeastern state of Rio Grande do Norte, police said."
+    },
+    {
+     "title": "Brazil Congress approves sweeping security reform championed by Lula",
+     "url": "https://www.myanmaritv.com/news/brazil-congress-approves-sweeping-security-reform-championed-lula",
+     "source": "Myanmar International TV",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "On December 3, Brazil’s National Congress formally promulgated a sweeping constitutional amendment on public security—a flagship reform championed by President Lula da Silva to combat organized crime."
+    },
+    {
+     "title": "Mercosur shakes after Brazil announces it will negotiate unilaterally with other countries",
+     "url": "https://english.elpais.com/economy-and-business/2026-12-04/mercosur-shakes-after-brazil-announces-it-will-negotiate-unilaterally-with-other-countries.html",
+     "source": "El País",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The change of position by the largest partner in the bloc is happening amid a US trade offensive and after Argentina’s Javier Milei insisted he will go his own way whenever he deems appropriate"
+    },
+    {
+     "title": "Argentine president rejects Brazil's opposition to trade deals outside Mercosur",
+     "url": "https://www.aa.com.tr/en/americas/argentine-president-rejects-brazils-opposition-to-trade-deals-outside-mercosur/4148406",
+     "source": "Anadolu Ajansı",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Argentine president defends independent negotiations with third countries, deepening divisions with Brazil over bloc's trade policy | Anadolu"
+    },
+    {
+     "title": "André Janones, the strategist who leads Lula’s digital army in Brazil: ‘I want to help put an end to the global far right’",
+     "url": "https://english.elpais.com/international/2026-11-28/andre-janones-the-strategist-who-leads-lulas-digital-army-in-brazil-i-want-to-help-put-an-end-to-the-global-far-right.html",
+     "source": "EL PAÍS English",
+     "date": "2026-11-27",
+     "cat": "sec",
+     "summary": "In an interview with EL PAÍS, the Brazilian congressman details his contribution to the president’s comeback and his recipe for outsmarting algorithms. He also describes his international trip with Lula, including the meeting in Madrid with Spanish Prime Minister Pedro Sánchez"
+    },
+    {
+     "title": "Analysis: Investment enters Lula’s rhetoric, but way forward still unclear",
+     "url": "https://valorinternational.globo.com/markets/news/2026/12/01/analysis-investment-enters-lulas-rhetoric-but-way-forward-still-unclear.ghtml",
+     "source": "Valor International",
+     "date": "2026-12-01",
+     "cat": "eco",
+     "summary": "Real challenge is to not simply double down on expanding public credit and government spending"
+    },
+    {
+     "title": "Uruguay calls for Mercosur flexibility as Brazil warns against unilateral trade deals",
+     "url": "https://www.aa.com.tr/en/americas/uruguay-calls-for-mercosur-flexibility-as-brazil-warns-against-unilateral-trade-deals/4148438",
+     "source": "Anadolu Ajansı",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Montevideo seeks greater freedom for members to negotiate with third countries, while Brasilia warns it could review regional trade rules | Anadolu"
+    },
+    {
+     "title": "Brazil economy contracts for first time since 2021 as high rates bite",
+     "url": "https://lufkindailynews.com/news_reuters/business/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-bite/article_a05ec171-88b8-52cd-8071-f648a7631853.html",
+     "source": "The Lufkin Daily News",
+     "date": "2026-12-02",
+     "cat": "eco",
+     "summary": "By Marcela Ayres BRASILIA, Dec 2 (Reuters) - Brazil's economy shrank in the third quarter for the first time since 2021 as one of the world's highest real interest rates"
+    }
+   ]
+  },
+  {
+   "key": "sa",
+   "name": "Saudi Arabia",
+   "flag": "🇸🇦",
+   "hot": null,
+   "target": 20,
+   "figure": null,
+   "watch": {
+    "text": "More Houthi missile and drone attacks on the kingdom, and Senate action on Trump's Saudi nuclear deal before MBS's visit.",
+    "links": [
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+     ],
+     [
+      "Al-Monitor",
+      "https://www.al-monitor.com/originals/2026/11/trumps-saudi-nuclear-deal-faces-senate-challenge-ahead-mbs-visit"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
+     "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
+     "source": "Al Jazeera",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says."
+    },
+    {
+     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+     "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Saudi authorities say two Saudis and two Egyptians were hurt after air defences intercepted a Houthi missile."
+    },
+    {
+     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
+    },
+    {
+     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-11-29",
+     "cat": "eco",
+     "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis."
+    },
+    {
+     "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-11-27",
+     "cat": "sec",
+     "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them."
+    },
+    {
+     "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+     "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia",
+     "source": "Al Jazeera",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "US senators are days away from voting on a resolution to block a civilian nuclear agreement with Saudi Arabia."
+    },
+    {
+     "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis",
+     "source": "Al Jazeera",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis."
+    },
+    {
+     "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+     "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria."
+    },
+    {
+     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+     "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+     "source": "CNBC",
+     "date": "2026-11-30",
+     "cat": "eco",
+     "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May."
+    },
+    {
+     "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+     "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+     "source": "Al Jazeera",
+     "date": "2026-12-01",
+     "cat": "eco",
+     "summary": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages."
+    },
+    {
+     "title": "Rejected for Asylum in Bulgaria, Saudi Dissident Puts Hopes in European Court",
+     "url": "https://balkaninsight.com/2026/12/04/rejected-for-asylum-in-bulgaria-saudi-dissident-puts-hopes-in-european-court/bi/",
+     "source": "Balkan Insight",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "After nearly five years in Bulgarian detention, Saudi dissident Abdulrahman al-Khalidi was suddenly freed. But with his asylum claim recently denied, he awaits a ruling from the European Court of Human Rights or faces possible deportation."
+    },
+    {
+     "title": "Oil-rich Saudi Arabia bets on futuristic luxury cars to build an EV industry",
+     "url": "https://www.thederrick.com/news/entertainment/oil-rich-saudi-arabia-bets-on-futuristic-luxury-cars-to-build-an-ev-industry/article_2228d649-9f13-5b67-bbd8-0039006c644e.html",
+     "source": "The Derrick",
+     "date": "2026-12-02",
+     "cat": "eco",
+     "summary": "RIYADH, Saudi Arabia — In the quest to become an EV powerhouse, you'd be hard pressed to find a less likely candidate than Saudi Arabia. After all, the country's lifeblood"
+    },
+    {
+     "title": "Saudi blockbuster 7 Dogs lands in China as cultural ties grow",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376012/saudi-blockbuster-7-dogs-lands-china-cultural-ties-grow",
+     "source": "South China Morning Post",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "The high-budget action film features a record-breaking explosion and an international cast that includes Bollywood stars and Monica Bellucci."
+    },
+    {
+     "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+     "source": "CNBC",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies."
+    },
+    {
+     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+     "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+     "source": "CNBC",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East."
+    },
+    {
+     "title": "Saudi Arabia exporting 'way beyond what people can imagine,' Energy Minister tells CNBC",
+     "url": "https://www.cnbc.com/video/2026/12/01/saudi-arabia-exporting-way-beyond-what-people-can-imagine-energy-minister-tells-cnbc.html",
+     "source": "CNBC",
+     "date": "2026-12-01",
+     "cat": "pol",
+     "summary": "In his first interview since the start of the Iran war, Saudi Arabia’s Energy Minister Prince Abdulaziz bin Salman tells CNBC’s Dan Murphy the energy sector has never faced more of a crisis than the current situation, but the Kingdom is “managing nicely” – and exporting “way beyond what people can imagine.”"
+    },
+    {
+     "title": "Lebanese Parliament Speaker Berri distances himself from Hezbollah amid US-Saudi pressure",
+     "url": "https://www.jpost.com/middle-east/article-917120",
+     "source": "The Jerusalem Post",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Saudi Arabia and the US have stepped up efforts to drive a wedge between the Shi'ite allies, reportedly threatening Berri with US sanctions."
+    },
+    {
+     "title": "Trump’s Saudi nuclear deal faces Senate challenge ahead of MBS visit",
+     "url": "https://www.al-monitor.com/originals/2026/11/trumps-saudi-nuclear-deal-faces-senate-challenge-ahead-mbs-visit",
+     "source": "Al-Monitor",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "From Washington, the looming Senate showdown over the US-Saudi nuclear deal and Mohammed bin Salman’s expected visit; from Tel Aviv, the widening gap between US and Israeli assessments of the Iranian threat; from Tehran, concerns over Iran’s diminishing regional leverage; and from Istanbul, mysterious tunnels beneath Hagia…"
+    },
+    {
+     "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
+     "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
+     "source": "Al Jazeera",
+     "date": "2026-11-27",
+     "cat": "sec",
+     "summary": "Officials from Pakistan, Saudi Arabia and Turkiye pledge to protect the kingdom's security during talks in Islamabad."
+    },
+    {
+     "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+     "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+     "source": "Al-Monitor",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "By Timour Azhari and Mohammed BenmansourRIYADH, Nov 29 (Reuters) - The war in Yemen could end \"tomorrow\" if the Iran-aligned Houthis agree to a UN-backed peace plan, but the Saudi-led coalition will sustain military pressure for as long as needed to bring them to the negotiating table, coalition spokesperson Major General Turki…"
+    }
+   ]
+  },
+  {
+   "key": "il",
+   "name": "Israel",
+   "flag": "🇮🇱",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "$1 = 3.286 shekels (ILS) on 2026-12-04, vs 3.309 on 2026-11-27 (-0.7%; a rise means a weaker ILS)",
+    "source": "ECB reference rates via Frankfurter",
+    "url": "https://frankfurter.dev/providers/ecb/"
+   },
+   "watch": {
+    "text": "Whether Eisenkot's camp can form a government without Netanyahu, and the first deployment of the stabilisation force in Gaza.",
+    "links": [
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+     ],
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "url": "https://www.bbc.com/news/articles/cm5y10yydln3o",
+     "source": "BBC",
+     "date": "2026-11-28",
+     "cat": "sec",
+     "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+    },
+    {
+     "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks",
+     "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422",
+     "source": "DW",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership."
+    },
+    {
+     "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government",
+     "source": "Al Jazeera",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government."
+    },
+    {
+     "title": "Race to form new Israeli governing coalition hit by ultimatum",
+     "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
+    },
+    {
+     "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+     "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month."
+    },
+    {
+     "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
+    },
+    {
+     "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly."
+    },
+    {
+     "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+     "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning."
+    },
+    {
+     "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+     "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days."
+    },
+    {
+     "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+     "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+     "source": "Al Jazeera",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice."
+    },
+    {
+     "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+     "source": "Al Jazeera",
+     "date": "2026-11-29",
+     "cat": "sec",
+     "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory."
+    },
+    {
+     "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next",
+     "source": "Al Jazeera",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'."
+    },
+    {
+     "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
+     "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok",
+     "source": "Al Jazeera",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military."
+    },
+    {
+     "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "ISF commander says troops are 'ready' to 'demilitarise' Gaza more than three years after Israel’s genocidal war began."
+    },
+    {
+     "title": "Inside a West Bank church set on fire by Israeli extremists",
+     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-01",
+     "cat": "eco",
+     "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'."
+    },
+    {
+     "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+     "source": "NPR",
+     "date": "2026-12-01",
+     "cat": "eco",
+     "summary": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated."
+    },
+    {
+     "title": "Why Israel is targeting Palestine’s olive trees: When oil is more than just food",
+     "url": "https://english.elpais.com/international/2026-12-04/why-israel-is-targeting-palestines-olive-trees-when-oil-is-more-than-just-food.html",
+     "source": "El País",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Olive oil is part of the Palestinian people’s identity. The destruction of olive trees by the army and Zionist settlers is not only a tactic of war, but also a humiliation"
+    },
+    {
+     "title": "Israel is imposing a tax of roughly 250% on imported medical cannabis",
+     "url": "https://www.jpost.com/business-and-innovation/all-news/article-916907",
+     "source": "The Jerusalem Post",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "Israel imposed a temporary dumping duty of up to 246.3% on Canadian medical cannabis imports to prevent the closure of local farms."
+    },
+    {
+     "title": "Israel-Argentina ties face challenge over Falklands oil project",
+     "url": "https://www.jpost.com/opinion/article-916561",
+     "source": "The Jerusalem Post",
+     "date": "2026-11-30",
+     "cat": "eco",
+     "summary": "The enduring success of the Isaac Accords will depend not only on what their members share, but also on how they manage what divides them."
+    },
+    {
+     "title": "Israel unity government talks stall: What happens now?",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
+     "source": "Al Jazeera",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises."
+    }
+   ]
+  },
+  {
+   "key": "ua",
+   "name": "Ukraine",
+   "flag": "🇺🇦",
+   "hot": null,
+   "target": 20,
+   "figure": {
+    "text": "National Bank of Ukraine official rate: $1 = 45.31 hryvnias (04.12.2026), vs 45.11 (27.11.2026), +0.4%",
+    "source": "National Bank of Ukraine",
+    "url": "https://bank.gov.ua/en/markets/exchangerates"
+   },
+   "watch": {
+    "text": "Zelensky's push for more interceptors as Russian strikes on Kyiv continue, and whether his front-line ceasefire offer gains traction.",
+    "links": [
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
+     ],
+     [
+      "The Kyiv Independent",
+      "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Rubio warns Ukraine war risks spreading into other countries",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
+    },
+    {
+     "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
+     "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+     "source": "The Kyiv Independent",
+     "date": "2026-11-29",
+     "cat": "sec",
+     "summary": "While a ceasefire along the current front line would be a \"very big compromise,\" President Volodymyr Zelensky told Al Jazeera that Kyiv is ready for diplomacy."
+    },
+    {
+     "title": "Kyiv offers Black Sea ceasefire to protect grain exports",
+     "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy",
+     "source": "Al Jazeera",
+     "date": "2026-11-27",
+     "cat": "sec",
+     "summary": "The proposal comes as President Zelenskyy criticises Trump’s ‘friendship’ with Putin."
+    },
+    {
+     "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+     "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said."
+    },
+    {
+     "title": "Ukraine's expertise comes in handy for international drone alliances",
+     "url": "https://www.dw.com/en/ukraines-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-rdf",
+     "source": "DW",
+     "date": "2026-11-28",
+     "cat": "sec",
+     "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process."
+    },
+    {
+     "title": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
+     "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442",
+     "source": "The Moscow Times",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "German Defense Minister Boris Pistorius said the incident was part of hybrid warfare that Western governments accuse Russia of waging against them."
+    },
+    {
+     "title": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
+     "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
+     "source": "The Moscow Times",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Kyiv Mayor Vitali Klitschko said debris struck the first floor of a 25-story residential building in the city’s Obolonskyi district."
+    },
+    {
+     "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+     "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+     "source": "Al Jazeera",
+     "date": "2026-11-29",
+     "cat": "pol",
+     "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports."
+    },
+    {
+     "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+     "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors."
+    },
+    {
+     "title": "Ukraine's book stores report falling sales as economic uncertainty weighs on readers",
+     "url": "https://kyivindependent.com/ukraines-book-stores-report-falling-sales-as-economic-uncertainty-weighs-on-readers/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "The results highlight the challenges facing Ukraine's book industry, as businesses try to attract customers amid economic uncertainty and the continuing effects of Russia's war."
+    },
+    {
+     "title": "Azerbaijan's growing cooperation with Ukraine puts its relationship with Russia to the test",
+     "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "Azerbaijan is expanding cooperation with Kyiv while maintaining close ties with Moscow. The partnership offers Baku a new market and military expertise but also raises questions about Russia's response."
+    },
+    {
+     "title": "Ukraine's National Bank to switch from dollar to euro as reference currency amid EU push",
+     "url": "https://kyivindependent.com/ukraines-national-bank-to-switch-from-dollar-to-euro-as-reference-currency-amid-eu-push/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "\"The euro as the reference currency will better reflect the structure of Ukraine's economy amid European integration and stronger economic ties with the EU,\" the National Bank of Ukraine said."
+    },
+    {
+     "title": "Ukraine faces $1.9 billion shortfall as Russian destruction hammers infrastructure",
+     "url": "https://kyivindependent.com/ukraine-faces-1-9-billion-shortfall-as-russian-destruction-hammers-infrastructure/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-02",
+     "cat": "eco",
+     "summary": "\"The primary factors driving this decline in revenue persist and are intensifying: Russia's destruction of production capacity, infrastructure, and logistics, alongside the creation of an unfavorable environment for business operations,\" Chairman of the Verkhovna Rada's budget committee Roksolana Pidlasa wrote."
+    },
+    {
+     "title": "Kyiv has no talks with Belarus on grain transit, Ukrainian minister says",
+     "url": "https://kyivindependent.com/kyiv-has-no-talks-with-belarus-on-grain-transit-ukrainian-minister-says/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "The comments came after Reuters reported on Nov. 30, citing unnamed sources, that Ukraine was considering shipping grain by rail through Belarus to Baltic ports to address a shortage of export capacity caused by the blockade of Black Sea ports."
+    },
+    {
+     "title": "Ukraine is bowed but still unbroken as freezing weather sets in",
+     "url": "https://www.bbc.com/news/articles/c3pw4yrr8kz9o",
+     "source": "BBC",
+     "date": "2026-11-27",
+     "cat": "pol",
+     "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
+    },
+    {
+     "title": "38 US lawmakers tell Trump to remove Steve Witkoff from Ukraine peace talks",
+     "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "In a letter seen by the Kyiv Independent, the lawmakers raised concerns over what they described as Steve Witkoff's repeated deference to the Kremlin and unresolved financial conflicts of interest."
+    },
+    {
+     "title": "NATO: Russia, Ukraine, US troop levels on agenda at summit",
+     "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178",
+     "source": "DW",
+     "date": "2026-12-02",
+     "cat": "pol",
+     "summary": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within."
+    },
+    {
+     "title": "Explainer: What Ukraine's new investment fund law could mean for investors and businesses",
+     "url": "https://kyivindependent.com/explainer-what-ukraines-new-investment-fund-law-could-mean-for-investors-and-businesses/",
+     "source": "The Kyiv Independent",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "A new bill aims to bring Ukraine's investment market closer to European standards — giving Ukrainians more ways to invest their savings and businesses more opportunities to raise money from private investors. Parliament approved the bill in its first reading in early November."
+    },
+    {
+     "title": "Russia Hits Ukrainian Energy Sites After Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress'",
+     "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html",
+     "source": "Radio Free Europe/Radio Liberty",
+     "date": "2026-11-29",
+     "cat": "eco",
+     "summary": "US President Donald Trump has described Ukrainian President Volodymyr Zelenskyy's willingness to halt fighting along the current front line as \"progress,\" suggesting a possible point of alignment between Washington and Kyiv as diplomatic efforts to end Russia's war against Ukraine gather pace."
+    },
+    {
+     "title": "5 percent GDP loss: Ukraine battling 'catastrophic' farm export losses, minister says",
+     "url": "https://today.rtl.lu/news/world/ukraine-battling-catastrophic-farm-export-losses-minister-says-1746484400",
+     "source": "RTL Today",
+     "date": "2026-12-04",
+     "cat": "eco",
+     "summary": "Ukraine is looking for ways to avert a \"catastrophic\" decline in farm exports next year as Russia ramps up attacks in the Black Sea, Ukraine's agricultural minister told AFP."
+    }
+   ]
+  },
+  {
+   "key": "mx",
+   "name": "Mexico",
+   "flag": "🇲🇽",
+   "hot": "Car bombs exploded in Zacatecas, cartel blockades hit Nayarit and authorities arrested four State of Mexico mayors, while Mexico protested DEA tip lines targeting its officials.",
+   "target": 5,
+   "figure": null,
+   "watch": {
+    "text": "Further arrests in the corruption probe that netted a resort-town mayor, and Washington's answer to Mexico's DEA tip-line complaint.",
+    "links": [
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss"
+     ],
+     [
+      "Anadolu Ajansı",
+      "https://www.aa.com.tr/en/americas/mexico-files-complaint-with-us-over-dea-tip-line-rules-out-easing-tariffs-on-chinese-goods/4140789"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Mexico files complaint with US over DEA tip line, rules out easing tariffs on Chinese goods",
+     "url": "https://www.aa.com.tr/en/americas/mexico-files-complaint-with-us-over-dea-tip-line-rules-out-easing-tariffs-on-chinese-goods/4140789",
+     "source": "Anadolu Ajansı",
+     "date": "2026-11-27",
+     "cat": "eco",
+     "summary": "President Claudia Sheinbaum questions US anti-drug initiative, says Mexico will maintain tariffs of up to 50% on certain Chinese imports | Anadolu"
+    },
+    {
+     "title": "6.8 magnitude earthquake strikes southern Mexico",
+     "url": "https://www.cbsnews.com/texas/video/6-8-magnitude-earthquake-strikes-southern-mexico/",
+     "source": "CBS News",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "Mexico's president says no deaths were reported and no major damage was reported in Chiapas or Mexico City."
+    },
+    {
+     "title": "Mayor of Mexico resort town among officials arrested in corruption probe",
+     "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "Four mayors as well as police chiefs and councillors have been arrested in Mexico state."
+    },
+    {
+     "title": "Mexico’s Kingpin Strategy Is Back. It Needs a Democratic Foundation",
+     "url": "https://www.americasquarterly.org/article/mexicos-kingpin-strategy-is-back-it-needs-a-democratic-foundation/",
+     "source": "Americas Quarterly",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "Sheinbaum’s administration still has a chance to build a long-term state plan, based on consensus-building and accountability, an expert writes."
+    },
+    {
+     "title": "UN expert Albanese arrives in Mexico after Costa Rica denied her entry",
+     "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482",
+     "source": "DW",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an \"alert\" over links to terrorist acts."
+    }
+   ]
+  },
+  {
+   "key": "id",
+   "name": "Indonesia",
+   "flag": "🇮🇩",
+   "hot": "Riots and arson attacks in Jayapura and Paniai Regency in Indonesia's Papua region left at least 62 people dead, after a flooded illegal gold mine in West Java killed 13.",
+   "target": 5,
+   "figure": null,
+   "watch": {
+    "text": "Whether Prabowo can contain the deadly unrest in Papua, where riots have killed more than 60 people.",
+    "links": [
+     [
+      "DW",
+      "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282"
+     ],
+     [
+      "The Japan Times",
+      "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+     "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him",
+     "source": "Al Jazeera",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "The president's accusations come as his government faces criticism over handling of economy and massive wildfires."
+    },
+    {
+     "title": "Indonesia: Over 60 killed in Papua region riots, thousands displaced",
+     "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282",
+     "source": "DW",
+     "date": "2026-12-04",
+     "cat": "sec",
+     "summary": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia."
+    },
+    {
+     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+     "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+     "source": "CNBC",
+     "date": "2026-12-03",
+     "cat": "eco",
+     "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions."
+    },
+    {
+     "title": "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/",
+     "source": "The Japan Times",
+     "date": "2026-12-04",
+     "cat": "pol",
+     "summary": "While the full picture of events is unclear, the underlying issue appears related to a long-standing demand for independence among Indigenous Papuans."
+    },
+    {
+     "title": "Asia has awakened, future is bullish, says Indonesian President Prabowo",
+     "url": "https://www.thehindu.com/news/international/indonesian-president-prabowo-subianto-on-asia-development/article71772288.ece",
+     "source": "The Hindu",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Asia awakens; Prabowo envisions bullish growth, regional cooperation, and Indonesia’s role in a thriving, modernized New Asia Forum."
+    }
+   ]
+  },
+  {
+   "key": "es",
+   "name": "Spain",
+   "flag": "🇪🇸",
+   "hot": "The People's Party led by Alberto Núñez Feijóo won a plurality in Spain's general election, likely ending Pedro Sánchez's premiership.",
+   "target": 5,
+   "figure": null,
+   "watch": {
+    "text": "Whether Feijóo's conservatives can reach a deal to govern with Vox.",
+    "links": [
+     [
+      "BBC News",
+      "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+     ],
+     [
+      "BBC",
+      "https://www.bbc.com/news/videos/c65y190jx9gqo"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "Far-right leaders across Europe cheer results of Spain's election and look ahead to 2027 elections",
+     "url": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections",
+     "source": "PBS",
+     "date": "2026-11-30",
+     "cat": "pol",
+     "summary": "The Vox party expanded its appeal from the fringe to the mainstream, and Spanish voters brought the far-right party to the brink of power, more than 50 years after the death of dictator Francisco Franco."
+    },
+    {
+     "title": "Spain has an election on Sunday. What would a new government mean for Europe?",
+     "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381",
+     "source": "DW",
+     "date": "2026-11-28",
+     "cat": "pol",
+     "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza."
+    },
+    {
+     "title": "Dozens dead after migrant boat bound for Spain capsizes off Mauritania",
+     "url": "https://www.dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922",
+     "source": "DW",
+     "date": "2026-12-01",
+     "cat": "sec",
+     "summary": "Dozens of people have died after a migrant boat bound for Spain capsized off Mauritania, with the latest reports putting the death toll at more than 100. Around 300 people were reportedly aboard the vessel."
+    },
+    {
+     "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+     "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-11-29",
+     "cat": "eco",
+     "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different."
+    },
+    {
+     "title": "Spain's far right eyeing role in power for first time in 51 years",
+     "url": "https://www.bbc.com/news/videos/c65y190jx9gqo",
+     "source": "BBC",
+     "date": "2026-11-30",
+     "cat": "sec",
+     "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+    }
+   ]
+  },
+  {
+   "key": "sd",
+   "name": "Sudan",
+   "flag": "🇸🇩",
+   "hot": "Fighting spread in the Blue Nile region as the army and RSF traded claims of captured towns, and the UAE withdrew from the four-nation peace effort.",
+   "target": 5,
+   "figure": null,
+   "watch": {
+    "text": "Whether the US ceasefire push survives the UAE's exit from the Quad peace group.",
+    "links": [
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+     ],
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+     "source": "Al Jazeera",
+     "date": "2026-12-02",
+     "cat": "sec",
+     "summary": "The now three-country ⁠group consists of the US, Saudi Arabia and Egypt."
+    },
+    {
+     "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "sec",
+     "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks."
+    },
+    {
+     "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
+     "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Disagreements over the approach to ending Sudan's war raise questions about the future of international mediation."
+    },
+    {
+     "title": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
+     "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs",
+     "source": "Al Jazeera",
+     "date": "2026-12-03",
+     "cat": "pol",
+     "summary": "Sudan says Abu Dhabi’s withdrawal would allow Khartoum to engage more positively with the group's remaining members."
+    },
+    {
+     "title": "Protests erupt in Port Sudan over rising living costs and fuel shortages",
+     "url": "https://www.dabangasudan.org/en/all-news/article/protests-erupt-in-port-sudan-over-rising-living-costs-and-fuel-shortages",
+     "source": "Radio Dabanga",
+     "date": "2026-11-30",
+     "cat": "eco",
+     "summary": "Residents took to the streets in Port Sudan on Monday morning, blocking major roads for... The post Protests erupt in Port Sudan over rising living costs and fuel shortages appeared first on Dabanga Radio TV Online ."
+    }
+   ]
+  }
+ ],
+ "partial": false,
+ "hotspot_items": 20
+}

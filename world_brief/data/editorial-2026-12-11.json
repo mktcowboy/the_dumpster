@@ -1,0 +1,302 @@
+{
+ "glance": [
+  {
+   "headline": "Gadi Eisenkot sworn in as Israel's new prime minister, in Knesset vote that ousted Benjamin Netanyahu",
+   "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israels-new-prime-minister-ousting-netanyahu/a-80193422",
+   "date": "2026-12-11"
+  },
+  {
+   "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09"
+  },
+  {
+   "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10"
+  },
+  {
+   "headline": "Trump says Putin agreed to two short ceasefires with Ukraine",
+   "summary": "Donald Trump said that Vladimir Putin had agreed to a pair of holiday ceasefires in Ukraine. It comes after Ukraine blamed Russia for a car explosion that killed Ukrainian military officers in Kyiv.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-ger-1023-rdf",
+   "date": "2026-12-11"
+  },
+  {
+   "headline": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
+   "summary": "Key developments on Dec. 11: General, officers killed in Kyiv car bombing attack, source says 'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16 Putin agrees to 'Holiday Ceasefire' over New Year and Orthodox Christmas, Trump says, despite Russia's",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/",
+   "date": "2026-12-11"
+  },
+  {
+   "headline": "Far right takes power in German state for first time since World War Two",
+   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cj5y177legd0o",
+   "date": "2026-12-08"
+  },
+  {
+   "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09"
+  },
+  {
+   "headline": "France: PM survives no-confidence votes to pass 2027 budget by decree",
+   "summary": "French Prime Minister Sebastien Lecornu has survived two no-confidence votes as he attempts to pass his budget bit by bit using constitutional powers. He appeased the far-right National Rally with pension concessions.",
+   "source": "DW",
+   "url": "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259",
+   "date": "2026-12-11"
+  },
+  {
+   "headline": "Dozens reported killed in clashes in Somalia’s Baidoa",
+   "summary": "Heavy fighting in southwestern Somalia has killed and wounded many, although reports of casualty figures vary widely.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
+   "date": "2026-12-08"
+  },
+  {
+   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cm782xw1dw56o",
+   "date": "2026-12-05"
+  },
+  {
+   "headline": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+   "summary": "Woolworths shuts online shopping after hackers breached a customer database with 14 million customer records.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+   "date": "2026-12-09"
+  },
+  {
+   "headline": "Bangladesh summons Indian envoy, lodges protest over suspected drone intrusions",
+   "summary": "Bangladesh's Ministry of Foreign Affairs on Tuesday summoned India's Acting High Commissioner in Dhaka Pawan Badhe over alleged drone intrusions into Bangladeshi airspace.",
+   "source": "chinadailyhk",
+   "url": "https://www.chinadailyasia.com/hk/article/643964",
+   "date": "2026-12-08"
+  }
+ ],
+ "watch": {
+  "us": {
+   "text": "Whether Congress averts a government shutdown, and the fallout from the Fed's rate hike and the House vote to curb the Iran war.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+    ]
+   ]
+  },
+  "cn": {
+   "text": "Xi Jinping's trip to the G20 summit in Miami and whether the US-China trade truce is formally extended.",
+   "links": [
+    [
+     "Mainline Media News",
+     "https://www.mainlinemedianews.com/2026/12/11/china-xi-g20-florida/"
+    ],
+    [
+     "SCMP",
+     "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+    ]
+   ]
+  },
+  "ru": {
+   "text": "Whether Putin's agreed holiday ceasefires hold, and the EU's adoption of its 22nd sanctions package.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-ger-1023-rdf"
+    ],
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+    ]
+   ]
+  },
+  "in": {
+   "text": "Results of Modi's four-nation tour, including a possible Canada free trade deal, and the expiring India-Bangladesh water treaty.",
+   "links": [
+    [
+     "Los Angeles Times",
+     "https://www.latimes.com/world-nation/story/2026-12-11/indias-modi-visits-canada-with-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "jp": {
+   "text": "Follow-through on Japan's ¥66.3 trillion five-year defence plan and the long-range missile deployment in Hokkaido.",
+   "links": [
+    [
+     "The Japan Times",
+     "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/"
+    ],
+    [
+     "Anadolu Ajansı",
+     "https://aa.com.tr/en/asia-pacific/japan-deploys-long-range-missile-system-at-base-in-hokkaido/4156018"
+    ]
+   ]
+  },
+  "de": {
+   "text": "How Berlin and the CDU respond to the AfD's first state government in Saxony-Anhalt.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/new-afd-state-premier-shakes-berlins-political-establishment/a-80199242?maca=en-rss-en-ger-1023-rdf"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-ger-1023-rdf"
+    ]
+   ]
+  },
+  "fr": {
+   "text": "Implementation of the 2027 budget passed by decree, and Macron's push for an EU budget deal.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259"
+    ],
+    [
+     "POLITICO.eu",
+     "https://www.politico.eu/article/macron-eu-budget-deal-von-der-leyen/"
+    ]
+   ]
+  },
+  "gb": {
+   "text": "Whether the Bank of England raises rates after October's stalled growth, and the Eritrea visa row.",
+   "links": [
+    [
+     "Euronews.com",
+     "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "br": {
+   "text": "Lula's preparations for his fourth term after certification, and Brazil's stance at the Miami G20.",
+   "links": [
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/en/politica/noticia/2026-12/lula-and-alckmin-receive-certification-new-term"
+    ],
+    [
+     "SCMP",
+     "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs"
+    ]
+   ]
+  },
+  "sa": {
+   "text": "Whether Saudi-Houthi strikes keep escalating after the attacks on Riyadh's Kingdom Tower.",
+   "links": [
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+    ]
+   ]
+  },
+  "il": {
+   "text": "The makeup and first moves of Gadi Eisenkot's new government, and Netanyahu's next steps in opposition.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/gadi-eisenkot-becomes-israels-new-prime-minister-ousting-netanyahu/a-80193422"
+    ],
+    [
+     "BBC News",
+     "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  "ua": {
+   "text": "Whether the announced short ceasefires materialise, and the investigation into the Kyiv car bombing that killed military officers.",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-ger-1023-rdf"
+    ],
+    [
+     "The Kyiv Independent",
+     "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"
+    ]
+   ]
+  },
+  "bd": {
+   "text": "The India-Bangladesh water treaty expiry and the drone dispute with New Delhi.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+    ],
+    [
+     "chinadailyhk",
+     "https://www.chinadailyasia.com/hk/article/643964"
+    ]
+   ]
+  },
+  "so": {
+   "text": "Whether fighting in Baidoa between government forces and South West State loyalists subsides.",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia"
+    ]
+   ]
+  },
+  "pk": {
+   "text": "Whether cross-border strikes with Afghanistan escalate after the Reko Diq mine attack.",
+   "links": [
+    [
+     "South China Morning Post",
+     "https://www.scmp.com/video/world/3377575/pakistan-and-afghanistan-trade-cross-border-strikes-after-deadly-mine-attack"
+    ],
+    [
+     "Radio Free Europe/Radio Liberty",
+     "https://www.rferl.org/a/afghanistan-taliban-pakistan-haqqani-violence/33917699.html"
+    ]
+   ]
+  },
+  "au": {
+   "text": "The government's response to the wave of cyberattacks on major Australian companies.",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.com/news/articles/cmx27xwnvyq1o"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
+    ]
+   ]
+  }
+ }
+}
