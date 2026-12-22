@@ -1,6 +1,6 @@
 # Size and style
 
-Self-contained ETF price-history pages. Open either file in a browser; no server is required. Prices are Yahoo Finance daily bars, auto-adjusted for splits and dividends, through December 17, 2026.
+Self-contained ETF price-history pages. Open either file in a browser; no server is required. Prices are Yahoo Finance daily bars, auto-adjusted for splits and dividends, through December 21, 2026.
 
 | File | Purpose |
 | --- | --- |
