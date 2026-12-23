@@ -5,12 +5,16 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import sys
+import webbrowser
 from dataclasses import dataclass
 from datetime import date, datetime
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Iterable
 from urllib.error import URLError
+from urllib.parse import unquote, urlparse
 from urllib.request import Request, urlopen
 
 import matplotlib.dates as mdates
@@ -27,7 +31,7 @@ TEXT = "#c8d0e0"
 SPINE = "#3d4a66"
 LEGEND_FACE = "#1a2340"
 
-DEFAULT_OUT_DIR = Path("/workspace/drawdown/out")
+DEFAULT_OUT_DIR = Path(__file__).resolve().parent / "out"
 
 
 @dataclass
@@ -227,8 +231,6 @@ def _slice(series: pd.Series, start: date | None, end: date | None) -> pd.Series
     if start is not None:
         out = out[out.index >= pd.Timestamp(start)]
     if end is not None:
-        out = out[out.index <= pd.Timestamp(end) + pd.Timedelta(days=0)]
-        # include the end date fully (timestamps at midnight already match)
         out = out[out.index.normalize() <= pd.Timestamp(end)]
     return out
 
@@ -387,7 +389,7 @@ def parse_args(argv: Iterable[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "tickers",
-        nargs="+",
+        nargs="*",
         help="One or more tickers (space- or comma-separated), e.g. QQQ NVDA or QQQ,SPY",
     )
     parser.add_argument(
@@ -422,6 +424,22 @@ def parse_args(argv: Iterable[str] | None = None) -> argparse.Namespace:
         "--iv-snapshot",
         action="store_true",
         help="With --iv, append today's IV metrics to data/iv_snapshots.csv.",
+    )
+    parser.add_argument(
+        "--serve",
+        action="store_true",
+        help="Serve drawdown.html locally with live Yahoo/yfinance and IV endpoints.",
+    )
+    parser.add_argument(
+        "--port",
+        type=int,
+        default=8765,
+        help="Port for --serve (default: 8765).",
+    )
+    parser.add_argument(
+        "--no-open",
+        action="store_true",
+        help="With --serve, do not automatically open the browser.",
     )
     return parser.parse_args(list(argv) if argv is not None else None)
 
@@ -482,11 +500,156 @@ def process_ticker(
     return format_report(primary, unadjusted, chart_path), 0
 
 
+def _chart_payload(history: PriceHistory) -> dict:
+    adj = history.adj_close
+    timestamps = [int(pd.Timestamp(ts.date(), tz="UTC").timestamp()) for ts in adj.index]
+    adj_vals = [float(v) for v in adj.values]
+    if history.close is not None and not history.close.empty:
+        aligned_close = history.close.reindex(adj.index)
+        close_vals = [None if pd.isna(v) else float(v) for v in aligned_close.values]
+    else:
+        close_vals = adj_vals
+    indicators: dict = {"quote": [{"close": close_vals}]}
+    if history.source != "stooq" and history.close is not history.adj_close:
+        indicators["adjclose"] = [{"adjclose": adj_vals}]
+    return {
+        "chart": {
+            "result": [
+                {
+                    "meta": {"symbol": history.ticker, "gmtoffset": 0},
+                    "timestamp": timestamps,
+                    "indicators": indicators,
+                }
+            ],
+            "error": None,
+        }
+    }
+
+
+def _iv_payload(ticker: str) -> dict:
+    from iv import TICKER_TO_VOLINDEX, VOL_INDEXES, analyze_ticker
+
+    m = analyze_ticker(ticker)
+    volindex = TICKER_TO_VOLINDEX.get(m.ticker)
+    return {
+        "ticker": m.ticker,
+        "asof": m.asof.isoformat(),
+        "source": m.source,
+        "spot": m.spot,
+        "r": m.r,
+        "q": m.q,
+        "atm_iv_30d": m.atm_iv_30d,
+        "put25_iv_30d": m.put25_iv_30d,
+        "call25_iv_30d": m.call25_iv_30d,
+        "skew_25d": m.skew_25d,
+        "cboe_iv30": m.cboe_iv30,
+        "near_expiry": m.near_expiry.isoformat() if m.near_expiry else None,
+        "far_expiry": m.far_expiry.isoformat() if m.far_expiry else None,
+        "volindex": volindex,
+        "volindex_label": VOL_INDEXES.get(volindex) if volindex else None,
+        "notes": m.notes,
+    }
+
+
+def _volindex_payload(index: str) -> dict:
+    from iv import VOL_INDEXES, fetch_volindex_history
+
+    idx = index.upper()
+    rows = fetch_volindex_history(idx)
+    points = [{"date": d.isoformat(), "close": float(px)} for d, px in rows]
+    return {
+        "index": idx,
+        "label": VOL_INDEXES.get(idx, idx),
+        "n": len(points),
+        "first": points[0] if points else None,
+        "last": points[-1] if points else None,
+        "points": points,
+    }
+
+
+def serve_local(port: int, initial_tickers: list[str], open_browser: bool = True) -> int:
+    html_path = Path(__file__).resolve().parent / "drawdown.html"
+    if not html_path.is_file():
+        print(f"error: {html_path} not found", file=sys.stderr)
+        return 1
+
+    class Handler(BaseHTTPRequestHandler):
+        def _send_json(self, payload: dict, status: int = 200) -> None:
+            body = json.dumps(payload).encode("utf-8")
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def do_OPTIONS(self) -> None:  # noqa: N802
+            self.send_response(204)
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Access-Control-Allow-Methods", "GET, OPTIONS")
+            self.send_header("Access-Control-Allow-Headers", "Content-Type")
+            self.end_headers()
+
+        def do_GET(self) -> None:  # noqa: N802
+            parsed = urlparse(self.path)
+            parts = [unquote(p) for p in parsed.path.split("/") if p]
+            if not parts or parts == ["drawdown.html"]:
+                body = html_path.read_bytes()
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return
+
+            head = parts[0].lower()
+            symbol = parts[1].strip().upper() if len(parts) > 1 else ""
+            if head == "health":
+                self._send_json({"ok": True, "service": "drawdown-check-local"})
+                return
+            if not symbol:
+                self._send_json({"error": "missing symbol"}, 400)
+                return
+            try:
+                if head == "chart":
+                    self._send_json(_chart_payload(fetch_history(symbol)))
+                elif head == "iv":
+                    self._send_json(_iv_payload(symbol))
+                elif head == "volindex":
+                    self._send_json(_volindex_payload(symbol))
+                else:
+                    self._send_json({"error": f"unknown endpoint /{head}"}, 404)
+            except Exception as exc:  # noqa: BLE001
+                self._send_json({"error": str(exc)}, 502)
+
+        def log_message(self, fmt: str, *args) -> None:
+            print(f"[drawdown-serve] {self.address_string()} - {fmt % args}", file=sys.stderr)
+
+    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    url = f"http://127.0.0.1:{port}/"
+    if initial_tickers:
+        url += f"?ticker={','.join(initial_tickers)}"
+    print(f"Serving drawdown.html at {url} (Ctrl-C to stop)")
+    if open_browser:
+        webbrowser.open(url)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nStopped.")
+    finally:
+        server.server_close()
+    return 0
+
+
 def main(argv: Iterable[str] | None = None) -> int:
     args = parse_args(argv)
     tickers = _expand_tickers(args.tickers)
+    if args.serve:
+        return serve_local(args.port, tickers, open_browser=not args.no_open)
     if not tickers:
-        print("error: no tickers given", file=sys.stderr)
+        print("error: no tickers given (pass tickers or use --serve)", file=sys.stderr)
         return 2
     if args.start and args.end and args.start > args.end:
         print("error: --start cannot be after --end", file=sys.stderr)

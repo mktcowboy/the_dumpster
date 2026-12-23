@@ -203,8 +203,15 @@
         try { localStorage.setItem(PROXY_KEY, q.replace(/\/$/, "")); } catch (e) {}
         return q.replace(/\/$/, "");
       }
-      try { return (localStorage.getItem(PROXY_KEY) || "").replace(/\/$/, ""); }
-      catch (e) { return ""; }
+      let saved = "";
+      try { saved = (localStorage.getItem(PROXY_KEY) || "").replace(/\/$/, ""); }
+      catch (e) { saved = ""; }
+      if (saved) return saved;
+      if ((location.protocol === "http:" || location.protocol === "https:") &&
+          (location.hostname === "127.0.0.1" || location.hostname === "localhost")) {
+        return location.origin;
+      }
+      return "";
     }
     const COLORS = ["#6fa8f5", "#f5c56f", "#7ee0a8", "#f58aa8", "#c9a0f5", "#7ed6df"];
     const BG = "#131a2e";
@@ -375,7 +382,7 @@
       input.value = tickers.join(", ");
       const proxy = getProxy();
       if (!proxy) {
-        setStatus("Set the Yahoo chart proxy URL first (Cloudflare Worker). You can paste it in the Proxy field or add ?proxy=https://your-worker.workers.dev to the page URL.", true);
+        setStatus("Set the Yahoo chart proxy URL first (Cloudflare Worker), or run `python3 drawdown.py --serve` locally. You can paste a Worker URL in the Proxy field or add ?proxy=https://your-worker.workers.dev to the page URL.", true);
         return;
       }
       resultsEl.classList.remove("visible");
@@ -412,8 +419,7 @@
           if (document.getElementById("ivchart").classList.contains("visible")) Plotly.Plots.resize("ivchart");
         });
       }
-      const extra = failures.length ? " Some failed: " + failures.join(" · ") : "";
-      setStatus("Using " + loaded[0].basis + " via " + proxy + "." + extra, failures.length > 0);
+      setStatus(failures.length ? "Some failed: " + failures.join(" · ") : "", failures.length > 0);
     }
 
     function setStatus(text, isError) {

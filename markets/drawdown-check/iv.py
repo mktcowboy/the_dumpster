@@ -81,7 +81,7 @@ TICKER_TO_VOLINDEX = {
 
 OCC_RE = re.compile(r"^([A-Z0-9]+)(\d{6})([CP])(\d{8})$")
 
-DEFAULT_SNAPSHOT = Path("/workspace/drawdown/data/iv_snapshots.csv")
+DEFAULT_SNAPSHOT = Path(__file__).resolve().parent / "data" / "iv_snapshots.csv"
 SNAPSHOT_FIELDS = [
     "date",
     "asof_et",

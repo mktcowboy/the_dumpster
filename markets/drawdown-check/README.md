@@ -21,6 +21,7 @@ python3 drawdown.py QQQ,SPY --start 2015-01-01 --end 2024-12-31
 python3 drawdown.py QQQ --out-dir ./out
 python3 drawdown.py QQQ --no-chart
 python3 drawdown.py NVDA --iv
+python3 drawdown.py --serve
 python3 iv.py NVDA QQQ --history --snapshot
 ```
 
@@ -31,10 +32,12 @@ python3 iv.py NVDA QQQ --history --snapshot
 | `tickers` | One or more symbols, space- or comma-separated |
 | `--start YYYY-MM-DD` | History start; ATH and drawdowns are computed from this date |
 | `--end YYYY-MM-DD` | History end (default: latest available session) |
-| `--out-dir DIR` | Where to write `<TICKER>_drawdown.png` (default: `/workspace/drawdown/out`) |
+| `--out-dir DIR` | Where to write `<TICKER>_drawdown.png` (default: `./out` next to `drawdown.py`) |
 | `--no-chart` | Print stats only; skip PNGs |
 | `--iv` | Also print 30-day ATM and 25-delta implied volatility from the live option chain |
 | `--iv-snapshot` | With `--iv`, append today's IV metrics to `data/iv_snapshots.csv` |
+| `--serve` | Serve `drawdown.html` locally with live data endpoints (no Cloudflare Worker needed) |
+| `--port PORT` | Port for `--serve` (default: `8765`) |
 
 ## Output
 
@@ -63,7 +66,7 @@ QQQ
   Current drawdown: -x.xx%
   Max drawdown:    -xx.xx%  (peak YYYY-MM-DD → trough YYYY-MM-DD)
   Days since ATH:  N
-  Chart:           /workspace/drawdown/out/QQQ_drawdown.png
+  Chart:           out/QQQ_drawdown.png
 ```
 
 ## Local HTML page
@@ -100,7 +103,7 @@ These official indexes are VIX-style *variance-strip* 30-day IVs, not 25-delta p
 To **accumulate** our own 30-day 25-delta history going forward, run a weekday snapshot after the cash close (about 16:15 America/New_York):
 
 ```bash
-python3 /workspace/drawdown/iv.py NVDA QQQ SPY AAPL --snapshot
+python3 iv.py NVDA QQQ SPY AAPL --snapshot
 ```
 
 That appends a row to `data/iv_snapshots.csv`. A scheduled routine, such as cron, is the right way to do this daily; this repo does not create one automatically.
