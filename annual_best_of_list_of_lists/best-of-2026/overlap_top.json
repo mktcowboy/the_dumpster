@@ -1,242 +1,242 @@
 [
 [
-40,
+56,
 "Movies",
 "You Can See Everything",
 ""
 ],
 [
-37,
+52,
 "Albums",
 "Lost Weekend",
 ""
 ],
 [
-33,
-"TV",
-"Widow’s Bay",
-" (Apple TV)"
-],
-[
-33,
+46,
 "Albums",
 "you seem pretty sad for a girl so in love",
 ""
 ],
 [
-31,
-"TV",
-"The Pitt",
-" (HBO Max)"
-],
-[
-30,
-"Movies",
-"The Odyssey",
-" (Christopher Nolan)"
-],
-[
-30,
+43,
 "Albums",
 "Popstar",
 ""
 ],
 [
-29,
+38,
 "TV",
-"Furious",
-" (Hulu)"
+"Widow’s Bay",
+" (Apple TV)"
 ],
 [
-27,
-"Books",
-"London Falling",
-""
+38,
+"Movies",
+"The Odyssey",
+" (Christopher Nolan)"
 ],
 [
-27,
-"Albums",
-"It Goes On",
-""
+37,
+"TV",
+"The Pitt",
+" (HBO Max)"
 ],
 [
-26,
-"Books",
-"The Disappearers",
-""
-],
-[
-26,
-"Albums",
-"U",
-""
-],
-[
-26,
+37,
 "Albums",
 "Music, Fashion, Film",
 ""
 ],
 [
-25,
-"Movies",
-"The Invite",
-" (Olivia Wilde)"
-],
-[
-25,
-"Movies",
-"Possible Love",
-" (Lee Chang-dong)"
-],
-[
-25,
-"Movies",
-"Blue Heron",
-" (Sophy Romvari)"
-],
-[
-25,
+37,
 "Albums",
 "Dopamine Chamber",
 ""
 ],
 [
-24,
-"Albums",
-"Inferno",
-""
-],
-[
-23,
+36,
 "TV",
-"Industry",
-" (HBO)"
+"Furious",
+" (Hulu)"
 ],
 [
-23,
-"TV",
-"East of Eden",
-" (Netflix)"
-],
-[
-23,
-"TV",
-"A Knight of the Seven Kingdoms",
-" (HBO)"
-],
-[
-23,
+36,
 "Movies",
-"NAZA",
+"Possible Love",
+" (Lee Chang-dong)"
+],
+[
+35,
+"Albums",
+"U",
 ""
 ],
 [
-22,
+34,
+"Albums",
+"It Goes On",
+""
+],
+[
+33,
+"Movies",
+"The Invite",
+" (Olivia Wilde)"
+],
+[
+33,
+"Books",
+"London Falling",
+""
+],
+[
+32,
 "Movies",
 "Teenage Sex and Death at Camp Miasma",
 " (Jane Schoenbrun)"
 ],
 [
-22,
+32,
+"Albums",
+"Inferno",
+""
+],
+[
+30,
 "Movies",
-"Paper Tiger",
-" (James Gray)"
+"Blue Heron",
+" (Sophy Romvari)"
 ],
 [
-22,
+29,
+"TV",
+"East of Eden",
+" (Netflix)"
+],
+[
+29,
 "Books",
-"John of John",
-" (Douglas Stuart)"
+"The Disappearers",
+""
 ],
 [
-21,
+28,
+"TV",
+"A Knight of the Seven Kingdoms",
+" (HBO)"
+],
+[
+28,
 "Movies",
 "Wild Horse Nine",
 ""
 ],
 [
-21,
+28,
 "Movies",
-"The Debut",
-" (Jesse Eisenberg)"
-],
-[
-21,
-"Movies",
-"Tender Loving Care",
-" (Mike Leigh)"
-],
-[
-21,
-"Movies",
-"Project Hail Mary",
+"NAZA",
 ""
 ],
 [
-21,
-"Movies",
-"Once Upon a Time in Harlem",
-""
-],
-[
-21,
-"Books",
-"American Hagwon",
-" (Min Jin Lee)"
-],
-[
-21,
+28,
 "Albums",
 "WOR$T GIRL IN AMERICA",
 ""
 ],
 [
-21,
-"Albums",
-"URGH",
-""
-],
-[
-21,
-"Albums",
-"Train on the Island",
-""
-],
-[
-20,
-"Books",
-"Kin",
-" (Tayari Jones)"
-],
-[
-20,
-"Albums",
-"you made me / skin on linen",
-""
-],
-[
-20,
+28,
 "Albums",
 "New Avatar",
 ""
 ],
 [
-19,
+27,
+"TV",
+"Industry",
+" (HBO)"
+],
+[
+27,
+"Movies",
+"The Debut",
+" (Jesse Eisenberg)"
+],
+[
+27,
+"Movies",
+"Project Hail Mary",
+""
+],
+[
+27,
+"Movies",
+"Paper Tiger",
+" (James Gray)"
+],
+[
+26,
+"Movies",
+"28 Years Later: The Bone Temple",
+" (Nia DaCosta)"
+],
+[
+26,
+"Albums",
+"you made me / skin on linen",
+""
+],
+[
+26,
+"Albums",
+"URGH",
+""
+],
+[
+26,
+"Albums",
+"Train on the Island",
+""
+],
+[
+25,
+"Movies",
+"Tender Loving Care",
+" (Mike Leigh)"
+],
+[
+25,
+"Movies",
+"La Bola Negra",
+""
+],
+[
+25,
 "Movies",
 "All of a Sudden",
-" (Ryusuke Hamaguchi)"
+""
 ],
 [
-18,
-"TV",
-"The Lowdown",
-" (FX)"
+25,
+"Books",
+"John of John",
+" (Douglas Stuart)"
 ],
 [
-18,
-"TV",
-"Cupertino",
-" (CBS)"
+23,
+"Movies",
+"Once Upon a Time in Harlem",
+" (William Greaves and David Greaves)"
+],
+[
+23,
+"Books",
+"American Hagwon",
+" (Min Jin Lee)"
+],
+[
+23,
+"Albums",
+"Cry Baby",
+" (Vince Staples)"
 ]
 ]
