@@ -14743,6 +14743,27 @@
      ]
     },
     {
+     "title": "The Jellyfish King",
+     "creator": "Brecht Evens",
+     "count": 4,
+     "sources": [
+      67,
+      72,
+      70,
+      71
+     ]
+    },
+    {
+     "title": "Absolute Wonder Woman",
+     "creator": "Kelly Thompson, Hayden Sherman, and Jordie Bellaire",
+     "count": 3,
+     "sources": [
+      68,
+      69,
+      71
+     ]
+    },
+    {
      "title": "Bedford Street",
      "creator": "Ross Murray",
      "count": 3,
@@ -14759,6 +14780,16 @@
      "sources": [
       69,
       70,
+      71
+     ]
+    },
+    {
+     "title": "Concrete: Stars Over Sand",
+     "creator": "Paul Chadwick",
+     "count": 3,
+     "sources": [
+      68,
+      69,
       71
      ]
     },
@@ -14783,6 +14814,46 @@
      ]
     },
     {
+     "title": "Heaven",
+     "creator": "Katie Skelly",
+     "count": 3,
+     "sources": [
+      68,
+      69,
+      71
+     ]
+    },
+    {
+     "title": "I Can't Stop Thinking About Horses And Sex",
+     "creator": "Lisa Hanawalt",
+     "count": 3,
+     "sources": [
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "title": "Identical",
+     "creator": "Leah Hayes",
+     "count": 3,
+     "sources": [
+      69,
+      72,
+      71
+     ]
+    },
+    {
+     "title": "Major Taylor",
+     "creator": "Frederick Noland",
+     "count": 3,
+     "sources": [
+      72,
+      70,
+      71
+     ]
+    },
+    {
      "title": "Metadoggoz",
      "creator": "Bérénice Motais de Narbonne",
      "count": 3,
@@ -14793,13 +14864,33 @@
      ]
     },
     {
-     "title": "The Jellyfish King",
-     "creator": "Brecht Evens",
+     "title": "Soviet Land",
+     "creator": "Pierre-Henry Gomont",
      "count": 3,
      "sources": [
-      67,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "title": "Spoke",
+     "creator": "Kat Leyh",
+     "count": 3,
+     "sources": [
+      68,
+      70,
+      71
+     ]
+    },
+    {
+     "title": "The Mess",
+     "creator": "Noah Van Sciver",
+     "count": 3,
+     "sources": [
+      69,
       72,
-      70
+      71
      ]
     },
     {
@@ -14831,20 +14922,38 @@
      ]
     },
     {
-     "title": "Absolute Wonder Woman",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      68,
-      69
-     ]
-    },
-    {
      "title": "Acme Novelty Library 21",
      "creator": "Chris Ware",
      "count": 2,
      "sources": [
       67,
+      71
+     ]
+    },
+    {
+     "title": "All the Cameras In My Room",
+     "creator": "Michael DeForge",
+     "count": 2,
+     "sources": [
+      72,
+      71
+     ]
+    },
+    {
+     "title": "All the Living",
+     "creator": "Roman Muradov",
+     "count": 2,
+     "sources": [
+      70,
+      71
+     ]
+    },
+    {
+     "title": "Animan",
+     "creator": "Anouk Ricard",
+     "count": 2,
+     "sources": [
+      70,
       71
      ]
     },
@@ -14867,12 +14976,12 @@
      ]
     },
     {
-     "title": "Concrete: Sand Over Stars",
-     "creator": "Paul Chadwick",
+     "title": "Bitter Pill",
+     "creator": "Clément Xavier and Héloïse Chochois",
      "count": 2,
      "sources": [
-      68,
-      69
+      69,
+      71
      ]
     },
     {
@@ -14894,30 +15003,12 @@
      ]
     },
     {
-     "title": "Heaven",
-     "creator": "Katie Skelly",
-     "count": 2,
-     "sources": [
-      68,
-      69
-     ]
-    },
-    {
-     "title": "I Can't Stop Thinking About Horses And Sex",
-     "creator": "Lisa Hanawalt",
+     "title": "Framing Emmett Till: Exposing Dark Fear",
+     "creator": "Christopher Benson and Eric Battle",
      "count": 2,
      "sources": [
       69,
-      70
-     ]
-    },
-    {
-     "title": "Identical",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      69,
-      72
+      71
      ]
     },
     {
@@ -14939,6 +15030,15 @@
      ]
     },
     {
+     "title": "Like Swimmers",
+     "creator": "Dash Shaw",
+     "count": 2,
+     "sources": [
+      67,
+      71
+     ]
+    },
+    {
      "title": "Luna Express",
      "creator": "Campbell Whyte",
      "count": 2,
@@ -14948,12 +15048,12 @@
      ]
     },
     {
-     "title": "Major Taylor: The World's Fastest Man",
-     "creator": "Frederick Noland",
+     "title": "My Summer Diary",
+     "creator": "Caroline Cash",
      "count": 2,
      "sources": [
-      72,
-      70
+      69,
+      71
      ]
     },
     {
@@ -14966,6 +15066,33 @@
      ]
     },
     {
+     "title": "Red Book",
+     "creator": "James Tynion",
+     "count": 2,
+     "sources": [
+      69,
+      71
+     ]
+    },
+    {
+     "title": "Requiem for Gaza",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      67,
+      71
+     ]
+    },
+    {
+     "title": "Settlers of the Storm Worlds",
+     "creator": "Carla Speed McNeil",
+     "count": 2,
+     "sources": [
+      69,
+      71
+     ]
+    },
+    {
      "title": "Silent Jenny",
      "creator": "Mathieu Bablet",
      "count": 2,
@@ -14975,21 +15102,30 @@
      ]
     },
     {
-     "title": "Soviet Land",
-     "creator": "Pierre-Henry Gomont",
+     "title": "Stay",
+     "creator": "Jesse Rimler",
      "count": 2,
      "sources": [
-      69,
-      70
+      72,
+      71
      ]
     },
     {
-     "title": "Spoke",
-     "creator": "Kat Leyh",
+     "title": "Swamp Thing 1989",
+     "creator": "Rick Veitch",
      "count": 2,
      "sources": [
-      68,
-      70
+      69,
+      71
+     ]
+    },
+    {
+     "title": "The Abyss of Oblivion",
+     "creator": "Paco Rosa and Rodrigo Terrasa",
+     "count": 2,
+     "sources": [
+      66,
+      71
      ]
     },
     {
@@ -15011,59 +15147,38 @@
      ]
     },
     {
-     "title": "The Mess",
-     "creator": "",
+     "title": "The Peril Of The Brutal Dark: An Ezra Cain Mystery",
+     "creator": "Chris Condon and Jacob Phillips",
      "count": 2,
      "sources": [
       69,
-      72
-     ]
-    },
-    {
-     "title": "1. And Up! They Sprung!",
-     "creator": "Mili St. John",
-     "count": 1,
-     "sources": [
       71
      ]
     },
     {
-     "title": "10. Smoke",
-     "creator": "Fidelia Schlegl",
-     "count": 1,
+     "title": "The Twilight Zone",
+     "creator": "",
+     "count": 2,
      "sources": [
+      68,
       71
      ]
     },
     {
-     "title": "2. Meatloaf Castle #2",
-     "creator": "Molly Lecko Herro",
-     "count": 1,
+     "title": "Welcome to Hell",
+     "creator": "Mohammad Sabaaneh",
+     "count": 2,
      "sources": [
+      70,
       71
      ]
     },
     {
-     "title": "3. River Rangers #9/10",
-     "creator": "Henry McCausland",
-     "count": 1,
+     "title": "We're Taking Everyone Down with Us",
+     "creator": "Matthew Rosenberg and Stefano Landini",
+     "count": 2,
      "sources": [
-      71
-     ]
-    },
-    {
-     "title": "4. Bimbo Agitprop",
-     "creator": "Raquelle Jac",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "5. Boat Life Vol. 2",
-     "creator": "Tsuge Tadao",
-     "count": 1,
-     "sources": [
+      72,
       71
      ]
     },
@@ -15076,35 +15191,59 @@
      ]
     },
     {
-     "title": "6. Confetti Girls",
-     "creator": "Audra Stang",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "8. All the Cameras in My Room",
-     "creator": "Michael DeForge",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "9. Conversations with Don DeLillo and Other Conversations",
-     "creator": "Drew Lerman",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
      "title": "A Brief History of a Long War: Ukraine's Fight Against Russian Domination",
      "creator": "Mariam Naiem, Yulia Vus, Ivan Kypibida",
      "count": 1,
      "sources": [
       74
+     ]
+    },
+    {
+     "title": "A Cabeça",
+     "creator": "Ana Corneau",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "A Lullaby From Hell",
+     "creator": "Hideshi Hino",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "A Nobody Artist",
+     "creator": "Yoshiharu Tsuge",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "A Star Called the Sun",
+     "creator": "Simon Roy",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "A Very Good Parade",
+     "creator": "Eleanor Davis",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "A Widow and Her Friends",
+     "creator": "Charles Dana Gibson",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15132,27 +15271,35 @@
      ]
     },
     {
-     "title": "All the Cameras In My Room",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      72
-     ]
-    },
-    {
-     "title": "All the comics I read",
-     "creator": "Snail this year",
+     "title": "Absolute Martian Manhunter",
+     "creator": "Deniz Camp, illustrated by Javier Rodriguez",
      "count": 1,
      "sources": [
       71
      ]
     },
     {
-     "title": "All the Living",
-     "creator": "Roman Muradov",
+     "title": "Ace of Hearts: Lessons in Love from an Asexual Girl",
+     "creator": "Cooklin",
      "count": 1,
      "sources": [
-      70
+      71
+     ]
+    },
+    {
+     "title": "Ad ogni modo",
+     "creator": "Paolo Bacilieri",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Akari",
+     "creator": "Marco Kohinata",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15180,7 +15327,7 @@
      ]
     },
     {
-     "title": "An Awesome Scar From a Painless Wound",
+     "title": "An Awesome Scar from a Painless Wound",
      "creator": "Phoebe Mol",
      "count": 1,
      "sources": [
@@ -15188,16 +15335,8 @@
      ]
     },
     {
-     "title": "Animan",
-     "creator": "Anouk Ricard",
-     "count": 1,
-     "sources": [
-      70
-     ]
-    },
-    {
-     "title": "Anna Haifisch",
-     "creator": "The Artist Portfolio Edition",
+     "title": "And Up! They Sprung!",
+     "creator": "Mili St. John",
      "count": 1,
      "sources": [
       71
@@ -15212,11 +15351,35 @@
      ]
     },
     {
+     "title": "Asadora",
+     "creator": "Naoki Urasawa",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Assorted Crisis Events",
+     "creator": "Deniz Camp, illustrated by Eric Zawadzki",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Assorted Crisis Events Vol. 2",
      "creator": "",
      "count": 1,
      "sources": [
       72
+     ]
+    },
+    {
+     "title": "Asura",
+     "creator": "George Akiyama",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15236,6 +15399,54 @@
      ]
     },
     {
+     "title": "Ayaka is in Love with Hiroko",
+     "creator": "Sal Jiang",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Baby",
+     "creator": "Patrick Kyle",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Back to the Savage Land: Barry Windsor-Smith at Marvel",
+     "creator": "Barry Windsor-Smith",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Bagel 1: The Sandwich Issue",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Bags",
+     "creator": "Patrick McHale & Gavin Fullerton",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Bangs",
+     "creator": "Madeline Guido",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Basil Wolverton's Spacehawk",
      "creator": "Basil Wolverton",
      "count": 1,
@@ -15252,8 +15463,24 @@
      ]
     },
     {
-     "title": "Ben Katchor",
-     "creator": "Hotel & Farm",
+     "title": "Being Alive",
+     "creator": "Simon Hanselmann",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Belfaust Episode 10: Road to Pair O’Dice",
+     "creator": "David Sandlin",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Belfaust Episode 9: Road to Nowhere",
+     "creator": "David Sandlin",
      "count": 1,
      "sources": [
       71
@@ -15276,8 +15503,16 @@
      ]
     },
     {
-     "title": "Bernadette #3 , anthology edited by Angela Fanche and Katie Lane (Self-published)",
-     "creator": "highlights include Clair Gunther and Ines Estrada",
+     "title": "Bernadette #3",
+     "creator": "Angela Fanche and Katie Lane",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Betas",
+     "creator": "Nick Maandag",
      "count": 1,
      "sources": [
       71
@@ -15289,6 +15524,22 @@
      "count": 1,
      "sources": [
       70
+     ]
+    },
+    {
+     "title": "Big Pool",
+     "creator": "Chris Harnan",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Billy Bat",
+     "creator": "Naoki Urasawa and Takashi Nagasaki",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15308,16 +15559,32 @@
      ]
     },
     {
-     "title": "Bitter Pill: Randy Shilts and the Dawn of the HIV/AIDS Epidemic",
-     "creator": "",
+     "title": "Bitchy!",
+     "creator": "Roberta Gregory",
      "count": 1,
      "sources": [
-      69
+      71
      ]
     },
     {
      "title": "Bizarro: Year None",
      "creator": "Eric Carrasco, Kevin Smith, Nick Pitarra",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Black Jack Deluxe Edition volume 1",
+     "creator": "Osamu Tezuka",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Black Orion",
+     "creator": "Bruno Seelig",
      "count": 1,
      "sources": [
       71
@@ -15332,8 +15599,56 @@
      ]
     },
     {
+     "title": "Blind Alley No. Four",
+     "creator": "Adam de Souza",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Blj",
+     "creator": "Leo Fox",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Bloom",
      "creator": "Andrew White",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Bloonky Gator",
+     "creator": "Vicky BunBun",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Boat Life Vol. 2",
+     "creator": "Tsuge Tadao",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Body Heat",
+     "creator": "Tiff",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Boners Make No Sense",
+     "creator": "Yerrie Choo",
      "count": 1,
      "sources": [
       71
@@ -15348,6 +15663,54 @@
      ]
     },
     {
+     "title": "Boris et Babette et tous les squelettes",
+     "creator": "Tanja Esch",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Box Garden Beetle",
+     "creator": "Kondoh Akino",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Brink: The Call of The Void",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Brownfield Action Family #2",
+     "creator": "Ted May",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Brownfield Action Family 3",
+     "creator": "Ted May",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Calentura",
+     "creator": "Zephir",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Can You Kiss Me First? Vol. 1",
      "creator": "Yamayade",
      "count": 1,
@@ -15356,8 +15719,8 @@
      ]
     },
     {
-     "title": "Cecilia Vårhed",
-     "creator": "Lord All Smitey",
+     "title": "Caught Lookin’ 1",
+     "creator": "Andrew Alexander",
      "count": 1,
      "sources": [
       71
@@ -15372,6 +15735,14 @@
      ]
     },
     {
+     "title": "Checked Out",
+     "creator": "Katie Fricas",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Chicken Heart",
      "creator": "",
      "count": 1,
@@ -15380,8 +15751,24 @@
      ]
     },
     {
-     "title": "Chris Ware",
-     "creator": "Acme Novelty Library #21",
+     "title": "Chin Music",
+     "creator": "Richard Short",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Chöd",
+     "creator": "Helge Reumann",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Clap Twice If You Think I'm a Funny Girl",
+     "creator": "Natalie Raskin",
      "count": 1,
      "sources": [
       71
@@ -15396,11 +15783,91 @@
      ]
     },
     {
+     "title": "Confetti Girls",
+     "creator": "Audra Stang",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Contra Amazon",
+     "creator": "Luísa Lacombe",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Conversations with Don DeLillo and Other Conversations",
+     "creator": "Drew Lerman",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "cool girl, cool guy, cool kid",
+     "creator": "Rachel Bivens",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Corpse Knight",
+     "creator": "Michael Chaves, Rico Renzi, Matthew Roberts",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Crazy For You",
+     "creator": "Steve Lafler and Paul Theroux",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Creamthing",
+     "creator": "Sam Hensley",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Creeep Heap",
+     "creator": "Jean Paul Milné",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Crepusculine 2",
+     "creator": "Conor Stechtschulte",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Criminal: Five Gears in Reverse",
      "creator": "",
      "count": 1,
      "sources": [
       72
+     ]
+    },
+    {
+     "title": "Crooked Teeth #10",
+     "creator": "Nate Doyle",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15412,6 +15879,14 @@
      ]
     },
     {
+     "title": "Crush",
+     "creator": "Hannah K. Lee",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Curtain",
      "creator": "Repinter",
      "count": 1,
@@ -15420,8 +15895,8 @@
      ]
     },
     {
-     "title": "Dash Shaw",
-     "creator": "Like Swimmers",
+     "title": "Damnation Is An Empty Threat",
+     "creator": "Brad Dwyer",
      "count": 1,
      "sources": [
       71
@@ -15446,6 +15921,14 @@
     {
      "title": "Dead End Dot Com",
      "creator": "Bells White",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Dead Friend",
+     "creator": "Simon Gärdenfors",
      "count": 1,
      "sources": [
       71
@@ -15500,8 +15983,56 @@
      ]
     },
     {
+     "title": "DoomQuest #2",
+     "creator": "Alex Ross",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Drawing Links",
+     "creator": "Edith Zimmerman",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Dream Math",
+     "creator": "Tom Herpich",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Eat Shit and Die: Thanks for Nothing",
      "creator": "Harper Brown",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Eightball 1 Facsimile Edition",
+     "creator": "Daniel Clowes",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Eldorado",
+     "creator": "Marcello Quintanilha",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Em queda livre",
+     "creator": "Felipe Portugal",
      "count": 1,
      "sources": [
       71
@@ -15540,6 +16071,22 @@
      ]
     },
     {
+     "title": "Et lorsque ma vengeance s'abbatra sur vous",
+     "creator": "Gus Moreno and Jakub Rebelka",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Everglide",
+     "creator": "Carlos Conzalez",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Everybody Dies!",
      "creator": "Kelly Froh",
      "count": 1,
@@ -15564,11 +16111,35 @@
      ]
     },
     {
+     "title": "Fed-Up Office Lady Wants to Serve the Villainess",
+     "creator": "Nekotarou",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Fielder 4",
+     "creator": "Kevin Huizenga",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Fish and Water",
      "creator": "Gengoroh Tagame",
      "count": 1,
      "sources": [
       67
+     ]
+    },
+    {
+     "title": "Flea",
+     "creator": "Mara Ramirez",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15588,6 +16159,22 @@
      ]
     },
     {
+     "title": "Forgive-Me-Not",
+     "creator": "Mari Costa",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Forming",
+     "creator": "Jesse Moynihan",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Fort Psycho",
      "creator": "Matt Kindt, Brian Hurtt",
      "count": 1,
@@ -15596,11 +16183,19 @@
      ]
     },
     {
-     "title": "Framing Emmett Till: Exposing Dark Fear",
-     "creator": "",
+     "title": "Freaks Squeele",
+     "creator": "Florent Maudoux",
      "count": 1,
      "sources": [
-      69
+      71
+     ]
+    },
+    {
+     "title": "Fritz the Cat",
+     "creator": "Robert Crumb",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15636,6 +16231,22 @@
      ]
     },
     {
+     "title": "Gentrivacation",
+     "creator": "Apolo Cacho",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Germ of Cosmos",
+     "creator": "CF",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Ghosts in My House",
      "creator": "Eleanor Crewes",
      "count": 1,
@@ -15644,11 +16255,43 @@
      ]
     },
     {
+     "title": "Girl Yaoi",
+     "creator": "Ana Two",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "God Bless You, Myron Circle",
+     "creator": "Drew Lerman",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Gumshoe",
      "creator": "Brenna Thummler",
      "count": 1,
      "sources": [
       74
+     ]
+    },
+    {
+     "title": "Gutter Hunter #4",
+     "creator": "Robin Bougie",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "H.P. Lovercraft's The Shadow out of Time",
+     "creator": "Gou Tanabe",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15684,6 +16327,30 @@
      ]
     },
     {
+     "title": "Hax Memora",
+     "creator": "Lale Westvind",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "He Rolled Me Up Like a Grilled Squid",
+     "creator": "Yoshiharu Tsuge",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Head Lopper",
+     "creator": "Andrew MacLean",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Heartstopper, Volume 6",
      "creator": "Alice Oseman",
      "count": 1,
@@ -15700,8 +16367,8 @@
      ]
     },
     {
-     "title": "Helge Reumann",
-     "creator": "Chöd",
+     "title": "Hefty Duck’s Animal Comix #1",
+     "creator": "Noah van Sciver",
      "count": 1,
      "sources": [
       71
@@ -15716,6 +16383,14 @@
      ]
     },
     {
+     "title": "Hello, I’m Johnny Cash",
+     "creator": "Billy Zeoli, art by Al Hartley",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Hellraiser Resurrections: The Onanistic Ritual One-shot",
      "creator": "",
      "count": 1,
@@ -15724,8 +16399,40 @@
      ]
     },
     {
-     "title": "Hotel and Farm",
+     "title": "Hide and Seek",
+     "creator": "Yoshiko Naono",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "High Strangeness (Deluxe Edition)",
+     "creator": "Chris Condon, Christopher Cantwell and Daniel Noah",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Hotel & Farm",
      "creator": "Ben Katchor",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "How Are You",
+     "creator": "Miki Yamamoto",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "How I Make Comics",
+     "creator": "Kim Deitch",
      "count": 1,
      "sources": [
       71
@@ -15756,6 +16463,14 @@
      ]
     },
     {
+     "title": "If I Could But See It",
+     "creator": "Nick Thorkelson",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Illusions #3",
      "creator": "Floyd Tangeman",
      "count": 1,
@@ -15780,6 +16495,30 @@
      ]
     },
     {
+     "title": "Infini",
+     "creator": "Frédéric Coché",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Irises",
+     "creator": "Christine Tyler Hill",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Iron Scrote",
+     "creator": "Cori Walters",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Is Ted Ok?",
      "creator": "",
      "count": 1,
@@ -15793,22 +16532,6 @@
      "count": 1,
      "sources": [
       74
-     ]
-    },
-    {
-     "title": "Jim Woodring",
-     "creator": "Quacky",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "Joe Kessler",
-     "creator": "Karavan för en drottning",
-     "count": 1,
-     "sources": [
-      71
      ]
     },
     {
@@ -15828,16 +16551,16 @@
      ]
     },
     {
-     "title": "Josh Latta",
-     "creator": "Lattaland Vol 6",
+     "title": "Journey Agent 4 and 5",
+     "creator": "O.W. Wellerd",
      "count": 1,
      "sources": [
       71
      ]
     },
     {
-     "title": "Journey Agent 4 and 5",
-     "creator": "O.W. Wellerd",
+     "title": "Judge Dredd: Rend & Tear with Tooth & Claw",
+     "creator": "Rob Williams, RM Guera, Giulia Brusco and Annie Parkhouse",
      "count": 1,
      "sources": [
       71
@@ -15868,6 +16591,22 @@
      ]
     },
     {
+     "title": "Karaoke Comic",
+     "creator": "Angela Fanche",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Karavan för en drottning",
+     "creator": "Joe Kessler",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Kaya Vol. 5",
      "creator": "",
      "count": 1,
@@ -15884,15 +16623,7 @@
      ]
     },
     {
-     "title": "Kim Deitch",
-     "creator": "How I Make Comics",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "King Cat #85",
+     "title": "King-Cat 85",
      "creator": "John Porcellino",
      "count": 1,
      "sources": [
@@ -15905,6 +16636,22 @@
      "count": 1,
      "sources": [
       69
+     ]
+    },
+    {
+     "title": "Know-Haole Completão",
+     "creator": "Diego Gerlach",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "L'Asile du Havre",
+     "creator": "David B.",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15924,6 +16671,30 @@
      ]
     },
     {
+     "title": "Laser Quest",
+     "creator": "Harry Nordlinger",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Lattaland Vol 6",
+     "creator": "Josh Latta",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Le Clan de Walden",
+     "creator": "Catherine Meurisse",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Legion of Superheroes",
      "creator": "Joshua Williamson, Hayden Sherman",
      "count": 1,
@@ -15932,19 +16703,19 @@
      ]
     },
     {
-     "title": "Let’s also tip our hats to the following 2026 comics",
-     "creator": "singular creators:",
+     "title": "Lexcorp",
+     "creator": "Elliot S! Maggin",
      "count": 1,
      "sources": [
       71
      ]
     },
     {
-     "title": "Like Swimmers",
-     "creator": "Dash Shaw",
+     "title": "Limbo",
+     "creator": "Ferry Gouw",
      "count": 1,
      "sources": [
-      67
+      71
      ]
     },
     {
@@ -15956,6 +16727,38 @@
      ]
     },
     {
+     "title": "Little Did I Know",
+     "creator": "Benoît Jacques",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Lo! An Amazon! The Interesting Life of Mary Wollstonecraft",
+     "creator": "Mary M. Talbot, art by Bryan Talbot",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Locas: The Maggie and Hopey Stories",
+     "creator": "Jaime Hernandez",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Locked Groove",
+     "creator": "Chris Cilla",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Lonely Deaths Lie Thick as Snow",
      "creator": "",
      "count": 1,
@@ -15964,11 +16767,83 @@
      ]
     },
     {
+     "title": "Lord All Smitey",
+     "creator": "Cecilia Vårhed",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Love and Desire in the Promised Land",
+     "creator": "Salomé Parent-Rachdi and Deloupy",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Love and Rockets Vol. 1, 1 Facsimile Edition",
+     "creator": "Gilbert, Jaime and Mario Hernandez",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Lovely Recipe",
      "creator": "Myra Rose Nino",
      "count": 1,
      "sources": [
       74
+     ]
+    },
+    {
+     "title": "Lovers of the Empire",
+     "creator": "Yudori",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Lulu and Monki",
+     "creator": "Rutu Modan",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "L’è una legera",
+     "creator": "Martina Sarritzu",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "M1",
+     "creator": "Jae Lee and June Chung",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "MAD About DC #1",
+     "creator": "Chip Zdarsky",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Mafalda",
+     "creator": "Quino",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -15996,11 +16871,27 @@
      ]
     },
     {
+     "title": "Marvel Fanfare 2 Facsimile Edition",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Marvel’s Ultimate Universe",
      "creator": "",
      "count": 1,
      "sources": [
       73
+     ]
+    },
+    {
+     "title": "Mary Pain",
+     "creator": "Lola Lorente",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16014,6 +16905,22 @@
     {
      "title": "Medium",
      "creator": "Rae Whitlock",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Memória Plástica",
+     "creator": "Cícero Cecília",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Meowsers",
+     "creator": "Coco Picard",
      "count": 1,
      "sources": [
       71
@@ -16044,8 +16951,56 @@
      ]
     },
     {
+     "title": "Movie Matters Two",
+     "creator": "Nathan Gelgud",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Mumbled Fables #1",
      "creator": "Sarah Kirby",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Murder School",
+     "creator": "Paul B. Rainey",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Mutomaniac",
+     "creator": "Mick McMahon and Pat Mills",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Mutts Sunday Funnies",
+     "creator": "Patrick McDonnell",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "My Beloved Other",
+     "creator": "Nick Abadzis and Angela Watson",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "My Cat’s Daily Life",
+     "creator": "Pingnan Lu",
      "count": 1,
      "sources": [
       71
@@ -16068,11 +17023,35 @@
      ]
     },
     {
-     "title": "My Summer Diary",
-     "creator": "",
+     "title": "My Name is Bumbalo and Other Stories",
+     "creator": "Jenny Zervakis",
      "count": 1,
      "sources": [
-      69
+      71
+     ]
+    },
+    {
+     "title": "My Name Is Shingo",
+     "creator": "Kazuo Umezz",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "My Other Brain Is An Idiot",
+     "creator": "Oyvind Thorsby",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Mystic Foam Funnies",
+     "creator": "Ryan Heshka",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16081,6 +17060,14 @@
      "count": 1,
      "sources": [
       70
+     ]
+    },
+    {
+     "title": "Nanbanjin",
+     "creator": "Taiyo Matsumoto and Cyril Pedrosa",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16108,6 +17095,14 @@
      ]
     },
     {
+     "title": "Nerd Inferno",
+     "creator": "Evan Dorkin",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Nights Vol. 3",
      "creator": "",
      "count": 1,
@@ -16124,6 +17119,22 @@
      ]
     },
     {
+     "title": "Nite: A Tale of Chip in High School",
+     "creator": "José Alaniz",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "No Concessions",
+     "creator": "Nathan Gelgud",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "No One Escapes the Dialectic",
      "creator": "Spencer Ackerman, Antonio Fuso",
      "count": 1,
@@ -16132,8 +17143,8 @@
      ]
     },
     {
-     "title": "Noah Van Sciver",
-     "creator": "The Mess",
+     "title": "Nocturnal Whispers: Phantasmagoric Fables from the Town of Meläg",
+     "creator": "Bong Redila",
      "count": 1,
      "sources": [
       71
@@ -16150,6 +17161,22 @@
     {
      "title": "Notes on Beginner Bird Watching",
      "creator": "Suzy Louise Valentine",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Nó Cego",
+     "creator": "Rogi Silva",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "O Elemento",
+     "creator": "Fido Nesti",
      "count": 1,
      "sources": [
       71
@@ -16180,6 +17207,22 @@
      ]
     },
     {
+     "title": "Oh, Okay",
+     "creator": "Isabella Rotman",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "On Being Bub",
+     "creator": "Renee French",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "On Their Frontlines: The Lives of Japanese War Brides, Vol. 1",
      "creator": "Marina Lisa Komiya",
      "count": 1,
@@ -16188,11 +17231,27 @@
      ]
     },
     {
+     "title": "One Day in the Life of Xero Slingsby",
+     "creator": "Anna Readman",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Operation: Iron Coffin",
      "creator": "",
      "count": 1,
      "sources": [
       69
+     ]
+    },
+    {
+     "title": "Opioïdes et Organes",
+     "creator": "Arizona O'Neill",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16220,6 +17279,22 @@
      ]
     },
     {
+     "title": "Os Cães",
+     "creator": "João Pinheiro",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Palomar: The Heartbreak Soup Stories",
+     "creator": "Gilbert Hernandez",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Palookaville 25",
      "creator": "Seth",
      "count": 1,
@@ -16244,6 +17319,14 @@
      ]
     },
     {
+     "title": "Quand la femme était l'Homme",
+     "creator": "Ulli Lust",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Queens of the Crypt Vol. 1",
      "creator": "",
      "count": 1,
@@ -16260,8 +17343,24 @@
      ]
     },
     {
-     "title": "Raquelle Jac",
-     "creator": "Bimbo Agitprop",
+     "title": "Ragtime Solider",
+     "creator": "Pat Mills",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Rebecca",
+     "creator": "Anna Brandoli and Renato Queirolo",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Record",
+     "creator": "Jason Overby",
      "count": 1,
      "sources": [
       71
@@ -16273,22 +17372,6 @@
      "count": 1,
      "sources": [
       72
-     ]
-    },
-    {
-     "title": "Record series",
-     "creator": "Jason Overby",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "Red Book",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      69
      ]
     },
     {
@@ -16308,11 +17391,27 @@
      ]
     },
     {
-     "title": "Requiem for Gaza",
-     "creator": "Joe Sacco",
+     "title": "Revolutionaries: Spain Vol. 4",
+     "creator": "Spain",
      "count": 1,
      "sources": [
-      67
+      71
+     ]
+    },
+    {
+     "title": "River Rangers #9/10",
+     "creator": "Henry McCausland",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Rodeo 4",
+     "creator": "Evan Salazar",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16324,11 +17423,67 @@
      ]
     },
     {
+     "title": "Rosebuds",
+     "creator": "Deon Parson",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Roy 2",
+     "creator": "Gilbert and Natalia Hernandez",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Sander's Second Life",
+     "creator": "Stepan Razorënov",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Santos Sisters 10",
+     "creator": "Greg & Fake",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Santos Sisters Vol. 2",
+     "creator": "Greg & Fake",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Savage Sword of Conan",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Sayuri",
      "creator": "Rensuke Oshikiri",
      "count": 1,
      "sources": [
       70
+     ]
+    },
+    {
+     "title": "SC vs BG",
+     "creator": "Geof Darrow",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16356,24 +17511,24 @@
      ]
     },
     {
-     "title": "Seth",
-     "creator": "Palookaville 25",
+     "title": "Shaolin Cowboy: Staying A.I. Live",
+     "creator": "Geof Darrow",
      "count": 1,
      "sources": [
       71
      ]
     },
     {
-     "title": "Settlers of the Storm Worlds",
-     "creator": "",
+     "title": "She Must Be Ugly!",
+     "creator": "Jenn Woodall",
      "count": 1,
      "sources": [
-      69
+      71
      ]
     },
     {
-     "title": "She Must Be Ugly! (Self-published) by Jenn Woodall She Must Be Ugly!",
-     "creator": "Jenn Woodall",
+     "title": "Sherlock Time",
+     "creator": "Héctor Germán Oesterheld and Alberto Breccia",
      "count": 1,
      "sources": [
       71
@@ -16396,16 +17551,8 @@
      ]
     },
     {
-     "title": "Simon Gärdenfors",
-     "creator": "Dead Friend",
-     "count": 1,
-     "sources": [
-      71
-     ]
-    },
-    {
-     "title": "Simon Hanselmann",
-     "creator": "Being Alive",
+     "title": "Silent Pictures",
+     "creator": "Kevin O’Neill",
      "count": 1,
      "sources": [
       71
@@ -16428,11 +17575,83 @@
      ]
     },
     {
+     "title": "Small Magics",
+     "creator": "Emily Tetri",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Smoke",
+     "creator": "Fidelia Schlegl",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Smoke Signal 46",
+     "creator": "Sorat May Andersen and others",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Smoke Signal 47",
+     "creator": "Caroline Cash",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Solver volume 2",
+     "creator": "John Allison",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Song for Medusa",
      "creator": "",
      "count": 1,
      "sources": [
       69
+     ]
+    },
+    {
+     "title": "Spacehawk",
+     "creator": "Basil Wolverton",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Spawn: The Dark Ages",
+     "creator": "Liam Sharp",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Spay",
+     "creator": "Winona Guro",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Special Memory",
+     "creator": "Dash Shaw",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16452,11 +17671,27 @@
      ]
     },
     {
-     "title": "Stay",
-     "creator": "",
+     "title": "Starhenge",
+     "creator": "Liam Sharp",
      "count": 1,
      "sources": [
-      72
+      71
+     ]
+    },
+    {
+     "title": "Stars over Sand",
+     "creator": "Paul Chadwick",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Stop!! Hibari-Kun!",
+     "creator": "Hisashi Eguchi",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16468,6 +17703,14 @@
      ]
     },
     {
+     "title": "Super GAU",
+     "creator": "Bea Davies",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Superman: The Stranger",
      "creator": "Wes Craig",
      "count": 1,
@@ -16476,11 +17719,27 @@
      ]
     },
     {
-     "title": "Swamp Thing 1989",
-     "creator": "",
+     "title": "Surrender",
+     "creator": "CF",
      "count": 1,
      "sources": [
-      69
+      71
+     ]
+    },
+    {
+     "title": "Swipe File",
+     "creator": "Charles Burns",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Terre ou Lune (Earth or Moon) Tome 1",
+     "creator": "Jade Khoo",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16492,6 +17751,14 @@
      ]
     },
     {
+     "title": "That Away Comix",
+     "creator": "Chris Cilla",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "THB Vol. 3",
      "creator": "Paul Pope",
      "count": 1,
@@ -16500,16 +17767,24 @@
      ]
     },
     {
-     "title": "The Abyss of Oblivion",
-     "creator": "",
+     "title": "The Amazing Spider-Man: Classic Newspaper Comics",
+     "creator": "Stan Lee, John Romita",
      "count": 1,
      "sources": [
-      66
+      71
      ]
     },
     {
-     "title": "The Amazing Spider-Man: Classic Newspaper Comics",
-     "creator": "Stan Lee, John Romita",
+     "title": "The Artist Portfolio Edition",
+     "creator": "Anna Haifisch",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "The Book of Murmurs",
+     "creator": "Candice Purwin",
      "count": 1,
      "sources": [
       71
@@ -16529,6 +17804,14 @@
      "count": 1,
      "sources": [
       66
+     ]
+    },
+    {
+     "title": "The Children of Light",
+     "creator": "Jean Pleyers",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16556,8 +17839,24 @@
      ]
     },
     {
+     "title": "The Complete Peanuts: 1979–1980",
+     "creator": "Charles M. Schulz",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "The Complete Zap Comix",
      "creator": "Various",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "The Cosmic Ballad of Layla and Airy",
+     "creator": "Mira Ong Chua",
      "count": 1,
      "sources": [
       71
@@ -16588,6 +17887,14 @@
      ]
     },
     {
+     "title": "The Death Defying Princess Creates a Yuri Harem to Survive",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "The Demon",
      "creator": "James Harren",
      "count": 1,
@@ -16609,6 +17916,22 @@
      "count": 1,
      "sources": [
       69
+     ]
+    },
+    {
+     "title": "The Horrors of Noroi Michiru",
+     "creator": "Noroi Michiru",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "The Interpretant",
+     "creator": "Lily and Generoso",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16636,6 +17959,22 @@
      ]
     },
     {
+     "title": "The Legend of Mr. Cone",
+     "creator": "Ivy Green",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "The Lies of the Saints",
+     "creator": "Douglas Noble",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "The Machine is Broken",
      "creator": "",
      "count": 1,
@@ -16652,8 +17991,16 @@
      ]
     },
     {
-     "title": "The Mess + Hefty Duck’s Animal Comix #1",
-     "creator": "Noah van Sciver",
+     "title": "The Marvel Creator Collection No. 1: Back to the Savage Land: Barry Windsor-Smith at Marvel Vol. 1",
+     "creator": "Barry Windsor-Smith",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "The Marvel Creator Collection No. 2: “Whatever Happened to Scorpio?”: The Complete Jim Steranko at Marvel",
+     "creator": "Jim Steranko",
      "count": 1,
      "sources": [
       71
@@ -16668,11 +18015,27 @@
      ]
     },
     {
-     "title": "The Peril Of The Brutal Dark: An Ezra Cain Mystery",
-     "creator": "",
+     "title": "The Oddball’s Odyssey",
+     "creator": "Tony Millionaire",
      "count": 1,
      "sources": [
-      69
+      71
+     ]
+    },
+    {
+     "title": "The Post Office",
+     "creator": "Jason Polan",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "The Resurrection Of Low-Down Coyote",
+     "creator": "Nick Bunch",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16692,19 +18055,19 @@
      ]
     },
     {
+     "title": "The Solar Grid",
+     "creator": "Ganzeer",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "The Tin Can Society",
      "creator": "Peter Warren",
      "count": 1,
      "sources": [
       70
-     ]
-    },
-    {
-     "title": "The Twilight Zone",
-     "creator": "various",
-     "count": 1,
-     "sources": [
-      68
      ]
     },
     {
@@ -16764,6 +18127,14 @@
      ]
     },
     {
+     "title": "Thor",
+     "creator": "Al Ewing and Pasqual Ferry",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Tiodora's Letters",
      "creator": "Marcelo D'Salete",
      "count": 1,
@@ -16772,8 +18143,16 @@
      ]
     },
     {
-     "title": "Tony Millionaire",
-     "creator": "The Oddball’s Odyssey",
+     "title": "Tom Herpich’s Dream Math",
+     "creator": "Tom Herpich",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Tongues 7",
+     "creator": "Anders Nilsen",
      "count": 1,
      "sources": [
       71
@@ -16796,6 +18175,22 @@
      ]
     },
     {
+     "title": "True-Man the Maximortal",
+     "creator": "Rick Veitch",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Tsunami of Death",
+     "creator": "Anand",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Twin Lotuses",
      "creator": "Zhang Xiaoyu",
      "count": 1,
@@ -16804,8 +18199,40 @@
      ]
     },
     {
+     "title": "Ultima Multis",
+     "creator": "CF",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
      "title": "Ultra Heaven Vol. 3",
      "creator": "Keiichi Koike",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Une Obsession",
+     "creator": "Nine Antico",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Unfiltered 1",
+     "creator": "Niem Gia Tran",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Unmei",
+     "creator": "Koichi Matsuda",
      "count": 1,
      "sources": [
       71
@@ -16820,19 +18247,35 @@
      ]
     },
     {
-     "title": "Welcome to Hell",
-     "creator": "Mohammad Sabaaneh",
+     "title": "Villein #1",
+     "creator": "The Half-Digested Boy",
      "count": 1,
      "sources": [
-      70
+      71
      ]
     },
     {
-     "title": "We’re Taking Everyone Down With Us",
-     "creator": "",
+     "title": "Wake Now in the Fire",
+     "creator": "Jarrett Dapier and AJ Dungo",
      "count": 1,
      "sources": [
-      72
+      71
+     ]
+    },
+    {
+     "title": "Walt",
+     "creator": "Claire Napier and Hagai Palevsky",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Westhills",
+     "creator": "Molly Stocks",
+     "count": 1,
+     "sources": [
+      71
      ]
     },
     {
@@ -16852,16 +18295,80 @@
      ]
     },
     {
-     "title": "Yoshiharu Tsuge",
-     "creator": "He Rolled Me Up Like a Grilled Squid",
+     "title": "Work Release",
+     "creator": "Josh Pettinger",
      "count": 1,
      "sources": [
       71
      ]
     },
     {
-     "title": "Zephir",
-     "creator": "Calentura",
+     "title": "Worms",
+     "creator": "Erika Price",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Worms Book the Third",
+     "creator": "Erika Price",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Worse Month",
+     "creator": "Sam Szabo",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Yotsuba&!",
+     "creator": "Kiyohiko Azuma",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "You Already Know It",
+     "creator": "Tine Fetz",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "You Asked for It, Charlie Brown",
+     "creator": "Charles M. Schulz",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Young Shadow & the Watchdogs",
+     "creator": "Ben Sears",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Young Shadow: Tunnel Vision",
+     "creator": "Ben Sears",
+     "count": 1,
+     "sources": [
+      71
+     ]
+    },
+    {
+     "title": "Zenith Full Colour Omnibus Edition",
+     "creator": "Grant Morrison",
      "count": 1,
      "sources": [
       71
@@ -37296,7 +38803,7 @@
     {
      "title": "Possible Love",
      "creator": "Lee Chang-dong",
-     "count": 35,
+     "count": 36,
      "sources": [
       178,
       180,
@@ -37326,6 +38833,7 @@
       217,
       220,
       221,
+      222,
       223,
       224,
       225,
@@ -37556,6 +39064,40 @@
      ]
     },
     {
+     "title": "Project Hail Mary",
+     "creator": "",
+     "count": 27,
+     "sources": [
+      177,
+      178,
+      183,
+      186,
+      187,
+      188,
+      190,
+      193,
+      199,
+      180,
+      233,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      211,
+      212,
+      213,
+      214,
+      217,
+      218,
+      222,
+      224,
+      230,
+      232
+     ]
+    },
+    {
      "title": "The Debut",
      "creator": "Jesse Eisenberg",
      "count": 27,
@@ -37620,39 +39162,6 @@
       226,
       228,
       229
-     ]
-    },
-    {
-     "title": "Project Hail Mary",
-     "creator": "",
-     "count": 26,
-     "sources": [
-      177,
-      178,
-      183,
-      186,
-      187,
-      188,
-      190,
-      193,
-      199,
-      180,
-      233,
-      202,
-      203,
-      204,
-      205,
-      206,
-      207,
-      211,
-      212,
-      213,
-      214,
-      217,
-      218,
-      224,
-      230,
-      232
      ]
     },
     {
@@ -38201,6 +39710,26 @@
      ]
     },
     {
+     "title": "Dune: Part Three",
+     "creator": "",
+     "count": 13,
+     "sources": [
+      177,
+      178,
+      187,
+      191,
+      198,
+      211,
+      212,
+      213,
+      218,
+      219,
+      222,
+      228,
+      232
+     ]
+    },
+    {
      "title": "Minotaur",
      "creator": "Andrey Zvyagintsev",
      "count": 13,
@@ -38241,22 +39770,42 @@
      ]
     },
     {
-     "title": "Dune: Part Three",
+     "title": "The Sheep Detectives",
      "creator": "",
-     "count": 12,
+     "count": 13,
      "sources": [
-      177,
-      178,
+      183,
+      184,
       187,
-      191,
-      198,
+      194,
+      195,
+      202,
+      206,
+      208,
       211,
-      212,
       213,
       218,
-      219,
-      228,
-      232
+      222,
+      224
+     ]
+    },
+    {
+     "title": "Is God Is",
+     "creator": "Aleshea Harris",
+     "count": 12,
+     "sources": [
+      178,
+      179,
+      180,
+      184,
+      187,
+      195,
+      233,
+      202,
+      213,
+      218,
+      222,
+      224
      ]
     },
     {
@@ -38317,25 +39866,6 @@
      ]
     },
     {
-     "title": "The Sheep Detectives",
-     "creator": "",
-     "count": 12,
-     "sources": [
-      183,
-      184,
-      187,
-      194,
-      195,
-      202,
-      206,
-      208,
-      211,
-      213,
-      218,
-      224
-     ]
-    },
-    {
      "title": "Your Mother Your Mother Your Mother",
      "creator": "Bassim Tariq",
      "count": 12,
@@ -38373,6 +39903,24 @@
      ]
     },
     {
+     "title": "Fjord",
+     "creator": "Cristian Mungiu",
+     "count": 11,
+     "sources": [
+      179,
+      181,
+      191,
+      196,
+      199,
+      180,
+      202,
+      204,
+      208,
+      222,
+      230
+     ]
+    },
+    {
      "title": "Godzilla Minus Zero",
      "creator": "",
      "count": 11,
@@ -38388,24 +39936,6 @@
       212,
       213,
       218
-     ]
-    },
-    {
-     "title": "Is God Is",
-     "creator": "Aleshea Harris",
-     "count": 11,
-     "sources": [
-      178,
-      179,
-      180,
-      184,
-      187,
-      195,
-      233,
-      202,
-      213,
-      218,
-      224
      ]
     },
     {
@@ -38441,23 +39971,6 @@
       222,
       230,
       232
-     ]
-    },
-    {
-     "title": "Fjord",
-     "creator": "Cristian Mungiu",
-     "count": 10,
-     "sources": [
-      179,
-      181,
-      191,
-      196,
-      199,
-      180,
-      202,
-      204,
-      208,
-      230
      ]
     },
     {
@@ -38508,6 +40021,22 @@
       216,
       224,
       225
+     ]
+    },
+    {
+     "title": "Rose",
+     "creator": "Markus Schleinzer",
+     "count": 9,
+     "sources": [
+      178,
+      179,
+      180,
+      181,
+      184,
+      190,
+      194,
+      195,
+      222
      ]
     },
     {
@@ -38619,21 +40148,6 @@
      ]
     },
     {
-     "title": "Rose",
-     "creator": "Markus Schleinzer",
-     "count": 8,
-     "sources": [
-      178,
-      179,
-      180,
-      181,
-      184,
-      190,
-      194,
-      195
-     ]
-    },
-    {
      "title": "The Only Living Pickpocket in New York",
      "creator": "",
      "count": 8,
@@ -38645,6 +40159,21 @@
       180,
       233,
       202,
+      228
+     ]
+    },
+    {
+     "title": "Tony",
+     "creator": "",
+     "count": 8,
+     "sources": [
+      178,
+      179,
+      187,
+      194,
+      208,
+      213,
+      222,
       228
      ]
     },
@@ -38691,20 +40220,6 @@
      ]
     },
     {
-     "title": "Tony",
-     "creator": "",
-     "count": 7,
-     "sources": [
-      178,
-      179,
-      187,
-      194,
-      208,
-      213,
-      228
-     ]
-    },
-    {
      "title": "Toy Story 5",
      "creator": "",
      "count": 7,
@@ -38716,6 +40231,20 @@
       208,
       222,
       228
+     ]
+    },
+    {
+     "title": "Wicker",
+     "creator": "",
+     "count": 7,
+     "sources": [
+      178,
+      198,
+      207,
+      211,
+      222,
+      228,
+      230
      ]
     },
     {
@@ -38823,19 +40352,6 @@
      ]
     },
     {
-     "title": "Wicker",
-     "creator": "",
-     "count": 6,
-     "sources": [
-      178,
-      198,
-      207,
-      211,
-      228,
-      230
-     ]
-    },
-    {
      "title": "Dry Leaf",
      "creator": "Aleksandre Koberidze",
      "count": 5,
@@ -38893,6 +40409,30 @@
       210,
       223,
       228
+     ]
+    },
+    {
+     "title": "Sense and Sensibility",
+     "creator": "",
+     "count": 5,
+     "sources": [
+      178,
+      194,
+      218,
+      222,
+      224
+     ]
+    },
+    {
+     "title": "Silent Friend",
+     "creator": "",
+     "count": 5,
+     "sources": [
+      178,
+      179,
+      180,
+      210,
+      222
      ]
     },
     {
@@ -38994,28 +40534,6 @@
       179,
       202,
       228
-     ]
-    },
-    {
-     "title": "Sense and Sensibility",
-     "creator": "",
-     "count": 4,
-     "sources": [
-      178,
-      194,
-      218,
-      224
-     ]
-    },
-    {
-     "title": "Silent Friend",
-     "creator": "",
-     "count": 4,
-     "sources": [
-      178,
-      179,
-      180,
-      210
      ]
     },
     {
@@ -39231,6 +40749,16 @@
      ]
     },
     {
+     "title": "Wuthering Heights",
+     "creator": "",
+     "count": 3,
+     "sources": [
+      183,
+      187,
+      222
+     ]
+    },
+    {
      "title": "Yes",
      "creator": "Nadav Lapid",
      "count": 3,
@@ -39337,6 +40865,15 @@
      "sources": [
       178,
       206
+     ]
+    },
+    {
+     "title": "Cookie Queens",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      178,
+      222
      ]
     },
     {
@@ -39745,15 +41282,6 @@
      ]
     },
     {
-     "title": "Wuthering Heights",
-     "creator": "",
-     "count": 2,
-     "sources": [
-      183,
-      187
-     ]
-    },
-    {
      "title": "Young Mothers",
      "creator": "",
      "count": 2,
@@ -39956,14 +41484,6 @@
     },
     {
      "title": "Colony",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      178
-     ]
-    },
-    {
-     "title": "Cookie Queens",
      "creator": "",
      "count": 1,
      "sources": [
@@ -41419,7 +42939,7 @@
     {
      "title": "A Knight of the Seven Kingdoms",
      "creator": "HBO",
-     "count": 27,
+     "count": 28,
      "sources": [
       237,
       238,
@@ -41447,6 +42967,7 @@
       270,
       279,
       271,
+      280,
       272
      ]
     },
@@ -41673,7 +43194,7 @@
     {
      "title": "DTF St. Louis",
      "creator": "",
-     "count": 17,
+     "count": 18,
      "sources": [
       237,
       239,
@@ -41691,7 +43212,33 @@
       265,
       269,
       279,
+      280,
       274
+     ]
+    },
+    {
+     "title": "The Other Bennet Sister",
+     "creator": "BritBox",
+     "count": 18,
+     "sources": [
+      241,
+      244,
+      245,
+      246,
+      247,
+      281,
+      282,
+      250,
+      277,
+      259,
+      261,
+      264,
+      267,
+      268,
+      271,
+      287,
+      280,
+      276
      ]
     },
     {
@@ -41716,30 +43263,6 @@
       280,
       272,
       283
-     ]
-    },
-    {
-     "title": "The Other Bennet Sister",
-     "creator": "BritBox",
-     "count": 17,
-     "sources": [
-      241,
-      244,
-      245,
-      246,
-      247,
-      281,
-      282,
-      250,
-      277,
-      259,
-      261,
-      264,
-      267,
-      268,
-      271,
-      287,
-      276
      ]
     },
     {
@@ -41975,6 +43498,25 @@
      ]
     },
     {
+     "title": "It Gets Worse",
+     "creator": "Paramount+",
+     "count": 12,
+     "sources": [
+      240,
+      244,
+      245,
+      275,
+      252,
+      258,
+      265,
+      279,
+      271,
+      287,
+      280,
+      283
+     ]
+    },
+    {
      "title": "Rivals",
      "creator": "",
      "count": 12,
@@ -41990,24 +43532,6 @@
       266,
       267,
       271,
-      283
-     ]
-    },
-    {
-     "title": "It Gets Worse",
-     "creator": "Paramount+",
-     "count": 11,
-     "sources": [
-      240,
-      244,
-      245,
-      275,
-      252,
-      258,
-      265,
-      279,
-      271,
-      287,
       283
      ]
     },
@@ -42030,6 +43554,24 @@
      ]
     },
     {
+     "title": "The Body",
+     "creator": "",
+     "count": 11,
+     "sources": [
+      239,
+      242,
+      247,
+      250,
+      254,
+      257,
+      262,
+      267,
+      269,
+      280,
+      283
+     ]
+    },
+    {
      "title": "Half Man",
      "creator": "HBO",
      "count": 10,
@@ -42047,20 +43589,20 @@
      ]
     },
     {
-     "title": "The Body",
-     "creator": "",
+     "title": "Maximum Pleasure Guaranteed",
+     "creator": "Apple TV",
      "count": 10,
      "sources": [
-      239,
-      242,
+      237,
+      241,
+      243,
+      244,
+      245,
       247,
-      250,
-      254,
-      257,
-      262,
-      267,
-      269,
-      283
+      281,
+      258,
+      268,
+      280
      ]
     },
     {
@@ -42114,19 +43656,19 @@
      ]
     },
     {
-     "title": "Maximum Pleasure Guaranteed",
-     "creator": "Apple TV",
+     "title": "Lord of the Flies",
+     "creator": "",
      "count": 9,
      "sources": [
       237,
-      241,
-      243,
-      244,
       245,
+      246,
       247,
       281,
-      258,
-      268
+      250,
+      269,
+      271,
+      280
      ]
     },
     {
@@ -42145,21 +43687,6 @@
      ]
     },
     {
-     "title": "Lord of the Flies",
-     "creator": "",
-     "count": 8,
-     "sources": [
-      237,
-      245,
-      246,
-      247,
-      281,
-      250,
-      269,
-      271
-     ]
-    },
-    {
      "title": "My Brilliant Career",
      "creator": "",
      "count": 8,
@@ -42172,6 +43699,21 @@
       277,
       278,
       252
+     ]
+    },
+    {
+     "title": "Riot Women",
+     "creator": "BritBox",
+     "count": 8,
+     "sources": [
+      240,
+      241,
+      246,
+      247,
+      275,
+      278,
+      269,
+      280
      ]
     },
     {
@@ -42216,20 +43758,6 @@
       247,
       266,
       271
-     ]
-    },
-    {
-     "title": "Riot Women",
-     "creator": "BritBox",
-     "count": 7,
-     "sources": [
-      240,
-      241,
-      246,
-      247,
-      275,
-      278,
-      269
      ]
     },
     {
@@ -42973,6 +44501,15 @@
      ]
     },
     {
+     "title": "Dutton Ranch",
+     "creator": "",
+     "count": 2,
+     "sources": [
+      247,
+      280
+     ]
+    },
+    {
      "title": "Jo Nesbo's Detective Hole: Season 1",
      "creator": "",
      "count": 2,
@@ -43225,6 +44762,14 @@
      ]
     },
     {
+     "title": "12 12 12",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      280
+     ]
+    },
+    {
      "title": "A Knight of the Seven Kingdoms, HBO",
      "creator": "",
      "count": 1,
@@ -43433,14 +44978,6 @@
      ]
     },
     {
-     "title": "Dutton Ranch: Season 1",
-     "creator": "",
-     "count": 1,
-     "sources": [
-      247
-     ]
-    },
-    {
      "title": "Dynasty: The Murdochs",
      "creator": "",
      "count": 1,
@@ -43502,6 +45039,14 @@
      "count": 1,
      "sources": [
       248
+     ]
+    },
+    {
+     "title": "Hate The Player: The Ben Johnson Story",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      280
      ]
     },
     {
@@ -60056,6 +61601,14 @@
      "sources": [
       364,
       365
+     ]
+    },
+    {
+     "title": "All My Sons",
+     "creator": "",
+     "count": 1,
+     "sources": [
+      364
      ]
     },
     {
