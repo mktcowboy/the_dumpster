@@ -69,7 +69,7 @@ PENDING_2026 = [
     ['Albums', 'Apple Music year-end.'],
     ['Movies', 'TIME year-end list.'],
     ['Podcasts', 'Vulture and Esquire year-end lists.'],
-    ['Video Games', 'The Game Awards winners; IGN year-end list.'],
+    ['Video Games', 'IGN year-end list.'],
     ['Tech & Gadgets', 'Popular Science Best of What\u2019s New; Wired and CNET year-end picks.'],
     ['Theater', 'New York Times critics\u2019 picks.'],
 ]
