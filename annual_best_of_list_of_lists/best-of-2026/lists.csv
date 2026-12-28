@@ -69,7 +69,7 @@ Spotify: Best Podcasts of the Year (So Far),Podcasts,Spotify,2026-06-23,https://
 Vulture: Best New Podcasts of 2026 (So Far),Podcasts,Vulture,,https://www.vulture.com/article/best-new-podcasts-2026.html,HTTP 200 (curl)
 The Guardian: The 20 Best Podcasts of 2026,Podcasts,The Guardian,2026-12-23,https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/23/20-best-podcasts-of-2026,HTTP 403 to bot; page content confirmed via web fetch/search
 BBC Culture: The 26 Best Podcasts of 2026,Podcasts,BBC,2026-12-15,https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026,HTTP 200 (curl)
-The Game Awards 2026: Nominees,Video Games,The Game Awards,2026-11-17,https://thegameawards.com/news/nominees-announced-tuesday-november-17,HTTP 403 to bot; page content confirmed via web fetch/search
+The Game Awards 2026: Winners,Video Games,The Game Awards,,https://thegameawards.com/winners,HTTP 200 (curl); redirects to the Game of the Year winner page
 Polygon: The 50 Best Video Games of 2026,Video Games,Polygon,2026-12-21,https://www.polygon.com/best-games-2026/,HTTP 200 (curl)
 GameSpot: Best Games of 2026,Video Games,GameSpot,2026-12-07,https://www.gamespot.com/articles/gamespots-10-best-games-of-2026/,HTTP 403 to bot; page content confirmed via web fetch/search
 IGN: Best Video Games of 2026 (So Far),Video Games,IGN,,https://sea.ign.com/cairn/240652/feature/the-best-video-games-of-2026-so-far,HTTP 200 (curl)
@@ -118,12 +118,11 @@ Polaris Music Prize 2026 Winner,Albums,Polaris Music Prize,,https://polarismusic
 The Guardian: The 50 Best Movies of 2026 in the US,Movies,The Guardian,2026-12-07,https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-movies-of-2026-in-the-us,HTTP 403 to bot; page content confirmed via web fetch/search
 Esquire: The 10 Best Movies of 2026,Movies,Esquire,2026-12-14,https://www.esquire.com/entertainment/movies/a74696117/2026-best-new-movies/,HTTP 200 (curl)
 The A.V. Club: The Best Films of 2026,Movies,The A.V. Club,2026-12-14,https://www.avclub.com/best-films-2026,HTTP 200 (curl)
-/Film: 49 Best Movies of 2026 (So Far),Movies,/Film,,https://www.slashfilm.com/2168144/best-movies-2026/,200 ×2
+"/Film: 15 Best Movies of 2026, Ranked",Movies,/Film,2026-12-12,https://www.slashfilm.com/2343145/best-movies-2026-ranked/,HTTP 200 (curl)
 Rotten Tomatoes: Best New Documentaries of 2026,Documentaries,Rotten Tomatoes,,https://editorial.rottentomatoes.com/guide/best-new-documentary-movies-2026/,200 ×2
 Esquire: The 30 Best Documentaries of 2026,Documentaries,Esquire,2026-12-11,https://www.esquire.com/entertainment/movies/a74680456/best-documentaries-to-watch-2026/,HTTP 200 (curl)
 RogerEbert.com: The Best Documentaries of 2026,Documentaries,RogerEbert.com,,https://www.rogerebert.com/collections/the-best-documentaries-of-2026,403 to curl; WebFetch OK
 The A.V. Club: The Best TV Shows of 2026,TV,The A.V. Club,2026-12-15,https://www.avclub.com/best-tv-shows-2026,HTTP 200 (curl)
-TIME: The Best TV Shows of 2026 So Far,TV,TIME,2026-07-08,https://time.com/article/2026/06/23/best-tv-shows-2026-so-far/,406 to curl; WebFetch OK (updated 2026-11-02)
 Apple Podcasts: 2026 Show of the Year,Podcasts,Apple,2026-11,https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/,200 ×2
 Polygon: Game of the Year 2026,Video Games,Polygon,,https://www.polygon.com/game-of-the-year-2026-nominees-editorial/,200 ×2
 "Google Play: Best of 2026 (apps, games, books)",Apps,Google,2026-11-18,https://blog.google/products-and-platforms/platforms/google-play/best-of-play-awards-2026/,200 ×2
@@ -143,7 +142,7 @@ Time Out New York: Best of the City 2026,City Guides,Time Out,,https://www.timeo
 Allure: Best of Beauty 2026 Winners,Beauty,Allure,,https://www.allure.com/story/best-of-beauty-2026-all-winners-index,200 ×2
 Wildlife Photographer of the Year 2026 Winners,Photography,Natural History Museum,,https://www.nhm.ac.uk/press-office/press-releases/heartbreaking-photograph-of-an-elephant-and-deceased-calf-wins-wpy.html,200 ×2
 The Planetary Society: Best of 2026,Science,The Planetary Society,,https://www.planetary.org/best-of-2026,200 ×2
-Complex: The 20 Best Sports Moments of 2026 (So Far),Sports,Complex,,https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026-midyear,200 ×2
+Complex: The Best Sports Moments of 2026,Sports,Complex,2026-12-16,https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026,HTTP 200 (curl)
 Wargamer: The Best Board Games of 2026,Board Games,Wargamer,,https://www.wargamer.com/best-board-games,200 ×2
 Anime News Network: The Best Anime of Spring 2026,Anime,Anime News Network,,https://www.animenewsnetwork.com/seasonal/2026/spring/.237622,200 ×2
 Anime News Network: The Best Anime of Summer 2026,Anime,Anime News Network,,https://www.animenewsnetwork.com/seasonal/2026/summer/.242007,200 ×2
@@ -448,3 +447,32 @@ Los Angeles Times: The 26 Best Comedy Specials of 2026,Comedy,Los Angeles Times,
 Vulture: The Best Comedy Specials of 2026,Comedy,Vulture,2026-12-03,https://www.vulture.com/article/best-stand-up-comedy-specials-2026.html,HTTP 200 (curl)
 AFI Awards 2026: Motion Pictures of the Year,Movies,American Film Institute,2026-12-03,https://www.afi.com/award/afi-awards-2026/,HTTP 403 to bot; honorees confirmed via AFI announcement
 AFI Awards 2026: Television Programs of the Year,TV,American Film Institute,2026-12-03,https://www.afi.com/award/afi-awards-2026/,HTTP 403 to bot; honorees confirmed via AFI announcement
+CBC News: Top 26 Movies of 2026,Movies,CBC News,2026-12-27,https://www.cbc.ca/news/entertainment/top-26-movies-of-2026-9.7461172,HTTP 200 (curl)
+W Magazine: The Best TV Shows of 2026,TV,W Magazine,2026-12-25,https://www.wmagazine.com/culture/best-tv-shows-2026-w-editors-picks,HTTP 200 (curl)
+Mashable: The Best TV Shows of 2026,TV,Mashable,2026-12-26,https://mashable.com/entertainment/best-tv-shows-2026-list,HTTP 200 (curl)
+Ars Technica: TV Technica Best 2026 Shows,TV,Ars Technica,2026-12-28,https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/,HTTP 200 (curl)
+People: The 10 Best New TV Shows of 2026,TV,People,2026-12-02,https://people.com/people-picks-best-new-tv-shows-of-2026-12294134,HTTP 402 to curl; page content confirmed via web fetch/search
+ScreenRant: 10 Best Video Games of 2026,Video Games,ScreenRant,2026-12-28,https://screenrant.com/best-video-games-2026-top-10/,HTTP 200 (curl)
+"Eurogamer: The 50 Best Games of 2026, Ranked",Video Games,Eurogamer,2026-12-28,https://www.eurogamer.net/the-50-best-games-of-2026-ranked,HTTP 403 to bot; page content confirmed via web fetch/search
+Washington Post: The Best Video Games of 2026,Video Games,Washington Post,2026-12-17,https://www.washingtonpost.com/entertainment/video-games/2026/12/17/best-video-games-2026/,curl failed; page content confirmed via web fetch/search
+The Guardian: Grace Dent's Best Restaurants of 2026,Restaurants & Food,The Guardian,2026-12-27,https://www.theguardian.com/food/2026/dec/27/12-best-restaurants-from-2026-grace-dent-reviews,HTTP 403 to bot; page content confirmed via web fetch/search
+Vogue: The 22 Best Songs of 2026,Songs,Vogue,2026-12-28,https://www.vogue.com/article/best-songs-of-2026,HTTP 200 (curl)
+Playbill: The Best 15 Shows of 2026,Theater,Playbill,2026-12-17,https://playbill.com/article/the-best-15-shows-of-2026-according-to-the-playbill-team,HTTP 200 (curl)
+Gold Derby: Best Musicals and Plays of 2026,Theater,Gold Derby,2026-12-22,https://www.goldderby.com/lists/2026-best-musicals-plays-cats-lost-boys-robert-pattinson/,HTTP 200 (curl)
+WhatsOnStage: Sarah Crompton's Top Shows of 2026,Theater,WhatsOnStage,2026-12-22,https://www.whatsonstage.com/news/critics-pick-sarah-cromptons-top-shows-of-2026_1740373/,HTTP 200 (curl)
+Chicago Tribune: Best of Broadway in 2026,Theater,Chicago Tribune,2026-12-28,https://www.chicagotribune.com/2026/12/28/top-10-best-broadway-2026/,HTTP 200 (curl); ranked titles behind a registration wall
+Chicago Tribune: Top 10 Best Theater of 2026 (Chicago),Theater,Chicago Tribune,2026-12-09,https://www.chicagotribune.com/2026/12/09/best-theater-chicago-2026/,HTTP 200 (curl); ranked list confirmed via ArcaMax syndication
+"CBR: The 10 Greatest Anime Series of 2026, Ranked by CBR's News Team",Anime,CBR,2026-12-27,https://www.cbr.com/best-anime-series-2026-ranked-cbr-news/,HTTP 200 (curl)
+The Independent: Top 10 Gadgets of 2026,Tech & Gadgets,The Independent,2026-12-26,https://www.independent.co.uk/extras/indybest/gadgets-tech/best-tech-2026-b3102321.html,HTTP 200 (curl)
+Metacritic: The 40 Best Albums of 2026 (Ranked by Metascore),Albums,Metacritic,2026-12-23,https://www.metacritic.com/news/best-music-of-2026/,HTTP 200 (curl)
+Detroit News: Top 10 Albums of 2026,Albums,Detroit News,2026-12-27,https://www.detroitnews.com/story/entertainment/music/2026/12/27/top-10-albums-of-2026-whos-no-1/93359615007/,HTTP 403 to bot; ranked list confirmed via search excerpt
+Deccan Herald: Best Books of 2026,Books,Deccan Herald,2026-12-26,https://www.deccanherald.com/features/books/against-the-algorithm-the-books-that-celebrated-human-creativity-in-2026-4267372,HTTP 200 (curl)
+Indian Express: Best Books of 2026,Books,Indian Express,2026-12-24,https://indianexpress.com/article/books-and-literature/indian-express-best-books-2026-reading-list-interactive-bookshelf-11019364/,HTTP 200 (curl)
+The Guardian: Our 26 Favourite Travel Discoveries of 2026,Destinations,The Guardian,2026-12-19,https://www.theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+The Kitchn: The 12 Best Cookbooks of 2026,Cookbooks,The Kitchn,2026-12-11,https://www.thekitchn.com/best-cookbooks-2026-23858118,HTTP 403 to curl; page content confirmed via web fetch
+Los Angeles Times: The Best Cookbooks of 2026,Cookbooks,Los Angeles Times,,https://www.latimes.com/food/list/best-cookbooks-2026-la-times,HTTP 200 (curl)
+Bon Appétit: The 18 Best New Cookbooks of 2026,Cookbooks,Bon Appétit,2026-12-01,https://www.bonappetit.com/story/best-new-cookbooks-2026,HTTP 200 (curl)
+NPR: 11 Top Cookbooks of 2026,Cookbooks,NPR,2026-12-10,https://www.npr.org/2026/12/10/nx-s1-6044788/best-cookbooks-2026,HTTP 200 (curl)
+Serious Eats: The 23 Best Cookbooks of 2026,Cookbooks,Serious Eats,2026-12-14,https://www.seriouseats.com/best-cookbooks-of-the-year-5213307,HTTP 402 to curl; list confirmed via search excerpt
+"Reader's Digest: The Best of 2026, According to Reader's Digest Editors",Culture,Reader's Digest,2026-12-21,https://www.rd.com/article/readers-digest-best-of-2026/,HTTP 200 (curl)
+The Guardian: Peter Bradshaw's Film Picks of the Year (the Braddies),Movies,The Guardian,2026-12-18,https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026,HTTP 403 to bot; page content confirmed via web fetch/search

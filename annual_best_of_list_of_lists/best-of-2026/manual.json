@@ -614,226 +614,6 @@
   ],
   "how": "page reader"
  },
- "The Game Awards 2026: Nominees": {
-  "note": "items not retrievable: the page only embeds the nomination video; it does not list the nominees in text"
- },
- "TIME: The Best TV Shows of 2026 So Far": {
-  "items": [
-   [
-    "The One About Matthew Perry",
-    ""
-   ],
-   [
-    "Phony",
-    ""
-   ],
-   [
-    "The Lowdown Season 2",
-    ""
-   ],
-   [
-    "Cupertino",
-    ""
-   ],
-   [
-    "Carrie",
-    ""
-   ],
-   [
-    "Small Prophets",
-    ""
-   ],
-   [
-    "Tip Toe",
-    ""
-   ],
-   [
-    "East of Eden",
-    ""
-   ],
-   [
-    "A Different World",
-    ""
-   ],
-   [
-    "Trespasses",
-    ""
-   ],
-   [
-    "Youth",
-    ""
-   ],
-   [
-    "Adults Season 2",
-    ""
-   ],
-   [
-    "My Brilliant Career",
-    ""
-   ],
-   [
-    "One Hundred Years of Solitude Part 2",
-    ""
-   ],
-   [
-    "Sterling Point",
-    ""
-   ],
-   [
-    "Furious",
-    ""
-   ],
-   [
-    "King of the Hill Season 15",
-    ""
-   ],
-   [
-    "Lucky",
-    ""
-   ],
-   [
-    "The Five-Star Weekend",
-    ""
-   ],
-   [
-    "Alice and Steve",
-    ""
-   ],
-   [
-    "The Vampire Lestat",
-    ""
-   ],
-   [
-    "What It Feels Like for a Girl",
-    ""
-   ],
-   [
-    "Deli Boys Season 2",
-    ""
-   ],
-   [
-    "Hacks",
-    ""
-   ],
-   [
-    "Maximum Pleasure Guaranteed",
-    ""
-   ],
-   [
-    "The Other Bennet Sister",
-    ""
-   ],
-   [
-    "Lord of the Flies",
-    ""
-   ],
-   [
-    "Conbody vs. Everybody",
-    ""
-   ],
-   [
-    "This Is a Gardening Show",
-    ""
-   ],
-   [
-    "Beef Season 2",
-    ""
-   ],
-   [
-    "Margo’s Got Money Troubles",
-    ""
-   ],
-   [
-    "The Audacity",
-    ""
-   ],
-   [
-    "The Miniature Wife",
-    ""
-   ],
-   [
-    "The Testaments",
-    ""
-   ],
-   [
-    "The Comeback Season 3",
-    ""
-   ],
-   [
-    "Dynasty: The Murdochs",
-    ""
-   ],
-   [
-    "Sunny Nights",
-    ""
-   ],
-   [
-    "Ladies of London: The New Reign",
-    ""
-   ],
-   [
-    "This City Is Ours: A Crime Family Saga",
-    ""
-   ],
-   [
-    "Vladimir",
-    ""
-   ],
-   [
-    "The Fall and Rise of Reggie Dinkins",
-    ""
-   ],
-   [
-    "Can You Keep a Secret?",
-    ""
-   ],
-   [
-    "How to Get to Heaven From Belfast",
-    ""
-   ],
-   [
-    "The 'Burbs",
-    ""
-   ],
-   [
-    "Black and Jewish America: An Interwoven History",
-    ""
-   ],
-   [
-    "Wonder Man",
-    ""
-   ],
-   [
-    "Mel Brooks: The 99 Year Old Man",
-    ""
-   ],
-   [
-    "The Beauty",
-    ""
-   ],
-   [
-    "Riot Women",
-    ""
-   ],
-   [
-    "Stayer",
-    ""
-   ],
-   [
-    "Bookish",
-    ""
-   ],
-   [
-    "Industry Season 4",
-    ""
-   ],
-   [
-    "The Pitt Season 2",
-    ""
-   ]
-  ],
-  "how": "page reader (site blocks curl)"
- },
  "Kirkus: Best Book Club Fiction of 2026": {
   "items": [
    [
@@ -30127,5 +29907,2558 @@
    ]
   ],
   "how": "page reader (site blocks curl)"
+ },
+ "CBC News: Top 26 Movies of 2026": {
+  "items": [
+   [
+    "Club Kid",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "Primetime",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "The Debut",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Artificial",
+    ""
+   ],
+   [
+    "Iron Boy",
+    ""
+   ],
+   [
+    "Tangles",
+    ""
+   ],
+   [
+    "Your Mother Your Mother Your Mother",
+    ""
+   ],
+   [
+    "If I Go Will They Miss Me",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "Wasteman",
+    ""
+   ],
+   [
+    "The Smell of Apples",
+    ""
+   ],
+   [
+    "Bad Apples",
+    ""
+   ],
+   [
+    "La Gradiva",
+    ""
+   ],
+   [
+    "Wild Horse Nine",
+    ""
+   ],
+   [
+    "Tuner",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ],
+   [
+    "Blue Heron",
+    ""
+   ],
+   [
+    "The Christophers",
+    ""
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    ""
+   ],
+   [
+    "Crime 101",
+    ""
+   ],
+   [
+    "The History of Concrete",
+    ""
+   ],
+   [
+    "Cherub",
+    ""
+   ],
+   [
+    "Orange Torches",
+    ""
+   ],
+   [
+    "The Stunt Driver",
+    ""
+   ],
+   [
+    "Mile End Kicks",
+    ""
+   ],
+   [
+    "I Swear",
+    ""
+   ],
+   [
+    "Paper Tiger",
+    ""
+   ],
+   [
+    "Digger",
+    ""
+   ],
+   [
+    "Dune: Part Three",
+    ""
+   ],
+   [
+    "Toy Story 5",
+    ""
+   ],
+   [
+    "Josephine",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "How to Make a Killing",
+    ""
+   ]
+  ],
+  "how": "page reader",
+  "partial": "ties share a rank; both titles in each tie are listed"
+ },
+ "W Magazine: The Best TV Shows of 2026": {
+  "items": [
+   [
+    "The Body",
+    ""
+   ],
+   [
+    "Love Story: John F. Kennedy Jr. & Carolyn Bessette",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Gilded Age",
+    ""
+   ],
+   [
+    "Off Campus",
+    ""
+   ],
+   [
+    "The Four Seasons",
+    ""
+   ],
+   [
+    "90 Day Fiancé: Hunt for Love",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "Nocturne",
+    ""
+   ],
+   [
+    "The Real Housewives of New York",
+    ""
+   ],
+   [
+    "The Testaments",
+    ""
+   ],
+   [
+    "Youth",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Mashable: The Best TV Shows of 2026": {
+  "items": [
+   [
+    "Industry",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "The Vampire Lestat",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Bait",
+    ""
+   ],
+   [
+    "Adults",
+    ""
+   ],
+   [
+    "The Fall and Rise of Reggie Dinkins",
+    ""
+   ],
+   [
+    "The Comeback",
+    ""
+   ],
+   [
+    "Beef",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Shrinking",
+    ""
+   ],
+   [
+    "Tip Toe",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Ars Technica: TV Technica Best 2026 Shows": {
+  "items": [
+   [
+    "Reacher",
+    ""
+   ],
+   [
+    "Yaga",
+    ""
+   ],
+   [
+    "The Seven Dials",
+    ""
+   ],
+   [
+    "Fallout",
+    ""
+   ],
+   [
+    "The Boroughs",
+    ""
+   ],
+   [
+    "Lupin",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Ride or Die",
+    ""
+   ],
+   [
+    "Ludwig",
+    ""
+   ],
+   [
+    "The Lowdown",
+    ""
+   ],
+   [
+    "St. Denis Medical",
+    ""
+   ],
+   [
+    "The Gentlemen",
+    ""
+   ],
+   [
+    "9/11: Reunited",
+    ""
+   ],
+   [
+    "Daredevil: Born Again",
+    ""
+   ],
+   [
+    "East of Eden",
+    ""
+   ],
+   [
+    "The Night Manager",
+    ""
+   ],
+   [
+    "VisionQuest",
+    ""
+   ],
+   [
+    "Shrinking",
+    ""
+   ],
+   [
+    "Blade Runner 2099",
+    ""
+   ],
+   [
+    "The Bear",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "Wonder Man",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "Rooster",
+    ""
+   ],
+   [
+    "This Is Not a Murder Mystery",
+    ""
+   ],
+   [
+    "Slow Horses",
+    ""
+   ],
+   [
+    "Spider-Noir",
+    ""
+   ],
+   [
+    "The Pitt",
+    ""
+   ],
+   [
+    "Lanterns",
+    ""
+   ],
+   [
+    "Widow's Bay",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "People: The 10 Best New TV Shows of 2026": {
+  "items": [
+   [
+    "Widow's Bay",
+    ""
+   ],
+   [
+    "Furious",
+    ""
+   ],
+   [
+    "Heated Rivalry",
+    ""
+   ],
+   [
+    "Sterling Point",
+    ""
+   ],
+   [
+    "Love Story: John F. Kennedy Jr. and Carolyn Bessette",
+    ""
+   ],
+   [
+    "Margo's Got Money Troubles",
+    ""
+   ],
+   [
+    "Cupertino",
+    ""
+   ],
+   [
+    "Carrie",
+    ""
+   ],
+   [
+    "A Knight of the Seven Kingdoms",
+    ""
+   ],
+   [
+    "The Testaments",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "ScreenRant: 10 Best Video Games of 2026": {
+  "items": [
+   [
+    "Grand Theft Auto 6",
+    ""
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time",
+    ""
+   ],
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "LEGO Batman: Legacy of the Dark Knight",
+    ""
+   ],
+   [
+    "Pokémon Pokopia",
+    ""
+   ],
+   [
+    "Monster Hunter Stories 3: Twisted Reflection",
+    ""
+   ],
+   [
+    "Resident Evil Requiem",
+    ""
+   ],
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "TOEM 2",
+    ""
+   ],
+   [
+    "Forza Horizon 6",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Eurogamer: The 50 Best Games of 2026, Ranked": {
+  "items": [
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "Pragmata",
+    ""
+   ],
+   [
+    "Thief: The Dark Project Remastered",
+    ""
+   ],
+   [
+    "Dressmaker",
+    ""
+   ],
+   [
+    "Forza Horizon 6",
+    ""
+   ],
+   [
+    "Monomoon",
+    ""
+   ],
+   [
+    "TR-49",
+    ""
+   ],
+   [
+    "World of Warcraft: Forever",
+    ""
+   ],
+   [
+    "Mewgenics",
+    ""
+   ],
+   [
+    "Penguin Colony",
+    ""
+   ],
+   [
+    "Nintendo Switch Sports Resort",
+    ""
+   ],
+   [
+    "Forbidden Solitaire",
+    ""
+   ],
+   [
+    "Mixtape",
+    ""
+   ],
+   [
+    "Nioh 3",
+    ""
+   ],
+   [
+    "Warhammer 40,000: Dawn of War 4",
+    ""
+   ],
+   [
+    "Star Wars Zero Company",
+    ""
+   ],
+   [
+    "Vholume",
+    ""
+   ],
+   [
+    "Saros",
+    ""
+   ],
+   [
+    "Path of Exile 2",
+    ""
+   ],
+   [
+    "Reanimal",
+    ""
+   ],
+   [
+    "Yoshi and the Mysterious Book",
+    ""
+   ],
+   [
+    "Lego Batman: Legacy of the Dark Knight",
+    ""
+   ],
+   [
+    "Silver Pines",
+    ""
+   ],
+   [
+    "Tomodachi Life: Living the Dream",
+    ""
+   ],
+   [
+    "Valor Mortis",
+    ""
+   ],
+   [
+    "Nivalis Nights",
+    ""
+   ],
+   [
+    "Esoteric Ebb",
+    ""
+   ],
+   [
+    "Star Fox",
+    ""
+   ],
+   [
+    "Fields of Mistria",
+    ""
+   ],
+   [
+    "Romeo is a Deadman",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)",
+  "partial": "partial: ranks 50-21 were published by Dec 28; ranks 20-1 had not been published yet. The ranking is split across pages; every published rank is included."
+ },
+ "Washington Post: The Best Video Games of 2026": {
+  "items": [
+   [
+    "Grand Theft Auto VI",
+    ""
+   ],
+   [
+    "Tomodachi Life: Living the Dream",
+    ""
+   ],
+   [
+    "Ace Combat 8: Wings of Theve",
+    ""
+   ],
+   [
+    "007 First Light",
+    ""
+   ],
+   [
+    "Silver Pines",
+    ""
+   ],
+   [
+    "Onimusha: Way of the Sword",
+    ""
+   ],
+   [
+    "Crimson Desert",
+    ""
+   ],
+   [
+    "Big Walk",
+    ""
+   ],
+   [
+    "Gears of War: E-Day",
+    ""
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl); ranked list confirmed via GOTY Recap and La Tercera coverage of the same Gene Park list"
+ },
+ "The Guardian: Grace Dent's Best Restaurants of 2026": {
+  "items": [
+   [
+    "Impala",
+    "Soho, London"
+   ],
+   [
+    "Skof",
+    "Manchester"
+   ],
+   [
+    "Kid",
+    "Soho, London"
+   ],
+   [
+    "Vieni",
+    "Birmingham"
+   ],
+   [
+    "Kismet",
+    "Borough Market, London"
+   ],
+   [
+    "Sebb's",
+    "Glasgow"
+   ],
+   [
+    "The Golden Tooth",
+    "Green Lanes, London"
+   ],
+   [
+    "Chez Rose",
+    "Mayfair, London"
+   ],
+   [
+    "Café Clement",
+    "the Strand, London"
+   ],
+   [
+    "Outlier",
+    "Glasgow"
+   ],
+   [
+    "Trillium",
+    "Birmingham"
+   ],
+   [
+    "Kawan",
+    "Chinatown, London"
+   ]
+  ],
+  "how": "page reader (site blocks curl)",
+  "partial": "the piece names 12 restaurants: 11 she would return to, plus Kawan, which she would not"
+ },
+ "Vogue: The 22 Best Songs of 2026": {
+  "items": [
+   [
+    "All That's Left Behind",
+    "DJ Heartstring and KennyHoopla"
+   ],
+   [
+    "Bobby",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Brand New Chanel$",
+    "Slayyyter"
+   ],
+   [
+    "Camera",
+    "Charli xcx"
+   ],
+   [
+    "Carla's Song",
+    "Harry Styles"
+   ],
+   [
+    "Choosin' Texas",
+    "Ella Langley"
+   ],
+   [
+    "The Cure",
+    "Olivia Rodrigo"
+   ],
+   [
+    "Danceteria",
+    "Madonna"
+   ],
+   [
+    "Dry Spell",
+    "Kacey Musgraves"
+   ],
+   [
+    "Emperor XIII in Shades",
+    "Cameron Winter"
+   ],
+   [
+    "Expectations",
+    "Olivia Rodrigo feat. Chappell Roan"
+   ],
+   [
+    "Girl of the Moment",
+    "Say Now"
+   ],
+   [
+    "Hibiscus",
+    "Carré feat. Bbyafricka"
+   ],
+   [
+    "If You Break Up with Me",
+    "Kyle Gordon"
+   ],
+   [
+    "Japan",
+    "Fontaines D.C."
+   ],
+   [
+    "KGB",
+    "Adéla"
+   ],
+   [
+    "Mimesis",
+    "Fontaines D.C."
+   ],
+   [
+    "Molly in the Club",
+    "Sophia Stel"
+   ],
+   [
+    "Need for Speed",
+    "Kim Petras"
+   ],
+   [
+    "Nobody Wanna Dance Anymore",
+    "Tinashe"
+   ],
+   [
+    "The Troubles",
+    "Glaive & Kurtains"
+   ],
+   [
+    "You're the Only One (I Never Performed For)",
+    "Avery Cochrane"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Playbill: The Best 15 Shows of 2026": {
+  "items": [
+   [
+    "Benevolent",
+    ""
+   ],
+   [
+    "Cats: The Jellicle Ball",
+    ""
+   ],
+   [
+    "Degenerates",
+    ""
+   ],
+   [
+    "Downstate",
+    ""
+   ],
+   [
+    "Every Brilliant Thing",
+    ""
+   ],
+   [
+    "Garry Starr: Classic Penguins",
+    ""
+   ],
+   [
+    "The Heart",
+    ""
+   ],
+   [
+    "Heated Rivalry: The Unauthorized Musical Parody",
+    ""
+   ],
+   [
+    "HOLE!",
+    ""
+   ],
+   [
+    "In the Heights",
+    ""
+   ],
+   [
+    "The Lost Boys",
+    ""
+   ],
+   [
+    "Much Ado About Nothing",
+    ""
+   ],
+   [
+    "Romeo and Juliet",
+    ""
+   ],
+   [
+    "Schmigadoon!",
+    ""
+   ],
+   [
+    "School Girls; Or, The African Mean Girls Play",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Gold Derby: Best Musicals and Plays of 2026": {
+  "items": [
+   [
+    "Anon",
+    ""
+   ],
+   [
+    "Joe Turner's Come and Gone",
+    ""
+   ],
+   [
+    "Seven Guitars",
+    ""
+   ],
+   [
+    "Becky Shaw",
+    ""
+   ],
+   [
+    "Bug",
+    ""
+   ],
+   [
+    "Cats: The Jellicle Ball",
+    ""
+   ],
+   [
+    "Death of a Salesman",
+    ""
+   ],
+   [
+    "Downstate",
+    ""
+   ],
+   [
+    "Fallen Angels",
+    ""
+   ],
+   [
+    "Girl, Interrupted",
+    ""
+   ],
+   [
+    "Here There Are Blueberries",
+    ""
+   ],
+   [
+    "Les Misérables",
+    ""
+   ],
+   [
+    "Prince Faggot",
+    ""
+   ],
+   [
+    "School Girls; or, the African Mean Girls Play",
+    ""
+   ],
+   [
+    "The Curious Case of Benjamin Button",
+    ""
+   ],
+   [
+    "The Fantasticks",
+    ""
+   ],
+   [
+    "The Holes",
+    ""
+   ],
+   [
+    "The Lost Boys",
+    ""
+   ],
+   [
+    "The Rocky Horror Show",
+    ""
+   ],
+   [
+    "The 25th Annual Putnam County Spelling Bee",
+    ""
+   ],
+   [
+    "What We Did Before Our Moth Days",
+    ""
+   ]
+  ],
+  "how": "page reader",
+  "partial": "August Wilson revivals are listed as the two named productions; Hot Les Mis Summer is listed as Les Misérables"
+ },
+ "WhatsOnStage: Sarah Crompton's Top Shows of 2026": {
+  "items": [
+   [
+    "Care",
+    ""
+   ],
+   [
+    "John Proctor is the Villain",
+    ""
+   ],
+   [
+    "Blood of My Blood",
+    ""
+   ],
+   [
+    "Lear",
+    ""
+   ],
+   [
+    "George R. R. Martin's Game of Thrones: The Mad King",
+    ""
+   ],
+   [
+    "The Lives of Others",
+    ""
+   ],
+   [
+    "Golden Boy",
+    ""
+   ],
+   [
+    "Pride the Musical",
+    ""
+   ],
+   [
+    "Fun Home",
+    ""
+   ],
+   [
+    "Bloodsport: After Helen of Troy",
+    ""
+   ],
+   [
+    "Cloud Nine",
+    ""
+   ],
+   [
+    "Who's Afraid of Virginia Woolf?",
+    ""
+   ],
+   [
+    "A Month in the Country",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Chicago Tribune: Best of Broadway in 2026": {
+  "note": "items not retrievable: the ranked list is behind a registration wall; the introduction names Cats: The Jellicle Ball, Death of a Salesman, Downstate and School Girls, but the full ranking was not confirmed"
+ },
+ "Chicago Tribune: Top 10 Best Theater of 2026 (Chicago)": {
+  "items": [
+   [
+    "Sunday in the Park with George",
+    ""
+   ],
+   [
+    "Octet",
+    ""
+   ],
+   [
+    "Engines and Instruments of Flight",
+    ""
+   ],
+   [
+    "The Attic: Things I Have Seen While Lying on My Back",
+    ""
+   ],
+   [
+    "A Little Night Music",
+    ""
+   ],
+   [
+    "Holiday",
+    ""
+   ],
+   [
+    "The Movement You Need",
+    ""
+   ],
+   [
+    "A Strange Loop",
+    ""
+   ],
+   [
+    "Adolescent Salvation",
+    ""
+   ],
+   [
+    "Hayward",
+    ""
+   ]
+  ],
+  "how": "page reader (Tribune page is paywalled); ranked list read from the ArcaMax syndication of the same Chris Jones article"
+ },
+ "CBR: The 10 Greatest Anime Series of 2026, Ranked by CBR's News Team": {
+  "items": [
+   [
+    "Frieren: Beyond Journey's End Season 2",
+    ""
+   ],
+   [
+    "The Apothecary Diaries Season 3",
+    ""
+   ],
+   [
+    "The Ghost in the Shell",
+    ""
+   ],
+   [
+    "Jujutsu Kaisen Season 3",
+    ""
+   ],
+   [
+    "Journal with Witch",
+    ""
+   ],
+   [
+    "Chainsmoker Cat",
+    ""
+   ],
+   [
+    "Witch Hat Atelier",
+    ""
+   ],
+   [
+    "Daemons of the Shadow Realm",
+    ""
+   ],
+   [
+    "Jaadugar: A Witch in Mongolia",
+    ""
+   ],
+   [
+    "Go for It, Nakamura-kun!",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "The Independent: Top 10 Gadgets of 2026": {
+  "items": [
+   [
+    "MacBook Neo",
+    ""
+   ],
+   [
+    "Fitbit Air",
+    ""
+   ],
+   [
+    "Oura ring 5",
+    ""
+   ],
+   [
+    "Sony 1000X the collexion",
+    ""
+   ],
+   [
+    "iPhone Duo",
+    ""
+   ],
+   [
+    "Google Pixel Tag",
+    ""
+   ],
+   [
+    "Fujifilm Instax mini evo cinema",
+    ""
+   ],
+   [
+    "Samsung Galaxy S26 Ultra",
+    ""
+   ],
+   [
+    "Sony reon pocket pro plus",
+    ""
+   ],
+   [
+    "Bose noise-cancelling wired earbuds",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Metacritic: The 40 Best Albums of 2026 (Ranked by Metascore)": {
+  "items": [
+   [
+    "Hippies, Thugs and Heroes",
+    "Richard Thompson"
+   ],
+   [
+    "Lost Weekend",
+    "Phoebe Bridgers"
+   ],
+   [
+    "Popstar",
+    "Tinashe"
+   ],
+   [
+    "U",
+    "Underscores"
+   ],
+   [
+    "So Much for Goodbyes",
+    "Billy Strings"
+   ],
+   [
+    "The Same Place",
+    "The Olivia Tremor Control"
+   ],
+   [
+    "Wendy Eisenberg",
+    "Wendy Eisenberg"
+   ],
+   [
+    "The Anthology of UnAmerican Folk Music",
+    "Marisa Anderson"
+   ],
+   [
+    "REDSTAR WU & THE WORLDWIDE SCOURGE",
+    "Genesis Owusu"
+   ],
+   [
+    "Cry Baby",
+    "Vince Staples"
+   ],
+   [
+    "No Human Tongue Can Tell",
+    "Radie Peat"
+   ],
+   [
+    "An Undying Love for a Burning World",
+    "Neurosis"
+   ],
+   [
+    "LOVE",
+    "Dexys Midnight Runners"
+   ],
+   [
+    "wor$t man in america",
+    "Slayyyter"
+   ],
+   [
+    "A Pound of Feathers",
+    "The Black Crowes"
+   ],
+   [
+    "Nothing's About to Happen to Me",
+    "Mitski"
+   ],
+   [
+    "Secret Love",
+    "Dry Cleaning"
+   ],
+   [
+    "you seem pretty sad for a girl so in love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "For Love of Grace & The Hereafter",
+    "Iceage"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Train on the Island",
+    "Aldous Harding"
+   ],
+   [
+    "you made me / skin on linen",
+    "PISS"
+   ],
+   [
+    "Punching the Clown",
+    "Lambchop"
+   ],
+   [
+    "Hard Life",
+    "The Tubs"
+   ],
+   [
+    "Here Because of Hope",
+    "Ezra Collective"
+   ],
+   [
+    "My New Band Believe",
+    "My New Band Believe"
+   ],
+   [
+    "The New World",
+    "Shearwater"
+   ],
+   [
+    "new avatar",
+    "Kelela"
+   ],
+   [
+    "Hotel Usona",
+    "Protomartyr"
+   ],
+   [
+    "THIS MUSIC MAY CONTAIN HOPE.",
+    "RAYE"
+   ],
+   [
+    "Burning Song",
+    "Kali Malone"
+   ],
+   [
+    "fata morgana",
+    "L'Rain"
+   ],
+   [
+    "The Confuser",
+    "Robyn Hitchcock"
+   ],
+   [
+    "The Mountain",
+    "Gorillaz"
+   ],
+   [
+    "IT'S THE LONG GOODBYE",
+    "The Twilight Sad"
+   ],
+   [
+    "Autosmile",
+    "@"
+   ],
+   [
+    "Spatial, No Problem.",
+    "Lee \"Scratch\" Perry & Mouse on Mars"
+   ],
+   [
+    "Mutiny After Midnight",
+    "Johnny Blue Skies & The Dark Clouds"
+   ],
+   [
+    "Blue Morpho",
+    "Ed O'Brien"
+   ],
+   [
+    "Singin' to an Empty Chair",
+    "Ratboys"
+   ]
+  ],
+  "how": "page reader",
+  "partial": "ranks 32 and 33 are a published tie"
+ },
+ "Detroit News: Top 10 Albums of 2026": {
+  "items": [
+   [
+    "You Seem Pretty Sad for a Girl So in Love",
+    "Olivia Rodrigo"
+   ],
+   [
+    "The Hymns",
+    "CeCe Winans"
+   ],
+   [
+    "An Undying Love for a Burning World",
+    "Neurosis"
+   ],
+   [
+    "It Goes On",
+    "Westside Cowboy"
+   ],
+   [
+    "Visitor",
+    "Sienna Spiro"
+   ],
+   [
+    "Marrow Deep",
+    "Mastodon"
+   ],
+   [
+    "Hippies, Thugs and Heroes",
+    "Richard Thompson"
+   ],
+   [
+    "This Music May Contain Hope",
+    "Raye"
+   ],
+   [
+    "Attitude Adjustment",
+    "Buzzcocks"
+   ],
+   [
+    "The Jesus Generation",
+    "Forrest Frank"
+   ]
+  ],
+  "how": "page reader (site blocks curl); ranked list read from the ArcaMax syndication of the same Jim Harrington Mercury News article republished by The Detroit News"
+ },
+ "Deccan Herald: Best Books of 2026": {
+  "items": [
+   [
+    "White Elephant",
+    "Jeyamohan, translated by Priyamvada Ramkumar"
+   ],
+   [
+    "Gold Sand, Gold Water",
+    "Nalini Bera, translated by Hansda Sowvendra Shekhar"
+   ],
+   [
+    "The First House",
+    "Avni Doshi"
+   ],
+   [
+    "This is Where the Serpent Lives",
+    "Daniyal Mueenuddin"
+   ],
+   [
+    "Uprising",
+    "Tahmima Anam"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "Yuri and the City",
+    "Jerry Pinto"
+   ],
+   [
+    "August 17",
+    "S Hareesh, translated by Jayasree Kalathil"
+   ],
+   [
+    "Good People",
+    "Patmeena Sabit"
+   ],
+   [
+    "Grief Burns Like Fever",
+    "Minakshi Thakur"
+   ],
+   [
+    "Just Being",
+    "Romila Thapar"
+   ],
+   [
+    "Arguments with Gandhi",
+    "Ramachandra Guha"
+   ],
+   [
+    "Peasants: Makers of the Modern World",
+    "Maryam Aslany"
+   ],
+   [
+    "Belonging: A Journey of Love",
+    "Sonia Gandhi"
+   ],
+   [
+    "Homes Without Windows",
+    "Chandu Maheria, translated by Hemang Ashwinkumar"
+   ],
+   [
+    "Staying Alive: Dispatches from the Margins",
+    "Ramani Atkuri"
+   ],
+   [
+    "Everyday Revolutions",
+    "Fatima Khan"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Feminism for a World on Fire",
+    "Natasha Walter"
+   ],
+   [
+    "A Room in Bombay: A Memoir",
+    "Manil Suri"
+   ]
+  ],
+  "how": "page reader (list is rendered from the page's embedded book data)"
+ },
+ "Indian Express: Best Books of 2026": {
+  "items": [
+   [
+    "Transcription",
+    "Ben Lerner"
+   ],
+   [
+    "This Is Where the Serpent Lives",
+    "Daniyal Mueenuddin"
+   ],
+   [
+    "Switzy",
+    "Emma Cline"
+   ],
+   [
+    "The Disappearers",
+    "Marlon James"
+   ],
+   [
+    "The Complex",
+    "Karan Mahajan"
+   ],
+   [
+    "London Falling",
+    "Patrick Radden Keefe"
+   ],
+   [
+    "Alexander: God, King, Man",
+    "Edmund Richardson"
+   ],
+   [
+    "The Infinity Machine",
+    "Sebastian Mallaby"
+   ],
+   [
+    "Belonging",
+    "Sonia Gandhi"
+   ],
+   [
+    "After Nations",
+    "Rana Dasgupta"
+   ],
+   [
+    "The Score",
+    "C. Thi Nguyen"
+   ],
+   [
+    "Arguments with Gandhi",
+    "Ramachandra Guha"
+   ],
+   [
+    "India after Nonalignment",
+    "Happymon Jacob"
+   ],
+   [
+    "Tinderbox",
+    "Sadanand Dhume"
+   ],
+   [
+    "Not in Jest",
+    "Prabhat Kumar"
+   ],
+   [
+    "The Keeper",
+    "Tana French"
+   ],
+   [
+    "Heather",
+    "Caitlin Mullen"
+   ],
+   [
+    "We Chase Shadows",
+    "Richard Osman"
+   ],
+   [
+    "The Pinnacle",
+    "Abir Mukherjee"
+   ],
+   [
+    "Murder at the Imambara",
+    "Raza Mir"
+   ],
+   [
+    "Dolly All the Time",
+    "Annabel Monaghan"
+   ],
+   [
+    "Bad Queer",
+    "Gayathiri Kamalakanthan"
+   ],
+   [
+    "Our Perfect Storm",
+    "Carley Fortune"
+   ],
+   [
+    "Encore!",
+    "Miles Toriko Burks"
+   ],
+   [
+    "Bad Words",
+    "Ríoghnach Robinson"
+   ],
+   [
+    "As Long as You Loathe Me",
+    "Swati Hegde"
+   ],
+   [
+    "Despite It All",
+    "Fred Pearce"
+   ],
+   [
+    "The Story of Birds",
+    "Steve Brusatte"
+   ],
+   [
+    "Called by the Hills",
+    "Anuradha Roy"
+   ],
+   [
+    "The Beginning Comes After the End",
+    "Rebecca Solnit"
+   ],
+   [
+    "Wild Capital",
+    "Neha Sinha"
+   ],
+   [
+    "China's Wars",
+    "Vijay Gokhale"
+   ],
+   [
+    "Bangladesh Jamaat-e-Islami",
+    "Abdur Razzaq"
+   ],
+   [
+    "Regime Change",
+    "Maggie Haberman and Jonathan Swan"
+   ],
+   [
+    "Bridging the Gulf",
+    "Navdeep Suri"
+   ],
+   [
+    "Trade World",
+    "Ed Conway"
+   ],
+   [
+    "Statism with Chinese Characteristics",
+    "Yasheng Huang"
+   ],
+   [
+    "The Indian Economy",
+    "Kaushik Basu and others"
+   ],
+   [
+    "What Happened to Liberal Democracy?",
+    "Daron Acemoglu"
+   ],
+   [
+    "Anti-Fascist Economics",
+    "Isabella Weber"
+   ],
+   [
+    "Musicians of India: Ragas and Rhythms",
+    "Amar Chitra Katha"
+   ],
+   [
+    "Freddie Mercury: A Life in Lyrics",
+    "Mary Austin"
+   ],
+   [
+    "The Female Playback in Bombay Cinema",
+    "Shikha Jhingan"
+   ],
+   [
+    "Even the Good Girls Will Cry",
+    "Melissa Auf der Maur"
+   ]
+  ],
+  "how": "page reader (interactive shelf); titles read from the Indian Express interactive at data.indianexpress.com/interactives/best-books-2026/"
+ },
+ "The Guardian: Our 26 Favourite Travel Discoveries of 2026": {
+  "items": [
+   [
+    "Dalyan",
+    "Turkey"
+   ],
+   [
+    "Warsaw Poster Museum",
+    "Poland"
+   ],
+   [
+    "Dunmore House",
+    "County Donegal, Ireland"
+   ],
+   [
+    "Valletta",
+    "Malta"
+   ],
+   [
+    "Cuckmere Pilgrim Path",
+    "East Sussex, England"
+   ],
+   [
+    "Bains des Pâquis",
+    "Geneva, Switzerland"
+   ],
+   [
+    "Niort",
+    "France"
+   ],
+   [
+    "Casa Benigna",
+    "Madrid, Spain"
+   ],
+   [
+    "Museum Plantin-Moretus",
+    "Antwerp, Belgium"
+   ],
+   [
+    "Sharmanka Kinetic Theatre",
+    "Glasgow, Scotland"
+   ],
+   [
+    "Blekinge",
+    "Sweden"
+   ],
+   [
+    "Forno da Telha",
+    "Évora, Portugal"
+   ],
+   [
+    "Konavoski Dvori",
+    "Konavle, Croatia"
+   ],
+   [
+    "Lake Balaton",
+    "Hungary"
+   ],
+   [
+    "Úbeda",
+    "Andalucía, Spain"
+   ],
+   [
+    "Carneddau and Glyderau",
+    "Wales"
+   ],
+   [
+    "Collezione Maramotti",
+    "Reggio Emilia, Italy"
+   ],
+   [
+    "Brescia",
+    "Italy"
+   ],
+   [
+    "Menalon Trail",
+    "Arcadia, Greece"
+   ],
+   [
+    "Barry",
+    "south Wales"
+   ],
+   [
+    "Isle of Bute",
+    "Scotland"
+   ],
+   [
+    "Reading",
+    "Berkshire, England"
+   ],
+   [
+    "Coquetdale",
+    "Northumberland, England"
+   ],
+   [
+    "Adishi",
+    "Svaneti, Georgia"
+   ],
+   [
+    "Church Stretton",
+    "Shropshire, England"
+   ],
+   [
+    "Freeney's",
+    "Galway, Ireland"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "The Kitchn: The 12 Best Cookbooks of 2026": {
+  "items": [
+   [
+    "Obsessed with the Best",
+    "Ella Quittner"
+   ],
+   [
+    "In the Mood to Bake",
+    "Alex George"
+   ],
+   [
+    "Protein-Packed Vegetarian",
+    "Grace Elkus"
+   ],
+   [
+    "Cooking the Borderlands",
+    "Claudette Zepeda"
+   ],
+   [
+    "Soomaaliya",
+    "Ifrah F. Ahmed"
+   ],
+   [
+    "Down South + East",
+    "Ron Hsu with Hugh Amano"
+   ],
+   [
+    "Food is a Feeling",
+    "Carla Lalli"
+   ],
+   [
+    "Breaducation",
+    "Andrew Janjigian"
+   ],
+   [
+    "Carla Bakes",
+    "Carla Hall with Lauren Chattman"
+   ],
+   [
+    "Simple Too",
+    "Yotam Ottolenghi"
+   ],
+   [
+    "Will This Make You Happy",
+    "Tanya Bush"
+   ],
+   [
+    "East to East",
+    "Rachel Gurjar"
+   ]
+  ],
+  "how": "page reader (site blocks curl)"
+ },
+ "Los Angeles Times: The Best Cookbooks of 2026": {
+  "items": [
+   [
+    "Spain My Way",
+    "José Andrés"
+   ],
+   [
+    "Morning Baker",
+    "Roxana Jullapat with Ari Smolin"
+   ],
+   [
+    "Cooking Thai",
+    "Pim Techamuanvivit and Andrea Nguyen"
+   ],
+   [
+    "Ottolenghi Simple Too",
+    "Yotam Ottolenghi and Verena Lochmuller"
+   ],
+   [
+    "Back to Green",
+    "Marcus Samuelsson with Jamila Robinson"
+   ],
+   [
+    "H Mart: The Cookbook",
+    "Stacey Kwon"
+   ],
+   [
+    "Lebanon",
+    "Anissa Helou"
+   ],
+   [
+    "La Copine",
+    "Claire Wadsworth and Nikki Hill with Ben Mims"
+   ],
+   [
+    "Five Tastes",
+    "Fuchsia Dunlop"
+   ],
+   [
+    "No. 1 Best Indian Cookbook in the World",
+    "Meherwan Irani and Jamie Feldmar"
+   ],
+   [
+    "Vitamina T",
+    "Jorge Gaviria and Fermín Nuñez"
+   ],
+   [
+    "Cha Chaan Teng",
+    "Lucas Sin"
+   ],
+   [
+    "Fundamentals of Flavor",
+    "Nik Sharma"
+   ],
+   [
+    "All Hours",
+    "Kwame Onwuachi with Joshua David Stein"
+   ],
+   [
+    "Obsessed With the Best",
+    "Ella Quittner"
+   ],
+   [
+    "Foods of La Frontera",
+    "Pati Jinich"
+   ],
+   [
+    "Simply Donabe",
+    "Naoko Takei Moore"
+   ],
+   [
+    "Soomaaliya",
+    "Ifrah Ahmed"
+   ],
+   [
+    "Egypt",
+    "Suzanne Zeidy and Rawah Badrawi"
+   ],
+   [
+    "Que Vive el Pulque!",
+    "Juan Escalona"
+   ],
+   [
+    "Food Is a Feeling",
+    "Carla Lalli"
+   ],
+   [
+    "Essentially Basque",
+    "Ryan Bartlow and Laurie Woolever"
+   ],
+   [
+    "Homemade",
+    "Nara Aziza Smith"
+   ],
+   [
+    "Coffee, For Here",
+    "Morgan Eckroth"
+   ],
+   [
+    "Taiwanese?",
+    "Eric Sze and Elyse Inamine"
+   ],
+   [
+    "Librae",
+    "Dona Murad"
+   ],
+   [
+    "Japanese Comfort Cooking",
+    "Tadashi Ono and Harris Salat"
+   ],
+   [
+    "Mindful Cooking",
+    "Eric Ripert"
+   ],
+   [
+    "Lozhka",
+    "Alissa Timoshkina"
+   ],
+   [
+    "A Cozy Kitchen Cookbook",
+    "Adrianna Adarme"
+   ],
+   [
+    "Season to Taste",
+    "Corre Larkin"
+   ],
+   [
+    "Have You Eaten Yet?",
+    "Ming-Na Wen"
+   ],
+   [
+    "The Mon Lapin Cookbook",
+    "Marc-Olivier Frappier, Jessica Noël, Vanya Filipovic and Mireille Silcoff"
+   ],
+   [
+    "Everyday Sake",
+    "Yoko Kumano and Kayoko Akabori"
+   ],
+   [
+    "How to Cook Everything Vegan",
+    "Mark Bittman"
+   ],
+   [
+    "The Noma Guide to Building Flavour",
+    "René Redzepi and the Noma Test Kitchen"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Bon Appétit: The 18 Best New Cookbooks of 2026": {
+  "items": [
+   [
+    "Carla Bakes",
+    "Carla Hall"
+   ],
+   [
+    "East to East",
+    "Rachel Gurjar"
+   ],
+   [
+    "Hand Taste",
+    "Esther Choi"
+   ],
+   [
+    "Hello, Home Cooking",
+    "Ham El-Waylly"
+   ],
+   [
+    "La Copine",
+    "Claire Wadsworth and Nikki Hill"
+   ],
+   [
+    "Mediterranean All the Way",
+    "Ayesha Nurdjaja"
+   ],
+   [
+    "More Than Sweet",
+    "Marie Frank"
+   ],
+   [
+    "Morning Baker",
+    "Roxana Jullapat"
+   ],
+   [
+    "My Jamaican Table",
+    "Andre Fowles"
+   ],
+   [
+    "No. 1 Best Indian Cookbook in the World",
+    "Meherwan Irani"
+   ],
+   [
+    "Obsessed With the Best",
+    "Ella Quittner"
+   ],
+   [
+    "Ohana Style",
+    "Sheldon Simeon"
+   ],
+   [
+    "One-Pot Pasta",
+    "Nora Singley"
+   ],
+   [
+    "Ottolenghi Simple Too",
+    "Yotam Ottolenghi"
+   ],
+   [
+    "Party Tricks",
+    "Anna Hezel"
+   ],
+   [
+    "Soomaaliya",
+    "Ifrah Ahmed"
+   ],
+   [
+    "Taiwanese?",
+    "Eric Sze and Elyse Inamine"
+   ],
+   [
+    "Will This Make You Happy",
+    "Tanya Bush"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "NPR: 11 Top Cookbooks of 2026": {
+  "items": [
+   [
+    "Better at Home",
+    "Colu Henry"
+   ],
+   [
+    "The Big Book of Dinner",
+    "Melissa Clark"
+   ],
+   [
+    "The Milk Street Cookbook",
+    "Christopher Kimball"
+   ],
+   [
+    "My Jamaican Table",
+    "Andre Fowles"
+   ],
+   [
+    "Ohana Style",
+    "Sheldon Simeon"
+   ],
+   [
+    "Ottolenghi Simple Too",
+    "Yotam Ottolenghi"
+   ],
+   [
+    "Simply Plants",
+    "Sadia Badiei"
+   ],
+   [
+    "Small Batch Breads",
+    "Rebecca Eisenberg"
+   ],
+   [
+    "The New Cookie",
+    "America's Test Kitchen"
+   ],
+   [
+    "Short and Sweet",
+    "Dan Langan"
+   ],
+   [
+    "The Classic Cocktail Sessions",
+    "Toby Maloney and Emma Janzen"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Serious Eats: The 23 Best Cookbooks of 2026": {
+  "items": [
+   [
+    "Breaducation",
+    "Andrew Janjigian"
+   ],
+   [
+    "Obsessed with the Best",
+    "Ella Quittner"
+   ],
+   [
+    "Bake Anything",
+    "Erin Jeanne McDowell"
+   ],
+   [
+    "Daily Dessert",
+    "Schiff"
+   ],
+   [
+    "Sheet Cakes!",
+    "Zola Gregory"
+   ],
+   [
+    "Ottolenghi Simple Too",
+    "Yotam Ottolenghi and Verena Lochmuller"
+   ],
+   [
+    "Protein-Packed Vegetarian",
+    "Grace Elkus"
+   ],
+   [
+    "What to Cook When You Don't Feel Like Cooking",
+    "Caroline Chambers"
+   ],
+   [
+    "Madaq",
+    "Nargisse Benkabbou"
+   ],
+   [
+    "Taiwanese?",
+    "Eric Sze and Elyse Inamine"
+   ],
+   [
+    "Soomaaliya",
+    "Ifrah F. Ahmed"
+   ],
+   [
+    "Georgia: The Cookbook",
+    "Meriko Gubeladze and Benjamin Kemper"
+   ],
+   [
+    "No. 1 Best Indian Cookbook in the World",
+    "Meherwan Irani"
+   ],
+   [
+    "The Diaspora Spice Co. Cookbook",
+    "Sana Javeri Kadri and Asha Loupy"
+   ],
+   [
+    "Smoke, Rice, Water",
+    "Chowdhury"
+   ],
+   [
+    "Ohana Style",
+    "Sheldon Simeon"
+   ],
+   [
+    "The Kitchen I Came Home To",
+    "Sara Bradley"
+   ],
+   [
+    "Down South + East",
+    "Ron Hsu"
+   ],
+   [
+    "A Romance Reader's Cookbook",
+    "Rochelle Bilow"
+   ],
+   [
+    "East to East",
+    "Rachel Gurjar"
+   ],
+   [
+    "Five Tastes",
+    "Fuchsia Dunlop"
+   ],
+   [
+    "Party Tricks",
+    "Anna Hezel"
+   ],
+   [
+    "Richard Scarry's Busy, Busy Cookbook",
+    "Richard Scarry"
+   ],
+   [
+    "Sitting the Month",
+    "Clarissa Wei"
+   ],
+   [
+    "The Montessori Kitchen",
+    "Kristen Miglore and Junnifa Uzodike"
+   ]
+  ],
+  "how": "page reader (site blocks curl); list read from the published Serious Eats article text"
+ },
+ "Reader's Digest: The Best of 2026, According to Reader's Digest Editors": {
+  "items": [
+   [
+    "Widow's Bay",
+    "TV"
+   ],
+   [
+    "Obsession",
+    "Film"
+   ],
+   [
+    "Kin",
+    "Book"
+   ],
+   [
+    "A Parade of Horribles",
+    "Audiobook"
+   ],
+   [
+    "Cunk on Cinema",
+    "Comedy"
+   ],
+   [
+    "Honest Woman",
+    "Music"
+   ],
+   [
+    "Zara Larsson",
+    "Entertainer"
+   ],
+   [
+    "From walk-on quarterback to No. 1 NFL draft pick",
+    "Feel-good story"
+   ],
+   [
+    "Artemis II mission",
+    "Cultural moment"
+   ],
+   [
+    "Pokémon's 30th Anniversary",
+    "Products"
+   ],
+   [
+    "Athens, Greece",
+    "Travel"
+   ],
+   [
+    "Rob Pepp",
+    "Creator"
+   ],
+   [
+    "The Knicks win the NBA championship",
+    "Sports"
+   ],
+   [
+    "The secret to happiness",
+    "Reader's Digest article"
+   ]
+  ],
+  "how": "page reader"
+ },
+ "The Guardian: Peter Bradshaw's Film Picks of the Year (the Braddies)": {
+  "items": [
+   [
+    "Backrooms",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "I See Buildings Fall Like Lightning",
+    ""
+   ],
+   [
+    "Hamnet",
+    ""
+   ],
+   [
+    "The Stranger",
+    ""
+   ],
+   [
+    "Magellan",
+    ""
+   ],
+   [
+    "Fatherland",
+    ""
+   ],
+   [
+    "Teenage Sex and Death at Camp Miasma",
+    ""
+   ],
+   [
+    "Ray Gunn",
+    ""
+   ],
+   [
+    "14th",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Ask E Jean",
+    ""
+   ],
+   [
+    "Everybody to Kenmure Street",
+    ""
+   ],
+   [
+    "Maverick: The Epic Adventures of David Lean",
+    ""
+   ],
+   [
+    "Oasis: Don't Look Back in Anger",
+    ""
+   ],
+   [
+    "Knife: The Attempted Murder of Salman Rushdie",
+    ""
+   ],
+   [
+    "Pompei: Below the Clouds",
+    ""
+   ],
+   [
+    "Acting",
+    ""
+   ]
+  ],
+  "how": "page reader (site blocks curl)",
+  "partial": "Best film and Best documentary picks; the Braddies also named directors, actors and craft winners"
+ },
+ "/Film: 15 Best Movies of 2026, Ranked": {
+  "items": [
+   [
+    "You Can See Everything",
+    ""
+   ],
+   [
+    "The Odyssey",
+    ""
+   ],
+   [
+    "Project Hail Mary",
+    ""
+   ],
+   [
+    "The Drama",
+    ""
+   ],
+   [
+    "The Invite",
+    ""
+   ],
+   [
+    "Primetime",
+    ""
+   ],
+   [
+    "28 Years Later: The Bone Temple",
+    ""
+   ],
+   [
+    "Disclosure Day",
+    ""
+   ],
+   [
+    "NAZA",
+    ""
+   ],
+   [
+    "Obsession",
+    ""
+   ],
+   [
+    "The Sheep Detectives",
+    ""
+   ],
+   [
+    "Coyote vs. Acme",
+    ""
+   ],
+   [
+    "Dune: Part Three",
+    ""
+   ],
+   [
+    "Wildwood",
+    ""
+   ],
+   [
+    "Nirvanna the Band the Show the Movie",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "Complex: The Best Sports Moments of 2026": {
+  "items": [
+   [
+    "UConn vs. Duke, Elite Eight",
+    ""
+   ],
+   [
+    "Bears vs. Packers, NFC Wild Card",
+    ""
+   ],
+   [
+    "Venezuela vs. USA, WBC Final",
+    ""
+   ],
+   [
+    "New York Knicks vs. Cleveland Cavs, Game 1, ECF",
+    ""
+   ],
+   [
+    "Ben Shelton vs. Carlos Alcaraz, US Open QF",
+    ""
+   ],
+   [
+    "Argentina vs. Cabo Verde, World Cup R32",
+    ""
+   ],
+   [
+    "USA vs. Canada, 2026 Winter Olympics, Gold Medal Game",
+    ""
+   ],
+   [
+    "Justin Gaethje vs. Ilia Topuria, UFC Freedom 250",
+    ""
+   ],
+   [
+    "England vs. Mexico, 2026 World Cup, R16",
+    ""
+   ],
+   [
+    "New York Knicks vs. San Antonio Spurs, Game 4, NBA Finals",
+    ""
+   ]
+  ],
+  "how": "page reader"
+ },
+ "The Game Awards 2026: Winners": {
+  "items": [
+   [
+    "Grand Theft Auto VI",
+    "Game of the Year"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Best Game Direction"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Players' Voice"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Best Narrative"
+   ],
+   [
+    "The Legend of Zelda: Ocarina of Time",
+    "Best Art Direction"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Best Score and Music"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Best Audio Design"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Best Performance"
+   ],
+   [
+    "Big Walk",
+    "Games for Impact"
+   ],
+   [
+    "The Witcher 3: Wild Hunt",
+    "Best Ongoing"
+   ],
+   [
+    "Crimson Desert",
+    "Best Community Support"
+   ],
+   [
+    "Mina the Hollower",
+    "Best Independent Game"
+   ],
+   [
+    "Orbitals",
+    "Best Debut Indie Game"
+   ],
+   [
+    "Where Winds Meet",
+    "Best Mobile Game"
+   ],
+   [
+    "Little Nightmares VR: Altered Echoes",
+    "Best VR/AR Game"
+   ],
+   [
+    "Phantom Blade Zero",
+    "Best Action Game"
+   ],
+   [
+    "Grand Theft Auto VI",
+    "Best Action/Adventure Game"
+   ],
+   [
+    "The Blood of Dawnwalker",
+    "Best RPG"
+   ],
+   [
+    "Marvel Tōkon: Fighting Souls",
+    "Best Fighting Game"
+   ],
+   [
+    "Pokémon Pokopia",
+    "Best Family Game"
+   ],
+   [
+    "Pokémon Pokopia",
+    "Best Sim/Strategy Game"
+   ],
+   [
+    "Star Wars: Galactic Racer",
+    "Best Sports/Racing Game"
+   ],
+   [
+    "Big Walk",
+    "Best Multiplayer Game"
+   ],
+   [
+    "Resident Evil",
+    "Best Adaptation"
+   ],
+   [
+    "The Witcher 4",
+    "Most Anticipated Game"
+   ],
+   [
+    "Marvel's Wolverine",
+    "Innovation in Accessibility"
+   ],
+   [
+    "League of Legends",
+    "Best Esports Game"
+   ]
+  ],
+  "how": "page reader; winners confirmed via Variety's full winners list. Grand Theft Auto VI won Game of the Year.",
+  "partial": "game and adaptation winners only; esports athlete, esports team, content creator and user-creation winners are omitted"
  }
 }
