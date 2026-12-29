@@ -21,8 +21,8 @@ YEAR=int(sys.argv[1])
 OUT=sys.argv[2] if len(sys.argv)>2 else f'best_of_{YEAR}_master.md'
 RANK='master_rank.json'
 MIN_LISTS=2
-# Same fingerprints as scripts/check_privacy.py. Drop a whole token only.
-BLOCKED={'8802b69f05738c4ed94b86a0fa4cee921db823e62d47a70d9034a1abcaa3bb9b','9fbb8412cdc93b8c5919da05fe115ab04af1b15acc0e14c91d025b249a88f268','614e8e1f4c3876db53f8d40288168711fa77930b5ccbf0b9626c9b01aa42d5f2','e016ef65bf37def457ab09faa9d48effdf0186a7dab671318b6d39de1a4f551c'}
+# Same distinctive fingerprints as scripts/check_privacy.py. Drop a whole token only.
+BLOCKED={'8802b69f05738c4ed94b86a0fa4cee921db823e62d47a70d9034a1abcaa3bb9b','614e8e1f4c3876db53f8d40288168711fa77930b5ccbf0b9626c9b01aa42d5f2','e016ef65bf37def457ab09faa9d48effdf0186a7dab671318b6d39de1a4f551c'}
 def scrub(s):
     def repl(m):
         return '\0' if hashlib.sha256(m.group(0).lower().encode()).hexdigest() in BLOCKED else m.group(0)

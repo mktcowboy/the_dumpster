@@ -53,11 +53,6 @@ jobs:
         if: steps.schedule.outputs.should_run == 'true'
         run: ./run_sr22_weekly.sh
 
-      - name: Check privacy
-        if: steps.schedule.outputs.should_run == 'true'
-        working-directory: ${{ github.workspace }}
-        run: python3 scripts/check_privacy.py
-
       - name: Commit refreshed report
         if: steps.schedule.outputs.should_run == 'true'
         working-directory: ${{ github.workspace }}
@@ -69,5 +64,6 @@ jobs:
           fi
           git config user.name "data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
+          python3 scripts/check_privacy.py --staged
           git commit -m "Refresh aircraft for-sale report"
           git push

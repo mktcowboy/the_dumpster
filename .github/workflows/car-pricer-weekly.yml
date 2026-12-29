@@ -91,23 +91,23 @@ jobs:
           rm -f -- boy-toy-pricer/data/weekly-status.json
           node boy-toy-pricer/refresh_weekly.cjs
 
-      - name: Validate updated page and privacy
+      - name: Validate updated page
         run: |
           node boy-toy-pricer/test_weekly_refresh.cjs
           node boy-toy-pricer/test_car_pricer.cjs
-          python3 scripts/check_privacy.py
 
       - name: Commit and push validated snapshots
         id: push
         run: |
           git add -- boy-toy-pricer/Car-pricer.html boy-toy-pricer/data/weekly-status.json
           if ! git diff --cached --quiet; then
+            python3 scripts/check_privacy.py --staged
             git commit -m "Refresh Car Pricer listing snapshots"
             # Abort on conflicts rather than overwrite another contributor's work.
             git pull --rebase origin "$DEFAULT_BRANCH"
             node boy-toy-pricer/test_weekly_refresh.cjs
             node boy-toy-pricer/test_car_pricer.cjs
-            python3 scripts/check_privacy.py
+            python3 scripts/check_privacy.py --commit HEAD
             git push origin "HEAD:$DEFAULT_BRANCH"
           fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

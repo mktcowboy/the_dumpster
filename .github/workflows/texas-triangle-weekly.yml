@@ -123,7 +123,6 @@ jobs:
               out.write(f'count={len(listings)}\n')
               out.write(f'new_count={new_n}\n')
           PY
-          python3 scripts/check_privacy.py
 
       - name: Commit and push refreshed snapshot
         id: push
@@ -137,9 +136,10 @@ jobs:
             echo "pushed=false" >> "$GITHUB_OUTPUT"
             echo "No Texas Triangle land changes to commit."
           else
+            python3 scripts/check_privacy.py --staged
             git commit -m "Refresh Texas Triangle land listings (${{ steps.validate.outputs.snapshot }})"
             git pull --rebase origin "$DEFAULT_BRANCH"
-            python3 scripts/check_privacy.py
+            python3 scripts/check_privacy.py --commit HEAD
             git push origin "HEAD:$DEFAULT_BRANCH"
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi

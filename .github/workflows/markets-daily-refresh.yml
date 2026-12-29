@@ -113,9 +113,6 @@ jobs:
           python3 markets/crypto-deep-dive/validate.py
           python3 markets/crypto-deep-dive/build.py
 
-      - name: Check privacy
-        run: python3 scripts/check_privacy.py
-
       - name: Commit refreshed reports
         id: commit
         env:
@@ -139,8 +136,10 @@ jobs:
           fi
           git config user.name "data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
+          python3 scripts/check_privacy.py --staged
           git commit -m "Refresh daily market reports"
           git pull --rebase --autostash origin "$DEFAULT_BRANCH"
+          python3 scripts/check_privacy.py --commit HEAD
           git push origin "HEAD:$DEFAULT_BRANCH"
           echo "pushed=true" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

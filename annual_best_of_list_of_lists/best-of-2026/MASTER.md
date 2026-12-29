@@ -4107,7 +4107,7 @@ Billboard · [link](https://www.billboard.com/lists/best-albums-2026/)
 36. [¿Dónde Es El After?](https://www.allmusic.com/search/albums/Rawayana+%C2%BFD%C3%B3nde+Es+El+After%3F) — Rawayana
 37. [Blue Island](https://www.allmusic.com/search/albums/Ravyn+Lenae+Blue+Island) — Ravyn Lenae
 38. [The Fall Off](https://www.allmusic.com/search/albums/J.+Cole+The+Fall+Off) — J. Cole
-39. [Trying Times](https://www.allmusic.com/search/albums/James++Trying+Times) — James
+39. [Trying Times](https://www.allmusic.com/search/albums/James+Blake+Trying+Times) — James Blake
 40. [No Rest for the Wicked](https://www.allmusic.com/search/albums/AZ+Chike+No+Rest+for+the+Wicked) — AZ Chike
 41. [Cruel World](https://www.allmusic.com/search/albums/Holly+Humberstone+Cruel+World) — Holly Humberstone
 42. [9 Months & 50 Hours](https://www.allmusic.com/search/albums/Fred+again..+%26+Latin+Mafia+9+Months+%26+50+Hours) — Fred again.. & Latin Mafia
@@ -5955,7 +5955,7 @@ Across the Margin · [link](https://acrossthemargin.com/the-50-best-albums-of-20
 44. [My Days of 58](https://www.allmusic.com/search/albums/Bill+Callahan+My+Days+of+58) — Bill Callahan
 45. [Vol.II](https://www.allmusic.com/search/albums/Angine+de+Poitrine+Vol.II) — Angine de Poitrine
 46. [Inferno](https://www.allmusic.com/search/albums/Boards+of+Canada+Inferno) — Boards of Canada
-47. [Trying Times](https://www.allmusic.com/search/albums/James+Trying+Times) — James
+47. [Trying Times](https://www.allmusic.com/search/albums/James+Blake+Trying+Times) — James Blake
 48. [It’s Been Awful](https://www.allmusic.com/search/albums/Isaiah+Rashad+It%E2%80%99s+Been+Awful) — Isaiah Rashad
 49. [Heavy is the Crown](https://www.allmusic.com/search/albums/Anderson+.Paak+%26+Cordae+Heavy+is+the+Crown) — Anderson .Paak & Cordae
 50. [Autosmile](https://www.allmusic.com/search/albums/%40+Autosmile) — @
@@ -6518,7 +6518,7 @@ Pitchfork · [link](https://pitchfork.com/story/2026-readers-poll-results/)
 49. [Superbloom](https://www.allmusic.com/search/albums/Jessie+Ware+Superbloom) — Jessie Ware
 50. [the greatest album of all time](https://www.allmusic.com/search/albums/Sophia+Stel+the+greatest+album+of+all+time) — Sophia Stel
 51. [The Great Divide](https://www.allmusic.com/search/albums/Noah+Kahan+The+Great+Divide) — Noah Kahan
-52. [Trying Times](https://www.allmusic.com/search/albums/James+Trying+Times) — James
+52. [Trying Times](https://www.allmusic.com/search/albums/James+Blake+Trying+Times) — James Blake
 53. [Punching the Clown](https://www.allmusic.com/search/albums/Lambchop+Punching+the+Clown) — Lambchop
 54. [REDSTAR WU & THE WORLDWIDE SCOURGE](https://www.allmusic.com/search/albums/Genesis+Owusu+REDSTAR+WU+%26+THE+WORLDWIDE+SCOURGE) — Genesis Owusu
 55. [Secret Love](https://www.allmusic.com/search/albums/Dry+Cleaning+Secret+Love) — Dry Cleaning
@@ -6991,7 +6991,7 @@ Dork · [link](https://readdork.com/dork2026)
 - [Redstar Wu & the Worldwide Scourge](https://www.allmusic.com/search/albums/Genesis+Owusu+Redstar+Wu+%26+the+Worldwide+Scourge) — Genesis Owusu
 - [Sexistential](https://www.allmusic.com/search/albums/Robyn+Sexistential) — Robyn
 - [Girlfriend](https://www.allmusic.com/search/albums/Grace+Ives+Girlfriend) — Grace Ives
-- [Trying Times](https://www.allmusic.com/search/albums/James++Trying+Times) — James
+- [Trying Times](https://www.allmusic.com/search/albums/James+Blake+Trying+Times) — James Blake
 - [Pugnello](https://www.allmusic.com/search/albums/Gilla+Band+Pugnello) — Gilla Band
 - [The Gem](https://www.allmusic.com/search/albums/Julia+Jacklin+The+Gem) — Julia Jacklin
 - [Cerulean](https://www.allmusic.com/search/albums/Danny+L+Harle+Cerulean) — Danny L Harle
@@ -7412,7 +7412,7 @@ Mondo Sonoro · [link](https://www.mondosonoro.com/blog-musica/mejores-discos-20
 - [Ö](https://www.allmusic.com/search/albums/Fcukers+%C3%96) — Fcukers
 - [Train on the Island](https://www.allmusic.com/search/albums/Aldous+Harding+Train+on+the+Island) — Aldous Harding
 - [Nothing’s About to Happen to Me](https://www.allmusic.com/search/albums/Mitski+Nothing%E2%80%99s+About+to+Happen+to+Me) — Mitski
-- [Trying Times](https://www.allmusic.com/search/albums/James++Trying+Times) — James
+- [Trying Times](https://www.allmusic.com/search/albums/James+Blake+Trying+Times) — James Blake
 - [Music, Fashion, Film](https://www.allmusic.com/search/albums/Charli+xcx+Music%2C+Fashion%2C+Film) — Charli xcx
 - [Goldstar](https://www.allmusic.com/search/albums/The+Sophs+Goldstar) — The Sophs
 - [Free Spirits](https://www.allmusic.com/search/albums/Ca7riel+%26+Paco+Amoroso+Free+Spirits) — Ca7riel & Paco Amoroso
@@ -8341,7 +8341,7 @@ Spotify · [link](https://newsroom.spotify.com/2026-12-09/best-songs-of-the-year
 14. [Still](https://www.allmusic.com/search/songs/Kehlani+Still) — Kehlani
 15. [Blood](https://www.allmusic.com/search/songs/mary+in+the+junkyard+Blood) — mary in the junkyard
 16. [Secondhand (feat. Rema)](https://www.allmusic.com/search/songs/Don+Toliver%2C+Rema+Secondhand+%28feat.+Rema%29) — Don Toliver, Rema
-17. [Trying Times](https://www.allmusic.com/search/songs/James++Trying+Times) — James
+17. [Trying Times](https://www.allmusic.com/search/songs/James+Blake+Trying+Times) — James Blake
 18. [lao shi](https://www.allmusic.com/search/songs/Helena+Gao+lao+shi) — Helena Gao
 19. [Over country](https://www.allmusic.com/search/songs/Lizzy+McAlpine+Over+country) — Lizzy McAlpine
 20. [Fabienk](https://www.allmusic.com/search/songs/Angine+de+Poitrine+Fabienk) — Angine de Poitrine
@@ -8718,7 +8718,7 @@ Consequence · [link](https://consequence.net/list/200-best-songs-of-2026-annual
 104. [Dance the Pain Away](https://www.allmusic.com/search/songs/Haute+%26+Freddy+Dance+the+Pain+Away) — Haute & Freddy
 105. [Excuse Me](https://www.allmusic.com/search/songs/Heavenly+Excuse+Me) — Heavenly
 106. [The Edge of Perfection](https://www.allmusic.com/search/songs/Anthrax+The+Edge+of+Perfection) — Anthrax
-107. [Doesnt Just Happen (feat. Dave)](https://www.allmusic.com/search/songs/James+Doesnt+Just+Happen+%28feat.+Dave%29) — James
+107. [Doesnt Just Happen (feat. Dave)](https://www.allmusic.com/search/songs/James+Blake+Doesnt+Just+Happen+%28feat.+Dave%29) — James Blake
 108. [The Lorax (feat. billy woods)](https://www.allmusic.com/search/songs/E+L+U+C+I+D+%26+Sebb+Bash+The+Lorax+%28feat.+billy+woods%29) — E L U C I D & Sebb Bash
 109. [So Pretty (It Hurts)](https://www.allmusic.com/search/songs/Tabi+Harlowe+So+Pretty+%28It+Hurts%29) — Tabi Harlowe
 110. [Morrissey](https://www.allmusic.com/search/songs/Robbie+Williams+Morrissey) — Robbie Williams
@@ -9013,7 +9013,7 @@ Clash · [link](https://www.clashmusic.com/features/songs-of-the-year-2026/)
 - [White Flag](https://www.allmusic.com/search/songs/Vince+Staples+White+Flag) — Vince Staples
 - [Stupid Bitches](https://www.allmusic.com/search/songs/Grace+Ives+Stupid+Bitches) — Grace Ives
 - [NOT TODAY](https://www.allmusic.com/search/songs/Kim+Gordon+NOT+TODAY) — Kim Gordon
-- [Doesn’t Just Happen](https://www.allmusic.com/search/songs/James++ft.+Dave+Doesn%E2%80%99t+Just+Happen) — James ft. Dave
+- [Doesn’t Just Happen](https://www.allmusic.com/search/songs/James+Blake+ft.+Dave+Doesn%E2%80%99t+Just+Happen) — James Blake ft. Dave
 - [Belladonna](https://www.allmusic.com/search/songs/Navy+Blue+Belladonna) — Navy Blue
 - [Delancey](https://www.allmusic.com/search/songs/Ryan+Beatty+Delancey) — Ryan Beatty
 - [sweet talk](https://www.allmusic.com/search/songs/nomi.+sweet+talk) — nomi.
@@ -17494,7 +17494,7 @@ Items on two or more lists within the same topic, most lists first. Each outlet 
 - **[Thank You](https://www.allmusic.com/search/albums/Mike+D+Thank+You)** (Mike D) — 5 lists: Mojo: The 75 Best Albums of 2026 (via Year-End Lists); Louder Than War: Top 100 Albums of 2026; Across the Margin: The 50 Best Albums of 2026; BBC Radio 6 Music: Albums of the Year 2026; Magnet: Top 30 Albums of 2026
 - **[The Fall-Off](https://www.allmusic.com/search/albums/The+Fall-Off)** — 5 lists: Billboard: 2026 Year-End Billboard 200 Albums; Rolling Stone: The 100 Best Albums of 2026; Across the Margin: The 50 Best Albums of 2026; The New Yorker: The Thirteen Best Albums of 2026; Complex: The 50 Best Albums of 2026
 - **[TIGRAY FUNK](https://www.allmusic.com/search/albums/Sideshow+TIGRAY+FUNK)** (Sideshow) — 5 lists: Pitchfork: The 50 Best Albums of 2026; Paste: The 50 Best Albums of 2026; Clash: Albums of the Year 2026; Crack Magazine: The Top 50 Albums of 2026; The Quietus: Albums of the Year 2026
-- **[Trying Times](https://www.allmusic.com/search/albums/Trying+Times)** — 5 lists: Billboard: The 50 Best Albums of 2026; Across the Margin: The 50 Best Albums of 2026; Pitchfork: The 100 Best Albums of 2026, According to Pitchfork Readers; Dork: Albums of 2026; Mondo Sonoro: Los Mejores Discos de 2026 (Internacional)
+- **[Trying Times](https://www.allmusic.com/search/albums/James+Blake+Trying+Times)** (James Blake) — 5 lists: Billboard: The 50 Best Albums of 2026; Across the Margin: The 50 Best Albums of 2026; Pitchfork: The 100 Best Albums of 2026, According to Pitchfork Readers; Dork: Albums of 2026; Mondo Sonoro: Los Mejores Discos de 2026 (Internacional)
 - **[Visitor](https://www.allmusic.com/search/albums/Sienna+Spiro+Visitor)** (Sienna Spiro) — 5 lists: Billboard: 2026 Year-End Billboard 200 Albums; Variety: Best Albums of 2026; Hot Press: The 50 Best Albums of 2026; The Hollywood Reporter: Editors' Picks – Favorite Albums of 2026; Detroit News: Top 10 Albums of 2026
 - **[WIRED](https://www.allmusic.com/search/albums/Basement+WIRED)** (Basement) — 5 lists: Rough Trade: Albums of the Year 2026; Rolling Stone UK: 25 Best Albums of 2026; Alternative Press: 50 Best Albums of 2026; Dork: Albums of 2026; Mondo Sonoro: Los Mejores Discos de 2026 (Internacional)
 - **[You’re Gonna Need A Little Music](https://www.allmusic.com/search/albums/Yard+Act+You%E2%80%99re+Gonna+Need+A+Little+Music)** (Yard Act) — 5 lists: musicOMH: Top 50 Albums of 2026; DIY: Albums of the Year 2026; Far Out: The 50 Best Albums of 2026; Dork: Albums of 2026; Treble: The 50 Best Albums of 2026

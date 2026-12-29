@@ -118,7 +118,6 @@ jobs:
               out.write(f"editions={len(manifest)}\n")
               out.write(f"grand_total={grand_total}\n")
           PY
-          python3 scripts/check_privacy.py
 
       - name: Commit and push weekly edition
         id: push
@@ -130,9 +129,10 @@ jobs:
             echo "pushed=false" >> "$GITHUB_OUTPUT"
             echo "No Beyond-arXiv digest changes to commit."
           else
+            python3 scripts/check_privacy.py --staged
             git commit -m "Refresh Beyond-arXiv weekly digest (${{ steps.validate.outputs.slug }})"
             git pull --rebase origin "$DEFAULT_BRANCH"
-            python3 scripts/check_privacy.py
+            python3 scripts/check_privacy.py --commit HEAD
             git push origin "HEAD:$DEFAULT_BRANCH"
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi

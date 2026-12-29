@@ -86,11 +86,6 @@ jobs:
         if: steps.schedule.outputs.should_run == 'true'
         run: python3 build.py
 
-      - name: Check privacy
-        if: steps.schedule.outputs.should_run == 'true'
-        working-directory: ${{ github.workspace }}
-        run: python3 scripts/check_privacy.py
-
       - name: Commit refreshed wine report
         if: steps.schedule.outputs.should_run == 'true'
         working-directory: ${{ github.workspace }}
@@ -106,6 +101,8 @@ jobs:
           fi
           git config user.name "data-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
+          python3 scripts/check_privacy.py --staged
           git commit -m "Refresh wine market prices"
           git pull --rebase --autostash
+          python3 scripts/check_privacy.py --commit HEAD
           git push
