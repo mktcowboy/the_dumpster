@@ -6,13 +6,13 @@ picture of the growing area. This is a derived shape (unit outline x elevation b
 
 Elevation: Mapterhorn terrarium tiles (512 px, Copernicus GLO-30 and other open DEMs), cached in data/dem/.
 """
-import math, re, io, os, json
+import math, re, io
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import urllib.request
 import numpy as np
 from PIL import Image
-from shapely.geometry import shape, Polygon, MultiPolygon, box
+from shapely.geometry import shape
 from shapely.ops import unary_union, transform
 from shapely import make_valid
 from rasterio import features

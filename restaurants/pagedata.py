@@ -1,5 +1,5 @@
 import json,re
-from collections import Counter,defaultdict
+from collections import Counter
 recs=json.load(open('recs.json'))
 rows=[x for r in recs for x in r['rows']]
 # lists

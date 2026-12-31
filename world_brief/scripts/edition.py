@@ -7,7 +7,7 @@ Reads run/shortlist.json, run/enrich_cache.json, run/figures.json, data/editoria
 data/exclude.txt, data/overrides.json."""
 import json, os, sys, re, collections
 from datetime import datetime, date
-sys.path.insert(0, os.path.dirname(__file__)); from config import *
+sys.path.insert(0, os.path.dirname(__file__)); from config import CORE, DAYS, HOTSPOTS, ITEMS_CORE, ITEMS_HOTSPOTS_TOTAL, WINDOW, story_quota
 D = os.path.join(os.path.dirname(__file__), '..'); RUN = f'{D}/run'
 PARTIAL = '--partial' in sys.argv
 S = json.load(open(f'{RUN}/shortlist.json')); CACHE = json.load(open(f'{RUN}/enrich_cache.json')) if os.path.exists(f'{RUN}/enrich_cache.json') else {}

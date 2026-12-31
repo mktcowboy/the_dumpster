@@ -1,8 +1,8 @@
 """Resolve every region's geometry spec to simplified polygons (milli-degree delta rings) and write ../map/world.json.
 Rings are flat [x0, y0, dx, dy, ...] in integer milli-degrees: x=(lon+180)*1000, y=(90-lat)*1000. Run: python3 build_geo.py"""
-import json, sys, unicodedata, collections
+import json, unicodedata, collections
 from pathlib import Path
-from shapely.geometry import shape, box, Point, MultiPolygon, Polygon
+from shapely.geometry import shape, box
 from shapely.ops import unary_union
 from shapely import make_valid
 import coffee_data as D

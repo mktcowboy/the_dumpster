@@ -1,4 +1,4 @@
-import json,sys,re
+import json,sys
 from bs4 import BeautifulSoup
 def walk(d):
     if isinstance(d,dict):

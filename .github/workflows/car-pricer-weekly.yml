@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   schedule:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
@@ -45,7 +45,8 @@ jobs:
   refresh:
     needs: schedule
     if: needs.schedule.outputs.should_run == 'true'
-    runs-on: ubuntu-latest
+    # Pin Ubuntu 24.04 so Playwright 1.58.0 Chromium deps remain supported.
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     permissions:
       contents: write
@@ -56,24 +57,38 @@ jobs:
       REPO_PYTHON: python3
       GH_TOKEN: ${{ github.token }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      PLAYWRIGHT_VERSION: '1.58.0'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
+          fetch-depth: 10
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
+      - name: Cache Playwright browser and pip wheels
+        id: pw-cache
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            ~/.cache/pip
+          key: car-pricer-pw-ubuntu-24.04-py3.12-${{ env.PLAYWRIGHT_VERSION }}
+
       - name: Install collection browser
         run: |
-          python3 -m pip install 'playwright==1.58.0'
-          python3 -m playwright install --with-deps chromium
+          python3 -m pip install "playwright==${PLAYWRIGHT_VERSION}"
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" = "true" ]; then
+            python3 -m playwright install-deps chromium
+          else
+            python3 -m playwright install --with-deps chromium
+          fi
 
       - name: Install repository privacy hooks
         run: sh scripts/setup_privacy.sh
@@ -100,42 +115,27 @@ jobs:
         id: push
         run: |
           git add -- boy-toy-pricer/Car-pricer.html boy-toy-pricer/data/weekly-status.json
-          if ! git diff --cached --quiet; then
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "No Car Pricer changes to commit."
+          else
             python3 scripts/check_privacy.py --staged
             git commit -m "Refresh Car Pricer listing snapshots"
-            # Abort on conflicts rather than overwrite another contributor's work.
-            git pull --rebase origin "$DEFAULT_BRANCH"
+            git pull --rebase --autostash origin "$DEFAULT_BRANCH"
             node boy-toy-pricer/test_weekly_refresh.cjs
             node boy-toy-pricer/test_car_pricer.cjs
             python3 scripts/check_privacy.py --commit HEAD
             git push origin "HEAD:$DEFAULT_BRANCH"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Request the existing full-site Pages build
-        env:
-          PUSHED_SHA: ${{ steps.push.outputs.sha }}
-        run: |
-          # GITHUB_TOKEN commits do not trigger Pages automatically. This rebuilds
-          # the existing main-root site without replacing its publishing settings
-          # or publishing only the Car Pricer directory over the rest of the site.
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
-          for attempt in $(seq 1 60); do
-            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
-            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
-            if [ "$state" = "built" ]; then
-              exit 0
-            fi
-            if [ "$state" = "errored" ]; then
-              echo "::error::Pages could not build the refreshed commit."
-              exit 1
-            fi
-            sleep 10
-          done
-          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
-          exit 1
+        if: steps.push.outputs.pushed == 'true'
+        run: bash .github/scripts/publish_pages.sh "${{ steps.push.outputs.sha }}"
 
       - name: Verify the public refresh status
+        if: steps.push.outputs.pushed == 'true'
         run: |
           export PAGES_URL=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.html_url')
           node --input-type=module <<'JS'
@@ -160,7 +160,7 @@ jobs:
 
       - name: Save refresh evidence
         if: always() && steps.collect.outcome != 'skipped'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: car-pricer-refresh-status
           path: boy-toy-pricer/data/weekly-status.json

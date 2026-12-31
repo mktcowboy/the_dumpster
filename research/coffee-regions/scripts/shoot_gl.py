@@ -1,4 +1,4 @@
-import asyncio, sys
+import asyncio
 from playwright.async_api import async_playwright
 ARGS=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']
 import os
@@ -16,7 +16,7 @@ async def main():
         async def shot(name, wait=True):
             await pg.evaluate("document.querySelector('#map-gl').scrollIntoView({block:'center'})")
             if wait:
-                ok = await pg.evaluate(SETTLE); 
+                await pg.evaluate(SETTLE)
             await pg.wait_for_timeout(1200)
             st = await pg.evaluate("(()=>{const m=window.__map;const c=m.getCenter();return {z:+m.getZoom().toFixed(2),pitch:Math.round(m.getPitch()),c:[+c.lng.toFixed(3),+c.lat.toFixed(3)],tiles:m.areTilesLoaded()}})()")
             await pg.screenshot(path=OUT+name+'.png'); print(name, st)

@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   schedule:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
@@ -63,7 +63,7 @@ jobs:
     needs: schedule
     if: needs.schedule.outputs.should_run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     permissions:
       contents: write
       pages: write
@@ -71,12 +71,12 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 10
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: 'pip'
@@ -85,40 +85,77 @@ jobs:
             markets/futures-curves/requirements.txt
 
       - name: Install dependencies
+        if: github.event_name != 'workflow_dispatch' || inputs.target != 'crypto-deep-dive'
         run: |
           python3 -m pip install \
             -r markets/size-style/requirements.txt \
             -r markets/futures-curves/requirements.txt
 
-      - name: Refresh size and style ETFs
-        id: size_style
-        if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'size-style'
-        continue-on-error: true
-        run: python3 markets/size-style/refresh.py
-
-      - name: Refresh futures curves
-        id: futures_curves
-        if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'futures-curves'
-        continue-on-error: true
-        run: python3 markets/futures-curves/build.py --fetch
-
-      - name: Refresh crypto deep dive
-        id: crypto_deep_dive
-        if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'crypto-deep-dive'
-        continue-on-error: true
+      - name: Refresh market reports in parallel
+        id: run
         env:
+          EVENT_NAME: ${{ github.event_name }}
+          TARGET: ${{ inputs.target || 'all' }}
           COINGECKO_DEMO_API_KEY: ${{ secrets.COINGECKO_DEMO_API_KEY }}
         run: |
-          python3 markets/crypto-deep-dive/fetch_data.py --refresh
-          python3 markets/crypto-deep-dive/validate.py
-          python3 markets/crypto-deep-dive/build.py
+          set +e
+          size_style_outcome="skipped"
+          futures_curves_outcome="skipped"
+          crypto_deep_dive_outcome="skipped"
+
+          if [ "$EVENT_NAME" != "workflow_dispatch" ] || [ "$TARGET" = "all" ] || [ "$TARGET" = "size-style" ]; then
+            python3 markets/size-style/refresh.py > /tmp/size_style.log 2>&1 &
+            pid_size=$!
+          fi
+
+          if [ "$EVENT_NAME" != "workflow_dispatch" ] || [ "$TARGET" = "all" ] || [ "$TARGET" = "futures-curves" ]; then
+            python3 markets/futures-curves/build.py --fetch > /tmp/futures_curves.log 2>&1 &
+            pid_futures=$!
+          fi
+
+          if [ "$EVENT_NAME" != "workflow_dispatch" ] || [ "$TARGET" = "all" ] || [ "$TARGET" = "crypto-deep-dive" ]; then
+            (
+              set -e
+              python3 markets/crypto-deep-dive/fetch_data.py --refresh
+              python3 markets/crypto-deep-dive/validate.py
+              python3 markets/crypto-deep-dive/build.py
+            ) > /tmp/crypto_deep_dive.log 2>&1 &
+            pid_crypto=$!
+          fi
+
+          if [ -n "${pid_size:-}" ]; then
+            wait "$pid_size" && size_style_outcome="success" || size_style_outcome="failure"
+            echo "::group::Size & style ETFs ($size_style_outcome)"
+            cat /tmp/size_style.log
+            echo "::endgroup::"
+          fi
+
+          if [ -n "${pid_futures:-}" ]; then
+            wait "$pid_futures" && futures_curves_outcome="success" || futures_curves_outcome="failure"
+            echo "::group::Futures curves ($futures_curves_outcome)"
+            cat /tmp/futures_curves.log
+            echo "::endgroup::"
+          fi
+
+          if [ -n "${pid_crypto:-}" ]; then
+            wait "$pid_crypto" && crypto_deep_dive_outcome="success" || crypto_deep_dive_outcome="failure"
+            echo "::group::Crypto deep dive ($crypto_deep_dive_outcome)"
+            cat /tmp/crypto_deep_dive.log
+            echo "::endgroup::"
+          fi
+
+          {
+            echo "size_style=$size_style_outcome"
+            echo "futures_curves=$futures_curves_outcome"
+            echo "crypto_deep_dive=$crypto_deep_dive_outcome"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Commit refreshed reports
         id: commit
         env:
-          SIZE_STYLE_OUTCOME: ${{ steps.size_style.outcome }}
-          FUTURES_CURVES_OUTCOME: ${{ steps.futures_curves.outcome }}
-          CRYPTO_DEEP_DIVE_OUTCOME: ${{ steps.crypto_deep_dive.outcome }}
+          SIZE_STYLE_OUTCOME: ${{ steps.run.outputs.size_style }}
+          FUTURES_CURVES_OUTCOME: ${{ steps.run.outputs.futures_curves }}
+          CRYPTO_DEEP_DIVE_OUTCOME: ${{ steps.run.outputs.crypto_deep_dive }}
         run: |
           if [ "$SIZE_STYLE_OUTCOME" = "success" ]; then
             git add markets/size-style/styles.html markets/size-style/sectors.html markets/size-style/README.md
@@ -146,45 +183,14 @@ jobs:
 
       - name: Request the existing full-site Pages build
         if: steps.commit.outputs.pushed == 'true'
-        env:
-          PUSHED_SHA: ${{ steps.commit.outputs.sha }}
-        run: |
-          # GITHUB_TOKEN commits do not trigger Pages automatically. This rebuilds
-          # the existing main-root site without replacing its publishing settings.
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
-          for attempt in $(seq 1 60); do
-            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
-            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
-            if [ "$state" = "built" ]; then
-              echo "GitHub Pages built commit $PUSHED_SHA."
-              exit 0
-            fi
-            if [ "$state" = "errored" ]; then
-              echo "::error::Pages could not build the refreshed commit."
-              exit 1
-            fi
-            # If a newer commit was pushed concurrently and GitHub coalesced Pages
-            # onto it, accept that built commit once PUSHED_SHA is its ancestor.
-            latest_sha=$(printf '%s' "$build" | jq -r '.[0].commit // ""')
-            latest_state=$(printf '%s' "$build" | jq -r '.[0].status // ""')
-            if [ "$latest_state" = "built" ] && [ -n "$latest_sha" ] && [ "$latest_sha" != "$PUSHED_SHA" ]; then
-              git fetch --quiet origin "$latest_sha" || true
-              if git merge-base --is-ancestor "$PUSHED_SHA" "$latest_sha" 2>/dev/null; then
-                echo "GitHub Pages built descendant commit $latest_sha (includes $PUSHED_SHA)."
-                exit 0
-              fi
-            fi
-            sleep 10
-          done
-          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
-          exit 1
+        run: bash .github/scripts/publish_pages.sh "${{ steps.commit.outputs.sha }}"
 
       - name: Verify all refreshes succeeded
-        if: steps.size_style.outcome == 'failure' || steps.futures_curves.outcome == 'failure' || steps.crypto_deep_dive.outcome == 'failure'
+        if: steps.run.outputs.size_style == 'failure' || steps.run.outputs.futures_curves == 'failure' || steps.run.outputs.crypto_deep_dive == 'failure'
         env:
-          SIZE_STYLE_OUTCOME: ${{ steps.size_style.outcome }}
-          FUTURES_CURVES_OUTCOME: ${{ steps.futures_curves.outcome }}
-          CRYPTO_DEEP_DIVE_OUTCOME: ${{ steps.crypto_deep_dive.outcome }}
+          SIZE_STYLE_OUTCOME: ${{ steps.run.outputs.size_style }}
+          FUTURES_CURVES_OUTCOME: ${{ steps.run.outputs.futures_curves }}
+          CRYPTO_DEEP_DIVE_OUTCOME: ${{ steps.run.outputs.crypto_deep_dive }}
         run: |
           echo "One or more market report refreshes failed (size_style=$SIZE_STYLE_OUTCOME, futures_curves=$FUTURES_CURVES_OUTCOME, crypto_deep_dive=$CRYPTO_DEEP_DIVE_OUTCOME)." >&2
           exit 1

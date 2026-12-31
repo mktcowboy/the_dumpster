@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build us_best_restaurants.html (self-contained; data inlined as JSON) from the CSV + geocode cache."""
-import csv, json, os, collections, math, datetime, sys
+import csv, json, os, collections, datetime, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from geocode import METROS, hav, norm
 import re

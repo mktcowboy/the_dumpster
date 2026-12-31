@@ -1,7 +1,7 @@
 """Step 2: per country, filter, classify, cluster and rank candidates. Output run/shortlist.json
 (about 34 ranked candidates per country, with category, for enrich.py to verify)."""
 import json, re, os, sys, collections
-sys.path.insert(0, os.path.dirname(__file__)); from config import *
+sys.path.insert(0, os.path.dirname(__file__)); from config import BLOCKED, BLOCKED_SRC, CORE, HOTSPOTS, SPORTS, story_quota
 RUN = os.path.join(os.path.dirname(__file__), '..', 'run')
 C = json.load(open(f'{RUN}/candidates.json'))
 EXCL = set(l.strip() for l in open(os.path.join(os.path.dirname(__file__), '..', 'data', 'exclude.txt')) if l.strip() and not l.startswith('#')) if os.path.exists(os.path.join(os.path.dirname(__file__), '..', 'data', 'exclude.txt')) else set()

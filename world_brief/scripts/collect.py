@@ -6,7 +6,7 @@ from datetime import datetime, date
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 import requests, xml.etree.ElementTree as ET
-sys.path.insert(0, os.path.dirname(__file__)); from config import *
+sys.path.insert(0, os.path.dirname(__file__)); from config import CORE, FEEDS, GN_DATE, HOTSPOTS, TOPICS, WINDOW
 RUN = os.path.join(os.path.dirname(__file__), '..', 'run'); os.makedirs(RUN, exist_ok=True)
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'}
 CT = ZoneInfo('America/Chicago'); W0, W1 = (date.fromisoformat(d) for d in WINDOW)

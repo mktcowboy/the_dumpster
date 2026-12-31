@@ -2,68 +2,136 @@ name: Refresh aircraft for-sale report
 
 on:
   schedule:
-    # GitHub Actions cron is UTC. Both hours are checked so this stays at
-    # 7:00 AM America/Chicago across daylight-saving changes.
+    # 7:00 AM America/Chicago every Monday, including daylight-saving changes.
     - cron: '0 12 * * 1'
     - cron: '0 13 * * 1'
   workflow_dispatch:
-    # Manual runs are not path-filtered. The job only reads and writes
-    # boy-toy-pricer/airplane-pricer/.
+    inputs:
+      force:
+        description: Re-scrape sources even if saved data is still within the freshness window
+        required: false
+        default: false
+        type: boolean
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: aircraft-pricer-weekly
+  cancel-in-progress: false
 
 jobs:
-  refresh-report:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: boy-toy-pricer/airplane-pricer
+  schedule:
+    runs-on: ubuntu-slim
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
     steps:
-      - name: Run only at 7 AM Central on scheduled runs
-        id: schedule
-        working-directory: ${{ github.workspace }}
+      - name: Select the Central-time schedule
+        id: check
         env:
           EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "$EVENT_NAME" = "workflow_dispatch" ] || [ "$(TZ=America/Chicago date +%H)" = "07" ]; then
-            echo "should_run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "should_run=false" >> "$GITHUB_OUTPUT"
-          fi
+          python3 - <<'PY'
+          import datetime
+          import os
+          from zoneinfo import ZoneInfo
 
-      - uses: actions/checkout@v4
-        if: steps.schedule.outputs.should_run == 'true'
+          central = datetime.datetime.now(ZoneInfo('America/Chicago'))
+          scheduled = central.replace(hour=7, minute=0, second=0, microsecond=0)
+          utc_hour = scheduled.astimezone(datetime.timezone.utc).hour
+          expected = f'0 {utc_hour} * * 1'
+          # Compare the triggering schedule, not the current hour: queued jobs
+          # must still run when GitHub starts them later than their nominal time.
+          run = os.environ['EVENT_NAME'] == 'workflow_dispatch' or os.environ['EVENT_SCHEDULE'] == expected
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'should_run={str(run).lower()}\n')
+          PY
 
-      - uses: actions/setup-python@v5
-        if: steps.schedule.outputs.should_run == 'true'
+  refresh-report:
+    needs: schedule
+    if: needs.schedule.outputs.should_run == 'true'
+    # Pin Ubuntu 24.04 for reliable Playwright Chromium system dependencies.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pages: write
+    env:
+      PYTHONUTF8: '1'
+      GH_TOKEN: ${{ github.token }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 10
+
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: boy-toy-pricer/airplane-pricer/requirements.txt
 
-      - name: Install browser dependency
-        if: steps.schedule.outputs.should_run == 'true'
+      - name: Install Python dependencies
+        id: pw
         run: |
-          sudo apt-get update
-          sudo apt-get install -y xvfb
-          python3 -m pip install --upgrade pip
-          python3 -m pip install -r requirements.txt
-          python3 -m playwright install --with-deps chromium
+          python3 -m pip install -r boy-toy-pricer/airplane-pricer/requirements.txt
+          ver=$(python3 -c 'import importlib.metadata; print(importlib.metadata.version("playwright"))')
+          echo "version=$ver" >> "$GITHUB_OUTPUT"
 
-      - name: Refresh report data
-        if: steps.schedule.outputs.should_run == 'true'
-        run: ./run_sr22_weekly.sh
+      - name: Cache Playwright browser
+        id: pw-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-ubuntu-24.04-${{ steps.pw.outputs.version }}
 
-      - name: Commit refreshed report
-        if: steps.schedule.outputs.should_run == 'true'
-        working-directory: ${{ github.workspace }}
+      - name: Install Chromium browser
         run: |
-          git add boy-toy-pricer/airplane-pricer/output/report.html boy-toy-pricer/airplane-pricer/saved
-          if git diff --cached --quiet; then
-            echo "No report changes to commit."
-            exit 0
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" = "true" ]; then
+            python3 -m playwright install-deps chromium
+          else
+            python3 -m playwright install --with-deps chromium
           fi
-          git config user.name "data-refresh-bot"
-          git config user.email "actions@users.noreply.github.com"
-          python3 scripts/check_privacy.py --staged
-          git commit -m "Refresh aircraft for-sale report"
-          git push
+
+      - name: Install repository privacy hooks
+        run: sh scripts/setup_privacy.sh
+
+      - name: Refresh aircraft and CubCrafters reports
+        working-directory: boy-toy-pricer/airplane-pricer
+        env:
+          FORCE_PULL: ${{ inputs.force || false }}
+        run: |
+          if [ "$FORCE_PULL" = "true" ]; then
+            ./run_sr22_weekly.sh --force
+          else
+            ./run_sr22_weekly.sh
+          fi
+          python3 build_cubcrafters_report.py --no-remerge
+
+      - name: Commit and push refreshed reports
+        id: push
+        run: |
+          git add -- \
+            boy-toy-pricer/airplane-pricer/output/report.html \
+            boy-toy-pricer/airplane-pricer/output/cubcrafters.html \
+            boy-toy-pricer/airplane-pricer/saved
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "No aircraft report changes to commit."
+          else
+            git config user.name "data-refresh-bot"
+            git config user.email "actions@users.noreply.github.com"
+            python3 scripts/check_privacy.py --staged
+            git commit -m "Refresh aircraft for-sale reports"
+            git pull --rebase --autostash origin "$DEFAULT_BRANCH"
+            python3 scripts/check_privacy.py --commit HEAD
+            git push origin "HEAD:$DEFAULT_BRANCH"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Request the existing full-site Pages build
+        if: steps.push.outputs.pushed == 'true'
+        run: bash .github/scripts/publish_pages.sh "${{ steps.push.outputs.sha }}"

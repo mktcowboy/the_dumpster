@@ -1,17 +1,84 @@
 name: Repository privacy
-on: [push, pull_request]
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full_history:
+        description: Audit entire git history instead of only HEAD
+        required: false
+        default: false
+        type: boolean
+
 permissions:
   contents: read
+
+concurrency:
+  group: privacy-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   privacy:
-    runs-on: ubuntu-latest
+    if: github.event.deleted != true
+    runs-on: ubuntu-slim
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
-          fetch-depth: 0
-          # On pull requests, check the PR's own commits, not GitHub's temporary merge commit
+          fetch-depth: ${{ inputs.full_history && 0 || 50 }}
+          # On pull requests, check the PR's own commits, not GitHub's temporary merge commit.
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-      - run: python3 scripts/check_privacy.py --history
+
+      - name: Check pushed or PR commits for private information
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          FULL_HISTORY: ${{ inputs.full_history || false }}
+          PR_BASE: ${{ github.event.pull_request.base.sha || '' }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha || '' }}
+          PUSH_BEFORE: ${{ github.event.before || '' }}
+          PUSH_AFTER: ${{ github.sha }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          if [ "$FULL_HISTORY" = "true" ]; then
+            python3 scripts/check_privacy.py --history
+            exit 0
+          fi
+
+          ZERO="0000000000000000000000000000000000000000"
+          commits=""
+
+          if [ "$EVENT_NAME" = "pull_request" ] && [ -n "$PR_BASE" ]; then
+            git cat-file -e "${PR_BASE}^{commit}" 2>/dev/null || git fetch --no-tags --depth=50 origin "$PR_BASE" || true
+            if git cat-file -e "${PR_BASE}^{commit}" 2>/dev/null; then
+              commits=$(git rev-list "${PR_BASE}..${PR_HEAD}")
+            else
+              commits="$PR_HEAD"
+            fi
+          elif [ "$EVENT_NAME" = "push" ]; then
+            if [ -n "$PUSH_BEFORE" ] && [ "$PUSH_BEFORE" != "$ZERO" ]; then
+              git cat-file -e "${PUSH_BEFORE}^{commit}" 2>/dev/null || git fetch --no-tags --depth=50 origin "$PUSH_BEFORE" || true
+              if git merge-base --is-ancestor "$PUSH_BEFORE" "$PUSH_AFTER" 2>/dev/null; then
+                commits=$(git rev-list "${PUSH_BEFORE}..${PUSH_AFTER}")
+              else
+                commits="$PUSH_AFTER"
+              fi
+            else
+              git fetch --no-tags --depth=50 origin "$DEFAULT_BRANCH" 2>/dev/null || true
+              if git rev-parse --verify "origin/${DEFAULT_BRANCH}" >/dev/null 2>&1; then
+                commits=$(git rev-list "origin/${DEFAULT_BRANCH}..${PUSH_AFTER}")
+              fi
+            fi
+          fi
+
+          if [ -z "$commits" ]; then
+            commits=$(git rev-parse HEAD)
+          fi
+
+          count=0
+          for sha in $commits; do
+            echo "Checking commit $sha"
+            python3 scripts/check_privacy.py --commit "$sha"
+            count=$((count + 1))
+          done
+          echo "Checked $count commit(s)."

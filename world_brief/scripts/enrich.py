@@ -3,7 +3,7 @@ read its publisher summary (og/meta description, else article lede) and publish 
 Output run/enriched.json"""
 import json, os, sys, re, html, threading, time, subprocess
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, os.path.dirname(__file__)); from config import *
+sys.path.insert(0, os.path.dirname(__file__)); from config import BLOCKED
 from googlenewsdecoder import gnewsdecoder
 import trafilatura
 from lxml import html as LH
@@ -53,7 +53,7 @@ items = [i for v in S.values() for i in v]
 print(len(items), 'items;', sum(1 for i in items if i['link'] in cache), 'cached')
 done = [0]
 def work(i):
-    r = enrich(i); done[0] += 1
+    enrich(i); done[0] += 1
     if done[0] % 50 == 0:
         with lock: json.dump(cache, open(CP, 'w'))
         print(done[0], flush=True)

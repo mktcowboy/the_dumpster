@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   schedule:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
@@ -62,12 +62,12 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
+          fetch-depth: 10
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: 'pip'
@@ -96,11 +96,12 @@ jobs:
           python3 process.py
           python3 build_page.py
 
-      - name: Validate output and privacy
+      - name: Validate output
         id: validate
         run: |
           python3 - <<'PY'
           import json
+          import os
           from pathlib import Path
 
           root = Path('real-estate/texas-triangle')
@@ -117,7 +118,7 @@ jobs:
               raise SystemExit('texas-triangle-land.html is missing the updated_at timestamp')
           new_n = sum(1 for r in listings if r.get('first_seen') == snapshot)
           print(f'Validated {len(listings):,} listings (snapshot={snapshot}, updated_at={updated_at}, new={new_n:,})')
-          with open(Path(__import__('os').environ['GITHUB_OUTPUT']), 'a', encoding='utf-8') as out:
+          with open(Path(os.environ['GITHUB_OUTPUT']), 'a', encoding='utf-8') as out:
               out.write(f'snapshot={snapshot}\n')
               out.write(f'updated_at={updated_at}\n')
               out.write(f'count={len(listings)}\n')
@@ -138,7 +139,7 @@ jobs:
           else
             python3 scripts/check_privacy.py --staged
             git commit -m "Refresh Texas Triangle land listings (${{ steps.validate.outputs.snapshot }})"
-            git pull --rebase origin "$DEFAULT_BRANCH"
+            git pull --rebase --autostash origin "$DEFAULT_BRANCH"
             python3 scripts/check_privacy.py --commit HEAD
             git push origin "HEAD:$DEFAULT_BRANCH"
             echo "pushed=true" >> "$GITHUB_OUTPUT"
@@ -147,25 +148,7 @@ jobs:
 
       - name: Request the existing full-site Pages build
         if: steps.push.outputs.pushed == 'true'
-        env:
-          PUSHED_SHA: ${{ steps.push.outputs.sha }}
-        run: |
-          # GITHUB_TOKEN commits do not trigger Pages automatically.
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
-          for attempt in $(seq 1 60); do
-            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
-            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
-            if [ "$state" = "built" ]; then
-              exit 0
-            fi
-            if [ "$state" = "errored" ]; then
-              echo "::error::Pages could not build the refreshed commit."
-              exit 1
-            fi
-            sleep 10
-          done
-          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
-          exit 1
+        run: bash .github/scripts/publish_pages.sh "${{ steps.push.outputs.sha }}"
 
       - name: Write workflow summary
         if: always() && steps.validate.outputs.snapshot != ''

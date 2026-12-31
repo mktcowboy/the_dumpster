@@ -1,5 +1,5 @@
-import json,re,unicodedata,csv,html
-from collections import defaultdict,Counter
+import json,re,html
+from collections import Counter
 CL=json.load(open('cl.json'))
 rows=[]
 def add(restaurant,city,state,metro,lst,family,edition,dist,rank='',cuisine='',url='',via=''):

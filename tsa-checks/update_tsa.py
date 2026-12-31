@@ -269,7 +269,6 @@ def build_holidays(s):
                 continue
             offs = [o for o, v in zip(rec["offsets"], rec["values"]) if v is not None]
             cur_by_off = dict(zip(rec["offsets"], rec["values"]))
-            cur_sum = sum(cur_by_off[o] for o in offs)
 
             def cmp_year(py):
                 p = dd.get(str(py))

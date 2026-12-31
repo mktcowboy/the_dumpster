@@ -263,7 +263,8 @@ if(location.hash.length>1)open(decodeURIComponent(location.hash.slice(1)));
 D.querySelectorAll('.tabr').forEach(function(x){x.addEventListener('change',function(){var m=x.id.match(/^t-(\d+)-(\w+)$/),n=x.id.match(/^e-(\d+)$/);try{history.replaceState(null,'','#'+(m?m[1]+'-'+m[2]:n[1]));}catch(e){}});});
 })();</script>'''.replace('__CN__', CN)
 JS=re.sub(r'\n\s*','',JS)
-doc = (f'<!doctype html><html lang="en"{ " data-week-only=\"1\"" if WEEK_ONLY else ""}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+week_attr = ' data-week-only="1"' if WEEK_ONLY else ''
+doc = (f'<!doctype html><html lang="en"{week_attr}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
        f'<title>{e(title)}</title><style>{CSS}</style></head><body>{radios}{hdr}{"".join(sections)}{foot}{JS}</body></html>')
 # light minify: collapse runs of spaces between tags
 doc = re.sub(r'>\s+<', '><', doc)

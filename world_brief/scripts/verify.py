@@ -141,7 +141,7 @@ def verify_hub(path, src, shots):
 
         for kind in ("Story", "Glance", "Watch", "Figure"):
             if kinds.get(kind):
-                click_opens(kind, f"#app a.card")
+                click_opens(kind, "#app a.card")
         # Extra watch sources should open their own URL, not the card href.
         pg.select_option("#kind", "Watch")
         pg.wait_for_timeout(250)

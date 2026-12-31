@@ -27,7 +27,7 @@ concurrency:
 
 jobs:
   schedule:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
@@ -66,12 +66,12 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 10
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -89,7 +89,7 @@ jobs:
             python3 research/reading/beyond-arxiv-digest/fetch_weekly.py --days "$DAYS"
           fi
 
-      - name: Validate digest and privacy
+      - name: Validate digest
         id: validate
         run: |
           python3 research/reading/beyond-arxiv-digest/build_html.py --check
@@ -131,7 +131,7 @@ jobs:
           else
             python3 scripts/check_privacy.py --staged
             git commit -m "Refresh Beyond-arXiv weekly digest (${{ steps.validate.outputs.slug }})"
-            git pull --rebase origin "$DEFAULT_BRANCH"
+            git pull --rebase --autostash origin "$DEFAULT_BRANCH"
             python3 scripts/check_privacy.py --commit HEAD
             git push origin "HEAD:$DEFAULT_BRANCH"
             echo "pushed=true" >> "$GITHUB_OUTPUT"
@@ -140,25 +140,7 @@ jobs:
 
       - name: Request the existing full-site Pages build
         if: steps.push.outputs.pushed == 'true'
-        env:
-          PUSHED_SHA: ${{ steps.push.outputs.sha }}
-        run: |
-          # GITHUB_TOKEN commits do not trigger Pages automatically.
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
-          for attempt in $(seq 1 60); do
-            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds?per_page=30")
-            state=$(printf '%s' "$build" | jq -r --arg sha "$PUSHED_SHA" '[.[] | select(.commit == $sha)][0].status // "pending"')
-            if [ "$state" = "built" ]; then
-              exit 0
-            fi
-            if [ "$state" = "errored" ]; then
-              echo "::error::Pages could not build the refreshed commit."
-              exit 1
-            fi
-            sleep 10
-          done
-          echo "::error::Timed out waiting for Pages to publish the refreshed commit."
-          exit 1
+        run: bash .github/scripts/publish_pages.sh "${{ steps.push.outputs.sha }}"
 
       - name: Write workflow summary
         if: always() && steps.validate.outputs.slug != ''

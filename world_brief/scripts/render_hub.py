@@ -333,7 +333,6 @@ def fmt_built(eds) -> str:
 
 def render(eds, items, line_order, out_path):
     css = open(CSS_PATH, encoding="utf-8").read()
-    newest = eds[max(eds)]
     built_short = fmt_built(eds)
     n_countries = sum(1 for n in line_order if n != GLANCE_LINE)
     n_weeks = len({tuple(i["topic"]) for i in items})
