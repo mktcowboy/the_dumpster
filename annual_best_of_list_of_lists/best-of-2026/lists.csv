@@ -476,3 +476,40 @@ NPR: 11 Top Cookbooks of 2026,Cookbooks,NPR,2026-12-10,https://www.npr.org/2026/
 Serious Eats: The 23 Best Cookbooks of 2026,Cookbooks,Serious Eats,2026-12-14,https://www.seriouseats.com/best-cookbooks-of-the-year-5213307,HTTP 402 to curl; list confirmed via search excerpt
 "Reader's Digest: The Best of 2026, According to Reader's Digest Editors",Culture,Reader's Digest,2026-12-21,https://www.rd.com/article/readers-digest-best-of-2026/,HTTP 200 (curl)
 The Guardian: Peter Bradshaw's Film Picks of the Year (the Braddies),Movies,The Guardian,2026-12-18,https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026,HTTP 403 to bot; page content confirmed via web fetch/search
+The FADER: The 50 Best Albums of 2026,Albums,The FADER,2026-12-08,https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026,HTTP 200 (curl)
+POW MAG: The 50 Best Albums of 2026,Albums,POW MAG,2026-12-15,https://www.powmag.net/p/the-50-best-albums-of-2026,HTTP 200 (curl); ranks 49-1 confirmed via Album of the Year because the Substack page is paywalled after No. 50
+Moviefone: Best Movies of 2026: The Top 26 Films of the Year,Movies,Moviefone,2026-12-21,https://www.moviefone.com/news/best-movies-of-2026-the-top-26-films-of-the-year/,HTTP 200 (curl)
+Rotten Tomatoes: RT Recommends: Our Favorite Movies and TV Shows of 2026,Movies,Rotten Tomatoes,2026-12-30,https://editorial.rottentomatoes.com/article/rt-recommends-our-favorite-movies-and-tv-shows-of-2026/,HTTP 200 (curl)
+ScreenRant: 15 Best TV Shows of 2026,TV,ScreenRant,2026-12-29,https://screenrant.com/best-tv-shows-2026-ranked/,HTTP 200 (curl)
+TheWrap: The 55 Best TV Shows of 2026,TV,TheWrap,2026-12-28,https://www.thewrap.com/creative-content/tv-shows/best-tv-shows-2026/,HTTP 200 (curl)
+Metacritic: The 20 Best New TV Shows of 2026 (Ranked by Metascore),TV,Metacritic,2026-12-28,https://www.metacritic.com/pictures/best-new-tv-shows-of-2026/,HTTP 200 (curl)
+RogerEbert.com: The Ten Best Video Games of 2026,Video Games,RogerEbert.com,,https://www.rogerebert.com/video-games/the-ten-best-video-games-of-2026,HTTP 403 to bot; page content confirmed via web fetch
+"The Nation: David Hajdu, The Best Albums of 2026",Albums,The Nation,2026-12-30,https://www.thenation.com/article/culture/the-best-albums-of-2026/,HTTP 200 (curl)
+New Statesman: Films of the Year 2026,Movies,New Statesman,2026-12-30,https://www.newstatesman.com/culture/film/2026/12/films-of-the-year-2026,HTTP 403 to bot; page content confirmed via web fetch and Year-End Lists
+Atwood Magazine: The Best Albums of 2026,Albums,Atwood Magazine,2026-12-30,https://atwoodmagazine.com/2026-albums-of-the-year/,HTTP 200 (curl)
+Autostraddle: The Best LGBTQ Fiction of 2026,Books,Autostraddle,2026-12-30,https://www.autostraddle.com/best-queer-fiction-2026/,HTTP 200 (curl)
+"Style Weekly: Chuck Bowen, Best Movies of 2026",Movies,Style Weekly,2026-12-29,https://styleweekly.com/best-movies-of-2026/,HTTP 403 to bot; page content confirmed via web fetch
+Dallas Observer: Favorite Albums of 2026,Albums,Dallas Observer,2026-12-29,https://www.dallasobserver.com/music/observer-critics-favorite-albums-of-2026-40748439/,HTTP 200 (curl)
+"Ars Technica: Film Technica, Our Top Picks for the Best Films of 2026",Movies,Ars Technica,2026-12-29,https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/,HTTP 200 (curl)
+New Statesman: Albums of the Year 2026,Albums,New Statesman,2026-12-29,https://www.newstatesman.com/culture/music/2026/12/albums-of-the-year-2026,HTTP 403 to bot; first album confirmed via web fetch; five titles confirmed via Year-End Lists
+"Mercury News: Randy Myers, Top 10 Movies of 2026",Movies,Mercury News,2026-12-28,https://www.mercurynews.com/2026/12/28/movies-2026-here-are-the-best-films-in-an-impactful-year/,HTTP 200 (curl); ranked list confirmed via Year-End Lists because the Mercury News page is paywalled
+The Alternative: Top 40 Records of 2026,Albums,The Alternative,2026-12-21,https://www.getalternative.com/the-alts-top-records-of-2026-and-awards/,HTTP 200 (curl)
+"Post-Trash: Staff Picks, The Top 50 Albums of 2026",Albums,Post-Trash,2026-12-03,https://post-trash.com/news/2026/12/3/staff-picks,HTTP 200 (curl)
+"Post-Trash: Year in Review, The Best of 2026",Albums,Post-Trash,2026-11-03,https://post-trash.com/news/2026/11/3/post-trashs-year-in-review-the-best-of-2026,HTTP 200 (curl)
+"WBUR / Here & Now: Traci Thomas of The Stacks, best books of 2026",Books,WBUR,2026-12-28,https://www.wbur.org/hereandnow/2026/12/28/best-2026-books,HTTP 200 (curl)
+"Our Culture: Sam Franzini, The Best Books of 2026",Books,Our Culture,2026-12-28,https://ourculturemag.com/the-best-books-of-2026/,HTTP 200 (curl)
+"The Globe and Mail: Barry Hertz, The 10 Best Films of 2026",Movies,The Globe and Mail,2026-12-14,https://www.theglobeandmail.com/culture/film-and-tv/film/article-best-films-of-2026/,HTTP 200 (curl)
+"New York Times: Jon Caramanica, Best Albums of 2026",Albums,New York Times,2026-12-10,https://www.nytimes.com/2026/12/10/arts/music/best-albums-of-2026.html,HTTP 403 to bot; list and items confirmed via Year-End Lists and Album of the Year
+New York Times: 13 Podcasts That Captivated Us in 2026,Podcasts,New York Times,2026-12-28,https://www.nytimes.com/2026/12/28/arts/favorite-podcasts-best-of-the-year.html,HTTP 403 to bot; list and items confirmed via Year-End Lists
+Bloomberg: 14 Best Restaurant Dishes of 2026,Restaurants & Food,Bloomberg,2026-12-30,https://www.bloomberg.com/news/articles/2026-12-30/14-best-restaurant-dishes-of-2026-from-london-new-york-miami-and-seoul,HTTP 403 to bot; dishes confirmed via the La Republica translation of the Bloomberg article
+Sydney Morning Herald: The 10 Best New Podcasts of 2026,Podcasts,Sydney Morning Herald,2026-12-30,https://www.smh.com.au/culture/tv-and-radio/the-10-best-new-podcasts-of-2026-20261230-p61p8y.html,HTTP 200 (curl)
+425 Magazine: Favorite Podcasts of 2026,Podcasts,425 Magazine,2026-12-28,https://www.425magazine.com/arts-entertainment/425s-favorite-podcasts-of-2026/article_c51eb2c3-74ca-4282-be99-2d5f972a04d0.html,HTTP 200 (curl)
+425 Magazine: Favorite Books of 2026,Books,425 Magazine,2026-12-21,https://www.425magazine.com/arts-entertainment/best-books-of-2026/article_b1efbfaa-6f5d-4b92-92ed-8e58632342cc.html,HTTP 200 (curl)
+"Digital Spy: The 20 Best Games of 2026, Ranked",Video Games,Digital Spy,2026-12-31,https://www.digitalspy.com/tech/a74790098/best-games-2026/,HTTP 200 (curl)
+"Commonweal: Anthony Domestico, The Year in Books 2026",Books,Commonweal,2026-12-29,https://www.commonwealmagazine.org/domestico-best-books-2026,HTTP 403 to bot; page content confirmed via web fetch
+Chicago Review of Books: Our Favorite Movies of 2026,Movies,Chicago Review of Books,2026-12-23,https://chireviewofbooks.com/2026/12/23/our-favorite-movies-of-2026/,HTTP 200 (curl)
+Bay City News / Anita Katz: 10 Best Films of 2026,Movies,Bay City News,2026-12-28,https://localnewsmatters.org/2026/12/28/movies-best-films-of-2026-new-years-eve-prince-double-feature/,HTTP 200 (curl)
+Washington Post: Six writers pick the best albums of 2026,Albums,Washington Post,2026-12-31,https://www.washingtonpost.com/opinions/2026/12/31/six-writers-pick-best-albums-2026/,curl failed; full list confirmed via DNYUZ syndication of the Washington Post article
+Largehearted Boy: Favorite Novels of 2026,Books,Largehearted Boy,2026-12-29,https://largeheartedboy.com/2026/12/29/largehearted-boys-favorite-novels-of-2026/,HTTP 200 (curl)
+Largehearted Boy: Favorite Nonfiction Collections of 2026,Books,Largehearted Boy,2026-12-28,https://largeheartedboy.com/2026/12/28/largehearted-boys-favorite-nonfiction-collections-of-2026/,HTTP 200 (curl)
+Washington Post: Eight writers pick the best books of 2026,Books,Washington Post,2026-12-28,https://www.washingtonpost.com/opinions/2026/12/28/standout-eight-writers-pick-best-books-2026/,"curl failed; page confirmed via web fetch; four cover titles confirmed, remaining picks paywalled"
