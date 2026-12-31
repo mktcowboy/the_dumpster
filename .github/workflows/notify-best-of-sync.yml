@@ -1,0 +1,44 @@
+# Dispatches a `best-of-updated` repository_dispatch event to a downstream
+# repository whenever the Best-Of HTML page changes on `main`.
+#
+# One-time setup (both stored as repository secrets so target details stay private):
+#   BEST_OF_SYNC_REPO  - target repository in `owner/repo` format
+#   BEST_OF_SYNC_TOKEN - fine-grained PAT with Contents (Read and write) on that repo
+name: Notify downstream Best-Of sync
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'annual_best_of_list_of_lists/index.html'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notify-best-of-sync
+  cancel-in-progress: true
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch Best-Of sync event
+        env:
+          DISPATCH_REPO: ${{ secrets.BEST_OF_SYNC_REPO }}
+          DISPATCH_TOKEN: ${{ secrets.BEST_OF_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$DISPATCH_REPO" ] || [ -z "$DISPATCH_TOKEN" ]; then
+            echo "::error::Secrets BEST_OF_SYNC_REPO and BEST_OF_SYNC_TOKEN must both be set on this repository."
+            exit 1
+          fi
+          curl -fsS --retry 3 -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $DISPATCH_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${DISPATCH_REPO}/dispatches" \
+            -d '{"event_type":"best-of-updated"}'
+          echo "Dispatched best-of-updated event."
