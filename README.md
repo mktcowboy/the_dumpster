@@ -21,7 +21,6 @@
 | [SPDR sector ETFs](markets/size-style/sectors.html) | Companion chart of the 11 Select Sector SPDRs, daily and dividend-adjusted, with period returns. Yahoo Finance, refreshed weekdays after market close |
 | [Drawdown check](markets/drawdown-check/drawdown.html) | Current and max drawdown from all-time highs, plus live 30-day ATM and 25-delta implied volatility and official vol-index history, with a local HTML chart and a Yahoo Finance proxy Worker |
 | [Futures curves](markets/futures-curves/futures-curves.html) | Term structure for 41 futures markets in eight groups, with forward curves, front-month history, and annualized roll yield. Yahoo Finance, refreshed weekdays after market close |
-| [After-tax take-home by state](markets/after-tax-takehome/) | Interactive US map and deep dive on 2026 after-tax take-home for a W-2 earner in all 50 states and DC: federal income tax, FICA, state and local income tax, payroll programs, property tax, and sales tax |
 
 ## Real estate
 
@@ -42,7 +41,6 @@
 | [US best restaurants](restaurants/us_best_restaurants.html) | Chaptered report on where US critics agree: 2,737 restaurants from 126 best-of lists across 103 US cities and metros, with a cover map, consensus picks, city rankings, critic overlap, cuisine, and a searchable explorer. Eater, The Infatuation, Michelin, the NYT, Bon Appétit, Esquire, James Beard, 50 Best, and city magazines. Data as of December 8, 2026 |
 | [Biochar water filtration](research/biochar/) | Staging pack for carbon-based water filtration: an evidence review of biochar and activated carbon, PPP notes, a papers audit, and a cite-first bibliography |
 | [Gas-solvent food ingredients](research/food-ingredients/gas-solvent-food-ingredients.html) | Exhaustive list of food ingredients made with gas solvents such as supercritical CO₂, propane, butane, dimethyl ether, HFC-134a, and nitrous oxide, with regulatory status, residue data, literature, and charts |
-| [Wine Spectator Top 100](research/wine-spectator-top-100/wine-spectator-top-100.html) | Unofficial cellar book of every Wine Spectator Top 100, 1988–2026: 39 lists and 3,900 wines, with scores, release prices, origins, drinking windows, inferred grape or style, and links to each review. List pulled November 26, 2026 |
 | [Best of 2024–2026](annual_best_of_list_of_lists/) | Combined directory of published best-of lists across 2026 (514 lists, 7,556 ranked titles), 2025 (202 lists, 3,533 titles), and 2024 (199 lists, 3,553 titles) on separate year tabs, each with checked links and a Master list tab merging variant titles by outlet count. Clicking a master-list row opens the lists that mention that work; once the row is open, clicking the title opens a public info page. Long form: [2026](annual_best_of_list_of_lists/best-of-2026/MASTER.md), [2025](annual_best_of_list_of_lists/best-of-2025/MASTER.md), [2024](annual_best_of_list_of_lists/best-of-2024/MASTER.md) |
 | [TSA checkpoint throughput](tsa-checks/tsa_dashboard.html) | Auto-updating dashboard of daily TSA checkpoint passenger counts from 2019 onward, with moving averages, weekday-aligned year-over-year change, a year-by-year scorecard, and a Holidays section comparing travel around the major holidays year by year (holiday × year heatmap colored by YoY %, per-holiday overlay with a passengers / YoY % toggle, YoY detail table, and a top-days-by-volume check). Source: tsa.gov. Data through December 7, 2026 |
 
@@ -77,5 +75,5 @@
 - `scripts/` holds the privacy checker, the local setup script, and the best-of title matcher.
 - Run `sh scripts/setup_privacy.sh` in each fresh checkout to install privacy hooks and the anonymous repository commit identity.
 - Run `python3 scripts/check_privacy.py` before committing, per [CONTRIBUTING.md](CONTRIBUTING.md).
-- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 32 projects and 48 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
+- [`index.html`](index.html) is the GitHub Pages catalog of the HTML projects. It links to 30 projects and 46 report pages. Card thumbnails live in [`site-assets/thumbs/`](site-assets/thumbs/).
 - Each project folder contains its source files and, where available, a README with build or refresh instructions.
